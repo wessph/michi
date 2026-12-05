@@ -17,6 +17,8 @@ pnpm --filter @michi/content test       # exercise cases through the real correc
 pnpm content:import                     # import content/ into Postgres (versioned, audited)
 pnpm --filter @michi/api test           # uses the separate michi_test database (needs the db up)
 pnpm --filter @michi/api user:create <email>  # the single account (password prompted or MICHI_PASSWORD)
+pnpm --filter @michi/web e2e            # Playwright: own michi_e2e db, API 3101, Vite 5174 (needs the compose db)
+pnpm --filter @michi/web dev:lan        # Vite on the local network (phone testing)
 pnpm -r test
 ```
 
@@ -50,3 +52,5 @@ Subagents in `.claude/agents` (→ `context/agents`): `pesquisador-japones` (web
 * After `pnpm content:import` against a running API, call `POST /v1/content/reload` (or restart): content is cached in memory.
 * `content_version` is decided by the database on import, not by the file.
 * PCM from Gemini TTS is 24 kHz 16-bit mono; wrap it in WAV.
+* UI font stack must keep a Japanese fallback (Klee One, system JP fonts): Figtree has no kana. No emojis in the UI; use SVG icons.
+* Playwright starts its web servers before `globalSetup`; database prep runs inside the API server command (`e2e/prepare-db.mjs`).

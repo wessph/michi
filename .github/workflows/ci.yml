@@ -37,4 +37,5 @@ jobs:
       - name: API
         run: pnpm --filter @michi/api build && pnpm --filter @michi/api test
       - name: Web
-        run: pnpm --filter @michi/web build
+        run: pnpm --filter @michi/web build && pnpm --filter @michi/web test
+      # Playwright end-to-end (pnpm --filter @michi/web e2e) runs locally: it needs the compose database container.
