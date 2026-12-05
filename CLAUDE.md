@@ -22,6 +22,7 @@ pnpm --filter @michi/web dev:lan        # Vite on the local network (phone testi
 pnpm -r test
 scripts/backup.sh                       # pg_dump + 14-day rotation + restore check (backups/ is git-ignored)
 scripts/restore.sh <file> --yes         # DESTRUCTIVE: replaces the database
+docker compose -f docker-compose.prod.yml up -d --build   # production (server only, after go-ahead; deploy/DEPLOY.md)
 ```
 
 ## Architecture (details: `context/arquitetura.md`)
