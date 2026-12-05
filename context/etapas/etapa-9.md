@@ -125,3 +125,8 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
 * Reading check script added (`michi-sources/scripts/check-readings.mjs`); M6b–M7 and both mocks: no real errors.
 * Groq reviews: done for M5 lessons 1–11 (gpt-oss) and M7 lessons 1–5 (qwen, weak); M5 lessons 12–22, M6, M7 and both
   mocks queued on gpt-oss-120b (daily limit).
+
+## Logo, fixed sidebar, Kanji screen approved (2026-12-05)
+* App logo from the learner's file (background removed by color unmixing); new app icons and favicon; service worker
+  cache bumped to `michi-shell-v2`. Desktop sidebar now sticky at screen height. Details: `context/design-system.md`.
+* The learner approved the Kanji screen.

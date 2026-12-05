@@ -57,3 +57,11 @@ Three palettes, switchable in Settings. All share the same token names.
 ## Fidelity rule (2026-12-05)
 
 The first build drifted from the approved prototype (wrong default palette, flat trail, missing screens) and the learner rejected it. Every screen is now ported from the prototype page in `~/projects/michi-design/project/*.dc.html` and checked side by side with `SCREENS=<dir> pnpm --filter @michi/web e2e screens` (desktop and phone, Carvão/Menta/Sakura). Default palette: Carvão (`sumi`).
+
+## Logo and sidebar (2026-12-05, approved by the learner)
+* Logo: the learner's logo file (torii with 道 and a path, orange #F37232) replaces the 道 seal; wordmark "michi" in
+  lowercase Figtree 700. Files: `apps/web/public/logo-mark.png` (UI), `icon-192.png`/`icon-512.png` (symbol at 72% on
+  Carvão #20252b, inside the maskable safe zone), `favicon.png`. Design step: `michi-design/v9.py`.
+* Desktop sidebar keeps the screen height (`position:sticky; height:100dvh`, own scroll) and does not grow with the page;
+  covered by `e2e/layout.spec.ts`.
+* The Kanji screen (`Kanji.dc.html`) was approved by the learner on 2026-12-05.

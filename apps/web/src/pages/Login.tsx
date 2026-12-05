@@ -24,7 +24,7 @@ export function Login({ onLogin }: { onLogin: () => void }) {
           }
         }}
       >
-        <div className="logo"><span className="seal" aria-hidden="true">道</span>Michi</div>
+        <div className="logo"><img className="mark" src="/logo-mark.png" alt="" width={40} height={40} />michi</div>
         <p className="mut">Sua trilha de japonês.</p>
         <label className="f">E-mail<input className="t" type="email" autoComplete="username" required value={email} onChange={(e) => setEmail(e.target.value)} /></label>
         <label className="f">Senha<input className="t" type="password" autoComplete="current-password" required value={password} onChange={(e) => setPassword(e.target.value)} /></label>

@@ -27,6 +27,18 @@ test('no horizontal scroll; menu works', async ({ page, isMobile }) => {
     await expect(page.getByRole('heading', { name: 'Trilha' })).toBeVisible();
     await expect(nav).toBeHidden();
   }
+  // desktop menu keeps the screen height and stays in place while the page scrolls
+  if (!isMobile) {
+    await page.goto('/trilha');
+    await expect(page.locator('main h1').first()).toBeVisible();
+    const side = page.locator('.side');
+    const vh = page.viewportSize()!.height;
+    expect(Math.round((await side.boundingBox())!.height)).toBe(vh);
+    await page.mouse.wheel(0, 2000);
+    await expect.poll(() => page.evaluate(() => scrollY)).toBeGreaterThan(0);
+    expect(Math.abs((await side.boundingBox())!.y)).toBeLessThan(1);
+    await expect(page.getByRole('link', { name: 'Hoje' })).toBeInViewport();
+  }
   // palette switch keeps working
   if (!isMobile) {
     await page.getByRole('button', { name: 'Cores Sakura' }).click();

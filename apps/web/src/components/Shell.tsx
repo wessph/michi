@@ -51,7 +51,7 @@ export function Shell({ children, pal, setPal, onLogout }: { children: React.Rea
     <div className={`shell${rail ? ' rail' : ''}${drawer ? ' drawer' : ''}`}>
       <div className="side">
         <div className="top">
-          <div className="logo"><span className="seal" aria-hidden="true">道</span>Michi</div>
+          <div className="logo"><img className="mark" src="/logo-mark.png" alt="" width={40} height={40} />michi</div>
           <button type="button" className="ib only-d" aria-label={rail ? 'Expandir menu' : 'Recolher menu'} aria-expanded={!rail}
             onClick={() => { localStorage.setItem('michi-rail', rail ? '0' : '1'); setRail(!rail); }}>
             <Icon d="M4 5h16v14H4zM9 5v14" />
