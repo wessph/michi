@@ -5541,7 +5541,7 @@
         "reading_type": "KUN"
       },
       {
-        "vocabulary_id": "1aca7e64-fb5a-54ae-95c1-c3afb4d557a6",
+        "vocabulary_id": "e9bde6b9-6f25-5683-85fd-3874a8f1d4ea",
         "written_form": "都合",
         "reading_kana": "つごう",
         "meaning_pt": "conveniência, disponibilidade",
@@ -7420,7 +7420,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "1aca7e64-fb5a-54ae-95c1-c3afb4d557a6",
+        "vocabulary_id": "e9bde6b9-6f25-5683-85fd-3874a8f1d4ea",
         "written_form": "都合",
         "reading_kana": "つごう",
         "meaning_pt": "conveniência, circunstâncias",
@@ -16529,7 +16529,7 @@
     "stroke_count": 20,
     "word_examples": [
       {
-        "vocabulary_id": "a42d630b-32c2-566f-8ef7-1935813f6d99",
+        "vocabulary_id": "71cb8171-4636-56d3-9c5f-779a1fd7e5a9",
         "written_form": "会議",
         "reading_kana": "かいぎ",
         "meaning_pt": "reunião",
@@ -20588,7 +20588,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "abc69770-3de0-582b-8bda-cd9e1bb78372",
+        "vocabulary_id": "609128fe-8fa6-5cd9-807a-8daf0c59ed64",
         "written_form": "資料",
         "reading_kana": "しりょう",
         "meaning_pt": "dados, materiais",
@@ -20835,7 +20835,7 @@
     "stroke_count": 9,
     "word_examples": [
       {
-        "vocabulary_id": "d72b7f90-ef02-5a00-8fbf-22d0022e593f",
+        "vocabulary_id": "a3006987-d3d8-5a74-b57a-3dd404589859",
         "written_form": "調査",
         "reading_kana": "ちょうさ",
         "meaning_pt": "investigação, pesquisa",
@@ -21421,7 +21421,7 @@
     "stroke_count": 8,
     "word_examples": [
       {
-        "vocabulary_id": "93bf1bf3-6770-541a-bf32-eecd057554c8",
+        "vocabulary_id": "37c1c667-67b6-5b0a-9faf-9f56127df4d0",
         "written_form": "参加",
         "reading_kana": "さんか",
         "meaning_pt": "participação",
@@ -23557,7 +23557,7 @@
     "stroke_count": 8,
     "word_examples": [
       {
-        "vocabulary_id": "019bd80c-1064-5e52-8b84-9ae1287771f1",
+        "vocabulary_id": "359ce4e1-4154-5579-af74-795443b22da4",
         "written_form": "結果",
         "reading_kana": "けっか",
         "meaning_pt": "resultado",
@@ -23692,7 +23692,7 @@
         "reading_type": "KUN"
       },
       {
-        "vocabulary_id": "8ba31083-a048-5547-b8ea-ef02e9402396",
+        "vocabulary_id": "2100b3e9-2697-5a29-964b-62f0ff3e3a9c",
         "written_form": "減る",
         "reading_kana": "へる",
         "meaning_pt": "diminuir",
@@ -24192,7 +24192,7 @@
     "stroke_count": 12,
     "word_examples": [
       {
-        "vocabulary_id": "2effb33e-ea1e-5dd3-9882-ebb8123a19d0",
+        "vocabulary_id": "ee563be9-0825-5d5b-aa74-ed2934a39a6a",
         "written_form": "無料",
         "reading_kana": "むりょう",
         "meaning_pt": "grátis",
@@ -27747,7 +27747,7 @@
         "reading_type": "KUN"
       },
       {
-        "vocabulary_id": "e314996e-5bbf-5e8d-a2cd-e3406de56fe1",
+        "vocabulary_id": "b9bb4a23-0b67-573d-9e62-36932fbbcecb",
         "written_form": "心配",
         "reading_kana": "しんぱい",
         "meaning_pt": "preocupação",
@@ -49414,7 +49414,7 @@
         "reading_type": "KUN"
       },
       {
-        "vocabulary_id": "4c69cd69-6b14-5d31-bf57-fe227f6886d5",
+        "vocabulary_id": "18282b30-784a-571e-911c-6e094d14e18c",
         "written_form": "締め切り",
         "reading_kana": "しめきり",
         "meaning_pt": "prazo final, data limite",
@@ -56309,7 +56309,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "bbed5be1-a88c-5fbe-ba04-d35be82e36f2",
+        "vocabulary_id": "75b06bd0-168e-56a6-a18a-4bbb8872c18d",
         "written_form": "遠慮",
         "reading_kana": "えんりょ",
         "meaning_pt": "hesitação",
@@ -61335,6 +61335,69 @@
     ]
   },
   {
+    "id": "8d1946ff-b88a-5262-9917-fed0fd069e87",
+    "canonical_key": "kanji-u8a33",
+    "title": "訳 (tradução)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "訳",
+    "meanings_pt": [
+      "tradução",
+      "motivo",
+      "razão"
+    ],
+    "on_readings": [
+      "ヤク"
+    ],
+    "kun_readings": [
+      "わけ"
+    ],
+    "stroke_count": 11,
+    "word_examples": [
+      {
+        "vocabulary_id": "fb3f246d-be64-5488-92a8-60744f151535",
+        "written_form": "訳",
+        "reading_kana": "わけ",
+        "meaning_pt": "motivo, razão",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "284595ea-ff72-5b6f-b573-4fced63caae6",
+        "written_form": "訳す",
+        "reading_kana": "やくす",
+        "meaning_pt": "traduzir",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "ec28ce67-b35d-56ce-8401-ee0e5226d805",
+        "written_form": "通訳",
+        "reading_kana": "つうやく",
+        "meaning_pt": "interpretação oral",
+        "reading_type": "ON"
+      }
+    ]
+  },
+  {
     "id": "84ed03ad-2216-5a82-a831-15f7e3c84766",
     "canonical_key": "kanji-u76d7",
     "title": "盗 (roubar)",
@@ -61953,6 +62016,62 @@
         "written_form": "雪だるま",
         "reading_kana": "ゆきだるま",
         "meaning_pt": "boneco de neve",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
+    "id": "4e286e9e-9772-5c08-8b42-1d19b339ab22",
+    "canonical_key": "kanji-u5a18",
+    "title": "娘 (filha)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "娘",
+    "meanings_pt": [
+      "filha",
+      "moça"
+    ],
+    "on_readings": [
+      "ジョウ"
+    ],
+    "kun_readings": [
+      "むすめ",
+      "こ"
+    ],
+    "stroke_count": 10,
+    "word_examples": [
+      {
+        "vocabulary_id": "efebf76e-fced-5d48-b271-ff1aad0c18e6",
+        "written_form": "娘",
+        "reading_kana": "むすめ",
+        "meaning_pt": "filha, moça",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "f1a552aa-e99b-5d68-b998-6539495816ce",
+        "written_form": "一人娘",
+        "reading_kana": "ひとりむすめ",
+        "meaning_pt": "filha única",
         "reading_type": "KUN"
       }
     ]
@@ -62816,6 +62935,69 @@
     ]
   },
   {
+    "id": "03686250-a0e3-5cfa-a89f-506ea8cbb211",
+    "canonical_key": "kanji-u7720",
+    "title": "眠 (dormir)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "眠",
+    "meanings_pt": [
+      "dormir",
+      "sono"
+    ],
+    "on_readings": [
+      "ミン"
+    ],
+    "kun_readings": [
+      "ねむ.る",
+      "ねむ.い"
+    ],
+    "stroke_count": 10,
+    "word_examples": [
+      {
+        "vocabulary_id": "0f4ba362-8f81-5d41-9682-414674fdd1ca",
+        "written_form": "眠る",
+        "reading_kana": "ねむる",
+        "meaning_pt": "dormir",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "51ae8ecf-d4b1-52cb-8585-b7138227be0a",
+        "written_form": "眠い",
+        "reading_kana": "ねむい",
+        "meaning_pt": "com sono",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "a488a925-9b14-5724-b863-c5660d73e484",
+        "written_form": "居眠り",
+        "reading_kana": "いねむり",
+        "meaning_pt": "cochilo",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
     "id": "229dabd4-ca18-56b3-a8fa-db6e9fb1ae82",
     "canonical_key": "kanji-u7bb1",
     "title": "箱 (caixa)",
@@ -63056,6 +63238,117 @@
         "reading_kana": "たけ",
         "meaning_pt": "altura, comprimento",
         "reading_type": "KUN"
+      }
+    ]
+  },
+  {
+    "id": "256df4ae-43ca-58ab-8208-53801ae597ab",
+    "canonical_key": "kanji-u6ce3",
+    "title": "泣 (chorar)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "泣",
+    "meanings_pt": [
+      "chorar",
+      "choro"
+    ],
+    "on_readings": [
+      "キュウ"
+    ],
+    "kun_readings": [
+      "な.く"
+    ],
+    "stroke_count": 8,
+    "word_examples": [
+      {
+        "vocabulary_id": "beeb2f72-1695-59d8-8780-736771aa87fc",
+        "written_form": "泣く",
+        "reading_kana": "なく",
+        "meaning_pt": "chorar",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "cf2ffb28-b4ea-5461-b8df-63763630b947",
+        "written_form": "泣き声",
+        "reading_kana": "なきごえ",
+        "meaning_pt": "som do choro",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
+    "id": "666072bf-f55b-52d1-81be-cb8e5f0e9e24",
+    "canonical_key": "kanji-u6687",
+    "title": "暇 (tempo livre)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "暇",
+    "meanings_pt": [
+      "tempo livre",
+      "folga"
+    ],
+    "on_readings": [
+      "カ"
+    ],
+    "kun_readings": [
+      "ひま",
+      "いとま"
+    ],
+    "stroke_count": 13,
+    "word_examples": [
+      {
+        "vocabulary_id": "4ae8e303-0b3b-5d07-86fe-60bc46d6385d",
+        "written_form": "暇",
+        "reading_kana": "ひま",
+        "meaning_pt": "tempo livre",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "23a551f7-68ad-5446-9835-5e438bbd2467",
+        "written_form": "休暇",
+        "reading_kana": "きゅうか",
+        "meaning_pt": "férias, folga",
+        "reading_type": "ON"
       }
     ]
   },
@@ -63478,6 +63771,65 @@
     ]
   },
   {
+    "id": "d98b71de-84c2-58a0-84ca-72199175ab86",
+    "canonical_key": "kanji-u5bc2",
+    "title": "寂 (solitário)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "寂",
+    "meanings_pt": [
+      "solitário",
+      "silencioso"
+    ],
+    "on_readings": [
+      "ジャク",
+      "セキ"
+    ],
+    "kun_readings": [
+      "さび",
+      "さび.しい",
+      "さび.れる",
+      "さみ.しい"
+    ],
+    "stroke_count": 11,
+    "word_examples": [
+      {
+        "vocabulary_id": "aad655d2-69f9-5544-99d1-c41e23fda448",
+        "written_form": "寂しい",
+        "reading_kana": "さびしい",
+        "meaning_pt": "solitário, triste",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "5c873dda-de9a-52b2-b3b3-d3ff6ebd31a5",
+        "written_form": "静寂",
+        "reading_kana": "せいじゃく",
+        "meaning_pt": "silêncio, calmaria",
+        "reading_type": "ON"
+      }
+    ]
+  },
+  {
     "id": "8977a1d2-676c-5622-9ace-b85b54d420f4",
     "canonical_key": "kanji-u8f9b",
     "title": "辛 (picante)",
@@ -63602,6 +63954,61 @@
         "reading_kana": "じゃあく",
         "meaning_pt": "perverso, maldoso",
         "reading_type": "ON"
+      }
+    ]
+  },
+  {
+    "id": "61b90eb9-41e1-55c3-a468-f664d8fdfb8a",
+    "canonical_key": "kanji-u5098",
+    "title": "傘 (guarda-chuva)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "傘",
+    "meanings_pt": [
+      "guarda-chuva",
+      "sombrinha"
+    ],
+    "on_readings": [
+      "サン"
+    ],
+    "kun_readings": [
+      "かさ"
+    ],
+    "stroke_count": 12,
+    "word_examples": [
+      {
+        "vocabulary_id": "efabb806-bbc4-5013-9830-31e31b58c72a",
+        "written_form": "傘",
+        "reading_kana": "かさ",
+        "meaning_pt": "guarda-chuva",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "1a121efd-a48e-514a-8a4d-9511efebf97e",
+        "written_form": "日傘",
+        "reading_kana": "ひがさ",
+        "meaning_pt": "sombrinha",
+        "reading_type": "SPECIAL"
       }
     ]
   },
@@ -63910,6 +64317,114 @@
         "reading_kana": "だれも",
         "meaning_pt": "ninguém (com verbo negativo)",
         "reading_type": "KUN"
+      }
+    ]
+  },
+  {
+    "id": "9cfee4b3-2e29-5c0b-97d6-a1ee374885e5",
+    "canonical_key": "kanji-u6e07",
+    "title": "渇 (sede)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "渇",
+    "meanings_pt": [
+      "sede",
+      "secar"
+    ],
+    "on_readings": [
+      "カツ"
+    ],
+    "kun_readings": [
+      "かわ.く"
+    ],
+    "stroke_count": 11,
+    "word_examples": [
+      {
+        "vocabulary_id": "c2729fff-73ad-5df7-8dc5-ceb5d604196d",
+        "written_form": "渇く",
+        "reading_kana": "かわく",
+        "meaning_pt": "estar com sede",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "82fd5c9d-2ab3-5f8e-bb55-7c7609809fb5",
+        "written_form": "渇き",
+        "reading_kana": "かわき",
+        "meaning_pt": "sede",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
+    "id": "2c9a2e41-cae9-57dd-b894-319b62c91ea1",
+    "canonical_key": "kanji-u53d4",
+    "title": "叔 (tio)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "叔",
+    "meanings_pt": [
+      "tio",
+      "tia"
+    ],
+    "on_readings": [
+      "シュク"
+    ],
+    "kun_readings": [],
+    "stroke_count": 8,
+    "word_examples": [
+      {
+        "vocabulary_id": "e9f0ca4d-78f9-5180-a6f5-6d1dbeec3ae0",
+        "written_form": "叔父",
+        "reading_kana": "おじ",
+        "meaning_pt": "tio (irmão mais novo do pai ou da mãe)",
+        "reading_type": "SPECIAL"
+      },
+      {
+        "vocabulary_id": "f150bffc-dd78-5dfd-b97f-5bbedff40ce9",
+        "written_form": "叔母",
+        "reading_kana": "おば",
+        "meaning_pt": "tia (irmã mais nova do pai ou da mãe)",
+        "reading_type": "SPECIAL"
       }
     ]
   },

@@ -282,7 +282,7 @@ export const PLAN: PlanModule[] = [
     ],
   },
   {
-    code: 'M6', number: '6', title: 'N3', subtitle: 'Do básico ao intermediário: 16 lições, 3 provas e o simulado', level: 'N3', color: 'var(--pri)',
+    code: 'M6', number: '6', title: 'N3', subtitle: 'N3 completo: 16 lições, 3 provas e o simulado', level: 'N3', color: 'var(--pri)',
     sections: [
       { title: 'Lições 1 a 5', units: [...topics(1, [
         { title: 'わけだ, わけではない, わけがない', key: 'lesson-m6-01', marker: '' },
@@ -300,12 +300,12 @@ export const PLAN: PlanModule[] = [
         { title: 'さえ〜ば, しかない', key: 'lesson-m6-11', marker: '' },
       ]), exam('Prova 6.2', '試', 'exam-m6-2')] },
       { title: 'Lições 12 a 16', units: [...topics(12, [
-        'Verbos compostos: きる, なおす, だす, かける',
-        'たまらない, しょうがない, てならない',
-        'Pedidos educados e recusas',
-        'Fala casual contraída: とく, なきゃ, って',
-        'Conectores de leitura: つまり, したがって, ただし',
-      ]), exam('Prova 6.3'), exam('Simulado JLPT N3')] },
+        { title: 'Verbos compostos: きる, なおす, だす, かける', key: 'lesson-m6-12', marker: '' },
+        { title: 'たまらない, しょうがない, てならない', key: 'lesson-m6-13', marker: '' },
+        { title: 'Pedidos educados e recusas', key: 'lesson-m6-14', marker: '' },
+        { title: 'Fala casual contraída: とく, なきゃ, って', key: 'lesson-m6-15', marker: '' },
+        { title: 'Conectores de leitura: つまり, したがって, ただし', key: 'lesson-m6-16', marker: '' },
+      ]), exam('Prova 6.3', '試', 'exam-m6-3'), exam('Simulado JLPT N3', '試', 'exam-n3-simulado')] },
     ],
   },
   {

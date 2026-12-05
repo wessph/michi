@@ -610,5 +610,185 @@
     "script_ja": "いらっしゃいませ。お飲み物は何になさいますか。コーヒーをお願いします。それから、このケーキもお願いします。",
     "script_kana": "いらっしゃいませ。おのみものはなにになさいますか。コーヒーをおねがいします。それから、このケーキもおねがいします。",
     "translation_pt": "Bem-vindo. O que deseja beber? Um café, por favor. E este bolo também, por favor."
+  },
+  {
+    "id": "40c916fe-8b8d-5349-98da-cdae71c7e544",
+    "canonical_key": "audio-n3-s-1",
+    "title": "Áudio: a mudança da reunião",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n3-s-1.wav",
+    "duration_ms": 11052,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "田中さん、あしたの会議なんですが、部長の都合が悪くなったそうで、木曜日の午後に変わりました。資料は水曜日までに送っておいてもらえますか。",
+    "script_kana": "たなかさん、あしたのかいぎなんですが、ぶちょうのつごうがわるくなったそうで、もくようびのごごにかわりました。しりょうはすいようびまでにおくっておいてもらえますか。",
+    "translation_pt": "Tanaka, sobre a reunião de amanhã: parece que o chefe não pode mais, então mudou para quinta à tarde. Pode me mandar o material até quarta?"
+  },
+  {
+    "id": "b6f56285-3571-5a7e-87d8-3498fb5eccda",
+    "canonical_key": "audio-n3-s-2",
+    "title": "Áudio: o restaurante novo",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n3-s-2.wav",
+    "duration_ms": 11952,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "駅前の新しいレストラン、行った？うん、きのう行ったよ。値段のわりに量が多くて、おいしかった。ただ、すごく込んでて、一時間も待たされたんだ。",
+    "script_kana": "えきまえのあたらしいレストラン、いった？うん、きのういったよ。ねだんのわりにりょうがおおくて、おいしかった。ただ、すごくこんでて、いちじかんもまたされたんだ。",
+    "translation_pt": "Foi no restaurante novo em frente à estação? Fui ontem. Pelo preço, vem bastante comida e estava gostoso. Só que estava lotado e tive que esperar uma hora."
+  },
+  {
+    "id": "39f52234-4cd4-5408-b851-f8641172b02b",
+    "canonical_key": "audio-n3-s-3",
+    "title": "Áudio: aviso do tufão",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n3-s-3.wav",
+    "duration_ms": 12092,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "お知らせします。台風が近づいているため、今日の午後三時以降の電車は、すべて止まるおそれがあります。お帰りの際は、早めにご準備ください。",
+    "script_kana": "おしらせします。たいふうがちかづいているため、きょうのごごさんじいこうのでんしゃは、すべてとまるおそれがあります。おかえりのさいは、はやめにごじゅんびください。",
+    "translation_pt": "Aviso: como um tufão está se aproximando, há risco de todos os trens pararem depois das três da tarde de hoje. Para voltar para casa, preparem-se com antecedência."
+  },
+  {
+    "id": "4cd2446e-f156-5929-ab37-31e1ab95e04d",
+    "canonical_key": "audio-n3-s-4",
+    "title": "Áudio: pedido ao professor",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n3-s-4.wav",
+    "duration_ms": 14042,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "先生、すみません。来週の発表なんですが、準備が間に合いそうになくて…。一週間延ばしていただけないでしょうか。そうですか。じゃあ、再来週の月曜日までにお願いしますね。",
+    "script_kana": "せんせい、すみません。らいしゅうのはっぴょうなんですが、じゅんびがまにあいそうになくて…。いっしゅうかんのばしていただけないでしょうか。そうですか。じゃあ、さらいしゅうのげつようびまでにおねがいしますね。",
+    "translation_pt": "Professor, com licença. Sobre a apresentação da semana que vem: acho que não vou conseguir me preparar a tempo… O senhor poderia adiar uma semana? Ah, é? Então, até a segunda da semana depois da próxima, por favor."
+  },
+  {
+    "id": "3b362da9-02af-517b-abc6-5161e060b1b7",
+    "canonical_key": "audio-n3-s-5",
+    "title": "Áudio: conversa entre amigos",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n3-s-5.wav",
+    "duration_ms": 9622,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "ねえ、けんくん、今日のパーティー来ないって。え、どうして？かぜ気味なんだって。そっか。じゃあ、ケーキ、少し残しといてあげようか。",
+    "script_kana": "ねえ、けんくん、きょうのパーティーこないって。え、どうして？かぜぎみなんだって。そっか。じゃあ、ケーキ、すこしのこしといてあげようか。",
+    "translation_pt": "Ei, o Ken disse que não vem à festa hoje. Ué, por quê? Disse que está meio resfriado. Entendi. Então, vamos guardar um pedaço de bolo para ele?"
   }
 ]

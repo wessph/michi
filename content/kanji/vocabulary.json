@@ -10844,44 +10844,6 @@
     "examples": []
   },
   {
-    "id": "1aca7e64-fb5a-54ae-95c1-c3afb4d557a6",
-    "canonical_key": "vocab-kj-ce16771e61e5",
-    "title": "都合 (conveniência, disponibilidade)",
-    "level_scope": [
-      "N4"
-    ],
-    "jlpt_alignment": "N4_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "都合",
-    "reading_kana": "つごう",
-    "meanings_pt": [
-      "conveniência, disponibilidade"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "e650073c-ab49-5f56-a538-01b5e3d926ca",
-      "265e4f72-c82d-518d-b211-e0d66ab501c0"
-    ],
-    "examples": []
-  },
-  {
     "id": "5f20b305-2e10-590c-9e97-6be89966630f",
     "canonical_key": "vocab-kj-f6d34dfed853",
     "title": "都市 (cidade grande, metrópole)",
@@ -28583,56 +28545,6 @@
     "examples": []
   },
   {
-    "id": "a42d630b-32c2-566f-8ef7-1935813f6d99",
-    "canonical_key": "vocab-kj-1d9d166ddc20",
-    "title": "会議 (reunião)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "会議",
-    "reading_kana": "かいぎ",
-    "meanings_pt": [
-      "reunião"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "54e446a1-1024-5d72-814b-6b1874e667a4",
-      "38d158f8-9305-5643-88b4-4f60a28d8bac"
-    ],
-    "examples": [
-      {
-        "id": "3dd2a17f-164a-58dc-aa7f-780463274097",
-        "ja": "銀行スキャンダルは国会議事堂をかけぬけました。",
-        "reading_kana": "ぎんこうスキャンダルはこっかいぎじどうをかけぬけました。",
-        "pt": "Um escândalo bancário varreu o parlamento nacional.",
-        "notes_pt": "Frase do Tatoeba nº 179597 (\\N); tradução nº 7858964 (JGGG). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
     "id": "23447e5e-c549-541d-82be-6ff6cbbb314e",
     "canonical_key": "vocab-kj-06f79a3b7840",
     "title": "議員 (membro da assembleia)",
@@ -34546,44 +34458,6 @@
     "examples": []
   },
   {
-    "id": "abc69770-3de0-582b-8bda-cd9e1bb78372",
-    "canonical_key": "vocab-kj-908f94643f17",
-    "title": "資料 (dados, materiais)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "資料",
-    "reading_kana": "しりょう",
-    "meanings_pt": [
-      "dados, materiais"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "23453ad4-7211-5eb3-b6b4-b4081b79ce59",
-      "9810300a-dd88-5c60-b55b-a2f9ac668b89"
-    ],
-    "examples": []
-  },
-  {
     "id": "62d7840f-404f-5eac-b1d2-aeba286d0ee9",
     "canonical_key": "vocab-kj-04eac593a3d7",
     "title": "予定 (plano, programação)",
@@ -34918,44 +34792,6 @@
     "kanji_ids": [
       "7ecfeeee-c882-5691-8583-2ea961f7042a",
       "a7e3883f-b335-5c81-bce2-e514f8b8d0b8"
-    ],
-    "examples": []
-  },
-  {
-    "id": "d72b7f90-ef02-5a00-8fbf-22d0022e593f",
-    "canonical_key": "vocab-kj-03baa4cb02d4",
-    "title": "調査 (investigação, pesquisa)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "調査",
-    "reading_kana": "ちょうさ",
-    "meanings_pt": [
-      "investigação, pesquisa"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "29508dc1-3dd7-58a2-8ef2-30d9c0e92f68",
-      "5b2de6d4-5910-5ceb-ac9f-7a07effd47dc"
     ],
     "examples": []
   },
@@ -35959,56 +35795,6 @@
       "dc9e6b71-0ae5-5b7b-b952-264b7ca70dd1"
     ],
     "examples": []
-  },
-  {
-    "id": "93bf1bf3-6770-541a-bf32-eecd057554c8",
-    "canonical_key": "vocab-kj-d69843fc1a50",
-    "title": "参加 (participação)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "参加",
-    "reading_kana": "さんか",
-    "meanings_pt": [
-      "participação"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "ae68640e-e5df-5417-893a-8019ffaafe78",
-      "91cdd75c-66b6-5bd4-b920-8cc32a1f76b5"
-    ],
-    "examples": [
-      {
-        "id": "4c0f4d54-db68-540a-bb29-86f9f0f5cba2",
-        "ja": "私たちはその議論に参加しました。",
-        "reading_kana": "わたしたちはそのぎろんにさんかしました。",
-        "pt": "Nós tomamos parte na discussão.",
-        "notes_pt": "Frase do Tatoeba nº 166424 (\\N); tradução nº 341089 (tinacalysto). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
   },
   {
     "id": "7b3a56ef-df61-5c74-9168-c9b6daeee85a",
@@ -39333,44 +39119,6 @@
     ]
   },
   {
-    "id": "019bd80c-1064-5e52-8b84-9ae1287771f1",
-    "canonical_key": "vocab-kj-c83d5546e7df",
-    "title": "結果 (resultado)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "結果",
-    "reading_kana": "けっか",
-    "meanings_pt": [
-      "resultado"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "24320877-b631-54cb-8485-a82aa0ea11fa",
-      "ff12caef-c8c7-5970-969e-426a9b8f43d3"
-    ],
-    "examples": []
-  },
-  {
     "id": "dcf8affa-c2b1-528b-93b0-cafd2ef76afa",
     "canonical_key": "vocab-kj-febc762d7434",
     "title": "果物 (fruta)",
@@ -39608,56 +39356,6 @@
       "8496f763-695b-5270-a462-c859dff72558"
     ],
     "examples": []
-  },
-  {
-    "id": "8ba31083-a048-5547-b8ea-ef02e9402396",
-    "canonical_key": "vocab-kj-d78d407d5e9a",
-    "title": "減る (diminuir)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "減る",
-    "reading_kana": "へる",
-    "meanings_pt": [
-      "diminuir"
-    ],
-    "part_of_speech": "VERB",
-    "verb_class": "GODAN",
-    "kanji_ids": [
-      "8496f763-695b-5270-a462-c859dff72558"
-    ],
-    "examples": [
-      {
-        "id": "49255105-1e0e-5dd2-ab71-c8b1800fff26",
-        "ja": "子供が減るのも不思議ではない。",
-        "reading_kana": "こどもがへるのもふしぎではない。",
-        "pt": "A diminuição das crianças não é mistério.",
-        "notes_pt": "Frase do Tatoeba nº 168829 (\\N); tradução nº 813049 (helmfer). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
   },
   {
     "id": "33fea3e9-6111-5b47-b3b7-9c1f4a061278",
@@ -40332,56 +40030,6 @@
         "reading_kana": "せいぜいじぶんののうりょくをかつようしなさい。",
         "pt": "Faça o melhor que sua habilidade permitir.",
         "notes_pt": "Frase do Tatoeba nº 214076 (\\N); tradução nº 2674142 (vitoreiji). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2effb33e-ea1e-5dd3-9882-ebb8123a19d0",
-    "canonical_key": "vocab-kj-8dfc3c6dca3f",
-    "title": "無料 (grátis)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "無料",
-    "reading_kana": "むりょう",
-    "meanings_pt": [
-      "grátis"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "4eaf2aaa-65c1-595e-82d0-69e7e436e94a",
-      "9810300a-dd88-5c60-b55b-a2f9ac668b89"
-    ],
-    "examples": [
-      {
-        "id": "32a98b5d-dcd9-5186-b1cf-29519361c7aa",
-        "ja": "無料です。",
-        "reading_kana": "むりょうです。",
-        "pt": "É de graça.",
-        "notes_pt": "Frase do Tatoeba nº 80876 (bunbuku); tradução nº 786731 (alvren). CC BY 2.0 FR.",
         "source_ids": [
           "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
         ]
@@ -45898,56 +45546,6 @@
       "00ab3dd2-9650-5ad7-8b52-9486e91393fa"
     ],
     "examples": []
-  },
-  {
-    "id": "e314996e-5bbf-5e8d-a2cd-e3406de56fe1",
-    "canonical_key": "vocab-kj-bc02983425a3",
-    "title": "心配 (preocupação)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "心配",
-    "reading_kana": "しんぱい",
-    "meanings_pt": [
-      "preocupação"
-    ],
-    "part_of_speech": "NA_ADJECTIVE",
-    "kanji_ids": [
-      "2de69c28-b3a9-5bf1-a11e-a97a43474797",
-      "00ab3dd2-9650-5ad7-8b52-9486e91393fa"
-    ],
-    "examples": [
-      {
-        "id": "3c47a2c7-3197-50bf-ae77-6808d335bb63",
-        "ja": "心配はいらないと思うよ。",
-        "reading_kana": "しんぱいはいらないとおもうよ。",
-        "pt": "Acho que não precisa se preocupar.",
-        "notes_pt": "Frase do Tatoeba nº 8715843 (small_snow); tradução nº 12302832 (MathKay). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
   },
   {
     "id": "a3157163-b063-5140-9c38-175cdb92f1fb",
@@ -81711,44 +81309,6 @@
     "examples": []
   },
   {
-    "id": "4c69cd69-6b14-5d31-bf57-fe227f6886d5",
-    "canonical_key": "vocab-kj-10f16387983a",
-    "title": "締め切り (prazo final, data limite)",
-    "level_scope": [
-      "N2"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "締め切り",
-    "reading_kana": "しめきり",
-    "meanings_pt": [
-      "prazo final, data limite"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "12a8777a-17b1-5921-ad43-84abf94eeb4f",
-      "8bfee238-48ac-5eea-bd3d-6ee02d4ac189"
-    ],
-    "examples": []
-  },
-  {
     "id": "01375247-7917-5ac0-9495-cf4a546654b7",
     "canonical_key": "vocab-kj-c59385f0bfb3",
     "title": "平等 (igualdade)",
@@ -93074,44 +92634,6 @@
     "examples": []
   },
   {
-    "id": "bbed5be1-a88c-5fbe-ba04-d35be82e36f2",
-    "canonical_key": "vocab-kj-425aeaca8833",
-    "title": "遠慮 (hesitação)",
-    "level_scope": [
-      "N2"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "遠慮",
-    "reading_kana": "えんりょ",
-    "meanings_pt": [
-      "hesitação"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "bde72a2c-cf77-561b-bad8-b0363fd6c1c6",
-      "3af23b94-d020-52d4-9de4-17599bfd8e53"
-    ],
-    "examples": []
-  },
-  {
     "id": "fb2cb0b5-768e-53b7-ba70-9ad825d6ce0b",
     "canonical_key": "vocab-kj-413ff2d2c499",
     "title": "郵便 (correio)",
@@ -100942,6 +100464,155 @@
     "examples": []
   },
   {
+    "id": "fb3f246d-be64-5488-92a8-60744f151535",
+    "canonical_key": "vocab-kj-3ce1822ccac4",
+    "title": "訳 (motivo, razão)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "訳",
+    "reading_kana": "わけ",
+    "meanings_pt": [
+      "motivo, razão"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "8d1946ff-b88a-5262-9917-fed0fd069e87"
+    ],
+    "examples": [
+      {
+        "id": "6e57375a-d838-527b-89a9-b0cf04a03bf3",
+        "ja": "遅刻して申し訳ありません。",
+        "reading_kana": "ちこくしてもうしわけありません。",
+        "pt": "Desculpe-me pelo atraso.",
+        "notes_pt": "Frase do Tatoeba nº 126656 (tommy_san); tradução nº 5107920 (r3cca). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "284595ea-ff72-5b6f-b573-4fced63caae6",
+    "canonical_key": "vocab-kj-2e4634afdcc5",
+    "title": "訳す (traduzir)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "訳す",
+    "reading_kana": "やくす",
+    "meanings_pt": [
+      "traduzir"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "8d1946ff-b88a-5262-9917-fed0fd069e87"
+    ],
+    "examples": [
+      {
+        "id": "d1b89068-646a-5615-9b01-f1a6e05a406e",
+        "ja": "言い訳するつもりはないよ。",
+        "reading_kana": "いいわけするつもりはないよ。",
+        "pt": "Eu não queria dar uma desculpa.",
+        "notes_pt": "Frase do Tatoeba nº 11661682 (bunbuku); tradução nº 11661848 (psykomies). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ec28ce67-b35d-56ce-8401-ee0e5226d805",
+    "canonical_key": "vocab-kj-4a4d133a2b08",
+    "title": "通訳 (interpretação oral)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "通訳",
+    "reading_kana": "つうやく",
+    "meanings_pt": [
+      "interpretação oral"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "a44dd282-20ad-5249-87df-00a76b5b626a",
+      "8d1946ff-b88a-5262-9917-fed0fd069e87"
+    ],
+    "examples": [
+      {
+        "id": "d524b881-2a0d-5b84-8ffc-19d989fea482",
+        "ja": "トムには通訳は必要なかった。",
+        "reading_kana": "トムにはつうやくはひつようなかった。",
+        "pt": "Tom não precisava de um intérprete.",
+        "notes_pt": "Frase do Tatoeba nº 9599533 (small_snow); tradução nº 8930786 (JGEN). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
     "id": "c9ab5178-f833-53ce-b191-80400c69cb4d",
     "canonical_key": "vocab-kj-0d1ff8910b99",
     "title": "強盗 (assalto, assaltante)",
@@ -101857,6 +101528,94 @@
     "part_of_speech": "NOUN",
     "kanji_ids": [
       "f7527553-c45f-5901-aa04-dc7c77878750"
+    ],
+    "examples": []
+  },
+  {
+    "id": "efebf76e-fced-5d48-b271-ff1aad0c18e6",
+    "canonical_key": "vocab-kj-2a0979543fc8",
+    "title": "娘 (filha, moça)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "娘",
+    "reading_kana": "むすめ",
+    "meanings_pt": [
+      "filha, moça"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "4e286e9e-9772-5c08-8b42-1d19b339ab22"
+    ],
+    "examples": [
+      {
+        "id": "ac54fd9d-1f53-597e-bf07-01699813be2d",
+        "ja": "娘は目に入れても痛くない。",
+        "reading_kana": "むすめはめにいれてもいたくない。",
+        "pt": "Minha filha é a menina dos meus olhos.",
+        "notes_pt": "Frase do Tatoeba nº 80826 (\\N); tradução nº 3700740 (victorhugosilvaspbr). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f1a552aa-e99b-5d68-b998-6539495816ce",
+    "canonical_key": "vocab-kj-dea81b1343fd",
+    "title": "一人娘 (filha única)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "一人娘",
+    "reading_kana": "ひとりむすめ",
+    "meanings_pt": [
+      "filha única"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "894afd79-e8bd-5159-a383-a5e2c580ab36",
+      "49a385d9-c0be-52f3-b10a-d8690c0c8524",
+      "4e286e9e-9772-5c08-8b42-1d19b339ab22"
     ],
     "examples": []
   },
@@ -103186,6 +102945,82 @@
     "examples": []
   },
   {
+    "id": "0f4ba362-8f81-5d41-9682-414674fdd1ca",
+    "canonical_key": "vocab-kj-a73b02d6c1b8",
+    "title": "眠る (dormir)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "眠る",
+    "reading_kana": "ねむる",
+    "meanings_pt": [
+      "dormir"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "03686250-a0e3-5cfa-a89f-506ea8cbb211"
+    ],
+    "examples": []
+  },
+  {
+    "id": "a488a925-9b14-5724-b863-c5660d73e484",
+    "canonical_key": "vocab-kj-d1b68ac0fb39",
+    "title": "居眠り (cochilo)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "居眠り",
+    "reading_kana": "いねむり",
+    "meanings_pt": [
+      "cochilo"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "82dc9e66-2fce-572f-a853-9b4e74162ec2",
+      "03686250-a0e3-5cfa-a89f-506ea8cbb211"
+    ],
+    "examples": []
+  },
+  {
     "id": "ef128c17-f24a-5b60-ba9f-6038c997c248",
     "canonical_key": "vocab-kj-78d252230fb0",
     "title": "箱 (caixa)",
@@ -103567,6 +103402,143 @@
         "reading_kana": "だいじょうぶ、まかせてくれ。",
         "pt": "tudo bem, pode confiar em mim.",
         "notes_pt": "Frase do Tatoeba nº 137497 (tommy__san); tradução nº 8745958 (Edy_Wolf). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "beeb2f72-1695-59d8-8780-736771aa87fc",
+    "canonical_key": "vocab-kj-c40ad5ebfb12",
+    "title": "泣く (chorar)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "泣く",
+    "reading_kana": "なく",
+    "meanings_pt": [
+      "chorar"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "256df4ae-43ca-58ab-8208-53801ae597ab"
+    ],
+    "examples": [
+      {
+        "id": "1484d4df-f6b4-5852-bef4-f8a729ae18b8",
+        "ja": "男だって泣くことくらいあるさ。",
+        "reading_kana": "おとこだってなくことくらいあるさ。",
+        "pt": "Até mesmo homens choram.",
+        "notes_pt": "Frase do Tatoeba nº 3506674 (arnab); tradução nº 10610441 (DJ_Saidez). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cf2ffb28-b4ea-5461-b8df-63763630b947",
+    "canonical_key": "vocab-kj-5775828fd740",
+    "title": "泣き声 (som do choro)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "泣き声",
+    "reading_kana": "なきごえ",
+    "meanings_pt": [
+      "som do choro"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "256df4ae-43ca-58ab-8208-53801ae597ab",
+      "386d11af-d312-5c6c-ac9d-ca54e0e7554c"
+    ],
+    "examples": []
+  },
+  {
+    "id": "4ae8e303-0b3b-5d07-86fe-60bc46d6385d",
+    "canonical_key": "vocab-kj-dc62897cddd8",
+    "title": "暇 (tempo livre)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "暇",
+    "reading_kana": "ひま",
+    "meanings_pt": [
+      "tempo livre"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "666072bf-f55b-52d1-81be-cb8e5f0e9e24"
+    ],
+    "examples": [
+      {
+        "id": "8f0fab31-996f-5cae-b2b2-484782cfb291",
+        "ja": "そんなことしてる暇はない。",
+        "reading_kana": "そんなことしてるひまはない。",
+        "pt": "Eu não tenho tempo para isso.",
+        "notes_pt": "Frase do Tatoeba nº 9700777 (small_snow); tradução nº 3761504 (Ricardo14). CC BY 2.0 FR.",
         "source_ids": [
           "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
         ]
@@ -104217,6 +104189,44 @@
     "examples": []
   },
   {
+    "id": "5c873dda-de9a-52b2-b3b3-d3ff6ebd31a5",
+    "canonical_key": "vocab-kj-a903cee2cdb7",
+    "title": "静寂 (silêncio, calmaria)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "静寂",
+    "reading_kana": "せいじゃく",
+    "meanings_pt": [
+      "silêncio, calmaria"
+    ],
+    "part_of_speech": "NA_ADJECTIVE",
+    "kanji_ids": [
+      "f45be246-42c9-51f0-a24f-b2fd7da0b2cd",
+      "d98b71de-84c2-58a0-84ca-72199175ab86"
+    ],
+    "examples": []
+  },
+  {
     "id": "840bc168-3afb-5bb6-92a0-2638794e1814",
     "canonical_key": "vocab-kj-2c9d212608c1",
     "title": "香辛料 (especiaria, tempero)",
@@ -104417,6 +104427,93 @@
     "kanji_ids": [
       "d7ea962a-7c74-502a-84db-3da514c3dc12",
       "af0550ea-5ac5-563d-8e0a-0372b0a9e7f5"
+    ],
+    "examples": []
+  },
+  {
+    "id": "efabb806-bbc4-5013-9830-31e31b58c72a",
+    "canonical_key": "vocab-kj-ad63593394ee",
+    "title": "傘 (guarda-chuva)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "傘",
+    "reading_kana": "かさ",
+    "meanings_pt": [
+      "guarda-chuva"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "61b90eb9-41e1-55c3-a468-f664d8fdfb8a"
+    ],
+    "examples": [
+      {
+        "id": "811e0aef-d879-57c4-b85d-8022e1c3c097",
+        "ja": "この傘いくらですか？",
+        "reading_kana": "このかさいくらですか？",
+        "pt": "Quanto custa este guarda-chuva?",
+        "notes_pt": "Frase do Tatoeba nº 4817734 (tommy_san); tradução nº 5107314 (r3cca). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1a121efd-a48e-514a-8a4d-9511efebf97e",
+    "canonical_key": "vocab-kj-46031a278574",
+    "title": "日傘 (sombrinha)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "日傘",
+    "reading_kana": "ひがさ",
+    "meanings_pt": [
+      "sombrinha"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "1708b8e8-742c-53e0-b2fa-9ed3912191a9",
+      "61b90eb9-41e1-55c3-a468-f664d8fdfb8a"
     ],
     "examples": []
   },
@@ -104976,6 +105073,181 @@
         "reading_kana": "だれもかれをしんじなかったけど。",
         "pt": "Ninguém acreditou nele.",
         "notes_pt": "Frase do Tatoeba nº 8248400 (LeeSooHa); tradução nº 1773943 (alexmarcelo). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c2729fff-73ad-5df7-8dc5-ceb5d604196d",
+    "canonical_key": "vocab-kj-4671058cf75d",
+    "title": "渇く (estar com sede)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "渇く",
+    "reading_kana": "かわく",
+    "meanings_pt": [
+      "estar com sede"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "9cfee4b3-2e29-5c0b-97d6-a1ee374885e5"
+    ],
+    "examples": []
+  },
+  {
+    "id": "82fd5c9d-2ab3-5f8e-bb55-7c7609809fb5",
+    "canonical_key": "vocab-kj-5a58d6c6c510",
+    "title": "渇き (sede)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "渇き",
+    "reading_kana": "かわき",
+    "meanings_pt": [
+      "sede"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "9cfee4b3-2e29-5c0b-97d6-a1ee374885e5"
+    ],
+    "examples": []
+  },
+  {
+    "id": "e9f0ca4d-78f9-5180-a6f5-6d1dbeec3ae0",
+    "canonical_key": "vocab-kj-e49a80984592",
+    "title": "叔父 (tio (irmão mais novo do pai ou da mãe))",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "叔父",
+    "reading_kana": "おじ",
+    "meanings_pt": [
+      "tio (irmão mais novo do pai ou da mãe)"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "2c9a2e41-cae9-57dd-b894-319b62c91ea1",
+      "52c8be74-84ad-5c27-9170-dfc2d3a6a2bd"
+    ],
+    "examples": [
+      {
+        "id": "0b12ba4b-6af9-5261-b46b-fd7a2b8f5b1c",
+        "ja": "彼の叔父は金持ちらしかった。",
+        "reading_kana": "かれのおじはかねもちらしかった。",
+        "pt": "O tio dele parecia ser rico.",
+        "notes_pt": "Frase do Tatoeba nº 116988 (\\N); tradução nº 3229970 (knnida). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f150bffc-dd78-5dfd-b97f-5bbedff40ce9",
+    "canonical_key": "vocab-kj-791ef866fa59",
+    "title": "叔母 (tia (irmã mais nova do pai ou da mãe))",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "叔母",
+    "reading_kana": "おば",
+    "meanings_pt": [
+      "tia (irmã mais nova do pai ou da mãe)"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "2c9a2e41-cae9-57dd-b894-319b62c91ea1",
+      "bfc61999-1315-5490-af92-60121d4736d4"
+    ],
+    "examples": [
+      {
+        "id": "b464ccb4-f9be-5890-ae90-6027b05d5cf0",
+        "ja": "叔母さんには三人の子供がいる。",
+        "reading_kana": "おばさんにはさんにんのこどもがいる。",
+        "pt": "Minha tia tem três filhos.",
+        "notes_pt": "Frase do Tatoeba nº 227576 (bunbuku); tradução nº 972551 (alexmarcelo). CC BY 2.0 FR.",
         "source_ids": [
           "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
         ]

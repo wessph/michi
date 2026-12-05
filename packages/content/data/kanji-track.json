@@ -7432,7 +7432,8 @@
 "pos": "NOUN",
 "verb_class": null,
 "fakes": [
-"国明"
+"国明",
+"国眠"
 ],
 "alt_readings": []
 },
@@ -7444,7 +7445,8 @@
 "pos": "NOUN",
 "verb_class": null,
 "fakes": [
-"市明"
+"市明",
+"市眠"
 ],
 "alt_readings": []
 },
@@ -7456,7 +7458,8 @@
 "pos": "NOUN",
 "verb_class": null,
 "fakes": [
-"明間"
+"明間",
+"眠間"
 ],
 "alt_readings": []
 }
@@ -8491,7 +8494,7 @@
 "fakes": [
 "名日",
 "民日",
-"盟日"
+"眠日"
 ],
 "alt_readings": [
 "あす",
@@ -13964,7 +13967,8 @@
 "pos": "VERB",
 "verb_class": "ICHIDAN",
 "fakes": [
-"若る"
+"若る",
+"寂る"
 ],
 "alt_readings": []
 },
@@ -13977,6 +13981,7 @@
 "verb_class": "GODAN",
 "fakes": [
 "弱く",
+"寂く",
 "著く"
 ],
 "alt_readings": []
@@ -13990,7 +13995,8 @@
 "verb_class": null,
 "fakes": [
 "弱物",
-"若物"
+"若物",
+"寂物"
 ],
 "alt_readings": [],
 "sentence": {
@@ -18664,7 +18670,8 @@
 "pos": "I_ADJECTIVE",
 "verb_class": null,
 "fakes": [
-"着い"
+"着い",
+"寂い"
 ],
 "alt_readings": []
 },
@@ -18676,7 +18683,8 @@
 "pos": "NOUN",
 "verb_class": null,
 "fakes": [
-"着者"
+"着者",
+"寂者"
 ],
 "alt_readings": []
 },
@@ -18689,7 +18697,8 @@
 "verb_class": "GODAN",
 "fakes": [
 "着まる",
-"若まる"
+"若まる",
+"寂まる"
 ],
 "alt_readings": []
 }
@@ -21274,7 +21283,8 @@
 "verb_class": null,
 "fakes": [
 "公薬",
-"公躍"
+"公躍",
+"公訳"
 ],
 "alt_readings": []
 },
@@ -23645,7 +23655,8 @@
 "pos": "NOUN",
 "verb_class": null,
 "fakes": [
-"割動"
+"割動",
+"渇動"
 ],
 "alt_readings": [],
 "sentence": {
@@ -23666,7 +23677,8 @@
 "pos": "NOUN",
 "verb_class": null,
 "fakes": [
-"生割"
+"生割",
+"生渇"
 ],
 "alt_readings": [],
 "sentence": {
@@ -23687,7 +23699,8 @@
 "pos": "NA_ADJECTIVE",
 "verb_class": null,
 "fakes": [
-"割発"
+"割発",
+"渇発"
 ],
 "alt_readings": []
 }
@@ -29401,7 +29414,8 @@
 "pos": "NOUN",
 "verb_class": null,
 "fakes": [
-"活合"
+"活合",
+"渇合"
 ],
 "alt_readings": []
 },
@@ -29413,7 +29427,8 @@
 "pos": "VERB",
 "verb_class": "GODAN",
 "fakes": [
-"活る"
+"活る",
+"渇る"
 ],
 "alt_readings": []
 }
@@ -35980,7 +35995,8 @@
 "pos": "NOUN",
 "verb_class": null,
 "fakes": [
-"着者"
+"着者",
+"寂者"
 ],
 "alt_readings": [],
 "sentence": {
@@ -36001,7 +36017,8 @@
 "pos": "I_ADJECTIVE",
 "verb_class": null,
 "fakes": [
-"着い"
+"着い",
+"寂い"
 ],
 "alt_readings": [],
 "sentence": {
@@ -36022,7 +36039,8 @@
 "pos": "NOUN",
 "verb_class": null,
 "fakes": [
-"着さ"
+"着さ",
+"寂さ"
 ],
 "alt_readings": []
 }
@@ -48653,7 +48671,9 @@
 "reading_type": "KUN",
 "pos": "NOUN",
 "verb_class": null,
-"fakes": [],
+"fakes": [
+"叔"
+],
 "alt_readings": [],
 "sentence": {
 "tatoeba_jpn": 2669173,
@@ -48674,7 +48694,8 @@
 "verb_class": null,
 "fakes": [
 "縮題",
-"祝題"
+"祝題",
+"叔題"
 ],
 "alt_readings": [],
 "sentence": {
@@ -60730,7 +60751,8 @@
 "verb_class": null,
 "fakes": [
 "宿小",
-"祝小"
+"祝小",
+"叔小"
 ],
 "alt_readings": []
 },
@@ -60743,7 +60765,8 @@
 "verb_class": "GODAN",
 "fakes": [
 "宿む",
-"祝む"
+"祝む",
+"叔む"
 ],
 "alt_readings": []
 }
@@ -66221,8 +66244,97 @@
 ]
 },
 {
-"c": "盗",
+"c": "訳",
 "index": 1030,
+"group": 21,
+"level": "N2",
+"jlpt_old": 1,
+"freq": 1050,
+"strokes": 11,
+"on": [
+"ヤク"
+],
+"kun": [
+"わけ"
+],
+"meanings_pt": [
+"tradução",
+"motivo",
+"razão"
+],
+"words": [
+{
+"written": "訳",
+"reading": "わけ",
+"meaning_pt": "motivo, razão",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"躍"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 126656,
+"tatoeba_por": 5107920,
+"ja": "遅刻して申し訳ありません。",
+"reading": "ちこくしてもうしわけありません。",
+"pt": "Desculpe-me pelo atraso.",
+"jpn_author": "tommy_san",
+"por_author": "r3cca"
+}
+},
+{
+"written": "訳す",
+"reading": "やくす",
+"meaning_pt": "traduzir",
+"reading_type": "ON",
+"pos": "VERB",
+"verb_class": "GODAN",
+"fakes": [
+"薬す",
+"約す",
+"役す"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 11661682,
+"tatoeba_por": 11661848,
+"ja": "言い訳するつもりはないよ。",
+"reading": "いいわけするつもりはないよ。",
+"pt": "Eu não queria dar uma desculpa.",
+"jpn_author": "bunbuku",
+"por_author": "psykomies"
+}
+},
+{
+"written": "通訳",
+"reading": "つうやく",
+"meaning_pt": "interpretação oral",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"通薬",
+"通役",
+"通益"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 9599533,
+"tatoeba_por": 8930786,
+"ja": "トムには通訳は必要なかった。",
+"reading": "トムにはつうやくはひつようなかった。",
+"pt": "Tom não precisava de um intérprete.",
+"jpn_author": "small_snow",
+"por_author": "JGEN"
+}
+}
+]
+},
+{
+"c": "盗",
+"index": 1031,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -66295,7 +66407,7 @@
 },
 {
 "c": "片",
-"index": 1031,
+"index": 1032,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -66360,7 +66472,7 @@
 },
 {
 "c": "敬",
-"index": 1032,
+"index": 1033,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -66424,7 +66536,7 @@
 },
 {
 "c": "免",
-"index": 1033,
+"index": 1034,
 "group": 21,
 "level": "N2",
 "jlpt_old": 1,
@@ -66492,7 +66604,7 @@
 },
 {
 "c": "泉",
-"index": 1034,
+"index": 1035,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -66551,7 +66663,7 @@
 },
 {
 "c": "貯",
-"index": 1035,
+"index": 1036,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -66599,7 +66711,7 @@
 },
 {
 "c": "滞",
-"index": 1036,
+"index": 1037,
 "group": 21,
 "level": "N2",
 "jlpt_old": 1,
@@ -66664,7 +66776,7 @@
 },
 {
 "c": "祭",
-"index": 1037,
+"index": 1038,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -66739,7 +66851,7 @@
 },
 {
 "c": "忘",
-"index": 1038,
+"index": 1039,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -66819,7 +66931,7 @@
 },
 {
 "c": "雪",
-"index": 1039,
+"index": 1040,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -66889,8 +67001,66 @@
 ]
 },
 {
+"c": "娘",
+"index": 1041,
+"group": 21,
+"level": "N3",
+"jlpt_old": 2,
+"freq": 1145,
+"strokes": 10,
+"on": [
+"ジョウ"
+],
+"kun": [
+"むすめ",
+"こ"
+],
+"meanings_pt": [
+"filha",
+"moça"
+],
+"words": [
+{
+"written": "娘",
+"reading": "むすめ",
+"meaning_pt": "filha, moça",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"成",
+"譲"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 80826,
+"tatoeba_por": 3700740,
+"ja": "娘は目に入れても痛くない。",
+"reading": "むすめはめにいれてもいたくない。",
+"pt": "Minha filha é a menina dos meus olhos.",
+"jpn_author": "\\N",
+"por_author": "victorhugosilvaspbr"
+}
+},
+{
+"written": "一人娘",
+"reading": "ひとりむすめ",
+"meaning_pt": "filha única",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"一人上",
+"一人場",
+"一人乗"
+],
+"alt_readings": []
+}
+]
+},
+{
 "c": "舎",
-"index": 1040,
+"index": 1042,
 "group": 21,
 "level": "N2",
 "jlpt_old": 1,
@@ -66963,7 +67133,7 @@
 },
 {
 "c": "慣",
-"index": 1041,
+"index": 1043,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -67022,7 +67192,7 @@
 },
 {
 "c": "尊",
-"index": 1042,
+"index": 1044,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -67091,7 +67261,7 @@
 },
 {
 "c": "祝",
-"index": 1043,
+"index": 1045,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -67164,7 +67334,7 @@
 },
 {
 "c": "礼",
-"index": 1044,
+"index": 1046,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -67236,7 +67406,7 @@
 },
 {
 "c": "窓",
-"index": 1045,
+"index": 1047,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -67311,7 +67481,7 @@
 },
 {
 "c": "嫌",
-"index": 1046,
+"index": 1048,
 "group": 21,
 "level": "N2",
 "jlpt_old": 1,
@@ -67395,7 +67565,7 @@
 },
 {
 "c": "怒",
-"index": 1047,
+"index": 1049,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -67469,8 +67639,8 @@
 },
 {
 "c": "泳",
-"index": 1048,
-"group": 21,
+"index": 1050,
+"group": 22,
 "level": "N3",
 "jlpt_old": 2,
 "freq": 1223,
@@ -67535,8 +67705,8 @@
 },
 {
 "c": "祖",
-"index": 1049,
-"group": 21,
+"index": 1051,
+"group": 22,
 "level": "N3",
 "jlpt_old": 2,
 "freq": 1226,
@@ -67614,7 +67784,7 @@
 },
 {
 "c": "荷",
-"index": 1050,
+"index": 1052,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -67672,7 +67842,7 @@
 },
 {
 "c": "甘",
-"index": 1051,
+"index": 1053,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -67747,7 +67917,7 @@
 },
 {
 "c": "雲",
-"index": 1052,
+"index": 1054,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -67800,7 +67970,7 @@
 },
 {
 "c": "疲",
-"index": 1053,
+"index": 1055,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -67874,8 +68044,76 @@
 ]
 },
 {
+"c": "眠",
+"index": 1056,
+"group": 22,
+"level": "N3",
+"jlpt_old": 2,
+"freq": 1315,
+"strokes": 10,
+"on": [
+"ミン"
+],
+"kun": [
+"ねむ.る",
+"ねむ.い"
+],
+"meanings_pt": [
+"dormir",
+"sono"
+],
+"words": [
+{
+"written": "眠る",
+"reading": "ねむる",
+"meaning_pt": "dormir",
+"reading_type": "KUN",
+"pos": "VERB",
+"verb_class": "GODAN",
+"fakes": [
+"民る"
+],
+"alt_readings": []
+},
+{
+"written": "眠い",
+"reading": "ねむい",
+"meaning_pt": "com sono",
+"reading_type": "KUN",
+"pos": "I_ADJECTIVE",
+"verb_class": null,
+"fakes": [
+"民い"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 6817868,
+"tatoeba_por": 11033541,
+"ja": "眠いなら寝ればいいじゃん。",
+"reading": "ねむいならねればいいじゃん。",
+"pt": "Se você está com sono, é melhor que durma.",
+"jpn_author": "tommy_san",
+"por_author": "eclair"
+}
+},
+{
+"written": "居眠り",
+"reading": "いねむり",
+"meaning_pt": "cochilo",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"居民り",
+"居明り"
+],
+"alt_readings": []
+}
+]
+},
+{
 "c": "箱",
-"index": 1054,
+"index": 1057,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -67946,7 +68184,7 @@
 },
 {
 "c": "輩",
-"index": 1055,
+"index": 1058,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68007,7 +68245,7 @@
 },
 {
 "c": "慢",
-"index": 1056,
+"index": 1059,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68075,7 +68313,7 @@
 },
 {
 "c": "丈",
-"index": 1057,
+"index": 1060,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68165,8 +68403,130 @@
 ]
 },
 {
+"c": "泣",
+"index": 1061,
+"group": 22,
+"level": "N3",
+"jlpt_old": 2,
+"freq": 1380,
+"strokes": 8,
+"on": [
+"キュウ"
+],
+"kun": [
+"な.く"
+],
+"meanings_pt": [
+"chorar",
+"choro"
+],
+"words": [
+{
+"written": "泣く",
+"reading": "なく",
+"meaning_pt": "chorar",
+"reading_type": "KUN",
+"pos": "VERB",
+"verb_class": "GODAN",
+"fakes": [
+"九く",
+"休く",
+"究く"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 3506674,
+"tatoeba_por": 10610441,
+"ja": "男だって泣くことくらいあるさ。",
+"reading": "おとこだってなくことくらいあるさ。",
+"pt": "Até mesmo homens choram.",
+"jpn_author": "arnab",
+"por_author": "DJ_Saidez"
+}
+},
+{
+"written": "泣き声",
+"reading": "なきごえ",
+"meaning_pt": "som do choro",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"九き声",
+"休き声",
+"急き声"
+],
+"alt_readings": []
+}
+]
+},
+{
+"c": "暇",
+"index": 1062,
+"group": 22,
+"level": "N2",
+"jlpt_old": 1,
+"freq": 1386,
+"strokes": 13,
+"on": [
+"カ"
+],
+"kun": [
+"ひま",
+"いとま"
+],
+"meanings_pt": [
+"tempo livre",
+"folga"
+],
+"words": [
+{
+"written": "暇",
+"reading": "ひま",
+"meaning_pt": "tempo livre",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 9700777,
+"tatoeba_por": 3761504,
+"ja": "そんなことしてる暇はない。",
+"reading": "そんなことしてるひまはない。",
+"pt": "Eu não tenho tempo para isso.",
+"jpn_author": "small_snow",
+"por_author": "Ricardo14"
+}
+},
+{
+"written": "休暇",
+"reading": "きゅうか",
+"meaning_pt": "férias, folga",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"休下",
+"休何",
+"休火"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 78676,
+"tatoeba_por": 7885876,
+"ja": "来月休暇を取ります。",
+"reading": "らいげつきゅうかをとります。",
+"pt": "Mês que vem vamos tirar férias.",
+"jpn_author": "mookeee",
+"por_author": "JGGG"
+}
+}
+]
+},
+{
 "c": "飼",
-"index": 1058,
+"index": 1063,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68229,7 +68589,7 @@
 },
 {
 "c": "晩",
-"index": 1059,
+"index": 1064,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68299,7 +68659,7 @@
 },
 {
 "c": "拝",
-"index": 1060,
+"index": 1065,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68373,7 +68733,7 @@
 },
 {
 "c": "忙",
-"index": 1061,
+"index": 1066,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68435,7 +68795,7 @@
 },
 {
 "c": "覧",
-"index": 1062,
+"index": 1067,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68493,7 +68853,7 @@
 },
 {
 "c": "召",
-"index": 1063,
+"index": 1068,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68542,7 +68902,7 @@
 },
 {
 "c": "謙",
-"index": 1064,
+"index": 1069,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68590,8 +68950,63 @@
 ]
 },
 {
+"c": "寂",
+"index": 1070,
+"group": 22,
+"level": "N2",
+"jlpt_old": 1,
+"freq": 1599,
+"strokes": 11,
+"on": [
+"ジャク",
+"セキ"
+],
+"kun": [
+"さび",
+"さび.しい",
+"さび.れる",
+"さみ.しい"
+],
+"meanings_pt": [
+"solitário",
+"silencioso"
+],
+"words": [
+{
+"written": "寂しい",
+"reading": "さびしい",
+"meaning_pt": "solitário, triste",
+"reading_type": "KUN",
+"pos": "I_ADJECTIVE",
+"verb_class": null,
+"fakes": [
+"着しい",
+"弱しい",
+"若しい"
+],
+"alt_readings": [
+"さみしい"
+]
+},
+{
+"written": "静寂",
+"reading": "せいじゃく",
+"meaning_pt": "silêncio, calmaria",
+"reading_type": "ON",
+"pos": "NA_ADJECTIVE",
+"verb_class": null,
+"fakes": [
+"静着",
+"静弱",
+"静若"
+],
+"alt_readings": []
+}
+]
+},
+{
 "c": "辛",
-"index": 1065,
+"index": 1071,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68667,7 +69082,7 @@
 },
 {
 "c": "邪",
-"index": 1066,
+"index": 1072,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68732,8 +69147,62 @@
 ]
 },
 {
+"c": "傘",
+"index": 1073,
+"group": 22,
+"level": "N2",
+"jlpt_old": 1,
+"freq": 1694,
+"strokes": 12,
+"on": [
+"サン"
+],
+"kun": [
+"かさ"
+],
+"meanings_pt": [
+"guarda-chuva",
+"sombrinha"
+],
+"words": [
+{
+"written": "傘",
+"reading": "かさ",
+"meaning_pt": "guarda-chuva",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 4817734,
+"tatoeba_por": 5107314,
+"ja": "この傘いくらですか？",
+"reading": "このかさいくらですか？",
+"pt": "Quanto custa este guarda-chuva?",
+"jpn_author": "tommy_san",
+"por_author": "r3cca"
+}
+},
+{
+"written": "日傘",
+"reading": "ひがさ",
+"meaning_pt": "sombrinha",
+"reading_type": "SPECIAL",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"日三",
+"日山",
+"日算"
+],
+"alt_readings": []
+}
+]
+},
+{
 "c": "符",
-"index": 1067,
+"index": 1074,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68804,7 +69273,7 @@
 },
 {
 "c": "皿",
-"index": 1068,
+"index": 1075,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68865,7 +69334,7 @@
 },
 {
 "c": "坊",
-"index": 1069,
+"index": 1076,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68936,7 +69405,7 @@
 },
 {
 "c": "曇",
-"index": 1070,
+"index": 1077,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68987,7 +69456,7 @@
 },
 {
 "c": "誰",
-"index": 1071,
+"index": 1078,
 "group": 22,
 "level": "N2",
 "jlpt_old": null,
@@ -69075,8 +69544,116 @@
 ]
 },
 {
+"c": "渇",
+"index": 1079,
+"group": 22,
+"level": "N2",
+"jlpt_old": 1,
+"freq": 1944,
+"strokes": 11,
+"on": [
+"カツ"
+],
+"kun": [
+"かわ.く"
+],
+"meanings_pt": [
+"sede",
+"secar"
+],
+"words": [
+{
+"written": "渇く",
+"reading": "かわく",
+"meaning_pt": "estar com sede",
+"reading_type": "KUN",
+"pos": "VERB",
+"verb_class": "GODAN",
+"fakes": [],
+"alt_readings": []
+},
+{
+"written": "渇き",
+"reading": "かわき",
+"meaning_pt": "sede",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"割き"
+],
+"alt_readings": []
+}
+]
+},
+{
+"c": "叔",
+"index": 1080,
+"group": 22,
+"level": "N2",
+"jlpt_old": 1,
+"freq": 1950,
+"strokes": 8,
+"on": [
+"シュク"
+],
+"kun": [],
+"meanings_pt": [
+"tio",
+"tia"
+],
+"words": [
+{
+"written": "叔父",
+"reading": "おじ",
+"meaning_pt": "tio (irmão mais novo do pai ou da mãe)",
+"reading_type": "SPECIAL",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"宿父",
+"縮父",
+"祝父"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 116988,
+"tatoeba_por": 3229970,
+"ja": "彼の叔父は金持ちらしかった。",
+"reading": "かれのおじはかねもちらしかった。",
+"pt": "O tio dele parecia ser rico.",
+"jpn_author": "\\N",
+"por_author": "knnida"
+}
+},
+{
+"written": "叔母",
+"reading": "おば",
+"meaning_pt": "tia (irmã mais nova do pai ou da mãe)",
+"reading_type": "SPECIAL",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"宿母",
+"縮母",
+"祝母"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 227576,
+"tatoeba_por": 972551,
+"ja": "叔母さんには三人の子供がいる。",
+"reading": "おばさんにはさんにんのこどもがいる。",
+"pt": "Minha tia tem três filhos.",
+"jpn_author": "bunbuku",
+"por_author": "alexmarcelo"
+}
+}
+]
+},
+{
 "c": "鍵",
-"index": 1072,
+"index": 1081,
 "group": 22,
 "level": "N2",
 "jlpt_old": null,
@@ -69133,7 +69710,7 @@
 },
 {
 "c": "褒",
-"index": 1073,
+"index": 1082,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69182,7 +69759,7 @@
 },
 {
 "c": "伺",
-"index": 1074,
+"index": 1083,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -69231,7 +69808,7 @@
 },
 {
 "c": "叱",
-"index": 1075,
+"index": 1084,
 "group": 22,
 "level": "N2",
 "jlpt_old": null,
@@ -69268,7 +69845,7 @@
 },
 {
 "c": "諦",
-"index": 1076,
+"index": 1085,
 "group": 22,
 "level": "N2",
 "jlpt_old": null,

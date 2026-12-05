@@ -2514,5 +2514,523 @@
         "explanation_pt": "駅まで行きさえすれば"
       }
     ]
+  },
+  {
+    "id": "cd6cc1cf-7d59-58df-bd6c-487ce5e614bc",
+    "canonical_key": "text-m6-12-redacao",
+    "title": "Leitura: a redação",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "先週、日本語の作文を書きました。でも、先生に間違いを直されたので、もう一度書き直しました。書いている途中で、急に雨が降り出して、窓を閉めに行きました。",
+    "reading_kana": "せんしゅう、にほんごのさくぶんをかきました。でも、せんせいにまちがいをなおされたので、もういちどかきなおしました。かいているとちゅうで、きゅうにあめがふりだして、まどをしめにいきました。",
+    "translation_pt": "Na semana passada escrevi uma redação em japonês. Mas o professor corrigiu os erros, então reescrevi. No meio da escrita, de repente começou a chover e fui fechar a janela.",
+    "character_count": 75,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Por que a pessoa reescreveu a redação?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "o professor corrigiu os erros"
+          },
+          {
+            "id": "q1-o2",
+            "text": "perdeu o arquivo"
+          },
+          {
+            "id": "q1-o3",
+            "text": "mudou o tema"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "先生に間違いを直されたので"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que aconteceu enquanto escrevia?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "começou a chover de repente"
+          },
+          {
+            "id": "q2-o2",
+            "text": "acabou a luz"
+          },
+          {
+            "id": "q2-o3",
+            "text": "o professor ligou"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "急に雨が降り出して"
+      }
+    ]
+  },
+  {
+    "id": "139a9d74-1d42-557b-9345-64ed8a3a8122",
+    "canonical_key": "text-m6-13-saudade",
+    "title": "Leitura: longe de casa",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "日本に来て三か月になります。毎日楽しいですが、夜になると、家族に会いたくてたまりません。母の料理が食べたくてしょうがないです。",
+    "reading_kana": "にほんにきてさんかげつになります。まいにちたのしいですが、よるになると、かぞくにあいたくてたまりません。ははのりょうりがたべたくてしょうがないです。",
+    "translation_pt": "Faz três meses que vim para o Japão. Todo dia é divertido, mas, quando chega a noite, morro de vontade de ver minha família. Estou louco para comer a comida da minha mãe.",
+    "character_count": 63,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Há quanto tempo a pessoa está no Japão?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "três meses"
+          },
+          {
+            "id": "q1-o2",
+            "text": "três anos"
+          },
+          {
+            "id": "q1-o3",
+            "text": "três semanas"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "三か月になります。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Quando a saudade aperta?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "à noite"
+          },
+          {
+            "id": "q2-o2",
+            "text": "de manhã"
+          },
+          {
+            "id": "q2-o3",
+            "text": "no fim de semana"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "夜になると"
+      }
+    ]
+  },
+  {
+    "id": "16166188-c038-57f1-9e51-0c05bfe9e652",
+    "canonical_key": "text-m6-14-folga",
+    "title": "Situação: pedir folga ao chefe",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "マリア：部長、すみません。来週の金曜日、休ませていただけませんか。\n部長：金曜日？会議がある日だね。\nマリア：申し訳ありません。家族が日本に来るので…。会議の資料は木曜日までに作っておきます。\n部長：わかった。じゃあ、資料をよろしく。",
+    "reading_kana": "マリア：ぶちょう、すみません。らいしゅうのきんようび、やすませていただけませんか。\nぶちょう：きんようび？かいぎがあるひだね。\nマリア：もうしわけありません。かぞくがにほんにくるので…。かいぎのしりょうはもくようびまでにつくっておきます。\nぶちょう：わかった。じゃあ、しりょうをよろしく。",
+    "translation_pt": "Maria: Chefe, com licença. O senhor me permitiria folgar na sexta da semana que vem?\nChefe: Sexta? É o dia da reunião, né.\nMaria: Sinto muito. Minha família vem ao Japão… Deixo o material da reunião pronto até quinta.\nChefe: Entendi. Então conto com o material.",
+    "character_count": 114,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Por que a Maria quer folgar?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "a família vem ao Japão"
+          },
+          {
+            "id": "q1-o2",
+            "text": "está doente"
+          },
+          {
+            "id": "q1-o3",
+            "text": "tem uma prova"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "家族が日本に来るので"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que ela promete fazer?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "preparar o material até quinta"
+          },
+          {
+            "id": "q2-o2",
+            "text": "ir à reunião"
+          },
+          {
+            "id": "q2-o3",
+            "text": "trabalhar no sábado"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "会議の資料は木曜日までに作っておきます。"
+      }
+    ]
+  },
+  {
+    "id": "ece3139e-b669-5669-bc6b-dbb8b773bc7a",
+    "canonical_key": "text-m6-15-mensagens",
+    "title": "Situação: mensagens entre amigos",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "ゆき：あしたのライブ、チケット買っといたよ。\nマリア：ありがとう！あ、でも六時までにレポート出さなきゃ。\nゆき：締め切りあしたなの？\nマリア：うん、すっかり忘れちゃってて…。けんくんも来るって？\nゆき：来られないって。仕事だって。",
+    "reading_kana": "ゆき：あしたのライブ、チケットかっといたよ。\nマリア：ありがとう！あ、でもろくじまでにレポートださなきゃ。\nゆき：しめきりあしたなの？\nマリア：うん、すっかりわすれちゃってて…。けんくんもくるって？\nゆき：こられないって。しごとだって。",
+    "translation_pt": "Yuki: Já comprei os ingressos do show de amanhã.\nMaria: Valeu! Ah, mas tenho que entregar um relatório até as seis.\nYuki: O prazo é amanhã?\nMaria: É, tinha esquecido completamente… O Ken também vem?\nYuki: Disse que não pode. Que tem trabalho.",
+    "character_count": 111,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a Yuki já fez?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "comprou os ingressos"
+          },
+          {
+            "id": "q1-o2",
+            "text": "entregou o relatório"
+          },
+          {
+            "id": "q1-o3",
+            "text": "ligou para o Ken"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "チケット買っといたよ。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Por que o Ken não vem?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "tem trabalho"
+          },
+          {
+            "id": "q2-o2",
+            "text": "está doente"
+          },
+          {
+            "id": "q2-o3",
+            "text": "esqueceu"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "仕事だって。"
+      }
+    ]
+  },
+  {
+    "id": "2090b79b-e83a-5103-bf1c-fb4fe5304e04",
+    "canonical_key": "text-m6-16-pesquisa",
+    "title": "Leitura: uma pesquisa",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "ある調査によると、新聞を毎日読む若者は十年前の半分に減った。それに対して、ニュースをスマホで読む人は増えている。つまり、若者がニュースを読まなくなったわけではない。読む方法が変わったのである。ただし、この調査は東京だけで行われたものだ。",
+    "reading_kana": "あるちょうさによると、しんぶんをまいにちよむわかものはじゅうねんまえのはんぶんにへった。それにたいして、ニュースをスマホでよむひとはふえている。つまり、わかものがニュースをよまなくなったわけではない。よむほうほうがかわったのである。ただし、このちょうさはとうきょうだけでおこなわれたものだ。",
+    "translation_pt": "Segundo uma pesquisa, os jovens que leem jornal todo dia caíram para a metade do que eram dez anos atrás. Em contrapartida, as pessoas que leem notícias no celular estão aumentando. Ou seja, não é que os jovens tenham deixado de ler notícias. O que mudou foi o jeito de ler. Porém, esta pesquisa foi feita só em Tóquio.",
+    "character_count": 118,
+    "difficulty_band": "NOTICE_250",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Qual é a conclusão do texto?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "o jeito de ler notícias mudou"
+          },
+          {
+            "id": "q1-o2",
+            "text": "os jovens não leem mais notícias"
+          },
+          {
+            "id": "q1-o3",
+            "text": "os jornais vão acabar"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "読む方法が変わったのである。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Que limite da pesquisa o texto aponta?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "foi feita só em Tóquio"
+          },
+          {
+            "id": "q2-o2",
+            "text": "teve poucos participantes"
+          },
+          {
+            "id": "q2-o3",
+            "text": "é antiga"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "ただし、この調査は東京だけで行われたものだ。"
+      }
+    ]
+  },
+  {
+    "id": "0386283e-5858-53b7-9375-82a10e18cd65",
+    "canonical_key": "text-n3-simulado-aviso",
+    "title": "Aviso: coleta de lixo",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "【ごみの出し方が変わります】\n来月から、プラスチックのごみは毎週水曜日に出してください。今までは金曜日でしたが、ご注意ください。ただし、祝日の場合は次の日に出してください。なお、決められた日以外にごみを出すと、回収されないおそれがあります。",
+    "reading_kana": "【ごみのだしかたがかわります】\nらいげつから、プラスチックのごみはまいしゅうすいようびにだしてください。いままではきんようびでしたが、ごちゅういください。ただし、しゅくじつのばあいはつぎのひにだしてください。なお、きめられたひいがいにごみをだすと、かいしゅうされないおそれがあります。",
+    "translation_pt": "[A coleta de lixo vai mudar]\nA partir do mês que vem, coloquem o lixo plástico para fora toda quarta-feira. Até agora era na sexta; atenção. Porém, se for feriado, coloquem no dia seguinte. Além disso, se o lixo for colocado fora dos dias definidos, pode não ser recolhido.",
+    "character_count": 119,
+    "difficulty_band": "NOTICE_250",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Quando passa a ser a coleta de plástico?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "toda quarta-feira"
+          },
+          {
+            "id": "q1-o2",
+            "text": "toda sexta-feira"
+          },
+          {
+            "id": "q1-o3",
+            "text": "todo feriado"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "プラスチックのごみは毎週水曜日に出してください。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que fazer se a quarta for feriado?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "colocar no dia seguinte"
+          },
+          {
+            "id": "q2-o2",
+            "text": "colocar na sexta"
+          },
+          {
+            "id": "q2-o3",
+            "text": "não colocar naquela semana"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "祝日の場合は次の日に出してください。"
+      }
+    ]
+  },
+  {
+    "id": "53411fb1-9f6a-5b25-bbd5-618180630076",
+    "canonical_key": "text-n3-simulado-opiniao",
+    "title": "Leitura: trabalhar de casa",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "最近、家で仕事をする人が増えている。通勤の時間がなくなるので、自分の時間が増えるのはうれしい。その反面、一日中だれとも話さない日もあり、寂しく感じることがある。つまり、在宅勤務は便利だが、人と話す機会を自分で作ることが大切なのだ。",
+    "reading_kana": "さいきん、いえでしごとをするひとがふえている。つうきんのじかんがなくなるので、じぶんのじかんがふえるのはうれしい。そのはんめん、いちにちじゅうだれともはなさないひもあり、さびしくかんじることがある。つまり、ざいたくきんむはべんりだが、ひととはなすきかいをじぶんでつくることがたいせつなのだ。",
+    "translation_pt": "Ultimamente aumentou o número de pessoas que trabalham em casa. Como não há mais tempo de deslocamento, é bom ter mais tempo para si. Por outro lado, há dias em que não se fala com ninguém o dia inteiro, e às vezes bate a solidão. Ou seja, trabalhar de casa é prático, mas é importante criar por conta própria oportunidades de conversar com as pessoas.",
+    "character_count": 115,
+    "difficulty_band": "NOTICE_250",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Qual é o lado ruim de trabalhar em casa, segundo o texto?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "sentir solidão"
+          },
+          {
+            "id": "q1-o2",
+            "text": "gastar mais dinheiro"
+          },
+          {
+            "id": "q1-o3",
+            "text": "trabalhar mais horas"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "寂しく感じることがある。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Qual é a conclusão do autor?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "é importante criar oportunidades de conversar"
+          },
+          {
+            "id": "q2-o2",
+            "text": "trabalhar em casa é ruim"
+          },
+          {
+            "id": "q2-o3",
+            "text": "todos devem voltar ao escritório"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "人と話す機会を自分で作ることが大切なのだ。"
+      }
+    ]
   }
 ]

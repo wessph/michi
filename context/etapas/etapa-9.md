@@ -102,3 +102,8 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
   the trail; lessons 12–16, Prova 6.3 and the N3 mock stay PLANNED. Review log: `context/pesquisas/revisao-m6.md`.
 * Kanji track: 1077 kanji (+10 used by these lessons).
 * Groq reviews now get a compact learner-facing export (`michi-sources/scripts/compact.py`) to fit its daily budget.
+
+## M6 complete: lessons 12–16, Prova 6.3, N3 mock (2026-12-05)
+* `lexicon-m6c.ts`, `lessons-m6c.ts`, `mock-n3.ts`, `audio-n3.ts`. M6 has no PLANNED units left; the N3 mock is its last
+  unit (exam kind N3_MOCK, listening reported separately). Kanji track: 1086.
+* Next: M7 (N2, 15 lessons + N2 mock).

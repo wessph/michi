@@ -6520,5 +6520,369 @@
         ]
       }
     ]
+  },
+  {
+    "id": "4197f6b0-6c90-5206-ad95-728a8090e064",
+    "canonical_key": "grammar-fukugou-doushi",
+    "title": "Verbos compostos: きる, なおす, だす, かける",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Radical do verbo (forma ます sem ます) + きる / なおす / だす / かける. 読みます → 読み切る; 書きます → 書き直す; 降ります → 降り出す; 言います → 言いかける.",
+    "meaning_pt": "〜きる: fazer até o fim, por completo. 〜なおす: fazer de novo para corrigir. 〜だす: começar de repente. 〜かける: começar e parar no meio (言いかける = começar a dizer e não terminar); também 〜かけの (食べかけのパン = pão comido pela metade).",
+    "usage_conditions": "O verbo composto conjuga como o segundo verbo: 切る, 直す e 出す são grupo 5; かける é grupo 1. 〜だす é para começos súbitos ou fora do controle (雨が降り出した, 子どもが泣き出した); para começo planejado, 〜はじめる.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "雨が降り出した (de repente) × 雨が降りはじめた (neutro).",
+      "読み切った (li até a última página) × 読んだ (li, sem dizer se terminei)."
+    ],
+    "common_errors": [
+      "読むきる: use o radical: 読み切る.",
+      "やり直します com sentido de \"fazer pela primeira vez\": なおす é sempre de novo."
+    ],
+    "examples": [
+      {
+        "id": "301b1122-9857-5936-acdc-30bf97e256a5",
+        "ja": "この本は長いけど、一日で読み切りました。",
+        "reading_kana": "このほんはながいけど、いちにちでよみきりました。",
+        "pt": "Este livro é longo, mas li até o fim em um dia.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "5d535fe5-3553-5a6b-8d6f-067033ae0d36",
+        "ja": "間違いが多かったので、作文を書き直しました。",
+        "reading_kana": "まちがいがおおかったので、さくぶんをかきなおしました。",
+        "pt": "Como havia muitos erros, reescrevi a redação.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "b6006cb8-75cb-5b65-9aee-36b5a72f7b72",
+        "ja": "急に雨が降り出しました。",
+        "reading_kana": "きゅうにあめがふりだしました。",
+        "pt": "De repente começou a chover.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "0d5c8944-2db0-5b77-94f5-9295be111cdd",
+        "ja": "彼は何か言いかけて、やめた。",
+        "reading_kana": "かれはなにかいいかけて、やめた。",
+        "pt": "Ele começou a dizer alguma coisa e parou.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0186c559-1538-5209-8142-230cc54353fd",
+    "canonical_key": "grammar-tamaranai",
+    "title": "Sentimentos fortes: てたまらない, てしょうがない, てならない",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Adjetivo い sem い + くて (暑くて), adjetivo な + で (心配で), verbo na forma て (会いたくて) + たまらない / しょうがない / ならない.",
+    "meaning_pt": "\"Não aguento de tanto…\", \"estou morrendo de…\". Mostram um sentimento ou sensação física forte de quem fala: 眠くてたまらない (morrendo de sono).",
+    "usage_conditions": "Usados para o próprio falante (para outra pessoa, acrescente らしい ou ようだ). しょうがない é o mais coloquial (しかたがない na fala formal). てならない é mais escrito e combina com sentimentos que surgem sozinhos: 気がしてならない, 心配でならない.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "眠くてたまらない (sensação física forte) × 心配でならない (sentimento que não sai da cabeça, mais escrito)."
+    ],
+    "common_errors": [
+      "暑いてたまらない: adjetivo い vira くて: 暑くてたまらない.",
+      "心配くてしょうがない: adjetivo な / substantivo leva で: 心配でしょうがない."
+    ],
+    "examples": [
+      {
+        "id": "0e6483b2-672f-570f-ae01-acdcf7785a9d",
+        "ja": "きのうあまり寝なかったので、眠くてたまらない。",
+        "reading_kana": "きのうあまりねなかったので、ねむくてたまらない。",
+        "pt": "Dormi pouco ontem; estou morrendo de sono.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "522ec755-f3b1-5241-a30d-9d0f1b5379d9",
+        "ja": "家族に会いたくてしょうがないです。",
+        "reading_kana": "かぞくにあいたくてしょうがないです。",
+        "pt": "Estou louco de saudade da família.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "f61202c1-7032-5fa8-bbdf-569ef37fc411",
+        "ja": "子どもが一人で旅行しているので、心配でならない。",
+        "reading_kana": "こどもがひとりでりょこうしているので、しんぱいでならない。",
+        "pt": "Meu filho está viajando sozinho; não consigo parar de me preocupar.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "55ec6ef9-14bc-5731-9ffd-6a7fc0098bb1",
+    "canonical_key": "grammar-teinei-irai",
+    "title": "Pedidos educados e recusas",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Causativa + ていただけませんか: 早く帰らせていただけませんか (pedir permissão para si). Forma て + もよろしいでしょうか: 窓を開けてもよろしいでしょうか. Recusa: 申し訳ありませんが / あいにく + motivo + ちょっと….",
+    "meaning_pt": "させていただけませんか = \"o senhor me permitiria…?\" — pedido muito educado para fazer algo você mesmo. てもよろしいでしょうか = \"posso…?\" em tom formal. Para recusar, desculpe-se, diga o motivo e deixe a frase sem terminar.",
+    "usage_conditions": "No trabalho, com clientes e superiores. Recusar com \"não\" direto (いいえ、できません) soa ríspido; o padrão é 申し訳ありませんが、その日はちょっと都合が悪くて….",
+    "register": "CONTEXTUAL",
+    "contrast_points": [
+      "帰らせていただけませんか (eu volto, com permissão) × 帰っていただけませんか (o senhor poderia voltar?).",
+      "てもいいですか (educado comum) × てもよろしいでしょうか (mais formal)."
+    ],
+    "common_errors": [
+      "帰っていただけませんか para pedir para si: muda quem faz a ação. Use a causativa: 帰らせて.",
+      "Recusar com いやです: soa grosseiro em qualquer contexto formal."
+    ],
+    "examples": [
+      {
+        "id": "3c6e1bb5-3613-5c9e-b11b-ad142207e7e9",
+        "ja": "体の調子が悪いので、きょうは早く帰らせていただけませんか。",
+        "reading_kana": "からだのちょうしがわるいので、きょうははやくかえらせていただけませんか。",
+        "pt": "Não estou me sentindo bem; o senhor me permitiria sair mais cedo hoje?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "1d2597e4-6f85-561b-acf9-865182f16764",
+        "ja": "この資料をコピーしてもよろしいでしょうか。",
+        "reading_kana": "このしりょうをコピーしてもよろしいでしょうか。",
+        "pt": "Posso tirar cópia deste material?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "df2cf2e1-9de0-5b61-afd0-8381086629c6",
+        "ja": "申し訳ありませんが、その日はちょっと都合が悪くて…。",
+        "reading_kana": "もうしわけありませんが、そのひはちょっとつごうがわるくて…。",
+        "pt": "Sinto muito, mas nesse dia eu não posso…",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "16d80ead-91d1-58e8-b903-46d13b5930d1",
+    "canonical_key": "grammar-shukuyaku",
+    "title": "Fala casual contraída: とく, なきゃ, ちゃう, って",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "ておく → とく (やっておく → やっとく; でおく → どく: 読んでおく → 読んどく). なければ(ならない) → なきゃ / なくちゃ. てしまう → ちゃう (でしまう → じゃう). と / という / は → って.",
+    "meaning_pt": "São as mesmas formas que você já conhece, encurtadas na conversa entre amigos e família. 行かなきゃ = 行かなければならない (tenho que ir). 忘れちゃった = 忘れてしまった. 田中さんって = 田中さんという / 田中さんは.",
+    "usage_conditions": "Só na fala casual e em mensagens com amigos. Em provas, trabalhos e com superiores, use a forma completa. Reconhecer essas formas é essencial para entender anime, séries e conversas reais.",
+    "register": "CASUAL",
+    "contrast_points": [
+      "あした休むって (disse que vai faltar amanhã: って = と言っていた) × 山田さんって、だれ? (って = は, introduz o tópico)."
+    ],
+    "common_errors": [
+      "読んでとく: com で a contração é どく: 読んどく.",
+      "Usar なきゃ numa redação formal: escreva なければならない."
+    ],
+    "examples": [
+      {
+        "id": "42c6731c-d5c6-5446-b8b9-fc1be85022f0",
+        "ja": "あした会議だから、資料を読んどくね。",
+        "reading_kana": "あしたかいぎだから、しりょうをよんどくね。",
+        "pt": "Amanhã tem reunião; vou deixar o material lido.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "441ad36f-add1-56f8-856e-e3694cb463f3",
+        "ja": "もう十二時だ。早く寝なきゃ。",
+        "reading_kana": "もうじゅうにじだ。はやくねなきゃ。",
+        "pt": "Já é meia-noite. Tenho que dormir logo.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "786e44e9-46c3-51cf-8c28-4f8d350d58aa",
+        "ja": "あ、傘を電車に忘れちゃった。",
+        "reading_kana": "あ、かさをでんしゃにわすれちゃった。",
+        "pt": "Ah, esqueci o guarda-chuva no trem.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "bdc5c0de-1b97-56a2-bd81-852390ee2801",
+        "ja": "田中さん、きょうは来られないって。",
+        "reading_kana": "たなかさん、きょうはこられないって。",
+        "pt": "O Tanaka disse que hoje não pode vir.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a720a9ef-149f-521c-b11d-4eb35691d071",
+    "canonical_key": "grammar-setsuzokushi",
+    "title": "Conectores de leitura: つまり, したがって, ただし, それに対して",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "No início da frase: つまり、… / したがって、… / ただし、… / それに対して、…",
+    "meaning_pt": "つまり: \"ou seja\" (resume ou reformula). したがって: \"portanto\" (consequência lógica, escrito). ただし: \"porém, mas atenção\" (acrescenta uma exceção ou condição a uma regra). それに対して: \"em contrapartida\" (contraste entre dois dados).",
+    "usage_conditions": "São marcas de textos escritos, avisos e notícias. Na fala, つまり é comum; したがって é raro (diga だから). ただし aparece muito em avisos: 入場無料。ただし、予約が必要です.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "ただし (exceção a uma regra que vem antes) × しかし (contraste geral).",
+      "したがって (escrito, conclusão lógica) × だから (fala)."
+    ],
+    "common_errors": [
+      "Usar ただし sem uma regra antes: ela sempre restringe o que acabou de ser dito."
+    ],
+    "examples": [
+      {
+        "id": "4764592a-98c9-5040-b504-aaeb77497ee6",
+        "ja": "母の姉の子ども、つまりわたしのいとこが日本に住んでいます。",
+        "reading_kana": "ははのあねのこども、つまりわたしのいとこがにほんにすんでいます。",
+        "pt": "O filho da irmã da minha mãe, ou seja, meu primo, mora no Japão.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "6f9e4924-d010-514d-9093-eaf131267933",
+        "ja": "参加者が減っている。したがって、来年はイベントを小さくする。",
+        "reading_kana": "さんかしゃがへっている。したがって、らいねんはイベントをちいさくする。",
+        "pt": "O número de participantes está diminuindo. Portanto, no ano que vem o evento será menor.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "a5786216-3690-55d1-84cb-c637c155d53d",
+        "ja": "入場は無料です。ただし、予約が必要です。",
+        "reading_kana": "にゅうじょうはむりょうです。ただし、よやくがひつようです。",
+        "pt": "A entrada é grátis. Porém, é preciso reservar.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "67593c4d-0dd3-594b-b939-9215e80eb682",
+        "ja": "東京は人が増えている。それに対して、地方は減っている。",
+        "reading_kana": "とうきょうはひとがふえている。それにたいして、ちほうはへっている。",
+        "pt": "Em Tóquio a população cresce. Em contrapartida, no interior diminui.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
   }
 ]

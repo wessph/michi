@@ -1897,5 +1897,278 @@
       "0c84a335-307e-5562-84eb-38751bac5c8d",
       "7b664f65-6f45-545d-b2f7-f37f52fd8a11"
     ]
+  },
+  {
+    "id": "9083318e-b2fa-5be3-af4f-67767e2c7608",
+    "canonical_key": "lesson-m6-12",
+    "title": "Verbos compostos: きる, なおす, だす, かける",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "9db8049e-2a82-5dd3-8e12-e9208ad9098e"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M6",
+    "sequence": 12,
+    "learning_objectives_pt": [
+      "Dizer que algo foi feito até o fim, refeito, começou de repente ou ficou pela metade."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "cd6cc1cf-7d59-58df-bd6c-487ce5e614bc",
+      "4197f6b0-6c90-5206-ad95-728a8090e064",
+      "b2085821-696b-5d70-8fbb-76549976f9f6",
+      "bae74dc2-e2f8-58af-b61f-bdf0107c3338",
+      "360f2114-0923-579f-b2f3-ea76ebc56944",
+      "1bd1d3fc-e606-5df1-a2ab-02260802c1bf",
+      "a96e03bd-e700-5a96-9442-bdf9f4275aa6",
+      "e9f30e03-6387-5562-adc3-15ae875981cb"
+    ],
+    "exercise_ids": [
+      "1b4b1711-b863-5c13-b26e-7dfc7619cfe0",
+      "5ff30819-5c44-5c04-8988-0aea0a8f140c",
+      "02aa039c-5bf5-52e1-a170-5c3322121c6b",
+      "fce25b2c-6c68-54c6-8d33-9ffedef10e83",
+      "81c57791-2531-5c0b-a85a-ce0a9de45f6f",
+      "eb118335-d02a-57a3-860f-bb9d2e358d48",
+      "e287949a-023b-5b42-a2fe-c86d38db45a7",
+      "586f12cb-29d0-5104-a4fb-c033cd890f54",
+      "dc44e202-908b-54c5-9c53-fc051e8fbd62"
+    ]
+  },
+  {
+    "id": "c91a8818-9ef3-5b34-9491-adbd74ecaa7b",
+    "canonical_key": "lesson-m6-13",
+    "title": "たまらない, しょうがない, てならない",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "9083318e-b2fa-5be3-af4f-67767e2c7608"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M6",
+    "sequence": 13,
+    "learning_objectives_pt": [
+      "Expressar sentimentos e sensações fortes."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "139a9d74-1d42-557b-9345-64ed8a3a8122",
+      "0186c559-1538-5209-8142-230cc54353fd",
+      "b9bb4a23-0b67-573d-9e62-36932fbbcecb",
+      "51ae8ecf-d4b1-52cb-8585-b7138227be0a",
+      "aad655d2-69f9-5544-99d1-c41e23fda448",
+      "dcaaa860-3aeb-5873-b2a2-8124c0dab320"
+    ],
+    "exercise_ids": [
+      "2e889153-6a2d-53c1-bbbd-c041d1aaad80",
+      "9866bcdb-e105-5455-b46f-bba61f88040c",
+      "0c05b92a-0106-529f-b35f-e1c9ba295db3",
+      "b0dc87fc-cc5b-5a4b-876e-4980eaceb330",
+      "31d81841-9a63-5db4-9d52-c1a6bcd2637d",
+      "33fe2835-0657-5efe-8095-9c136b80d8ec",
+      "31f38a33-f1e9-52cd-ac4a-d332985a85b3",
+      "ea40b4c7-3d90-57be-a7c2-5e83cceb47cd"
+    ]
+  },
+  {
+    "id": "7a76c7ca-074f-5bfb-a871-60b74a41c35b",
+    "canonical_key": "lesson-m6-14",
+    "title": "Pedidos educados e recusas",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "c91a8818-9ef3-5b34-9491-adbd74ecaa7b"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M6",
+    "sequence": 14,
+    "learning_objectives_pt": [
+      "Pedir permissão com させていただけませんか e てもよろしいでしょうか.",
+      "Recusar sem ser ríspido."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "16166188-c038-57f1-9e51-0c05bfe9e652",
+      "55ec6ef9-14bc-5731-9ffd-6a7fc0098bb1",
+      "e9bde6b9-6f25-5683-85fd-3874a8f1d4ea",
+      "75b06bd0-168e-56a6-a18a-4bbb8872c18d",
+      "43dfedaf-2d0b-521f-9cb5-8462654ef8a3",
+      "23a551f7-68ad-5446-9835-5e438bbd2467",
+      "71cb8171-4636-56d3-9c5f-779a1fd7e5a9",
+      "609128fe-8fa6-5cd9-807a-8daf0c59ed64"
+    ],
+    "exercise_ids": [
+      "e9784b3a-5d48-5614-b5aa-f7a05f67377d",
+      "1d075d70-a7b5-59c0-b7ac-a68b004a254e",
+      "2d9677cc-a223-5279-b800-c3cfc4258ddf",
+      "4b1a8697-e21b-55c6-8e15-325603d79cd6",
+      "5003c915-2bfa-5ba9-a255-a6850c2a125c",
+      "b63ef54d-4d99-559d-b50c-a9c55b90f32a",
+      "21fe4a3e-5c08-5490-92a7-deb4a35c5423",
+      "8a33a282-ba3a-5494-9eb8-426127c826df"
+    ]
+  },
+  {
+    "id": "26fd68b5-a620-5191-ba57-a5870525463a",
+    "canonical_key": "lesson-m6-15",
+    "title": "Fala casual contraída: とく, なきゃ, って",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "7a76c7ca-074f-5bfb-a871-60b74a41c35b"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M6",
+    "sequence": 15,
+    "learning_objectives_pt": [
+      "Entender e usar とく, なきゃ, ちゃう e って entre amigos.",
+      "Saber voltar para a forma completa."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "ece3139e-b669-5669-bc6b-dbb8b773bc7a",
+      "16d80ead-91d1-58e8-b903-46d13b5930d1",
+      "b6c625d6-2df9-5c3a-b973-c3ce662c8ec2",
+      "ae4b76ed-fbd4-5a6f-af88-148efdd509ed",
+      "18282b30-784a-571e-911c-6e094d14e18c"
+    ],
+    "exercise_ids": [
+      "52021d07-2a79-531b-b9b0-8ab7d332fbf8",
+      "b54fa8c0-bb25-59a6-bbbd-d6d79af6e453",
+      "a05bf6d3-9f3e-5a9f-ad58-bc8aa0f6f2b9",
+      "a475b2ed-bb38-5200-a7a5-4127cce0916b",
+      "969abde5-8d94-58e2-8c92-52b523060c3b",
+      "9518cbfa-8c62-5b95-8825-255a07143386",
+      "32b27bc0-7b64-573e-8fdd-01dd453bf31d",
+      "bf9bba87-1cc8-5cf4-b715-c9e0786c88e5"
+    ]
+  },
+  {
+    "id": "1ef69658-b9ad-58b3-98ba-cae84351e85a",
+    "canonical_key": "lesson-m6-16",
+    "title": "Conectores de leitura: つまり, したがって, ただし",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "26fd68b5-a620-5191-ba57-a5870525463a"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M6",
+    "sequence": 16,
+    "learning_objectives_pt": [
+      "Seguir a lógica de textos com つまり, したがって, ただし e それに対して."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "2090b79b-e83a-5103-bf1c-fb4fe5304e04",
+      "a720a9ef-149f-521c-b11d-4eb35691d071",
+      "359ce4e1-4154-5579-af74-795443b22da4",
+      "a3006987-d3d8-5a74-b57a-3dd404589859",
+      "37c1c667-67b6-5b0a-9faf-9f56127df4d0",
+      "ee563be9-0825-5d5b-aa74-ed2934a39a6a",
+      "2100b3e9-2697-5a29-964b-62f0ff3e3a9c",
+      "3e6a727f-49de-598e-8776-0ce429c98c6a"
+    ],
+    "exercise_ids": [
+      "1fa82469-24fe-5939-948f-e7700bac129a",
+      "3a2a0d35-cee7-5efa-8b5a-d867d9ca8b1c",
+      "c4189639-0d3c-541c-9307-88b3547dbc5e",
+      "5b18c595-2c9f-574c-988c-8bb2d26b61fa",
+      "b2bf8ce0-4024-5d25-b445-af5496d081c5",
+      "5dea5d7e-429b-51c2-b5a6-207d6c99859d",
+      "2e477a79-52f7-5877-8bab-688ac0b25cdc",
+      "ac00a266-532d-509d-b449-4e3da6fcb41a"
+    ]
   }
 ]

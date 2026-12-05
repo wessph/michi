@@ -9,15 +9,15 @@ Todo o conteúdo abaixo foi escrito com IA e está **não revisado** (`AI_GENERA
 | Tipo | Quantidade |
 |---|---|
 | KANA | 228 |
-| EXERCISE | 5867 |
-| LESSON | 122 |
-| EXAM | 25 |
-| VOCABULARY | 3105 |
-| KANJI | 1077 |
-| GRAMMAR | 93 |
-| TEXT | 92 |
-| AUDIO | 17 |
-| Casos de teste do corretor | 4665 |
+| EXERCISE | 5987 |
+| LESSON | 127 |
+| EXAM | 27 |
+| VOCABULARY | 3135 |
+| KANJI | 1086 |
+| GRAMMAR | 98 |
+| TEXT | 99 |
+| AUDIO | 22 |
+| Casos de teste do corretor | 4860 |
 
 ## Módulo 0: kana
 
@@ -18004,6 +18004,1046 @@ Opções: **o último trem já foi e não há ônibus** · está chovendo · est
 Dicas: (1) しかない = não há outro jeito.
 
 
+## M6 · lição 12: Verbos compostos: きる, なおす, だす, かける
+
+* Dizer que algo foi feito até o fim, refeito, começou de repente ou ficou pela metade.
+
+### Leitura: a redação
+
+```text
+先週、日本語の作文を書きました。でも、先生に間違いを直されたので、もう一度書き直しました。書いている途中で、急に雨が降り出して、窓を閉めに行きました。
+```
+
+*Na semana passada escrevi uma redação em japonês. Mas o professor corrigiu os erros, então reescrevi. No meio da escrita, de repente começou a chover e fui fechar a janela.*
+
+### Gramática: Verbos compostos: きる, なおす, だす, かける
+
+**Forma:** Radical do verbo (forma ます sem ます) + きる / なおす / だす / かける. 読みます → 読み切る; 書きます → 書き直す; 降ります → 降り出す; 言います → 言いかける.
+
+〜きる: fazer até o fim, por completo. 〜なおす: fazer de novo para corrigir. 〜だす: começar de repente. 〜かける: começar e parar no meio (言いかける = começar a dizer e não terminar); também 〜かけの (食べかけのパン = pão comido pela metade).
+
+**Quando usar:** O verbo composto conjuga como o segundo verbo: 切る, 直す e 出す são grupo 5; かける é grupo 1. 〜だす é para começos súbitos ou fora do controle (雨が降り出した, 子どもが泣き出した); para começo planejado, 〜はじめる.
+
+* 雨が降り出した (de repente) × 雨が降りはじめた (neutro).
+* 読み切った (li até a última página) × 読んだ (li, sem dizer se terminei).
+* Erro comum: 読むきる: use o radical: 読み切る.
+* Erro comum: やり直します com sentido de "fazer pela primeira vez": なおす é sempre de novo.
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| この本は長いけど、一日で読み切りました。 | このほんはながいけど、いちにちでよみきりました。 | Este livro é longo, mas li até o fim em um dia. |
+| 間違いが多かったので、作文を書き直しました。 | まちがいがおおかったので、さくぶんをかきなおしました。 | Como havia muitos erros, reescrevi a redação. |
+| 急に雨が降り出しました。 | きゅうにあめがふりだしました。 | De repente começou a chover. |
+| 彼は何か言いかけて、やめた。 | かれはなにかいいかけて、やめた。 | Ele começou a dizer alguma coisa e parou. |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+| 読み切る | よみきる | ler até o fim |  |
+| 使い切る | つかいきる | usar tudo, gastar até acabar |  |
+| 書き直す | かきなおす | reescrever |  |
+| やり直す | やりなおす | refazer, começar de novo |  |
+| 降り出す | ふりだす | começar a chover |  |
+| 泣き出す | なきだす | desatar a chorar |  |
+
+### Exercícios
+
+#### Guiado: Até o fim: "Li o livro inteiro em um dia." 一日で本を読み（　）ました。
+
+`ex-lesson-m6-12-guiado-01` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **切り** · 直し · 出し · かけ
+
+Dicas: (1) Por completo: 〜きる.
+
+
+#### Guiado: De novo, para corrigir: "Reescrevi a redação." 作文を書き（　）ました。
+
+`ex-lesson-m6-12-guiado-02` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **直し** · 切り · 出し · かけ
+
+Dicas: (1) Refazer: 〜なおす.
+
+
+#### Guiado: De repente: "O bebê desatou a chorar." 赤ちゃんが急に泣き（　）ました。
+
+`ex-lesson-m6-12-guiado-03` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **出し** · 直し · 切り · かけ
+
+Dicas: (1) Começo súbito: 〜だす.
+
+
+#### Guiado: Começou e parou: "Ele começou a dizer algo e parou." 彼は何か言い（　）て、やめた。
+
+`ex-lesson-m6-12-guiado-04` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **かけ** · 出し · 切っ · 直し
+
+Dicas: (1) Pela metade: 〜かける.
+
+
+#### Guiado: Junte 使う + きる e escreva no passado educado ("usei tudo").
+
+`ex-lesson-m6-12-guiado-05` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **つかいきりました** (つかいきりました)
+
+Também aceito:
+
+* 使い切りました — Com kanji também está certo.
+
+Formas que não servem aqui: つかうきりました · つかいきました
+
+Dicas: (1) Radical 使い + 切る (grupo 5) → 切りました.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| つかいきりました | EXACT_MATCH |
+| 使い切りました | VALID_VARIANT |
+| つかうきりました | CONTEXT_MISMATCH |
+
+#### Sem apoio: Escreva em japonês: "De repente começou a chover."
+
+`ex-lesson-m6-12-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **急に雨が降り出しました。** (きゅうにあめがふりだしました。)
+
+Também aceito:
+
+* きゅうにあめがふりだしました。 — Também está certo.
+* 急に雨が降り出した。 — Também está certo.
+* きゅうにあめがふりだした。 — Também está certo.
+* とつぜん雨が降り出しました。 — Também está certo.
+* 突然雨が降り出しました。 — Também está certo.
+* 急に、雨が降り出しました。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: 急に雨が降り直しました。 · きゅうにあめがふりなおしました。
+
+Dicas: (1) Começo súbito: 降り + 出す.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 急に雨が降り出しました。 | EXACT_MATCH |
+| きゅうにあめがふりだしました | VALID_VARIANT |
+| 急に雨が降り出した | VALID_VARIANT |
+| きゅうにあめがふりだした | VALID_VARIANT |
+| とつぜん雨が降り出しました | VALID_VARIANT |
+| 突然雨が降り出しました | VALID_VARIANT |
+| 急に、雨が降り出しました | VALID_VARIANT |
+| 急に雨が降り直しました。 | CONTEXT_MISMATCH |
+
+#### Produção: Conte: "Errei muito, então vou refazer desde o começo." (desde o começo = 最初から)
+
+`ex-lesson-m6-12-producao-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **間違いが多いので、最初からやり直します。** (まちがいがおおいので、さいしょからやりなおします。)
+
+Também aceito:
+
+* 間違いが多いので最初からやり直します。 — Também está certo.
+* まちがいがおおいので、さいしょからやりなおします。 — Também está certo.
+* まちがいがおおいのでさいしょからやりなおします。 — Também está certo.
+* 間違いが多いから、最初からやり直します。 — Também está certo.
+* 間違いが多いから最初からやり直します。 — Também está certo.
+* まちがいがおおいから、さいしょからやりなおします。 — Também está certo.
+* まちがいがおおいからさいしょからやりなおします。 — Também está certo.
+* たくさん間違えたので、最初からやり直します。 — Também está certo.
+* たくさん間違えたので最初からやり直します。 — Também está certo.
+* たくさんまちがえたので、さいしょからやりなおします。 — Também está certo.
+* たくさんまちがえたのでさいしょからやりなおします。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: 間違いが多いので、最初からやり切ります。 · まちがいがおおいので、さいしょからやりきります。
+
+Dicas: (1) De novo: やり直す.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 間違いが多いので、最初からやり直します。 | EXACT_MATCH |
+| まちがいがおおいので、さいしょからやりなおします | VALID_VARIANT |
+| 間違いが多いから、最初からやり直します | VALID_VARIANT |
+| まちがいがおおいから、さいしょからやりなおします | VALID_VARIANT |
+| たくさん間違えたので、最初からやり直します | VALID_VARIANT |
+| たくさんまちがえたので、さいしょからやりなおします | VALID_VARIANT |
+| 間違いが多いので、最初からやり切ります。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Este livro é longo, mas li até o fim."
+
+`ex-lesson-m6-12-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **この本は長いけど、最後まで読み切りました。** (このほんはながいけど、さいごまでよみきりました。)
+
+Também aceito:
+
+* この本は長いけど最後まで読み切りました。 — Também está certo.
+* このほんはながいけど、さいごまでよみきりました。 — Também está certo.
+* このほんはながいけどさいごまでよみきりました。 — Também está certo.
+* この本は長いですが、最後まで読み切りました。 — Também está certo.
+* この本は長いですが最後まで読み切りました。 — Também está certo.
+* このほんはながいですが、さいごまでよみきりました。 — Também está certo.
+* このほんはながいですがさいごまでよみきりました。 — Também está certo.
+* この本は長いけど、読み切りました。 — Também está certo.
+* この本は長いけど読み切りました。 — Também está certo.
+* このほんはながいけど、よみきりました。 — Também está certo.
+* このほんはながいけどよみきりました。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: この本は長いけど、最後まで読むきりました。 · このほんはながいけど、さいごまでよむきりました。
+
+Dicas: (1) Radical 読み + 切る.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| この本は長いけど、最後まで読み切りました。 | EXACT_MATCH |
+| このほんはながいけど、さいごまでよみきりました | VALID_VARIANT |
+| この本は長いですが、最後まで読み切りました | VALID_VARIANT |
+| このほんはながいですが、さいごまでよみきりました | VALID_VARIANT |
+| この本は長いけど、読み切りました | VALID_VARIANT |
+| このほんはながいけど、よみきりました | VALID_VARIANT |
+| この本は長いけど、最後まで読むきりました。 | CONTEXT_MISMATCH |
+
+#### Avaliação: Leia o texto. Que verbo mostra que a chuva começou de repente?
+
+`ex-lesson-m6-12-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **降り出して** · 書き直しました · 閉めに · 直された
+
+Dicas: (1) 〜だす = começo súbito.
+
+
+## M6 · lição 13: たまらない, しょうがない, てならない
+
+* Expressar sentimentos e sensações fortes.
+
+### Leitura: longe de casa
+
+```text
+日本に来て三か月になります。毎日楽しいですが、夜になると、家族に会いたくてたまりません。母の料理が食べたくてしょうがないです。
+```
+
+*Faz três meses que vim para o Japão. Todo dia é divertido, mas, quando chega a noite, morro de vontade de ver minha família. Estou louco para comer a comida da minha mãe.*
+
+### Gramática: Sentimentos fortes: てたまらない, てしょうがない, てならない
+
+**Forma:** Adjetivo い sem い + くて (暑くて), adjetivo な + で (心配で), verbo na forma て (会いたくて) + たまらない / しょうがない / ならない.
+
+"Não aguento de tanto…", "estou morrendo de…". Mostram um sentimento ou sensação física forte de quem fala: 眠くてたまらない (morrendo de sono).
+
+**Quando usar:** Usados para o próprio falante (para outra pessoa, acrescente らしい ou ようだ). しょうがない é o mais coloquial (しかたがない na fala formal). てならない é mais escrito e combina com sentimentos que surgem sozinhos: 気がしてならない, 心配でならない.
+
+* 眠くてたまらない (sensação física forte) × 心配でならない (sentimento que não sai da cabeça, mais escrito).
+* Erro comum: 暑いてたまらない: adjetivo い vira くて: 暑くてたまらない.
+* Erro comum: 心配くてしょうがない: adjetivo な / substantivo leva で: 心配でしょうがない.
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| きのうあまり寝なかったので、眠くてたまらない。 | きのうあまりねなかったので、ねむくてたまらない。 | Dormi pouco ontem; estou morrendo de sono. |
+| 家族に会いたくてしょうがないです。 | かぞくにあいたくてしょうがないです。 | Estou louco de saudade da família. |
+| 子どもが一人で旅行しているので、心配でならない。 | こどもがひとりでりょこうしているので、しんぱいでならない。 | Meu filho está viajando sozinho; não consigo parar de me preocupar. |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+| 心配 | しんぱい | preocupação | 心配する = preocupar-se. |
+| 眠い | ねむい | com sono |  |
+| 寂しい | さびしい | sozinho, com saudade; solitário |  |
+| 不思議 | ふしぎ | estranho, misterioso |  |
+
+### Exercícios
+
+#### Guiado: Escolha a forma certa: "Estou morrendo de sono." 眠（　）たまらない。
+
+`ex-lesson-m6-13-guiado-01` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **くて** · いて · で · に
+
+Dicas: (1) Adjetivo い: 眠い → 眠くて.
+
+
+#### Guiado: Escolha a forma certa: "Não paro de me preocupar." 心配（　）ならない。
+
+`ex-lesson-m6-13-guiado-02` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **で** · くて · して · に
+
+Dicas: (1) Substantivo ou adjetivo な: で.
+
+
+#### Guiado: Qual é o mais coloquial para "estou louco de vontade de comer"?
+
+`ex-lesson-m6-13-guiado-03` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **食べたくてしょうがない** · 食べたくてならない · 食べたいのでならない · 食べたくてたまります
+
+Dicas: (1) しょうがない é o mais da fala.
+
+
+#### Guiado: Complete: 毎日（暑い）たまらない。
+
+`ex-lesson-m6-13-guiado-04` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **あつくて** (あつくて)
+
+Também aceito:
+
+* 暑くて — Com kanji também está certo.
+
+Formas que não servem aqui: あついて · あつで
+
+Dicas: (1) い → くて.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| あつくて | EXACT_MATCH |
+| 暑くて | VALID_VARIANT |
+| あついて | CONTEXT_MISMATCH |
+
+#### Sem apoio: Escreva em japonês: "Estou louco de saudade da minha família." (use しょうがない)
+
+`ex-lesson-m6-13-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **家族に会いたくてしょうがないです。** (かぞくにあいたくてしょうがないです。)
+
+Também aceito:
+
+* かぞくにあいたくてしょうがないです。 — Também está certo.
+* 家族に会いたくてしょうがない。 — Também está certo.
+* かぞくにあいたくてしょうがない。 — Também está certo.
+* 家族に会いたくて仕方がないです。 — Também está certo.
+* 家族に会いたくてしかたがないです。 — Também está certo.
+* かぞくにあいたくてしかたがないです。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: 家族に会いたいてしょうがないです。 · かぞくにあいたいてしょうがないです。
+
+Dicas: (1) たい → たくて.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 家族に会いたくてしょうがないです。 | EXACT_MATCH |
+| かぞくにあいたくてしょうがないです | VALID_VARIANT |
+| 家族に会いたくてしょうがない | VALID_VARIANT |
+| かぞくにあいたくてしょうがない | VALID_VARIANT |
+| 家族に会いたくて仕方がないです | VALID_VARIANT |
+| 家族に会いたくてしかたがないです | VALID_VARIANT |
+| かぞくにあいたくてしかたがないです | VALID_VARIANT |
+| 家族に会いたいてしょうがないです。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Dormi pouco ontem; estou morrendo de sono." (dormi pouco = あまり寝なかった)
+
+`ex-lesson-m6-13-producao-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **きのうあまり寝なかったので、眠くてたまらないです。** (きのうあまりねなかったので、ねむくてたまらないです。)
+
+Também aceito:
+
+* きのうあまり寝なかったので眠くてたまらないです。 — Também está certo.
+* きのうあまりねなかったので、ねむくてたまらないです。 — Também está certo.
+* きのうあまりねなかったのでねむくてたまらないです。 — Também está certo.
+* きのうあまり寝なかったので、眠くてたまらない。 — Também está certo.
+* きのうあまり寝なかったので眠くてたまらない。 — Também está certo.
+* きのうあまりねなかったので、ねむくてたまらない。 — Também está certo.
+* きのうあまりねなかったのでねむくてたまらない。 — Também está certo.
+* 昨日あまり寝なかったので、眠くてたまりません。 — Também está certo.
+* 昨日あまり寝なかったので眠くてたまりません。 — Também está certo.
+* きのうあまりねなかったから、ねむくてたまらない。 — Também está certo.
+* きのうあまりねなかったからねむくてたまらない。 — Também está certo.
+* きのうあまり寝なかったので、眠くてしょうがないです。 — Também está certo.
+* きのうあまり寝なかったので眠くてしょうがないです。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: きのうあまり寝なかったので、眠いてたまらないです。 · きのうあまりねなかったので、ねむいてたまらないです。
+
+Dicas: (1) 眠い → 眠くて.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| きのうあまり寝なかったので、眠くてたまらないです。 | EXACT_MATCH |
+| きのうあまりねなかったので、ねむくてたまらないです | VALID_VARIANT |
+| きのうあまり寝なかったので、眠くてたまらない | VALID_VARIANT |
+| きのうあまりねなかったので、ねむくてたまらない | VALID_VARIANT |
+| 昨日あまり寝なかったので、眠くてたまりません | VALID_VARIANT |
+| きのうあまりねなかったから、ねむくてたまらない | VALID_VARIANT |
+| きのうあまり寝なかったので、眠くてしょうがないです | VALID_VARIANT |
+| きのうあまり寝なかったので、眠いてたまらないです。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Meu filho está viajando sozinho; não consigo parar de me preocupar." (use ならない)
+
+`ex-lesson-m6-13-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **子どもが一人で旅行しているので、心配でならない。** (こどもがひとりでりょこうしているので、しんぱいでならない。)
+
+Também aceito:
+
+* 子どもが一人で旅行しているので心配でならない。 — Também está certo.
+* こどもがひとりでりょこうしているので、しんぱいでならない。 — Também está certo.
+* こどもがひとりでりょこうしているのでしんぱいでならない。 — Também está certo.
+* 子どもが一人で旅行しているので、心配でなりません。 — Também está certo.
+* 子どもが一人で旅行しているので心配でなりません。 — Também está certo.
+* こどもがひとりでりょこうしているので、しんぱいでなりません。 — Também está certo.
+* こどもがひとりでりょこうしているのでしんぱいでなりません。 — Também está certo.
+* 息子が一人で旅行しているので、心配でならない。 — Também está certo.
+* 息子が一人で旅行しているので心配でならない。 — Também está certo.
+* むすこがひとりでりょこうしているので、しんぱいでならない。 — Também está certo.
+* むすこがひとりでりょこうしているのでしんぱいでならない。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: 子どもが一人で旅行しているので、心配くてならない。 · こどもがひとりでりょこうしているので、しんぱいくてならない。
+
+Dicas: (1) 心配 + で + ならない.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 子どもが一人で旅行しているので、心配でならない。 | EXACT_MATCH |
+| こどもがひとりでりょこうしているので、しんぱいでならない | VALID_VARIANT |
+| 子どもが一人で旅行しているので、心配でなりません | VALID_VARIANT |
+| こどもがひとりでりょこうしているので、しんぱいでなりません | VALID_VARIANT |
+| 息子が一人で旅行しているので、心配でならない | VALID_VARIANT |
+| むすこがひとりでりょこうしているので、しんぱいでならない | VALID_VARIANT |
+| 子どもが一人で旅行しているので、心配くてならない。 | CONTEXT_MISMATCH |
+
+#### Avaliação: Leia o texto. Do que a pessoa está louca de vontade?
+
+`ex-lesson-m6-13-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **de comer a comida da mãe** · de voltar para o Brasil hoje · de dormir · de viajar pelo Japão
+
+Dicas: (1) 食べたくてしょうがない.
+
+
+## M6 · lição 14: Pedidos educados e recusas
+
+* Pedir permissão com させていただけませんか e てもよろしいでしょうか.
+* Recusar sem ser ríspido.
+
+### Situação: pedir folga ao chefe
+
+```text
+マリア：部長、すみません。来週の金曜日、休ませていただけませんか。
+部長：金曜日？会議がある日だね。
+マリア：申し訳ありません。家族が日本に来るので…。会議の資料は木曜日までに作っておきます。
+部長：わかった。じゃあ、資料をよろしく。
+```
+
+*Maria: Chefe, com licença. O senhor me permitiria folgar na sexta da semana que vem?<br>Chefe: Sexta? É o dia da reunião, né.<br>Maria: Sinto muito. Minha família vem ao Japão… Deixo o material da reunião pronto até quinta.<br>Chefe: Entendi. Então conto com o material.*
+
+### Gramática: Pedidos educados e recusas
+
+**Forma:** Causativa + ていただけませんか: 早く帰らせていただけませんか (pedir permissão para si). Forma て + もよろしいでしょうか: 窓を開けてもよろしいでしょうか. Recusa: 申し訳ありませんが / あいにく + motivo + ちょっと….
+
+させていただけませんか = "o senhor me permitiria…?" — pedido muito educado para fazer algo você mesmo. てもよろしいでしょうか = "posso…?" em tom formal. Para recusar, desculpe-se, diga o motivo e deixe a frase sem terminar.
+
+**Quando usar:** No trabalho, com clientes e superiores. Recusar com "não" direto (いいえ、できません) soa ríspido; o padrão é 申し訳ありませんが、その日はちょっと都合が悪くて….
+
+* 帰らせていただけませんか (eu volto, com permissão) × 帰っていただけませんか (o senhor poderia voltar?).
+* てもいいですか (educado comum) × てもよろしいでしょうか (mais formal).
+* Erro comum: 帰っていただけませんか para pedir para si: muda quem faz a ação. Use a causativa: 帰らせて.
+* Erro comum: Recusar com いやです: soa grosseiro em qualquer contexto formal.
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| 体の調子が悪いので、きょうは早く帰らせていただけませんか。 | からだのちょうしがわるいので、きょうははやくかえらせていただけませんか。 | Não estou me sentindo bem; o senhor me permitiria sair mais cedo hoje? |
+| この資料をコピーしてもよろしいでしょうか。 | このしりょうをコピーしてもよろしいでしょうか。 | Posso tirar cópia deste material? |
+| 申し訳ありませんが、その日はちょっと都合が悪くて…。 | もうしわけありませんが、そのひはちょっとつごうがわるくて…。 | Sinto muito, mas nesse dia eu não posso… |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+| 都合 | つごう | conveniência, disponibilidade | 都合が悪い = não poder (por compromisso). |
+| 遠慮 | えんりょ | reserva, cerimônia; abster-se |  |
+| 申し訳ない | もうしわけない | sinto muito (formal) |  |
+| 休暇 | きゅうか | folga, férias (do trabalho) |  |
+| 会議 | かいぎ | reunião |  |
+| 資料 | しりょう | material, documento |  |
+
+### Exercícios
+
+#### Guiado: Você quer sair mais cedo. Peça ao chefe: きょうは早く（　）。
+
+`ex-lesson-m6-14-guiado-01` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **帰らせていただけませんか** · 帰っていただけませんか · 帰らせてもらえ · 帰ってもいいだ
+
+Dicas: (1) Para você mesmo fazer: causativa + ていただけませんか.
+
+
+#### Guiado: Forma mais educada para "Posso sentar aqui?"
+
+`ex-lesson-m6-14-guiado-02` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **ここに座ってもよろしいでしょうか。** · ここに座ってもいい？ · ここに座るよ。 · ここに座らせる。
+
+Dicas: (1) てもよろしいでしょうか.
+
+
+#### Guiado: Qual é a recusa mais natural a um convite do chefe?
+
+`ex-lesson-m6-14-guiado-03` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **申し訳ありませんが、その日はちょっと都合が悪くて…。** · いいえ、行きません。 · いやです。 · 行かないよ。
+
+Dicas: (1) Desculpa + motivo + frase sem terminar.
+
+
+#### Guiado: Transforme 休む na forma para pedir permissão: （休む）ていただけませんか。
+
+`ex-lesson-m6-14-guiado-04` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **やすませ** (やすませ)
+
+Também aceito:
+
+* 休ませ — Com kanji também está certo.
+
+Formas que não servem aqui: やすみ · やすんで
+
+Dicas: (1) Causativa de 休む: 休ませる → 休ませて.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| やすませ | EXACT_MATCH |
+| 休ませ | VALID_VARIANT |
+| やすみ | CONTEXT_MISMATCH |
+
+#### Sem apoio: Peça com educação: "Posso tirar cópia deste material?"
+
+`ex-lesson-m6-14-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **この資料をコピーしてもよろしいでしょうか。** (このしりょうをコピーしてもよろしいでしょうか。)
+
+Também aceito:
+
+* このしりょうをコピーしてもよろしいでしょうか。 — Também está certo.
+* この資料をコピーしてもよろしいですか。 — Também está certo.
+* このしりょうをコピーしてもよろしいですか。 — Também está certo.
+* この資料、コピーしてもよろしいでしょうか。 — Também está certo.
+* この資料コピーしてもよろしいでしょうか。 — Também está certo.
+* この資料をコピーさせていただけませんか。 — Também está certo.
+* このしりょうをコピーさせていただけませんか。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: この資料をコピーしていただけませんか。 · このしりょうをコピーしていただけませんか。
+
+Dicas: (1) Quem copia é você: てもよろしいでしょうか ou させていただけませんか.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| この資料をコピーしてもよろしいでしょうか。 | EXACT_MATCH |
+| このしりょうをコピーしてもよろしいでしょうか | VALID_VARIANT |
+| この資料をコピーしてもよろしいですか | VALID_VARIANT |
+| このしりょうをコピーしてもよろしいですか | VALID_VARIANT |
+| この資料、コピーしてもよろしいでしょうか | VALID_VARIANT |
+| この資料をコピーさせていただけませんか | VALID_VARIANT |
+| このしりょうをコピーさせていただけませんか | VALID_VARIANT |
+| この資料をコピーしていただけませんか。 | CONTEXT_MISMATCH |
+
+#### Produção: Peça ao chefe: "O senhor me permitiria folgar na sexta?"
+
+`ex-lesson-m6-14-producao-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **金曜日に休ませていただけませんか。** (きんようびにやすませていただけませんか。)
+
+Também aceito:
+
+* きんようびにやすませていただけませんか。 — Também está certo.
+* 金曜日、休ませていただけませんか。 — Também está certo.
+* 金曜日休ませていただけませんか。 — Também está certo.
+* きんようび、やすませていただけませんか。 — Também está certo.
+* きんようびやすませていただけませんか。 — Também está certo.
+* 金曜日に休ませていただけないでしょうか。 — Também está certo.
+* きんようびにやすませていただけないでしょうか。 — Também está certo.
+* 金曜日は休ませていただけませんか。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: 金曜日に休んでいただけませんか。 · きんようびにやすんでいただけませんか。
+
+Dicas: (1) 休ませて + いただけませんか.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 金曜日に休ませていただけませんか。 | EXACT_MATCH |
+| きんようびにやすませていただけませんか | VALID_VARIANT |
+| 金曜日、休ませていただけませんか | VALID_VARIANT |
+| きんようび、やすませていただけませんか | VALID_VARIANT |
+| 金曜日に休ませていただけないでしょうか | VALID_VARIANT |
+| きんようびにやすませていただけないでしょうか | VALID_VARIANT |
+| 金曜日は休ませていただけませんか | VALID_VARIANT |
+| 金曜日に休んでいただけませんか。 | CONTEXT_MISMATCH |
+
+#### Produção: Recuse com educação: "Sinto muito, mas nesse dia não posso…"
+
+`ex-lesson-m6-14-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **申し訳ありませんが、その日はちょっと都合が悪いんです。** (もうしわけありませんが、そのひはちょっとつごうがわるいんです。)
+
+Também aceito:
+
+* 申し訳ありませんがその日はちょっと都合が悪いんです。 — Também está certo.
+* もうしわけありませんが、そのひはちょっとつごうがわるいんです。 — Também está certo.
+* もうしわけありませんがそのひはちょっとつごうがわるいんです。 — Também está certo.
+* 申し訳ありませんが、その日はちょっと都合が悪くて…。 — Também está certo.
+* 申し訳ありませんがその日はちょっと都合が悪くて…。 — Também está certo.
+* 申し訳ありませんが、その日はちょっと都合が悪くて。 — Também está certo.
+* 申し訳ありませんがその日はちょっと都合が悪くて。 — Também está certo.
+* もうしわけありませんが、そのひはちょっとつごうがわるくて。 — Também está certo.
+* もうしわけありませんがそのひはちょっとつごうがわるくて。 — Também está certo.
+* 申し訳ありませんが、その日は都合が悪いです。 — Também está certo.
+* 申し訳ありませんがその日は都合が悪いです。 — Também está certo.
+* もうしわけありませんが、そのひはつごうがわるいです。 — Também está certo.
+* もうしわけありませんがそのひはつごうがわるいです。 — Também está certo.
+* すみませんが、その日はちょっと都合が悪くて…。 — Também está certo.
+* すみませんがその日はちょっと都合が悪くて…。 — Também está certo.
+* 申し訳ありませんが、その日はちょっと…。 — Também está certo.
+* 申し訳ありませんがその日はちょっと…。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: いいえ、その日は行きません。
+
+Dicas: (1) 申し訳ありませんが + 都合が悪い.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 申し訳ありませんが、その日はちょっと都合が悪いんです。 | EXACT_MATCH |
+| もうしわけありませんが、そのひはちょっとつごうがわるいんです | VALID_VARIANT |
+| 申し訳ありませんが、その日はちょっと都合が悪くて… | VALID_VARIANT |
+| 申し訳ありませんが、その日はちょっと都合が悪くて | VALID_VARIANT |
+| もうしわけありませんが、そのひはちょっとつごうがわるくて | VALID_VARIANT |
+| 申し訳ありませんが、その日は都合が悪いです | VALID_VARIANT |
+| もうしわけありませんが、そのひはつごうがわるいです | VALID_VARIANT |
+| すみませんが、その日はちょっと都合が悪くて… | VALID_VARIANT |
+| 申し訳ありませんが、その日はちょっと… | VALID_VARIANT |
+| いいえ、その日は行きません。 | CONTEXT_MISMATCH |
+
+#### Avaliação: Leia o diálogo. Que forma a Maria usa para pedir a folga?
+
+`ex-lesson-m6-14-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **休ませていただけませんか** · 休んでもいい？ · 休みます · 休んでください
+
+Dicas: (1) Causativa + ていただけませんか.
+
+
+## M6 · lição 15: Fala casual contraída: とく, なきゃ, って
+
+* Entender e usar とく, なきゃ, ちゃう e って entre amigos.
+* Saber voltar para a forma completa.
+
+### Situação: mensagens entre amigos
+
+```text
+ゆき：あしたのライブ、チケット買っといたよ。
+マリア：ありがとう！あ、でも六時までにレポート出さなきゃ。
+ゆき：締め切りあしたなの？
+マリア：うん、すっかり忘れちゃってて…。けんくんも来るって？
+ゆき：来られないって。仕事だって。
+```
+
+*Yuki: Já comprei os ingressos do show de amanhã.<br>Maria: Valeu! Ah, mas tenho que entregar um relatório até as seis.<br>Yuki: O prazo é amanhã?<br>Maria: É, tinha esquecido completamente… O Ken também vem?<br>Yuki: Disse que não pode. Que tem trabalho.*
+
+### Gramática: Fala casual contraída: とく, なきゃ, ちゃう, って
+
+**Forma:** ておく → とく (やっておく → やっとく; でおく → どく: 読んでおく → 読んどく). なければ(ならない) → なきゃ / なくちゃ. てしまう → ちゃう (でしまう → じゃう). と / という / は → って.
+
+São as mesmas formas que você já conhece, encurtadas na conversa entre amigos e família. 行かなきゃ = 行かなければならない (tenho que ir). 忘れちゃった = 忘れてしまった. 田中さんって = 田中さんという / 田中さんは.
+
+**Quando usar:** Só na fala casual e em mensagens com amigos. Em provas, trabalhos e com superiores, use a forma completa. Reconhecer essas formas é essencial para entender anime, séries e conversas reais.
+
+* あした休むって (disse que vai faltar amanhã: って = と言っていた) × 山田さんって、だれ? (って = は, introduz o tópico).
+* Erro comum: 読んでとく: com で a contração é どく: 読んどく.
+* Erro comum: Usar なきゃ numa redação formal: escreva なければならない.
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| あした会議だから、資料を読んどくね。 | あしたかいぎだから、しりょうをよんどくね。 | Amanhã tem reunião; vou deixar o material lido. |
+| もう十二時だ。早く寝なきゃ。 | もうじゅうにじだ。はやくねなきゃ。 | Já é meia-noite. Tenho que dormir logo. |
+| あ、傘を電車に忘れちゃった。 | あ、かさをでんしゃにわすれちゃった。 | Ah, esqueci o guarda-chuva no trem. |
+| 田中さん、きょうは来られないって。 | たなかさん、きょうはこられないって。 | O Tanaka disse que hoje não pode vir. |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+| おかしい | おかしい | estranho; engraçado |  |
+| 予約 | よやく | reserva | 予約する = reservar. |
+| 締め切り | しめきり | prazo final |  |
+
+### Exercícios
+
+#### Guiado: Qual é a forma completa de 行かなきゃ?
+
+`ex-lesson-m6-15-guiado-01` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **行かなければならない** · 行かないで · 行ってしまう · 行っておく
+
+Dicas: (1) なきゃ = なければ(ならない).
+
+
+#### Guiado: Qual é a forma completa de 忘れちゃった?
+
+`ex-lesson-m6-15-guiado-02` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **忘れてしまった** · 忘れておいた · 忘れなければならなかった · 忘れたそうだ
+
+Dicas: (1) ちゃう = てしまう.
+
+
+#### Guiado: Em 「田中さん、来られないって。」, o que significa って?
+
+`ex-lesson-m6-15-guiado-03` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **ele disse que** · o tópico é · se · porque
+
+Dicas: (1) No fim da frase, って = と言っていた.
+
+
+#### Guiado: Contraia 読んでおく na fala casual.
+
+`ex-lesson-m6-15-guiado-04` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **よんどく** (よんどく)
+
+Também aceito:
+
+* 読んどく — Com kanji também está certo.
+
+Formas que não servem aqui: よんとく · よんでとく
+
+Dicas: (1) でおく → どく.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| よんどく | EXACT_MATCH |
+| 読んどく | VALID_VARIANT |
+| よんとく | CONTEXT_MISMATCH |
+
+#### Sem apoio: Escreva a forma completa (educada) de: 「あした早く起きなきゃ。」
+
+`ex-lesson-m6-15-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **あした早く起きなければなりません。** (あしたはやくおきなければなりません。)
+
+Também aceito:
+
+* あしたはやくおきなければなりません。 — Também está certo.
+* あした早く起きなければならない。 — Também está certo.
+* あしたはやくおきなければならない。 — Também está certo.
+* 明日早く起きなければなりません。 — Também está certo.
+* あした早く起きないといけません。 — Também está certo.
+* あしたはやくおきないといけません。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: あした早く起きてしまいます。 · あしたはやくおきてしまいます。
+
+Dicas: (1) なきゃ = なければならない.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| あした早く起きなければなりません。 | EXACT_MATCH |
+| あしたはやくおきなければなりません | VALID_VARIANT |
+| あした早く起きなければならない | VALID_VARIANT |
+| あしたはやくおきなければならない | VALID_VARIANT |
+| 明日早く起きなければなりません | VALID_VARIANT |
+| あした早く起きないといけません | VALID_VARIANT |
+| あしたはやくおきないといけません | VALID_VARIANT |
+| あした早く起きてしまいます。 | CONTEXT_MISMATCH |
+
+#### Produção: Mande uma mensagem casual a um amigo: "Já reservei o restaurante (deixei reservado)." (use とく)
+
+`ex-lesson-m6-15-producao-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **レストラン、予約しといたよ。** (レストラン、よやくしといたよ。)
+
+Também aceito:
+
+* レストラン予約しといたよ。 — Também está certo.
+* レストラン、よやくしといたよ。 — Também está certo.
+* レストランよやくしといたよ。 — Também está certo.
+* レストランを予約しといたよ。 — Também está certo.
+* レストランをよやくしといたよ。 — Também está certo.
+* レストラン、予約しといた。 — Também está certo.
+* レストラン予約しといた。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: レストラン、予約しちゃったよ。 · レストラン、よやくしちゃったよ。
+
+Dicas: (1) しておいた → しといた.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| レストラン、予約しといたよ。 | EXACT_MATCH |
+| レストラン、よやくしといたよ | VALID_VARIANT |
+| レストランを予約しといたよ | VALID_VARIANT |
+| レストランをよやくしといたよ | VALID_VARIANT |
+| レストラン、予約しといた | VALID_VARIANT |
+| レストラン予約しといたよ | VALID_VARIANT |
+| レストランよやくしといたよ | VALID_VARIANT |
+| レストラン、予約しちゃったよ。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês casual: "Ih, comi o bolo todo." (use ちゃう)
+
+`ex-lesson-m6-15-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **あ、ケーキを全部食べちゃった。** (あ、ケーキをぜんぶたべちゃった。)
+
+Também aceito:
+
+* あケーキを全部食べちゃった。 — Também está certo.
+* あ、ケーキをぜんぶたべちゃった。 — Também está certo.
+* あケーキをぜんぶたべちゃった。 — Também está certo.
+* ケーキを全部食べちゃった。 — Também está certo.
+* ケーキをぜんぶたべちゃった。 — Também está certo.
+* あ、ケーキ全部食べちゃった。 — Também está certo.
+* あケーキ全部食べちゃった。 — Também está certo.
+* あ、ケーキぜんぶたべちゃった。 — Também está certo.
+* あケーキぜんぶたべちゃった。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: あ、ケーキを全部食べといた。 · あ、ケーキをぜんぶたべといた。
+
+Dicas: (1) 食べてしまった → 食べちゃった.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| あ、ケーキを全部食べちゃった。 | EXACT_MATCH |
+| あ、ケーキをぜんぶたべちゃった | VALID_VARIANT |
+| ケーキを全部食べちゃった | VALID_VARIANT |
+| ケーキをぜんぶたべちゃった | VALID_VARIANT |
+| あ、ケーキ全部食べちゃった | VALID_VARIANT |
+| あ、ケーキぜんぶたべちゃった | VALID_VARIANT |
+| あ、ケーキを全部食べといた。 | CONTEXT_MISMATCH |
+
+#### Avaliação: Leia as mensagens. O que a Maria tem que fazer até as seis?
+
+`ex-lesson-m6-15-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **entregar um relatório** · comprar ingressos · ir ao show · ligar para o Ken
+
+Dicas: (1) 出さなきゃ = 出さなければならない.
+
+
+## M6 · lição 16: Conectores de leitura: つまり, したがって, ただし
+
+* Seguir a lógica de textos com つまり, したがって, ただし e それに対して.
+
+### Leitura: uma pesquisa
+
+```text
+ある調査によると、新聞を毎日読む若者は十年前の半分に減った。それに対して、ニュースをスマホで読む人は増えている。つまり、若者がニュースを読まなくなったわけではない。読む方法が変わったのである。ただし、この調査は東京だけで行われたものだ。
+```
+
+*Segundo uma pesquisa, os jovens que leem jornal todo dia caíram para a metade do que eram dez anos atrás. Em contrapartida, as pessoas que leem notícias no celular estão aumentando. Ou seja, não é que os jovens tenham deixado de ler notícias. O que mudou foi o jeito de ler. Porém, esta pesquisa foi feita só em Tóquio.*
+
+### Gramática: Conectores de leitura: つまり, したがって, ただし, それに対して
+
+**Forma:** No início da frase: つまり、… / したがって、… / ただし、… / それに対して、…
+
+つまり: "ou seja" (resume ou reformula). したがって: "portanto" (consequência lógica, escrito). ただし: "porém, mas atenção" (acrescenta uma exceção ou condição a uma regra). それに対して: "em contrapartida" (contraste entre dois dados).
+
+**Quando usar:** São marcas de textos escritos, avisos e notícias. Na fala, つまり é comum; したがって é raro (diga だから). ただし aparece muito em avisos: 入場無料。ただし、予約が必要です.
+
+* ただし (exceção a uma regra que vem antes) × しかし (contraste geral).
+* したがって (escrito, conclusão lógica) × だから (fala).
+* Erro comum: Usar ただし sem uma regra antes: ela sempre restringe o que acabou de ser dito.
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| 母の姉の子ども、つまりわたしのいとこが日本に住んでいます。 | ははのあねのこども、つまりわたしのいとこがにほんにすんでいます。 | O filho da irmã da minha mãe, ou seja, meu primo, mora no Japão. |
+| 参加者が減っている。したがって、来年はイベントを小さくする。 | さんかしゃがへっている。したがって、らいねんはイベントをちいさくする。 | O número de participantes está diminuindo. Portanto, no ano que vem o evento será menor. |
+| 入場は無料です。ただし、予約が必要です。 | にゅうじょうはむりょうです。ただし、よやくがひつようです。 | A entrada é grátis. Porém, é preciso reservar. |
+| 東京は人が増えている。それに対して、地方は減っている。 | とうきょうはひとがふえている。それにたいして、ちほうはへっている。 | Em Tóquio a população cresce. Em contrapartida, no interior diminui. |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+| 結果 | けっか | resultado |  |
+| 調査 | ちょうさ | pesquisa, levantamento |  |
+| 参加 | さんか | participação | 参加する = participar. |
+| 無料 | むりょう | grátis |  |
+| 減る | へる | diminuir |  |
+| ほとんど | ほとんど | quase todo; quase (não) |  |
+
+### Exercícios
+
+#### Guiado: Aviso: 入場は無料です。（　）、予約が必要です。
+
+`ex-lesson-m6-16-guiado-01` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **ただし** · つまり · したがって · それに
+
+Dicas: (1) Exceção a uma regra: ただし.
+
+
+#### Guiado: Reformule: 母の姉の娘、（　）わたしのいとこが東京にいます。
+
+`ex-lesson-m6-16-guiado-02` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **つまり** · ただし · したがって · それに対して
+
+Dicas: (1) Ou seja: つまり.
+
+
+#### Guiado: Conclusão lógica (texto escrito): 参加者が減った。（　）、会場を小さくする。
+
+`ex-lesson-m6-16-guiado-03` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **したがって** · ただし · つまり · それに対して
+
+Dicas: (1) Portanto: したがって.
+
+
+#### Guiado: Contraste entre dois dados: 都会は人が増えている。（　）、田舎は減っている。
+
+`ex-lesson-m6-16-guiado-04` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **それに対して** · したがって · つまり · ただし
+
+Dicas: (1) Em contrapartida: それに対して.
+
+
+#### Sem apoio: Escreva um aviso: "A entrada é grátis. Porém, é preciso reservar."
+
+`ex-lesson-m6-16-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **入場は無料です。ただし、予約が必要です。** (にゅうじょうはむりょうです。ただし、よやくがひつようです。)
+
+Também aceito:
+
+* 入場は無料です。ただし予約が必要です。 — Também está certo.
+* にゅうじょうはむりょうです。ただし、よやくがひつようです。 — Também está certo.
+* にゅうじょうはむりょうです。ただしよやくがひつようです。 — Também está certo.
+* 入場無料です。ただし、予約が必要です。 — Também está certo.
+* 入場無料です。ただし予約が必要です。 — Também está certo.
+* にゅうじょうむりょうです。ただし、よやくがひつようです。 — Também está certo.
+* にゅうじょうむりょうです。ただしよやくがひつようです。 — Também está certo.
+* 入場は無料です。ただし、予約しなければなりません。 — Também está certo.
+* 入場は無料です。ただし予約しなければなりません。 — Também está certo.
+* 入場は無料。ただし、予約が必要。 — Também está certo.
+* 入場は無料。ただし予約が必要。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: 入場は無料です。つまり、予約が必要です。 · にゅうじょうはむりょうです。つまり、よやくがひつようです。
+
+Dicas: (1) Exceção: ただし.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 入場は無料です。ただし、予約が必要です。 | EXACT_MATCH |
+| にゅうじょうはむりょうです。ただし、よやくがひつようです | VALID_VARIANT |
+| 入場無料です。ただし、予約が必要です | VALID_VARIANT |
+| にゅうじょうむりょうです。ただし、よやくがひつようです | VALID_VARIANT |
+| 入場は無料です。ただし、予約しなければなりません | VALID_VARIANT |
+| 入場は無料。ただし、予約が必要 | VALID_VARIANT |
+| 入場は無料です。つまり、予約が必要です。 | CONTEXT_MISMATCH |
+
+#### Produção: Reformule com つまり: "Ele é o irmão mais novo do meu pai, ou seja, meu tio." (tio = おじ)
+
+`ex-lesson-m6-16-producao-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **彼は父の弟、つまりわたしのおじです。** (かれはちちのおとうと、つまりわたしのおじです。)
+
+Também aceito:
+
+* 彼は父の弟つまりわたしのおじです。 — Também está certo.
+* かれはちちのおとうと、つまりわたしのおじです。 — Também está certo.
+* かれはちちのおとうとつまりわたしのおじです。 — Também está certo.
+* 彼は父の弟で、つまりわたしのおじです。 — Também está certo.
+* 彼は父の弟でつまりわたしのおじです。 — Também está certo.
+* かれはちちのおとうとで、つまりわたしのおじです。 — Também está certo.
+* かれはちちのおとうとでつまりわたしのおじです。 — Também está certo.
+* 彼は父の弟、つまり私のおじです。 — Também está certo.
+* 彼は父の弟つまり私のおじです。 — Também está certo.
+* 彼は父の弟、つまりわたしの叔父です。 — Também está certo.
+* 彼は父の弟つまりわたしの叔父です。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: 彼は父の弟、ただしわたしのおじです。 · かれはちちのおとうと、ただしわたしのおじです。
+
+Dicas: (1) Ou seja: つまり.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 彼は父の弟、つまりわたしのおじです。 | EXACT_MATCH |
+| かれはちちのおとうと、つまりわたしのおじです | VALID_VARIANT |
+| 彼は父の弟で、つまりわたしのおじです | VALID_VARIANT |
+| かれはちちのおとうとで、つまりわたしのおじです | VALID_VARIANT |
+| 彼は父の弟、つまり私のおじです | VALID_VARIANT |
+| 彼は父の弟、つまりわたしの叔父です | VALID_VARIANT |
+| 彼は父の弟、ただしわたしのおじです。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em estilo de texto: "Os participantes diminuíram. Portanto, o evento do ano que vem será menor."
+
+`ex-lesson-m6-16-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **参加者が減った。したがって、来年のイベントは小さくなる。** (さんかしゃがへった。したがって、らいねんのイベントはちいさくなる。)
+
+Também aceito:
+
+* 参加者が減った。したがって来年のイベントは小さくなる。 — Também está certo.
+* さんかしゃがへった。したがって、らいねんのイベントはちいさくなる。 — Também está certo.
+* さんかしゃがへった。したがってらいねんのイベントはちいさくなる。 — Também está certo.
+* 参加者が減りました。したがって、来年のイベントは小さくなります。 — Também está certo.
+* 参加者が減りました。したがって来年のイベントは小さくなります。 — Também está certo.
+* さんかしゃがへりました。したがって、らいねんのイベントはちいさくなります。 — Também está certo.
+* さんかしゃがへりました。したがってらいねんのイベントはちいさくなります。 — Também está certo.
+* 参加者が減っている。したがって、来年のイベントは小さくなる。 — Também está certo.
+* 参加者が減っている。したがって来年のイベントは小さくなる。 — Também está certo.
+* 参加者が減った。したがって、来年はイベントを小さくする。 — Também está certo.
+* 参加者が減った。したがって来年はイベントを小さくする。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: 参加者が減った。ただし、来年のイベントは小さくなる。 · さんかしゃがへった。ただし、らいねんのイベントはちいさくなる。
+
+Dicas: (1) Conclusão lógica: したがって.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 参加者が減った。したがって、来年のイベントは小さくなる。 | EXACT_MATCH |
+| さんかしゃがへった。したがって、らいねんのイベントはちいさくなる | VALID_VARIANT |
+| 参加者が減りました。したがって、来年のイベントは小さくなります | VALID_VARIANT |
+| さんかしゃがへりました。したがって、らいねんのイベントはちいさくなります | VALID_VARIANT |
+| 参加者が減っている。したがって、来年のイベントは小さくなる | VALID_VARIANT |
+| 参加者が減った。したがって、来年はイベントを小さくする | VALID_VARIANT |
+| 参加者が減った。ただし、来年のイベントは小さくなる。 | CONTEXT_MISMATCH |
+
+#### Avaliação: Leia o texto. Que conector introduz o limite da pesquisa?
+
+`ex-lesson-m6-16-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **ただし** · つまり · それに対して · によると
+
+Dicas: (1) ただし = porém (exceção).
+
+
 ## KANJI · lição 1: Grupo 1 (N5)
 
 * Reconhecer e ler os kanji 日一国会人年大十二本中長出三時行社見月分後前生五間上東四今新金九入立手学高円子目外言八六下来気小七山.
@@ -23477,7 +24517,7 @@ Dicas: (1) Leituras de 雨: ウ、あめ、あま-、-さめ
 | 土地 | とち | terreno, terra |  |
 | 合う | あう | combinar, caber |  |
 | 場合 | ばあい | caso, situação |  |
-| 都合 | つごう | conveniência, disponibilidade |  |
+| 都合 | つごう | conveniência, disponibilidade | 都合が悪い = não poder (por compromisso). |
 | 都市 | とし | cidade grande, metrópole |  |
 | 市場 | いちば | mercado, feira |  |
 | 作業 | さぎょう | trabalho, tarefa |  |
@@ -23975,7 +25015,7 @@ Dicas: (1) Palavra com ele: 国民 (povo, cidadãos).
 
 `ex-kanji-u6c11-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
 
-Opções: **国民** · 国明 · 飲む · 同じ
+Opções: **国民** · 国明 · 国眠 · 飲む
 
 Dicas: (1) Significados de 民: povo, cidadão.
 
@@ -28750,7 +29790,7 @@ Dicas: (1) Palavra com ele: 着る (vestir).
 
 `ex-kanji-u7740-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
 
-Opções: **着る** · 若る · 世界 · 生産
+Opções: **着る** · 若る · 寂る · 世界
 
 Dicas: (1) Significados de 着: vestir, chegar.
 
@@ -32399,7 +33439,7 @@ Dicas: (1) Palavra com ele: 弱い (fraco).
 
 `ex-kanji-u5f31-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
 
-Opções: **弱い** · 着い · 習う · 便り
+Opções: **弱い** · 着い · 寂い · 習う
 
 Dicas: (1) Significados de 弱: fraco.
 
@@ -34876,7 +35916,7 @@ Dicas: (1) Palavra com ele: 公約 (compromisso público).
 
 `ex-kanji-u7d04-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
 
-Opções: **公約** · 公薬 · 公躍 · 戦後
+Opções: **公約** · 公薬 · 公躍 · 公訳
 
 Dicas: (1) Significados de 約: aproximadamente, promessa.
 
@@ -36776,7 +37816,7 @@ Dicas: (1) Palavra com ele: 活動 (atividade).
 
 `ex-kanji-u6d3b-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
 
-Opções: **活動** · 割動 · 戦後 · 経済
+Opções: **活動** · 割動 · 渇動 · 戦後
 
 Dicas: (1) Significados de 活: vida, ativo, animado.
 
@@ -36963,7 +38003,7 @@ Dicas: (1) Leituras de 得: トク、え.る、う.る
 | 交際 | こうさい | convivência, amizade |  |
 | 資金 | しきん | fundos, capital |  |
 | 投資 | とうし | investimento |  |
-| 資料 | しりょう | dados, materiais |  |
+| 資料 | しりょう | material, documento |  |
 | 予定 | よてい | plano, programação |  |
 | 予約 | よやく | reserva | 予約する = reservar. |
 | 予報 | よほう | previsão |  |
@@ -36973,7 +38013,7 @@ Dicas: (1) Leituras de 得: トク、え.る、う.る
 | 際 | さい | ocasião, momento |  |
 | 国際 | こくさい | internacional |  |
 | 実際 | じっさい | realidade, prática |  |
-| 調査 | ちょうさ | investigação, pesquisa |  |
+| 調査 | ちょうさ | pesquisa, levantamento |  |
 | 査定 | さてい | avaliação, estimativa |  |
 | 市場調査 | しじょうちょうさ | pesquisa de mercado |  |
 | 勝つ | かつ | vencer |  |
@@ -37000,7 +38040,7 @@ Dicas: (1) Leituras de 得: トク、え.る、う.る
 | 確認 | かくにん | confirmação, verificação |  |
 | 認める | みとめる | reconhecer, admitir |  |
 | 公認 | こうにん | reconhecimento oficial |  |
-| 参加 | さんか | participação |  |
+| 参加 | さんか | participação | 参加する = participar. |
 | 参考 | さんこう | referência, consulta |  |
 | 参る | まいる | ir, vir (humilde) |  |
 | 利用 | りよう | uso, utilização |  |
@@ -41780,7 +42820,7 @@ Dicas: (1) Palavra com ele: 割合 (proporção).
 
 `ex-kanji-u5272-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
 
-Opções: **割合** · 活合 · 結果 · 勢い
+Opções: **割合** · 活合 · 渇合 · 結果
 
 Dicas: (1) Significados de 割: proporção, dividir, corte.
 
@@ -42370,7 +43410,7 @@ Dicas: (1) Leituras de 優: ユウ、ウ、やさ.しい、すぐ.れる、ま�
 | 有害 | ゆうがい | prejudicial |  |
 | 公害 | こうがい | poluição |  |
 | 配る | くばる | distribuir |  |
-| 心配 | しんぱい | preocupação |  |
+| 心配 | しんぱい | preocupação | 心配する = preocupar-se. |
 | 支配 | しはい | domínio |  |
 | 副 | ふく | vice- |  |
 | 副作用 | ふくさよう | efeito colateral |  |
@@ -47191,7 +48231,7 @@ Dicas: (1) Palavra com ele: 若者 (jovem).
 
 `ex-kanji-u82e5-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
 
-Opções: **若者** · 着者 · 限る · 監視
+Opções: **若者** · 着者 · 寂者 · 限る
 
 Dicas: (1) Significados de 若: jovem.
 
@@ -57885,7 +58925,7 @@ Dicas: (1) Palavra com ele: 宿 (pousada, alojamento).
 
 `ex-kanji-u5bbf-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
 
-Opções: **宿** · 劇 · 鉄 · 印
+Opções: **宿** · 叔 · 劇 · 鉄
 
 Dicas: (1) Significados de 宿: alojamento, pousada.
 
@@ -61123,7 +62163,7 @@ Dicas: (1) Significados de 逮: prender, capturar.
 | 患者 | かんじゃ | paciente |  |
 | 患う | わずらう | adoecer, sofrer de |  |
 | 締める | しめる | amarrar, apertar |  |
-| 締め切り | しめきり | prazo final, data limite |  |
+| 締め切り | しめきり | prazo final |  |
 | 平等 | びょうどう | igualdade |  |
 | 等しい | ひとしい | igual, equivalente |  |
 | 救う | すくう | salvar, resgatar |  |
@@ -66494,7 +67534,7 @@ Dicas: (1) Significados de 塚: montículo, monte.
 | 複雑 | ふくざつ | complexo |  |
 | 複数 | ふくすう | plural |  |
 | 配慮 | はいりょ | consideração |  |
-| 遠慮 | えんりょ | hesitação |  |
+| 遠慮 | えんりょ | reserva, cerimônia; abster-se |  |
 | 郵便 | ゆうびん | correio |  |
 | 郵便局 | ゆうびんきょく | correios |  |
 | 約束 | やくそく | promessa; compromisso | 約束を守る = cumprir a promessa. |
@@ -68442,7 +69482,7 @@ Dicas: (1) Palavra com ele: 縮小 (redução).
 
 `ex-kanji-u7e2e-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
 
-Opções: **縮小** · 宿小 · 祝小 · 一致
+Opções: **縮小** · 宿小 · 祝小 · 叔小
 
 Dicas: (1) Significados de 縮: encolher, reduzir.
 
@@ -71694,7 +72734,7 @@ Dicas: (1) Significados de 浦: baía, praia, costa.
 
 ## KANJI · lição 21: Grupo 21 (por frequência)
 
-* Reconhecer e ler os kanji 暮替析預焼簡譲称納樹挑章臓律誘紛至宗促慎控贈酒渋晴撮誕謝到寝盗片敬免泉貯滞祭忘雪舎慣尊祝礼窓嫌怒泳祖.
+* Reconhecer e ler os kanji 暮替析預焼簡譲称納樹挑章臓律誘紛至宗促慎控贈酒渋晴撮誕謝到寝訳盗片敬免泉貯滞祭忘雪娘舎慣尊祝礼窓嫌怒.
 * Ler palavras do dia a dia com eles.
 
 ### Vocabulário
@@ -71783,6 +72823,9 @@ Dicas: (1) Significados de 浦: baía, praia, costa.
 | 寝る | ねる | dormir, deitar-se |  |
 | 寝室 | しんしつ | quarto de dormir |  |
 | 昼寝 | ひるね | cochilo da tarde |  |
+| 訳 | わけ | motivo, razão |  |
+| 訳す | やくす | traduzir |  |
+| 通訳 | つうやく | interpretação oral |  |
 | 盗む | ぬすむ | roubar |  |
 | 強盗 | ごうとう | assalto, assaltante |  |
 | 盗難 | とうなん | roubo, furto |  |
@@ -71811,6 +72854,8 @@ Dicas: (1) Significados de 浦: baía, praia, costa.
 | 雪 | ゆき | neve |  |
 | 大雪 | おおゆき | nevasca, neve pesada |  |
 | 雪だるま | ゆきだるま | boneco de neve |  |
+| 娘 | むすめ | filha, moça |  |
+| 一人娘 | ひとりむすめ | filha única |  |
 | 田舎 | いなか | interior; campo |  |
 | 校舎 | こうしゃ | prédio da escola |  |
 | 宿舎 | しゅくしゃ | alojamento |  |
@@ -71833,11 +72878,6 @@ Dicas: (1) Significados de 浦: baía, praia, costa.
 | 怒る | おこる | ficar bravo; brigar com |  |
 | 怒り | いかり | raiva, ira |  |
 | 激怒 | げきど | fúria, raiva intensa |  |
-| 泳ぐ | およぐ | nadar |  |
-| 水泳 | すいえい | natação |  |
-| 祖父 | そふ | avô |  |
-| 祖母 | そぼ | avó |  |
-| 先祖 | せんぞ | antepassado, ancestral |  |
 
 ### Kanji
 
@@ -71873,6 +72913,7 @@ Dicas: (1) Significados de 浦: baía, praia, costa.
 | 謝 | pedir desculpas, agradecer | シャ | あやま.る | 謝る (あやまる), 感謝 (かんしゃ), 謝罪 (しゃざい) |
 | 到 | chegar, alcançar | トウ | いた.る | 到着 (とうちゃく), 到達 (とうたつ) |
 | 寝 | dormir, deitar | シン | ね.る、ね.かす、い.ぬ、みたまや、や.める | 寝る (ねる), 寝室 (しんしつ), 昼寝 (ひるね) |
+| 訳 | tradução, motivo, razão | ヤク | わけ | 訳 (わけ), 訳す (やくす), 通訳 (つうやく) |
 | 盗 | roubar, furtar | トウ | ぬす.む、ぬす.み | 盗む (ぬすむ), 強盗 (ごうとう), 盗難 (とうなん) |
 | 片 | um lado, pedaço, fragmento | ヘン | かた-、かた | 片方 (かたほう), 片道 (かたみち), 破片 (はへん) |
 | 敬 | respeitar, honrar | ケイ、キョウ | うやま.う | 敬語 (けいご), 尊敬 (そんけい), 敬う (うやまう) |
@@ -71883,6 +72924,7 @@ Dicas: (1) Significados de 浦: baía, praia, costa.
 | 祭 | festival, celebração, ritual | サイ | まつ.る、まつ.り、まつり | 祭り (まつり), 祭日 (さいじつ), 夏祭り (なつまつり) |
 | 忘 | esquecer | ボウ | わす.れる | 忘れる (わすれる), 忘れ物 (わすれもの), 忘年会 (ぼうねんかい) |
 | 雪 | neve | セツ | ゆき | 雪 (ゆき), 大雪 (おおゆき), 雪だるま (ゆきだるま) |
+| 娘 | filha, moça | ジョウ | むすめ、こ | 娘 (むすめ), 一人娘 (ひとりむすめ) |
 | 舎 | edifício, alojamento | シャ、セキ | やど.る | 田舎 (いなか), 校舎 (こうしゃ), 宿舎 (しゅくしゃ) |
 | 慣 | acostumar-se, habituar-se | カン | な.れる、な.らす | 慣れる (なれる), 習慣 (しゅうかん) |
 | 尊 | respeitar, precioso, nobre | ソン | たっと.い、とうと.い、たっと.ぶ、とうと.ぶ | 尊重 (そんちょう), 尊敬 (そんけい), 尊い (とうとい) |
@@ -71891,8 +72933,6 @@ Dicas: (1) Significados de 浦: baía, praia, costa.
 | 窓 | janela, guichê | ソウ、ス | まど、てんまど、けむだし | 窓 (まど), 窓口 (まどぐち), 同窓会 (どうそうかい) |
 | 嫌 | detestar, desgostar | ケン、ゲン | きら.う、きら.い、いや | 嫌い (きらい), 嫌 (いや), 嫌う (きらう) |
 | 怒 | raiva, zangar-se | ド、ヌ | いか.る、おこ.る | 怒る (おこる), 怒り (いかり), 激怒 (げきど) |
-| 泳 | nadar | エイ | およ.ぐ | 泳ぐ (およぐ), 水泳 (すいえい) |
-| 祖 | antepassado, ancestral | ソ |  | 祖父 (そふ), 祖母 (そぼ), 先祖 (せんぞ) |
 
 ### Exercícios
 
@@ -71917,7 +72957,7 @@ Dicas: (1) Leituras de 暮: ボ、く.れる、く.らす
 
 Enunciado: 暮
 
-Opções: **viver, anoitecer** · celebrar, felicitar · nome, título · abster-se, aguardar
+Opções: **viver, anoitecer** · acostumar-se, habituar-se · nome, título · abster-se, aguardar
 
 Dicas: (1) Palavra com ele: 暮らす (viver, morar).
 
@@ -72017,7 +73057,7 @@ Dicas: (1) Leituras de 析: セキ
 
 Enunciado: 析
 
-Opções: **analisar, dividir** · pagar, entregar · presentear, conceder · nascente, fonte
+Opções: **analisar, dividir** · pagar, entregar · presentear, conceder · isentar, licenciar
 
 Dicas: (1) Palavra com ele: 分析 (análise).
 
@@ -72067,7 +73107,7 @@ Dicas: (1) Leituras de 預: ヨ、あず.ける、あず.かる
 
 Enunciado: 預
 
-Opções: **depositar, confiar** · confundir, perder-se · chegar, alcançar · acostumar-se, habituar-se
+Opções: **depositar, confiar** · confundir, perder-se · chegar, alcançar · filha, moça
 
 Dicas: (1) Palavra com ele: 預金 (depósito bancário).
 
@@ -72117,7 +73157,7 @@ Dicas: (1) Leituras de 焼: ショウ、や.く、や.き、や.き-、-や.き�
 
 Enunciado: 焼
 
-Opções: **assar, queimar** · bebida alcoólica, saquê · economizar, armazenar · nadar
+Opções: **assar, queimar** · bebida alcoólica, saquê · nascente, fonte · detestar, desgostar
 
 Dicas: (1) Palavra com ele: 焼く (assar, grelhar).
 
@@ -72167,7 +73207,7 @@ Dicas: (1) Leituras de 簡: カン、ケン、えら.ぶ、ふだ
 
 Enunciado: 簡
 
-Opções: **simples, breve** · dormir, deitar · respeitar, precioso · ceder, transferir
+Opções: **simples, breve** · dormir, deitar · edifício, alojamento · ceder, transferir
 
 Dicas: (1) Palavra com ele: 簡単 (simples, fácil).
 
@@ -72217,7 +73257,7 @@ Dicas: (1) Leituras de 譲: ジョウ、ゆず.る
 
 Enunciado: 譲
 
-Opções: **ceder, transferir** · atrasar, permanecer · antepassado, ancestral · lei, regra
+Opções: **ceder, transferir** · economizar, armazenar · raiva, zangar-se · lei, regra
 
 Dicas: (1) Palavra com ele: 譲る (ceder, passar adiante).
 
@@ -72267,7 +73307,7 @@ Dicas: (1) Leituras de 称: ショウ、たた.える、とな.える、あ.げ�
 
 Enunciado: 称
 
-Opções: **nome, título** · celebrar, felicitar · ceder, transferir · abster-se, aguardar
+Opções: **nome, título** · acostumar-se, habituar-se · ceder, transferir · abster-se, aguardar
 
 Dicas: (1) Palavra com ele: 名称 (nome, denominação).
 
@@ -72367,7 +73407,7 @@ Dicas: (1) Leituras de 樹: ジュ、き
 
 Enunciado: 樹
 
-Opções: **árvore, madeira** · nome, título · presentear, conceder · nascente, fonte
+Opções: **árvore, madeira** · nome, título · presentear, conceder · isentar, licenciar
 
 Dicas: (1) Palavra com ele: 樹木 (árvores, arborização).
 
@@ -72417,7 +73457,7 @@ Dicas: (1) Leituras de 挑: チョウ、いど.む
 
 Enunciado: 挑
 
-Opções: **desafiar, provocar** · confundir, perder-se · chegar, alcançar · acostumar-se, habituar-se
+Opções: **desafiar, provocar** · confundir, perder-se · chegar, alcançar · filha, moça
 
 Dicas: (1) Palavra com ele: 挑戦 (desafio, tentativa).
 
@@ -72467,7 +73507,7 @@ Dicas: (1) Leituras de 章: ショウ
 
 Enunciado: 章
 
-Opções: **capítulo, insígnia** · bebida alcoólica, saquê · economizar, armazenar · nadar
+Opções: **capítulo, insígnia** · bebida alcoólica, saquê · nascente, fonte · detestar, desgostar
 
 Dicas: (1) Palavra com ele: 章 (capítulo, insígnia).
 
@@ -72517,7 +73557,7 @@ Dicas: (1) Leituras de 臓: ゾウ、はらわた
 
 Enunciado: 臓
 
-Opções: **órgão interno, vísceras** · dormir, deitar · respeitar, precioso · simples, breve
+Opções: **órgão interno, vísceras** · dormir, deitar · edifício, alojamento · simples, breve
 
 Dicas: (1) Palavra com ele: 心臓 (coração).
 
@@ -72567,7 +73607,7 @@ Dicas: (1) Leituras de 律: リツ、リチ、レツ
 
 Enunciado: 律
 
-Opções: **lei, regra** · atrasar, permanecer · antepassado, ancestral · órgão interno, vísceras
+Opções: **lei, regra** · economizar, armazenar · raiva, zangar-se · órgão interno, vísceras
 
 Dicas: (1) Palavra com ele: 法律 (lei, legislação).
 
@@ -72617,7 +73657,7 @@ Dicas: (1) Leituras de 誘: ユウ、さそ.う、いざな.う
 
 Enunciado: 誘
 
-Opções: **convidar, atrair** · celebrar, felicitar · ceder, transferir · abster-se, aguardar
+Opções: **convidar, atrair** · acostumar-se, habituar-se · ceder, transferir · abster-se, aguardar
 
 Dicas: (1) Palavra com ele: 誘う (convidar, atrair).
 
@@ -72717,7 +73757,7 @@ Dicas: (1) Leituras de 至: シ、いた.る
 
 Enunciado: 至
 
-Opções: **chegar, alcançar** · pagar, entregar · bebida alcoólica, saquê · atrasar, permanecer
+Opções: **chegar, alcançar** · pagar, entregar · bebida alcoólica, saquê · economizar, armazenar
 
 Dicas: (1) Palavra com ele: 至る (chegar a, alcançar).
 
@@ -72767,7 +73807,7 @@ Dicas: (1) Leituras de 宗: シュウ、ソウ、むね
 
 Enunciado: 宗
 
-Opções: **religião, seita** · convidar, atrair · chegar, alcançar · acostumar-se, habituar-se
+Opções: **religião, seita** · convidar, atrair · chegar, alcançar · filha, moça
 
 Dicas: (1) Palavra com ele: 宗教 (religião).
 
@@ -72817,7 +73857,7 @@ Dicas: (1) Leituras de 促: ソク、うなが.す
 
 Enunciado: 促
 
-Opções: **incentivar, pressionar** · bebida alcoólica, saquê · economizar, armazenar · nadar
+Opções: **incentivar, pressionar** · bebida alcoólica, saquê · nascente, fonte · detestar, desgostar
 
 Dicas: (1) Palavra com ele: 促進 (promoção, incentivo).
 
@@ -72867,7 +73907,7 @@ Dicas: (1) Leituras de 慎: シン、つつし.む、つつ.ましい、つつ�
 
 Enunciado: 慎
 
-Opções: **prudente, cauteloso** · dormir, deitar · respeitar, precioso · simples, breve
+Opções: **prudente, cauteloso** · dormir, deitar · edifício, alojamento · simples, breve
 
 Dicas: (1) Palavra com ele: 慎重 (cauteloso, prudente).
 
@@ -72917,7 +73957,7 @@ Dicas: (1) Leituras de 控: コウ、ひか.える、ひか.え
 
 Enunciado: 控
 
-Opções: **abster-se, aguardar** · atrasar, permanecer · antepassado, ancestral · órgão interno, vísceras
+Opções: **abster-se, aguardar** · economizar, armazenar · raiva, zangar-se · órgão interno, vísceras
 
 Dicas: (1) Palavra com ele: 控える (abster-se, conter-se).
 
@@ -72967,7 +74007,7 @@ Dicas: (1) Leituras de 贈: ゾウ、ソウ、おく.る
 
 Enunciado: 贈
 
-Opções: **presentear, conceder** · celebrar, felicitar · ceder, transferir · prudente, cauteloso
+Opções: **presentear, conceder** · acostumar-se, habituar-se · ceder, transferir · prudente, cauteloso
 
 Dicas: (1) Palavra com ele: 贈る (presentear).
 
@@ -73067,7 +74107,7 @@ Dicas: (1) Leituras de 渋: ジュウ、シュウ、しぶ、しぶ.い、しぶ
 
 Enunciado: 渋
 
-Opções: **adstringente, congestionado** · nome, título · abster-se, aguardar · nascente, fonte
+Opções: **adstringente, congestionado** · nome, título · abster-se, aguardar · isentar, licenciar
 
 Dicas: (1) Palavra com ele: 渋滞 (engarrafamento, trânsito).
 
@@ -73117,7 +74157,7 @@ Dicas: (1) Leituras de 晴: セイ、は.れる、は.れ、は.れ-、-ば.れ�
 
 Enunciado: 晴
 
-Opções: **ensolarado, tempo limpo** · convidar, atrair · chegar, alcançar · acostumar-se, habituar-se
+Opções: **ensolarado, tempo limpo** · convidar, atrair · chegar, alcançar · filha, moça
 
 Dicas: (1) Palavra com ele: 晴れる (ensolarar, limpar o tempo).
 
@@ -73167,7 +74207,7 @@ Dicas: (1) Leituras de 撮: サツ、と.る、つま.む、-ど.り
 
 Enunciado: 撮
 
-Opções: **tirar foto, filmar** · presentear, conceder · economizar, armazenar · nadar
+Opções: **tirar foto, filmar** · presentear, conceder · nascente, fonte · detestar, desgostar
 
 Dicas: (1) Palavra com ele: 撮影 (filmagem, fotografia).
 
@@ -73217,7 +74257,7 @@ Dicas: (1) Leituras de 誕: タン
 
 Enunciado: 誕
 
-Opções: **nascimento, nascer** · dormir, deitar · respeitar, precioso · simples, breve
+Opções: **nascimento, nascer** · dormir, deitar · edifício, alojamento · simples, breve
 
 Dicas: (1) Palavra com ele: 誕生日 (aniversário).
 
@@ -73267,7 +74307,7 @@ Dicas: (1) Leituras de 謝: シャ、あやま.る
 
 Enunciado: 謝
 
-Opções: **pedir desculpas, agradecer** · atrasar, permanecer · antepassado, ancestral · órgão interno, vísceras
+Opções: **pedir desculpas, agradecer** · economizar, armazenar · raiva, zangar-se · órgão interno, vísceras
 
 Dicas: (1) Palavra com ele: 謝る (pedir desculpas).
 
@@ -73317,7 +74357,7 @@ Dicas: (1) Leituras de 到: トウ、いた.る
 
 Enunciado: 到
 
-Opções: **chegar, alcançar** · detestar, desgostar · árvore, madeira · adstringente, congestionado
+Opções: **chegar, alcançar** · gratidão, cortesia · árvore, madeira · adstringente, congestionado
 
 Dicas: (1) Palavra com ele: 到着 (chegada).
 
@@ -73396,6 +74436,56 @@ Dicas: (1) Leituras de 寝: シン、ね.る、ね.かす、い.ぬ、みたま�
 |---|---|
 | しんしつ | EXACT_MATCH |
 
+#### Sem apoio: Como se lê? (motivo, razão)
+
+`ex-kanji-u8a33-livre-01` · KANJI_READING · habilidade READING
+
+Enunciado: 訳
+
+Resposta de referência: **わけ** (わけ)
+
+Dicas: (1) Leituras de 訳: ヤク、わけ
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| わけ | EXACT_MATCH |
+
+#### Sem apoio: O que significa este kanji?
+
+`ex-kanji-u8a33-livre-02` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
+
+Enunciado: 訳
+
+Opções: **tradução, motivo** · nome, título · abster-se, aguardar · isentar, licenciar
+
+Dicas: (1) Palavra com ele: 訳 (motivo, razão).
+
+
+#### Sem apoio: Qual é a escrita de 「わけ」 (motivo, razão)?
+
+`ex-kanji-u8a33-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
+
+Opções: **訳** · 躍 · 章 · 酒
+
+Dicas: (1) Significados de 訳: tradução, motivo, razão.
+
+
+#### Sem apoio: Como se lê? (traduzir)
+
+`ex-kanji-u8a33-livre-04` · KANJI_READING · habilidade READING
+
+Enunciado: 訳す
+
+Resposta de referência: **やくす** (やくす)
+
+Dicas: (1) Leituras de 訳: ヤク、わけ
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| やくす | EXACT_MATCH |
+
 #### Sem apoio: Como se lê? (roubar, furtar)
 
 `ex-kanji-u76d7-livre-01` · KANJI_READING · habilidade READING
@@ -73417,7 +74507,7 @@ Dicas: (1) Leituras de 盗: トウ、ぬす.む、ぬす.み
 
 Enunciado: 盗
 
-Opções: **roubar, furtar** · nome, título · abster-se, aguardar · nascente, fonte
+Opções: **roubar, furtar** · convidar, atrair · pedir desculpas, agradecer · filha, moça
 
 Dicas: (1) Palavra com ele: 盗む (roubar, furtar).
 
@@ -73467,7 +74557,7 @@ Dicas: (1) Leituras de 片: ヘン、かた-、かた
 
 Enunciado: 片
 
-Opções: **um lado, pedaço** · convidar, atrair · pedir desculpas, agradecer · acostumar-se, habituar-se
+Opções: **um lado, pedaço** · presentear, conceder · nascente, fonte · detestar, desgostar
 
 Dicas: (1) Palavra com ele: 片方 (um dos lados).
 
@@ -73517,7 +74607,7 @@ Dicas: (1) Leituras de 敬: ケイ、キョウ、うやま.う
 
 Enunciado: 敬
 
-Opções: **respeitar, honrar** · presentear, conceder · economizar, armazenar · nadar
+Opções: **respeitar, honrar** · chegar, alcançar · edifício, alojamento · simples, breve
 
 Dicas: (1) Palavra com ele: 敬語 (linguagem de respeito).
 
@@ -73567,7 +74657,7 @@ Dicas: (1) Leituras de 免: メン、まぬか.れる、まぬが.れる
 
 Enunciado: 免
 
-Opções: **isentar, licenciar** · chegar, alcançar · respeitar, precioso · simples, breve
+Opções: **isentar, licenciar** · economizar, armazenar · raiva, zangar-se · órgão interno, vísceras
 
 Dicas: (1) Palavra com ele: 免許 (licença, carteira de motorista).
 
@@ -73617,7 +74707,7 @@ Dicas: (1) Leituras de 泉: セン、いずみ
 
 Enunciado: 泉
 
-Opções: **nascente, fonte** · atrasar, permanecer · antepassado, ancestral · órgão interno, vísceras
+Opções: **nascente, fonte** · acostumar-se, habituar-se · ceder, transferir · prudente, cauteloso
 
 Dicas: (1) Palavra com ele: 泉 (nascente, fonte).
 
@@ -73626,7 +74716,7 @@ Dicas: (1) Palavra com ele: 泉 (nascente, fonte).
 
 `ex-kanji-u6cc9-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
 
-Opções: **泉** · 章 · 酒 · 雪
+Opções: **泉** · 章 · 酒 · 訳
 
 Dicas: (1) Significados de 泉: nascente, fonte.
 
@@ -73667,7 +74757,7 @@ Dicas: (1) Leituras de 貯: チョ、た.める、たくわ.える
 
 Enunciado: 貯
 
-Opções: **economizar, armazenar** · celebrar, felicitar · ceder, transferir · prudente, cauteloso
+Opções: **economizar, armazenar** · viver, anoitecer · lei, regra · nascimento, nascer
 
 Dicas: (1) Palavra com ele: 貯金 (poupança, economias).
 
@@ -73717,7 +74807,7 @@ Dicas: (1) Leituras de 滞: タイ、テイ、とどこお.る
 
 Enunciado: 滞
 
-Opções: **atrasar, permanecer** · viver, anoitecer · lei, regra · nascimento, nascer
+Opções: **atrasar, permanecer** · nome, título · abster-se, aguardar · respeitar, honrar
 
 Dicas: (1) Palavra com ele: 滞在 (estadia, permanência).
 
@@ -73767,7 +74857,7 @@ Dicas: (1) Leituras de 祭: サイ、まつ.る、まつ.り、まつり
 
 Enunciado: 祭
 
-Opções: **festival, celebração** · nome, título · abster-se, aguardar · isentar, licenciar
+Opções: **festival, celebração** · convidar, atrair · pedir desculpas, agradecer · filha, moça
 
 Dicas: (1) Palavra com ele: 祭り (festival, festa).
 
@@ -73817,7 +74907,7 @@ Dicas: (1) Leituras de 忘: ボウ、わす.れる
 
 Enunciado: 忘
 
-Opções: **esquecer** · convidar, atrair · pedir desculpas, agradecer · acostumar-se, habituar-se
+Opções: **esquecer** · presentear, conceder · isentar, licenciar · detestar, desgostar
 
 Dicas: (1) Palavra com ele: 忘れる (esquecer).
 
@@ -73867,7 +74957,7 @@ Dicas: (1) Leituras de 雪: セツ、ゆき
 
 Enunciado: 雪
 
-Opções: **neve** · presentear, conceder · nascente, fonte · nadar
+Opções: **neve** · chegar, alcançar · edifício, alojamento · simples, breve
 
 Dicas: (1) Palavra com ele: 雪 (neve).
 
@@ -73896,6 +74986,56 @@ Dicas: (1) Leituras de 雪: セツ、ゆき
 |---|---|
 | おおゆき | EXACT_MATCH |
 
+#### Sem apoio: Como se lê? (filha, moça)
+
+`ex-kanji-u5a18-livre-01` · KANJI_READING · habilidade READING
+
+Enunciado: 娘
+
+Resposta de referência: **むすめ** (むすめ)
+
+Dicas: (1) Leituras de 娘: ジョウ、むすめ、こ
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| むすめ | EXACT_MATCH |
+
+#### Sem apoio: O que significa este kanji?
+
+`ex-kanji-u5a18-livre-02` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
+
+Enunciado: 娘
+
+Opções: **filha, moça** · nascente, fonte · raiva, zangar-se · órgão interno, vísceras
+
+Dicas: (1) Palavra com ele: 娘 (filha, moça).
+
+
+#### Sem apoio: Qual é a escrita de 「むすめ」 (filha, moça)?
+
+`ex-kanji-u5a18-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
+
+Opções: **娘** · 成 · 譲 · 章
+
+Dicas: (1) Significados de 娘: filha, moça.
+
+
+#### Sem apoio: Como se lê? (filha única)
+
+`ex-kanji-u5a18-livre-04` · KANJI_READING · habilidade READING
+
+Enunciado: 一人娘
+
+Resposta de referência: **ひとりむすめ** (ひとりむすめ)
+
+Dicas: (1) Leituras de 娘: ジョウ、むすめ、こ
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| ひとりむすめ | EXACT_MATCH |
+
 #### Sem apoio: Como se lê? (interior, campo)
 
 `ex-kanji-u820e-livre-01` · KANJI_READING · habilidade READING
@@ -73917,7 +75057,7 @@ Dicas: (1) Leituras de 舎: シャ、セキ、やど.る
 
 Enunciado: 舎
 
-Opções: **edifício, alojamento** · chegar, alcançar · respeitar, precioso · simples, breve
+Opções: **edifício, alojamento** · acostumar-se, habituar-se · ceder, transferir · prudente, cauteloso
 
 Dicas: (1) Palavra com ele: 田舎 (interior, campo).
 
@@ -73967,7 +75107,7 @@ Dicas: (1) Leituras de 慣: カン、な.れる、な.らす
 
 Enunciado: 慣
 
-Opções: **acostumar-se, habituar-se** · economizar, armazenar · antepassado, ancestral · órgão interno, vísceras
+Opções: **acostumar-se, habituar-se** · viver, anoitecer · lei, regra · nascimento, nascer
 
 Dicas: (1) Palavra com ele: 慣れる (acostumar-se).
 
@@ -74017,7 +75157,7 @@ Dicas: (1) Leituras de 尊: ソン、たっと.い、とうと.い、たっと.�
 
 Enunciado: 尊
 
-Opções: **respeitar, precioso** · celebrar, felicitar · ceder, transferir · prudente, cauteloso
+Opções: **respeitar, precioso** · nome, título · abster-se, aguardar · respeitar, honrar
 
 Dicas: (1) Palavra com ele: 尊重 (respeito, consideração).
 
@@ -74067,7 +75207,7 @@ Dicas: (1) Leituras de 祝: シュク、シュウ、いわ.う
 
 Enunciado: 祝
 
-Opções: **celebrar, felicitar** · viver, anoitecer · lei, regra · nascimento, nascer
+Opções: **celebrar, felicitar** · convidar, atrair · pedir desculpas, agradecer · neve
 
 Dicas: (1) Palavra com ele: 祝日 (feriado nacional).
 
@@ -74117,7 +75257,7 @@ Dicas: (1) Leituras de 礼: レイ、ライ
 
 Enunciado: 礼
 
-Opções: **gratidão, cortesia** · nome, título · abster-se, aguardar · isentar, licenciar
+Opções: **gratidão, cortesia** · presentear, conceder · isentar, licenciar · detestar, desgostar
 
 Dicas: (1) Palavra com ele: お礼 (agradecimento).
 
@@ -74167,7 +75307,7 @@ Dicas: (1) Leituras de 窓: ソウ、ス、まど、てんまど、けむだし
 
 Enunciado: 窓
 
-Opções: **janela, guichê** · convidar, atrair · pedir desculpas, agradecer · edifício, alojamento
+Opções: **janela, guichê** · chegar, alcançar · filha, moça · simples, breve
 
 Dicas: (1) Palavra com ele: 窓 (janela).
 
@@ -74217,7 +75357,7 @@ Dicas: (1) Leituras de 嫌: ケン、ゲン、きら.う、きら.い、いや
 
 Enunciado: 嫌
 
-Opções: **detestar, desgostar** · presentear, conceder · nascente, fonte · nadar
+Opções: **detestar, desgostar** · nascente, fonte · raiva, zangar-se · órgão interno, vísceras
 
 Dicas: (1) Palavra com ele: 嫌い (não gostar de, detestar).
 
@@ -74267,7 +75407,7 @@ Dicas: (1) Leituras de 怒: ド、ヌ、いか.る、おこ.る
 
 Enunciado: 怒
 
-Opções: **raiva, zangar-se** · chegar, alcançar · acostumar-se, habituar-se · simples, breve
+Opções: **raiva, zangar-se** · edifício, alojamento · ceder, transferir · prudente, cauteloso
 
 Dicas: (1) Palavra com ele: 怒る (ficar zangado).
 
@@ -74296,6 +75436,147 @@ Dicas: (1) Leituras de 怒: ド、ヌ、いか.る、おこ.る
 |---|---|
 | いかり | EXACT_MATCH |
 
+## KANJI · lição 22: Grupo 22 (por frequência)
+
+* Reconhecer e ler os kanji 泳祖荷甘雲疲眠箱輩慢丈泣暇飼晩拝忙覧召謙寂辛邪傘符皿坊曇誰渇叔鍵褒伺叱諦.
+* Ler palavras do dia a dia com eles.
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+| 泳ぐ | およぐ | nadar |  |
+| 水泳 | すいえい | natação |  |
+| 祖父 | そふ | avô |  |
+| 祖母 | そぼ | avó |  |
+| 先祖 | せんぞ | antepassado, ancestral |  |
+| 荷物 | にもつ | bagagem; volume |  |
+| 出荷 | しゅっか | envio de mercadorias |  |
+| 甘い | あまい | doce, indulgente |  |
+| 甘える | あまえる | mimar-se, fazer manha |  |
+| 甘やかす | あまやかす | mimar demais |  |
+| 雲 | くも | nuvem |  |
+| 雨雲 | あまぐも | nuvem de chuva |  |
+| 疲れる | つかれる | cansar-se; ficar cansado | 疲れました / 疲れている = estou cansado. |
+| 疲れ | つかれ | cansaço, fadiga |  |
+| 疲労 | ひろう | exaustão, fadiga |  |
+| 眠る | ねむる | dormir |  |
+| 眠い | ねむい | com sono |  |
+| 居眠り | いねむり | cochilo |  |
+| 箱 | はこ | caixa |  |
+| ゴミ箱 | ごみばこ | lixeira |  |
+| 本箱 | ほんばこ | estante de livros |  |
+| 先輩 | せんぱい | veterano; colega mais antigo |  |
+| 後輩 | こうはい | júnior, novato |  |
+| 我慢 | がまん | aguentar; paciência | 我慢する = aguentar, segurar. |
+| 自慢 | じまん | orgulho, gabar-se |  |
+| 慢性 | まんせい | crônico |  |
+| 大丈夫 | だいじょうぶ | tudo bem, seguro |  |
+| 丈夫 | じょうぶ | forte, resistente |  |
+| 丈 | たけ | altura, comprimento |  |
+| 泣く | なく | chorar |  |
+| 泣き声 | なきごえ | som do choro |  |
+| 暇 | ひま | tempo livre |  |
+| 休暇 | きゅうか | folga, férias (do trabalho) |  |
+| 飼う | かう | criar (animal) |  |
+| 飼い主 | かいぬし | dono do animal |  |
+| 飼育 | しいく | criação de animais |  |
+| 今晩 | こんばん | esta noite |  |
+| 毎晩 | まいばん | todas as noites |  |
+| 晩年 | ばんねん | últimos anos de vida |  |
+| 拝見 | はいけん | ver (humilde) |  |
+| 参拝 | さんぱい | visita a templo |  |
+| 拝む | おがむ | rezar, reverenciar |  |
+| 忙しい | いそがしい | ocupado, atarefado |  |
+| 多忙 | たぼう | muito ocupado |  |
+| ご覧になる | ごらんになる | ver (respeito) |  |
+| 展覧会 | てんらんかい | exposição |  |
+| 一覧表 | いちらんひょう | lista, tabela |  |
+| 召し上がる | めしあがる | comer, beber (respeito) |  |
+| 召集 | しょうしゅう | convocação |  |
+| 謙虚 | けんきょ | modesto, humilde |  |
+| 謙遜 | けんそん | modéstia, humildade |  |
+| 寂しい | さびしい | sozinho, com saudade; solitário |  |
+| 静寂 | せいじゃく | silêncio, calmaria |  |
+| 辛い | からい | apimentado; picante |  |
+| 香辛料 | こうしんりょう | especiaria, tempero |  |
+| 辛抱 | しんぼう | paciência, perseverança |  |
+| 風邪 | かぜ | resfriado, gripe |  |
+| 無邪気 | むじゃき | inocente, puro |  |
+| 邪悪 | じゃあく | perverso, maldoso |  |
+| 傘 | かさ | guarda-chuva |  |
+| 日傘 | ひがさ | sombrinha |  |
+| 切符 | きっぷ | bilhete, passagem |  |
+| 符号 | ふごう | código, símbolo |  |
+| 音符 | おんぷ | nota musical |  |
+| 皿 | さら | prato |  |
+| 皿洗い | さらあらい | lavar louça |  |
+| 小皿 | こざら | pratinho |  |
+| 寝坊 | ねぼう | perder a hora (dormindo) | 寝坊する. |
+| 赤ん坊 | あかんぼう | bebê |  |
+| 坊主 | ぼうず | monge budista |  |
+| 曇り | くもり | tempo nublado |  |
+| 曇る | くもる | ficar nublado |  |
+| 曇り空 | くもりぞら | céu nublado |  |
+| 誰 | だれ | quem |  |
+| 誰か | だれか | alguém |  |
+| 誰も | だれも | ninguém (com verbo negativo) |  |
+| 渇く | かわく | estar com sede |  |
+| 渇き | かわき | sede |  |
+| 叔父 | おじ | tio (irmão mais novo do pai ou da mãe) |  |
+| 叔母 | おば | tia (irmã mais nova do pai ou da mãe) |  |
+| 鍵 | かぎ | chave, fechadura |  |
+| 鍵盤 | けんばん | teclado |  |
+| 褒める | ほめる | elogiar |  |
+| 褒美 | ほうび | recompensa, prêmio |  |
+| 伺う | うかがう | visitar, perguntar (humilde) |  |
+| 伺い | うかがい | consulta, visita |  |
+| 叱る | しかる | dar bronca; repreender | Costuma ser escrito em hiragana: しかる. |
+| 諦める | あきらめる | desistir |  |
+
+### Kanji
+
+| Kanji | Significado | On | Kun | Palavras |
+|---|---|---|---|---|
+| 泳 | nadar | エイ | およ.ぐ | 泳ぐ (およぐ), 水泳 (すいえい) |
+| 祖 | antepassado, ancestral | ソ |  | 祖父 (そふ), 祖母 (そぼ), 先祖 (せんぞ) |
+| 荷 | bagagem, carga | カ | に | 荷物 (にもつ), 出荷 (しゅっか) |
+| 甘 | doce, mimar | カン | あま.い、あま.える、あま.やかす、うま.い | 甘い (あまい), 甘える (あまえる), 甘やかす (あまやかす) |
+| 雲 | nuvem | ウン | くも、-ぐも | 雲 (くも), 雨雲 (あまぐも) |
+| 疲 | cansar, cansaço, fadiga | ヒ | つか.れる、-づか.れ、つか.らす | 疲れる (つかれる), 疲れ (つかれ), 疲労 (ひろう) |
+| 眠 | dormir, sono | ミン | ねむ.る、ねむ.い | 眠る (ねむる), 眠い (ねむい), 居眠り (いねむり) |
+| 箱 | caixa | ソウ | はこ | 箱 (はこ), ゴミ箱 (ごみばこ), 本箱 (ほんばこ) |
+| 輩 | colega, companheiro | ハイ | -ばら、やから、やかい、ともがら | 先輩 (せんぱい), 後輩 (こうはい) |
+| 慢 | orgulho, arrogância, crônico | マン |  | 我慢 (がまん), 自慢 (じまん), 慢性 (まんせい) |
+| 丈 | altura, comprimento, robusto | ジョウ | たけ、だけ | 大丈夫 (だいじょうぶ), 丈夫 (じょうぶ), 丈 (たけ) |
+| 泣 | chorar, choro | キュウ | な.く | 泣く (なく), 泣き声 (なきごえ) |
+| 暇 | tempo livre, folga | カ | ひま、いとま | 暇 (ひま), 休暇 (きゅうか) |
+| 飼 | criar animais, alimentar | シ | か.う | 飼う (かう), 飼い主 (かいぬし), 飼育 (しいく) |
+| 晩 | noite, anoitecer | バン |  | 今晩 (こんばん), 毎晩 (まいばん), 晩年 (ばんねん) |
+| 拝 | venerar, rezar, ver humildemente | ハイ | おが.む、おろが.む | 拝見 (はいけん), 参拝 (さんぱい), 拝む (おがむ) |
+| 忙 | ocupado, atarefado | ボウ、モウ | いそが.しい、せわ.しい、おそ.れる、うれえるさま | 忙しい (いそがしい), 多忙 (たぼう) |
+| 覧 | olhar, ver, examinar | ラン | み.る | ご覧になる (ごらんになる), 展覧会 (てんらんかい), 一覧表 (いちらんひょう) |
+| 召 | chamar, convocar | ショウ | め.す | 召し上がる (めしあがる), 召集 (しょうしゅう) |
+| 謙 | humilde, modesto | ケン | へりくだ.る | 謙虚 (けんきょ), 謙遜 (けんそん) |
+| 寂 | solitário, silencioso | ジャク、セキ | さび、さび.しい、さび.れる、さみ.しい | 寂しい (さびしい), 静寂 (せいじゃく) |
+| 辛 | picante, doloroso, duro | シン | から.い、つら.い、-づら.い、かのと | 辛い (からい), 香辛料 (こうしんりょう), 辛抱 (しんぼう) |
+| 邪 | mau, maléfico | ジャ | よこし.ま | 風邪 (かぜ), 無邪気 (むじゃき), 邪悪 (じゃあく) |
+| 傘 | guarda-chuva, sombrinha | サン | かさ | 傘 (かさ), 日傘 (ひがさ) |
+| 符 | bilhete, símbolo, sinal | フ |  | 切符 (きっぷ), 符号 (ふごう), 音符 (おんぷ) |
+| 皿 | prato | ベイ | さら | 皿 (さら), 皿洗い (さらあらい), 小皿 (こざら) |
+| 坊 | garoto, monge | ボウ、ボッ |  | 寝坊 (ねぼう), 赤ん坊 (あかんぼう), 坊主 (ぼうず) |
+| 曇 | nublado, nublar | ドン | くも.る | 曇り (くもり), 曇る (くもる), 曇り空 (くもりぞら) |
+| 誰 | quem | スイ | だれ、たれ、た | 誰 (だれ), 誰か (だれか), 誰も (だれも) |
+| 渇 | sede, secar | カツ | かわ.く | 渇く (かわく), 渇き (かわき) |
+| 叔 | tio, tia | シュク |  | 叔父 (おじ), 叔母 (おば) |
+| 鍵 | chave | ケン | かぎ | 鍵 (かぎ), 鍵盤 (けんばん) |
+| 褒 | elogiar, premiar | ホウ | ほ.める | 褒める (ほめる), 褒美 (ほうび) |
+| 伺 | visitar, perguntar | シ | うかが.う | 伺う (うかがう), 伺い (うかがい) |
+| 叱 | repreender, dar bronca | シツ、シチ、カ | しか.る | 叱る (しかる) |
+| 諦 | desistir | テイ、タイ | あきら.める、つまびらか、まこと | 諦める (あきらめる) |
+
+### Exercícios
+
 #### Sem apoio: Como se lê? (nadar)
 
 `ex-kanji-u6cf3-livre-01` · KANJI_READING · habilidade READING
@@ -74317,7 +75598,7 @@ Dicas: (1) Leituras de 泳: エイ、およ.ぐ
 
 Enunciado: 泳
 
-Opções: **nadar** · economizar, armazenar · antepassado, ancestral · órgão interno, vísceras
+Opções: **nadar** · antepassado, ancestral · noite, anoitecer · nublado, nublar
 
 Dicas: (1) Palavra com ele: 泳ぐ (nadar).
 
@@ -74367,7 +75648,7 @@ Dicas: (1) Leituras de 祖: ソ
 
 Enunciado: 祖
 
-Opções: **antepassado, ancestral** · respeitar, precioso · ceder, transferir · prudente, cauteloso
+Opções: **antepassado, ancestral** · colega, companheiro · picante, doloroso · repreender, dar bronca
 
 Dicas: (1) Palavra com ele: 祖父 (avô).
 
@@ -74396,118 +75677,6 @@ Dicas: (1) Leituras de 祖: ソ
 |---|---|
 | そぼ | EXACT_MATCH |
 
-## KANJI · lição 22: Grupo 22 (por frequência)
-
-* Reconhecer e ler os kanji 荷甘雲疲箱輩慢丈飼晩拝忙覧召謙辛邪符皿坊曇誰鍵褒伺叱諦.
-* Ler palavras do dia a dia com eles.
-
-### Vocabulário
-
-| Palavra | Leitura | Significado | Observação |
-|---|---|---|---|
-| 荷物 | にもつ | bagagem; volume |  |
-| 出荷 | しゅっか | envio de mercadorias |  |
-| 甘い | あまい | doce, indulgente |  |
-| 甘える | あまえる | mimar-se, fazer manha |  |
-| 甘やかす | あまやかす | mimar demais |  |
-| 雲 | くも | nuvem |  |
-| 雨雲 | あまぐも | nuvem de chuva |  |
-| 疲れる | つかれる | cansar-se; ficar cansado | 疲れました / 疲れている = estou cansado. |
-| 疲れ | つかれ | cansaço, fadiga |  |
-| 疲労 | ひろう | exaustão, fadiga |  |
-| 箱 | はこ | caixa |  |
-| ゴミ箱 | ごみばこ | lixeira |  |
-| 本箱 | ほんばこ | estante de livros |  |
-| 先輩 | せんぱい | veterano; colega mais antigo |  |
-| 後輩 | こうはい | júnior, novato |  |
-| 我慢 | がまん | aguentar; paciência | 我慢する = aguentar, segurar. |
-| 自慢 | じまん | orgulho, gabar-se |  |
-| 慢性 | まんせい | crônico |  |
-| 大丈夫 | だいじょうぶ | tudo bem, seguro |  |
-| 丈夫 | じょうぶ | forte, resistente |  |
-| 丈 | たけ | altura, comprimento |  |
-| 飼う | かう | criar (animal) |  |
-| 飼い主 | かいぬし | dono do animal |  |
-| 飼育 | しいく | criação de animais |  |
-| 今晩 | こんばん | esta noite |  |
-| 毎晩 | まいばん | todas as noites |  |
-| 晩年 | ばんねん | últimos anos de vida |  |
-| 拝見 | はいけん | ver (humilde) |  |
-| 参拝 | さんぱい | visita a templo |  |
-| 拝む | おがむ | rezar, reverenciar |  |
-| 忙しい | いそがしい | ocupado, atarefado |  |
-| 多忙 | たぼう | muito ocupado |  |
-| ご覧になる | ごらんになる | ver (respeito) |  |
-| 展覧会 | てんらんかい | exposição |  |
-| 一覧表 | いちらんひょう | lista, tabela |  |
-| 召し上がる | めしあがる | comer, beber (respeito) |  |
-| 召集 | しょうしゅう | convocação |  |
-| 謙虚 | けんきょ | modesto, humilde |  |
-| 謙遜 | けんそん | modéstia, humildade |  |
-| 辛い | からい | apimentado; picante |  |
-| 香辛料 | こうしんりょう | especiaria, tempero |  |
-| 辛抱 | しんぼう | paciência, perseverança |  |
-| 風邪 | かぜ | resfriado, gripe |  |
-| 無邪気 | むじゃき | inocente, puro |  |
-| 邪悪 | じゃあく | perverso, maldoso |  |
-| 切符 | きっぷ | bilhete, passagem |  |
-| 符号 | ふごう | código, símbolo |  |
-| 音符 | おんぷ | nota musical |  |
-| 皿 | さら | prato |  |
-| 皿洗い | さらあらい | lavar louça |  |
-| 小皿 | こざら | pratinho |  |
-| 寝坊 | ねぼう | perder a hora (dormindo) | 寝坊する. |
-| 赤ん坊 | あかんぼう | bebê |  |
-| 坊主 | ぼうず | monge budista |  |
-| 曇り | くもり | tempo nublado |  |
-| 曇る | くもる | ficar nublado |  |
-| 曇り空 | くもりぞら | céu nublado |  |
-| 誰 | だれ | quem |  |
-| 誰か | だれか | alguém |  |
-| 誰も | だれも | ninguém (com verbo negativo) |  |
-| 鍵 | かぎ | chave, fechadura |  |
-| 鍵盤 | けんばん | teclado |  |
-| 褒める | ほめる | elogiar |  |
-| 褒美 | ほうび | recompensa, prêmio |  |
-| 伺う | うかがう | visitar, perguntar (humilde) |  |
-| 伺い | うかがい | consulta, visita |  |
-| 叱る | しかる | dar bronca; repreender | Costuma ser escrito em hiragana: しかる. |
-| 諦める | あきらめる | desistir |  |
-
-### Kanji
-
-| Kanji | Significado | On | Kun | Palavras |
-|---|---|---|---|---|
-| 荷 | bagagem, carga | カ | に | 荷物 (にもつ), 出荷 (しゅっか) |
-| 甘 | doce, mimar | カン | あま.い、あま.える、あま.やかす、うま.い | 甘い (あまい), 甘える (あまえる), 甘やかす (あまやかす) |
-| 雲 | nuvem | ウン | くも、-ぐも | 雲 (くも), 雨雲 (あまぐも) |
-| 疲 | cansar, cansaço, fadiga | ヒ | つか.れる、-づか.れ、つか.らす | 疲れる (つかれる), 疲れ (つかれ), 疲労 (ひろう) |
-| 箱 | caixa | ソウ | はこ | 箱 (はこ), ゴミ箱 (ごみばこ), 本箱 (ほんばこ) |
-| 輩 | colega, companheiro | ハイ | -ばら、やから、やかい、ともがら | 先輩 (せんぱい), 後輩 (こうはい) |
-| 慢 | orgulho, arrogância, crônico | マン |  | 我慢 (がまん), 自慢 (じまん), 慢性 (まんせい) |
-| 丈 | altura, comprimento, robusto | ジョウ | たけ、だけ | 大丈夫 (だいじょうぶ), 丈夫 (じょうぶ), 丈 (たけ) |
-| 飼 | criar animais, alimentar | シ | か.う | 飼う (かう), 飼い主 (かいぬし), 飼育 (しいく) |
-| 晩 | noite, anoitecer | バン |  | 今晩 (こんばん), 毎晩 (まいばん), 晩年 (ばんねん) |
-| 拝 | venerar, rezar, ver humildemente | ハイ | おが.む、おろが.む | 拝見 (はいけん), 参拝 (さんぱい), 拝む (おがむ) |
-| 忙 | ocupado, atarefado | ボウ、モウ | いそが.しい、せわ.しい、おそ.れる、うれえるさま | 忙しい (いそがしい), 多忙 (たぼう) |
-| 覧 | olhar, ver, examinar | ラン | み.る | ご覧になる (ごらんになる), 展覧会 (てんらんかい), 一覧表 (いちらんひょう) |
-| 召 | chamar, convocar | ショウ | め.す | 召し上がる (めしあがる), 召集 (しょうしゅう) |
-| 謙 | humilde, modesto | ケン | へりくだ.る | 謙虚 (けんきょ), 謙遜 (けんそん) |
-| 辛 | picante, doloroso, duro | シン | から.い、つら.い、-づら.い、かのと | 辛い (からい), 香辛料 (こうしんりょう), 辛抱 (しんぼう) |
-| 邪 | mau, maléfico | ジャ | よこし.ま | 風邪 (かぜ), 無邪気 (むじゃき), 邪悪 (じゃあく) |
-| 符 | bilhete, símbolo, sinal | フ |  | 切符 (きっぷ), 符号 (ふごう), 音符 (おんぷ) |
-| 皿 | prato | ベイ | さら | 皿 (さら), 皿洗い (さらあらい), 小皿 (こざら) |
-| 坊 | garoto, monge | ボウ、ボッ |  | 寝坊 (ねぼう), 赤ん坊 (あかんぼう), 坊主 (ぼうず) |
-| 曇 | nublado, nublar | ドン | くも.る | 曇り (くもり), 曇る (くもる), 曇り空 (くもりぞら) |
-| 誰 | quem | スイ | だれ、たれ、た | 誰 (だれ), 誰か (だれか), 誰も (だれも) |
-| 鍵 | chave | ケン | かぎ | 鍵 (かぎ), 鍵盤 (けんばん) |
-| 褒 | elogiar, premiar | ホウ | ほ.める | 褒める (ほめる), 褒美 (ほうび) |
-| 伺 | visitar, perguntar | シ | うかが.う | 伺う (うかがう), 伺い (うかがい) |
-| 叱 | repreender, dar bronca | シツ、シチ、カ | しか.る | 叱る (しかる) |
-| 諦 | desistir | テイ、タイ | あきら.める、つまびらか、まこと | 諦める (あきらめる) |
-
-### Exercícios
-
 #### Sem apoio: Como se lê? (bagagem, encomenda)
 
 `ex-kanji-u8377-livre-01` · KANJI_READING · habilidade READING
@@ -74529,7 +75698,7 @@ Dicas: (1) Leituras de 荷: カ、に
 
 Enunciado: 荷
 
-Opções: **bagagem, carga** · garoto, monge · orgulho, arrogância
+Opções: **bagagem, carga** · venerar, rezar · quem · dormir, sono
 
 Dicas: (1) Palavra com ele: 荷物 (bagagem, encomenda).
 
@@ -74579,7 +75748,7 @@ Dicas: (1) Leituras de 甘: カン、あま.い、あま.える、あま.やか�
 
 Enunciado: 甘
 
-Opções: **doce, mimar** · desistir · chamar, convocar
+Opções: **doce, mimar** · mau, maléfico · desistir · criar animais, alimentar
 
 Dicas: (1) Palavra com ele: 甘い (doce, indulgente).
 
@@ -74629,7 +75798,7 @@ Dicas: (1) Leituras de 雲: ウン、くも、-ぐも
 
 Enunciado: 雲
 
-Opções: **nuvem** · altura, comprimento · nublado, nublar
+Opções: **nuvem** · sede, secar · caixa · solitário, silencioso
 
 Dicas: (1) Palavra com ele: 雲 (nuvem).
 
@@ -74638,7 +75807,7 @@ Dicas: (1) Palavra com ele: 雲 (nuvem).
 
 `ex-kanji-u96f2-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
 
-Opções: **雲** · 箱 · 皿 · 誰
+Opções: **雲** · 箱 · 暇 · 傘
 
 Dicas: (1) Significados de 雲: nuvem.
 
@@ -74679,7 +75848,7 @@ Dicas: (1) Leituras de 疲: ヒ、つか.れる、-づか.れ、つか.らす
 
 Enunciado: 疲
 
-Opções: **cansar, cansaço** · humilde, modesto · bagagem, carga
+Opções: **cansar, cansaço** · nadar · noite, anoitecer · nublado, nublar
 
 Dicas: (1) Palavra com ele: 疲れる (cansar-se, ficar cansado).
 
@@ -74708,6 +75877,56 @@ Dicas: (1) Leituras de 疲: ヒ、つか.れる、-づか.れ、つか.らす
 |---|---|
 | つかれ | EXACT_MATCH |
 
+#### Sem apoio: Como se lê? (dormir)
+
+`ex-kanji-u7720-livre-01` · KANJI_READING · habilidade READING
+
+Enunciado: 眠る
+
+Resposta de referência: **ねむる** (ねむる)
+
+Dicas: (1) Leituras de 眠: ミン、ねむ.る、ねむ.い
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| ねむる | EXACT_MATCH |
+
+#### Sem apoio: O que significa este kanji?
+
+`ex-kanji-u7720-livre-02` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
+
+Enunciado: 眠
+
+Opções: **dormir, sono** · colega, companheiro · picante, doloroso · repreender, dar bronca
+
+Dicas: (1) Palavra com ele: 眠る (dormir).
+
+
+#### Sem apoio: Qual é a escrita de 「ねむる」 (dormir)?
+
+`ex-kanji-u7720-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
+
+Opções: **眠る** · 民る · 泳ぐ · 祖父
+
+Dicas: (1) Significados de 眠: dormir, sono.
+
+
+#### Sem apoio: Como se lê? (com sono)
+
+`ex-kanji-u7720-livre-04` · KANJI_READING · habilidade READING
+
+Enunciado: 眠い
+
+Resposta de referência: **ねむい** (ねむい)
+
+Dicas: (1) Leituras de 眠: ミン、ねむ.る、ねむ.い
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| ねむい | EXACT_MATCH |
+
 #### Sem apoio: Como se lê? (caixa)
 
 `ex-kanji-u7bb1-livre-01` · KANJI_READING · habilidade READING
@@ -74729,7 +75948,7 @@ Dicas: (1) Leituras de 箱: ソウ、はこ
 
 Enunciado: 箱
 
-Opções: **caixa** · quem · criar animais, alimentar
+Opções: **caixa** · venerar, rezar · quem · cansar, cansaço
 
 Dicas: (1) Palavra com ele: 箱 (caixa).
 
@@ -74779,7 +75998,7 @@ Dicas: (1) Leituras de 輩: ハイ、-ばら、やから、やかい、ともが
 
 Enunciado: 輩
 
-Opções: **colega, companheiro** · doce, mimar · picante, doloroso
+Opções: **colega, companheiro** · mau, maléfico · desistir · criar animais, alimentar
 
 Dicas: (1) Palavra com ele: 先輩 (veterano, sênior).
 
@@ -74829,7 +76048,7 @@ Dicas: (1) Leituras de 慢: マン
 
 Enunciado: 慢
 
-Opções: **orgulho, arrogância** · noite, anoitecer · chave
+Opções: **orgulho, arrogância** · sede, secar · dormir, sono · solitário, silencioso
 
 Dicas: (1) Palavra com ele: 我慢 (paciência, aguentar).
 
@@ -74838,7 +76057,7 @@ Dicas: (1) Palavra com ele: 我慢 (paciência, aguentar).
 
 `ex-kanji-u6162-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
 
-Opções: **我慢** · 我万 · 我満 · 荷物
+Opções: **我慢** · 我万 · 我満 · 泳ぐ
 
 Dicas: (1) Significados de 慢: orgulho, arrogância, crônico.
 
@@ -74879,7 +76098,7 @@ Dicas: (1) Leituras de 丈: ジョウ、たけ、だけ
 
 Enunciado: 丈
 
-Opções: **altura, comprimento** · mau, maléfico · nuvem
+Opções: **altura, comprimento** · nadar · noite, anoitecer · nublado, nublar
 
 Dicas: (1) Palavra com ele: 大丈夫 (tudo bem, seguro).
 
@@ -74908,6 +76127,106 @@ Dicas: (1) Leituras de 丈: ジョウ、たけ、だけ
 |---|---|
 | じょうぶ | EXACT_MATCH |
 
+#### Sem apoio: Como se lê? (chorar)
+
+`ex-kanji-u6ce3-livre-01` · KANJI_READING · habilidade READING
+
+Enunciado: 泣く
+
+Resposta de referência: **なく** (なく)
+
+Dicas: (1) Leituras de 泣: キュウ、な.く
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| なく | EXACT_MATCH |
+
+#### Sem apoio: O que significa este kanji?
+
+`ex-kanji-u6ce3-livre-02` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
+
+Enunciado: 泣
+
+Opções: **chorar, choro** · caixa · picante, doloroso · repreender, dar bronca
+
+Dicas: (1) Palavra com ele: 泣く (chorar).
+
+
+#### Sem apoio: Qual é a escrita de 「なく」 (chorar)?
+
+`ex-kanji-u6ce3-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
+
+Opções: **泣く** · 九く · 休く · 究く
+
+Dicas: (1) Significados de 泣: chorar, choro.
+
+
+#### Sem apoio: Como se lê? (som do choro)
+
+`ex-kanji-u6ce3-livre-04` · KANJI_READING · habilidade READING
+
+Enunciado: 泣き声
+
+Resposta de referência: **なきごえ** (なきごえ)
+
+Dicas: (1) Leituras de 泣: キュウ、な.く
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| なきごえ | EXACT_MATCH |
+
+#### Sem apoio: Como se lê? (tempo livre)
+
+`ex-kanji-u6687-livre-01` · KANJI_READING · habilidade READING
+
+Enunciado: 暇
+
+Resposta de referência: **ひま** (ひま)
+
+Dicas: (1) Leituras de 暇: カ、ひま、いとま
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| ひま | EXACT_MATCH |
+
+#### Sem apoio: O que significa este kanji?
+
+`ex-kanji-u6687-livre-02` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
+
+Enunciado: 暇
+
+Opções: **tempo livre, folga** · venerar, rezar · quem · cansar, cansaço
+
+Dicas: (1) Palavra com ele: 暇 (tempo livre).
+
+
+#### Sem apoio: Qual é a escrita de 「ひま」 (tempo livre)?
+
+`ex-kanji-u6687-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
+
+Opções: **暇** · 雲 · 箱 · 傘
+
+Dicas: (1) Significados de 暇: tempo livre, folga.
+
+
+#### Sem apoio: Como se lê? (férias, folga)
+
+`ex-kanji-u6687-livre-04` · KANJI_READING · habilidade READING
+
+Enunciado: 休暇
+
+Resposta de referência: **きゅうか** (きゅうか)
+
+Dicas: (1) Leituras de 暇: カ、ひま、いとま
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| きゅうか | EXACT_MATCH |
+
 #### Sem apoio: Como se lê? (criar (animal))
 
 `ex-kanji-u98fc-livre-01` · KANJI_READING · habilidade READING
@@ -74929,7 +76248,7 @@ Dicas: (1) Leituras de 飼: シ、か.う
 
 Enunciado: 飼
 
-Opções: **criar animais, alimentar** · elogiar, premiar · venerar, rezar
+Opções: **criar animais, alimentar** · mau, maléfico · desistir · tempo livre, folga
 
 Dicas: (1) Palavra com ele: 飼う (criar (animal)).
 
@@ -74979,7 +76298,7 @@ Dicas: (1) Leituras de 晩: バン
 
 Enunciado: 晩
 
-Opções: **noite, anoitecer** · cansar, cansaço · bilhete, símbolo
+Opções: **noite, anoitecer** · sede, secar · dormir, sono · solitário, silencioso
 
 Dicas: (1) Palavra com ele: 今晩 (esta noite).
 
@@ -75029,7 +76348,7 @@ Dicas: (1) Leituras de 拝: ハイ、おが.む、おろが.む
 
 Enunciado: 拝
 
-Opções: **venerar, rezar** · ocupado, atarefado · visitar, perguntar
+Opções: **venerar, rezar** · nadar · criar animais, alimentar · nublado, nublar
 
 Dicas: (1) Palavra com ele: 拝見 (ver (humilde)).
 
@@ -75079,7 +76398,7 @@ Dicas: (1) Leituras de 忙: ボウ、モウ、いそが.しい、せわ.しい�
 
 Enunciado: 忙
 
-Opções: **ocupado, atarefado** · prato · caixa
+Opções: **ocupado, atarefado** · caixa · picante, doloroso · repreender, dar bronca
 
 Dicas: (1) Palavra com ele: 忙しい (ocupado, atarefado).
 
@@ -75129,7 +76448,7 @@ Dicas: (1) Leituras de 覧: ラン、み.る
 
 Enunciado: 覧
 
-Opções: **olhar, ver** · repreender, dar bronca · ocupado, atarefado
+Opções: **olhar, ver** · noite, anoitecer · quem · cansar, cansaço
 
 Dicas: (1) Palavra com ele: ご覧になる (ver (respeito)).
 
@@ -75179,7 +76498,7 @@ Dicas: (1) Leituras de 召: ショウ、め.す
 
 Enunciado: 召
 
-Opções: **chamar, convocar** · colega, companheiro · garoto, monge
+Opções: **chamar, convocar** · mau, maléfico · desistir · tempo livre, folga
 
 Dicas: (1) Palavra com ele: 召し上がる (comer, beber (respeito)).
 
@@ -75229,7 +76548,7 @@ Dicas: (1) Leituras de 謙: ケン、へりくだ.る
 
 Enunciado: 謙
 
-Opções: **humilde, modesto** · olhar, ver · desistir
+Opções: **humilde, modesto** · sede, secar · dormir, sono · solitário, silencioso
 
 Dicas: (1) Palavra com ele: 謙虚 (modesto, humilde).
 
@@ -75258,6 +76577,61 @@ Dicas: (1) Leituras de 謙: ケン、へりくだ.る
 |---|---|
 | けんそん | EXACT_MATCH |
 
+#### Sem apoio: Como se lê? (solitário, triste)
+
+`ex-kanji-u5bc2-livre-01` · KANJI_READING · habilidade READING
+
+Enunciado: 寂しい
+
+Resposta de referência: **さびしい** (さびしい)
+
+Também aceito:
+
+* さみしい — Esta leitura também é usada para esta palavra.
+
+Dicas: (1) Leituras de 寂: ジャク、セキ、さび、さび.しい、さび.れる、さみ.しい
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| さびしい | EXACT_MATCH |
+| さみしい | VALID_VARIANT |
+
+#### Sem apoio: O que significa este kanji?
+
+`ex-kanji-u5bc2-livre-02` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
+
+Enunciado: 寂
+
+Opções: **solitário, silencioso** · nadar · criar animais, alimentar · nublado, nublar
+
+Dicas: (1) Palavra com ele: 寂しい (solitário, triste).
+
+
+#### Sem apoio: Qual é a escrita de 「さびしい」 (solitário, triste)?
+
+`ex-kanji-u5bc2-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
+
+Opções: **寂しい** · 着しい · 弱しい · 若しい
+
+Dicas: (1) Significados de 寂: solitário, silencioso.
+
+
+#### Sem apoio: Como se lê? (silêncio, calmaria)
+
+`ex-kanji-u5bc2-livre-04` · KANJI_READING · habilidade READING
+
+Enunciado: 静寂
+
+Resposta de referência: **せいじゃく** (せいじゃく)
+
+Dicas: (1) Leituras de 寂: ジャク、セキ、さび、さび.しい、さび.れる、さみ.しい
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| せいじゃく | EXACT_MATCH |
+
 #### Sem apoio: Como se lê? (picante, apimentado)
 
 `ex-kanji-u8f9b-livre-01` · KANJI_READING · habilidade READING
@@ -75279,7 +76653,7 @@ Dicas: (1) Leituras de 辛: シン、から.い、つら.い、-づら.い、か
 
 Enunciado: 辛
 
-Opções: **picante, doloroso** · nublado, nublar · orgulho, arrogância
+Opções: **picante, doloroso** · caixa · solitário, silencioso · repreender, dar bronca
 
 Dicas: (1) Palavra com ele: 辛い (picante, apimentado).
 
@@ -75329,7 +76703,7 @@ Dicas: (1) Leituras de 邪: ジャ、よこし.ま
 
 Enunciado: 邪
 
-Opções: **mau, maléfico** · bagagem, carga · chamar, convocar
+Opções: **mau, maléfico** · noite, anoitecer · quem · cansar, cansaço
 
 Dicas: (1) Palavra com ele: 風邪 (resfriado, gripe).
 
@@ -75338,7 +76712,7 @@ Dicas: (1) Palavra com ele: 風邪 (resfriado, gripe).
 
 `ex-kanji-u90aa-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
 
-Opções: **風邪** · 風写 · 荷物 · 甘い
+Opções: **風邪** · 風写 · 泳ぐ · 祖父
 
 Dicas: (1) Significados de 邪: mau, maléfico.
 
@@ -75357,6 +76731,56 @@ Dicas: (1) Leituras de 邪: ジャ、よこし.ま
 | Se o aluno escrever | Resultado |
 |---|---|
 | むじゃき | EXACT_MATCH |
+
+#### Sem apoio: Como se lê? (guarda-chuva)
+
+`ex-kanji-u5098-livre-01` · KANJI_READING · habilidade READING
+
+Enunciado: 傘
+
+Resposta de referência: **かさ** (かさ)
+
+Dicas: (1) Leituras de 傘: サン、かさ
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| かさ | EXACT_MATCH |
+
+#### Sem apoio: O que significa este kanji?
+
+`ex-kanji-u5098-livre-02` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
+
+Enunciado: 傘
+
+Opções: **guarda-chuva, sombrinha** · picante, doloroso · desistir · tempo livre, folga
+
+Dicas: (1) Palavra com ele: 傘 (guarda-chuva).
+
+
+#### Sem apoio: Qual é a escrita de 「かさ」 (guarda-chuva)?
+
+`ex-kanji-u5098-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
+
+Opções: **傘** · 雲 · 箱 · 暇
+
+Dicas: (1) Significados de 傘: guarda-chuva, sombrinha.
+
+
+#### Sem apoio: Como se lê? (sombrinha)
+
+`ex-kanji-u5098-livre-04` · KANJI_READING · habilidade READING
+
+Enunciado: 日傘
+
+Resposta de referência: **ひがさ** (ひがさ)
+
+Dicas: (1) Leituras de 傘: サン、かさ
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| ひがさ | EXACT_MATCH |
 
 #### Sem apoio: Como se lê? (bilhete, passagem)
 
@@ -75379,7 +76803,7 @@ Dicas: (1) Leituras de 符: フ
 
 Enunciado: 符
 
-Opções: **bilhete, símbolo** · altura, comprimento · quem
+Opções: **bilhete, símbolo** · sede, secar · dormir, sono · humilde, modesto
 
 Dicas: (1) Palavra com ele: 切符 (bilhete, passagem).
 
@@ -75429,7 +76853,7 @@ Dicas: (1) Leituras de 皿: ベイ、さら
 
 Enunciado: 皿
 
-Opções: **prato** · humilde, modesto · doce, mimar
+Opções: **prato** · nadar · criar animais, alimentar · nublado, nublar
 
 Dicas: (1) Palavra com ele: 皿 (prato).
 
@@ -75438,7 +76862,7 @@ Dicas: (1) Palavra com ele: 皿 (prato).
 
 `ex-kanji-u76bf-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
 
-Opções: **皿** · 雲 · 箱 · 誰
+Opções: **皿** · 雲 · 箱 · 暇
 
 Dicas: (1) Significados de 皿: prato.
 
@@ -75479,7 +76903,7 @@ Dicas: (1) Leituras de 坊: ボウ、ボッ
 
 Enunciado: 坊
 
-Opções: **garoto, monge** · chave · criar animais, alimentar
+Opções: **garoto, monge** · caixa · solitário, silencioso · repreender, dar bronca
 
 Dicas: (1) Palavra com ele: 寝坊 (perder a hora (dormindo)).
 
@@ -75529,7 +76953,7 @@ Dicas: (1) Leituras de 曇: ドン、くも.る
 
 Enunciado: 曇
 
-Opções: **nublado, nublar** · nuvem · picante, doloroso
+Opções: **nublado, nublar** · noite, anoitecer · quem · cansar, cansaço
 
 Dicas: (1) Palavra com ele: 曇り (tempo nublado).
 
@@ -75538,7 +76962,7 @@ Dicas: (1) Palavra com ele: 曇り (tempo nublado).
 
 `ex-kanji-u66c7-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
 
-Opções: **曇り** · 荷物 · 甘い · 先輩
+Opções: **曇り** · 泳ぐ · 祖父 · 荷物
 
 Dicas: (1) Significados de 曇: nublado, nublar.
 
@@ -75579,7 +77003,7 @@ Dicas: (1) Leituras de 誰: スイ、だれ、たれ、た
 
 Enunciado: 誰
 
-Opções: **quem** · noite, anoitecer · elogiar, premiar
+Opções: **quem** · picante, doloroso · desistir · tempo livre, folga
 
 Dicas: (1) Palavra com ele: 誰 (quem).
 
@@ -75608,6 +77032,106 @@ Dicas: (1) Leituras de 誰: スイ、だれ、たれ、た
 |---|---|
 | だれか | EXACT_MATCH |
 
+#### Sem apoio: Como se lê? (estar com sede)
+
+`ex-kanji-u6e07-livre-01` · KANJI_READING · habilidade READING
+
+Enunciado: 渇く
+
+Resposta de referência: **かわく** (かわく)
+
+Dicas: (1) Leituras de 渇: カツ、かわ.く
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| かわく | EXACT_MATCH |
+
+#### Sem apoio: O que significa este kanji?
+
+`ex-kanji-u6e07-livre-02` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
+
+Enunciado: 渇
+
+Opções: **sede, secar** · quem · dormir, sono · humilde, modesto
+
+Dicas: (1) Palavra com ele: 渇く (estar com sede).
+
+
+#### Sem apoio: Qual é a escrita de 「かわく」 (estar com sede)?
+
+`ex-kanji-u6e07-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
+
+Opções: **渇く** · 泳ぐ · 祖父 · 荷物
+
+Dicas: (1) Significados de 渇: sede, secar.
+
+
+#### Sem apoio: Como se lê? (sede)
+
+`ex-kanji-u6e07-livre-04` · KANJI_READING · habilidade READING
+
+Enunciado: 渇き
+
+Resposta de referência: **かわき** (かわき)
+
+Dicas: (1) Leituras de 渇: カツ、かわ.く
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| かわき | EXACT_MATCH |
+
+#### Sem apoio: Como se lê? (tio (irmão mais novo do pai ou da mãe))
+
+`ex-kanji-u53d4-livre-01` · KANJI_READING · habilidade READING
+
+Enunciado: 叔父
+
+Resposta de referência: **おじ** (おじ)
+
+Dicas: (1) Leituras de 叔: シュク
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| おじ | EXACT_MATCH |
+
+#### Sem apoio: O que significa este kanji?
+
+`ex-kanji-u53d4-livre-02` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
+
+Enunciado: 叔
+
+Opções: **tio, tia** · nadar · criar animais, alimentar · garoto, monge
+
+Dicas: (1) Palavra com ele: 叔父 (tio (irmão mais novo do pai ou da mãe)).
+
+
+#### Sem apoio: Qual é a escrita de 「おじ」 (tio (irmão mais novo do pai ou da mãe))?
+
+`ex-kanji-u53d4-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
+
+Opções: **叔父** · 宿父 · 縮父 · 祝父
+
+Dicas: (1) Significados de 叔: tio, tia.
+
+
+#### Sem apoio: Como se lê? (tia (irmã mais nova do pai ou da mãe))
+
+`ex-kanji-u53d4-livre-04` · KANJI_READING · habilidade READING
+
+Enunciado: 叔母
+
+Resposta de referência: **おば** (おば)
+
+Dicas: (1) Leituras de 叔: シュク
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| おば | EXACT_MATCH |
+
 #### Sem apoio: Como se lê? (chave, fechadura)
 
 `ex-kanji-u9375-livre-01` · KANJI_READING · habilidade READING
@@ -75629,7 +77153,7 @@ Dicas: (1) Leituras de 鍵: ケン、かぎ
 
 Enunciado: 鍵
 
-Opções: **chave** · mau, maléfico · cansar, cansaço
+Opções: **chave** · caixa · solitário, silencioso · repreender, dar bronca
 
 Dicas: (1) Palavra com ele: 鍵 (chave, fechadura).
 
@@ -75679,7 +77203,7 @@ Dicas: (1) Leituras de 褒: ホウ、ほ.める
 
 Enunciado: 褒
 
-Opções: **elogiar, premiar** · visitar, perguntar · venerar, rezar
+Opções: **elogiar, premiar** · noite, anoitecer · nublado, nublar · cansar, cansaço
 
 Dicas: (1) Palavra com ele: 褒める (elogiar).
 
@@ -75729,7 +77253,7 @@ Dicas: (1) Leituras de 伺: シ、うかが.う
 
 Enunciado: 伺
 
-Opções: **visitar, perguntar** · caixa · bilhete, símbolo
+Opções: **visitar, perguntar** · picante, doloroso · desistir · tempo livre, folga
 
 Dicas: (1) Palavra com ele: 伺う (visitar, perguntar humildemente).
 
@@ -75779,7 +77303,7 @@ Dicas: (1) Leituras de 叱: シツ、シチ、カ、しか.る
 
 Enunciado: 叱
 
-Opções: **repreender, dar bronca** · ocupado, atarefado · visitar, perguntar
+Opções: **repreender, dar bronca** · quem · dormir, sono · humilde, modesto
 
 Dicas: (1) Palavra com ele: 叱る (repreender, dar bronca).
 
@@ -75814,7 +77338,7 @@ Dicas: (1) Leituras de 諦: テイ、タイ、あきら.める、つまびらか
 
 Enunciado: 諦
 
-Opções: **desistir** · prato · colega, companheiro
+Opções: **desistir** · nadar · criar animais, alimentar · garoto, monge
 
 Dicas: (1) Palavra com ele: 諦める (desistir).
 
@@ -81639,5 +83163,491 @@ Formas que não servem aqui: ネットさえあると、仕事ができます。
 `ex-exam-m6-2-prova-22` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
 
 Opções: **tem muitas lojas para o tamanho** · é grande · é barata · tem muita natureza
+
+
+## Prova 6.3: lições 12 a 16
+
+Mínimo interno: 70% por seção. Prova interna do Michi, no formato das provas de revisão das apostilas. O mínimo de 70% por parte é uma regra do curso, não uma nota do JLPT.
+
+### Parte 1: múltipla escolha (5 min)
+
+#### Prova: Complete: お金を全部使い（　）しまった。
+
+`ex-exam-m6-3-prova-01` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **切って** · 直して · 出して · かけて
+
+
+#### Prova: Complete: テーブルの上に食べ（　）のパンがある。
+
+`ex-exam-m6-3-prova-02` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **かけ** · 切り · 直し · 出し
+
+
+#### Prova: Complete: のどが渇いて（　）。
+
+`ex-exam-m6-3-prova-03` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **たまらない** · たまる · しょうがある · しかない
+
+
+#### Prova: Você quer usar o telefone do escritório de um cliente. Diga:
+
+`ex-exam-m6-3-prova-04` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **電話を使わせていただけませんか。** · 電話を使っていただけませんか。 · 電話を使っちゃう。 · 電話を使うって。
+
+
+#### Prova: 「宿題、やっとく。」 Qual é a forma completa?
+
+`ex-exam-m6-3-prova-05` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **宿題をやっておく。** · 宿題をやってしまう。 · 宿題をやらなければならない。 · 宿題をやったそうだ。
+
+
+#### Prova: Complete: 会員は無料です。（　）、会員でない方は五百円です。
+
+`ex-exam-m6-3-prova-06` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **ただし** · つまり · したがって · それで
+
+
+#### Prova: Complete: 雨が降っている。（　）、試合は中止だ。
+
+`ex-exam-m6-3-prova-07` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **したがって** · ただし · つまり · それに対して
+
+
+### Parte 2: verdadeiro ou falso (3 min)
+
+#### Prova: Verdadeiro ou falso? 雨が降り出した significa que a chuva começou de repente.
+
+`ex-exam-m6-3-prova-08` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **Verdadeiro** · Falso
+
+
+#### Prova: Verdadeiro ou falso? Para falar do sentimento de outra pessoa, てたまらない é usado sem nada a mais: 彼は寂しくてたまらない.
+
+`ex-exam-m6-3-prova-09` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **Falso** · Verdadeiro
+
+
+#### Prova: Verdadeiro ou falso? 帰っていただけませんか pede permissão para você mesmo voltar para casa.
+
+`ex-exam-m6-3-prova-10` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **Falso** · Verdadeiro
+
+
+#### Prova: Verdadeiro ou falso? なきゃ e ちゃう são próprios da fala casual.
+
+`ex-exam-m6-3-prova-11` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **Verdadeiro** · Falso
+
+
+#### Prova: Verdadeiro ou falso? ただし acrescenta uma exceção ao que acabou de ser dito.
+
+`ex-exam-m6-3-prova-12` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **Verdadeiro** · Falso
+
+
+### Parte 3: complete com a forma certa (6 min)
+
+#### Prova: Complete com a forma certa: もう一度（書く）直します。 (Vou reescrever mais uma vez.)
+
+`ex-exam-m6-3-prova-13` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **かき** (かき)
+
+Também aceito:
+
+* 書き — Com kanji também está certo.
+
+Formas que não servem aqui: かく · かいて
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| かき | EXACT_MATCH |
+| 書き | VALID_VARIANT |
+| かく | CONTEXT_MISMATCH |
+
+#### Prova: Complete com a forma certa: 試験の結果が（心配）たまらない。 (Estou morrendo de preocupação com o resultado.)
+
+`ex-exam-m6-3-prova-14` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **しんぱいで** (しんぱいで)
+
+Também aceito:
+
+* 心配で — Com kanji também está certo.
+
+Formas que não servem aqui: しんぱいくて · しんぱいして
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| しんぱいで | EXACT_MATCH |
+| 心配で | VALID_VARIANT |
+| しんぱいくて | CONTEXT_MISMATCH |
+
+#### Prova: Complete com a forma certa: この部屋を（使う）ていただけませんか。 (O senhor me permitiria usar esta sala?)
+
+`ex-exam-m6-3-prova-15` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **つかわせ** (つかわせ)
+
+Também aceito:
+
+* 使わせ — Com kanji também está certo.
+
+Formas que não servem aqui: つかい · つかって
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| つかわせ | EXACT_MATCH |
+| 使わせ | VALID_VARIANT |
+| つかい | CONTEXT_MISMATCH |
+
+#### Prova: Complete com a forma certa: あ、電車が（行ってしまった）。（fala casual, com ちゃう） (Ah, o trem já foi.)
+
+`ex-exam-m6-3-prova-16` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **いっちゃった** (いっちゃった)
+
+Também aceito:
+
+* 行っちゃった — Com kanji também está certo.
+
+Formas que não servem aqui: いってちゃった · いきちゃった
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| いっちゃった | EXACT_MATCH |
+| 行っちゃった | VALID_VARIANT |
+| いってちゃった | CONTEXT_MISMATCH |
+
+### Parte 4: tradução e leitura (16 min)
+
+#### Prova: Traduza: "Começou a nevar de repente."
+
+`ex-exam-m6-3-prova-17` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **急に雪が降り出しました。** (きゅうにゆきがふりだしました。)
+
+Também aceito:
+
+* きゅうにゆきがふりだしました。 — Também está certo.
+* 急に雪が降り出した。 — Também está certo.
+* きゅうにゆきがふりだした。 — Também está certo.
+* 突然雪が降り出しました。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: 急に雪が降り切りました。 · きゅうにゆきがふりきりました。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 急に雪が降り出しました。 | EXACT_MATCH |
+| きゅうにゆきがふりだしました | VALID_VARIANT |
+| 急に雪が降り出した | VALID_VARIANT |
+| きゅうにゆきがふりだした | VALID_VARIANT |
+| 突然雪が降り出しました | VALID_VARIANT |
+| 急に雪が降り切りました。 | CONTEXT_MISMATCH |
+
+#### Prova: Traduza: "Está tão calor que não aguento."
+
+`ex-exam-m6-3-prova-18` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **暑くてたまらないです。** (あつくてたまらないです。)
+
+Também aceito:
+
+* あつくてたまらないです。 — Também está certo.
+* 暑くてたまらない。 — Também está certo.
+* あつくてたまらない。 — Também está certo.
+* 暑くてたまりません。 — Também está certo.
+* あつくてたまりません。 — Também está certo.
+* 暑くてしょうがないです。 — Também está certo.
+* 暑くてしょうがない。 — Também está certo.
+* あつくてしょうがない。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: 暑いてたまらないです。 · あついてたまらないです。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 暑くてたまらないです。 | EXACT_MATCH |
+| あつくてたまらないです | VALID_VARIANT |
+| 暑くてたまらない | VALID_VARIANT |
+| あつくてたまらない | VALID_VARIANT |
+| 暑くてたまりません | VALID_VARIANT |
+| あつくてたまりません | VALID_VARIANT |
+| 暑くてしょうがないです | VALID_VARIANT |
+| 暑くてしょうがない | VALID_VARIANT |
+| あつくてしょうがない | VALID_VARIANT |
+| 暑いてたまらないです。 | CONTEXT_MISMATCH |
+
+#### Prova: Traduza com formalidade: "Posso abrir a janela?"
+
+`ex-exam-m6-3-prova-19` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **窓を開けてもよろしいでしょうか。** (まどをあけてもよろしいでしょうか。)
+
+Também aceito:
+
+* まどをあけてもよろしいでしょうか。 — Também está certo.
+* 窓を開けてもよろしいですか。 — Também está certo.
+* まどをあけてもよろしいですか。 — Também está certo.
+* 窓を開けさせていただけませんか。 — Também está certo.
+* まどをあけさせていただけませんか。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: 窓を開けていただけませんか。 · まどをあけていただけませんか。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 窓を開けてもよろしいでしょうか。 | EXACT_MATCH |
+| まどをあけてもよろしいでしょうか | VALID_VARIANT |
+| 窓を開けてもよろしいですか | VALID_VARIANT |
+| まどをあけてもよろしいですか | VALID_VARIANT |
+| 窓を開けさせていただけませんか | VALID_VARIANT |
+| まどをあけさせていただけませんか | VALID_VARIANT |
+| 窓を開けていただけませんか。 | CONTEXT_MISMATCH |
+
+#### Prova: Reescreva na forma completa e educada: 「もう帰らなきゃ。」
+
+`ex-exam-m6-3-prova-20` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **もう帰らなければなりません。** (もうかえらなければなりません。)
+
+Também aceito:
+
+* もうかえらなければなりません。 — Também está certo.
+* もう帰らなければならない。 — Também está certo.
+* もうかえらなければならない。 — Também está certo.
+* もう帰らないといけません。 — Também está certo.
+* もうかえらないといけません。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: もう帰ってしまいます。 · もうかえってしまいます。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| もう帰らなければなりません。 | EXACT_MATCH |
+| もうかえらなければなりません | VALID_VARIANT |
+| もう帰らなければならない | VALID_VARIANT |
+| もうかえらなければならない | VALID_VARIANT |
+| もう帰らないといけません | VALID_VARIANT |
+| もうかえらないといけません | VALID_VARIANT |
+| もう帰ってしまいます。 | CONTEXT_MISMATCH |
+
+#### Prova: Traduza: "Esta loja é para membros. Porém, hoje qualquer pessoa pode entrar." (membros = 会員, qualquer pessoa = だれでも)
+
+`ex-exam-m6-3-prova-21` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **この店は会員用です。ただし、きょうはだれでも入れます。** (このみせはかいいんようです。ただし、きょうはだれでもはいれます。)
+
+Também aceito:
+
+* この店は会員用です。ただしきょうはだれでも入れます。 — Também está certo.
+* このみせはかいいんようです。ただし、きょうはだれでもはいれます。 — Também está certo.
+* このみせはかいいんようです。ただしきょうはだれでもはいれます。 — Também está certo.
+* この店は会員用です。ただし、今日は誰でも入れます。 — Também está certo.
+* この店は会員用です。ただし今日は誰でも入れます。 — Também está certo.
+* この店は会員のための店です。ただし、きょうはだれでも入れます。 — Também está certo.
+* この店は会員のための店です。ただしきょうはだれでも入れます。 — Também está certo.
+* この店は会員しか入れません。ただし、きょうはだれでも入れます。 — Também está certo.
+* この店は会員しか入れません。ただしきょうはだれでも入れます。 — Também está certo.
+* このみせはかいいんしかはいれません。ただし、きょうはだれでもはいれます。 — Também está certo.
+* このみせはかいいんしかはいれません。ただしきょうはだれでもはいれます。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: この店は会員用です。つまり、きょうはだれでも入れます。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| この店は会員用です。ただし、きょうはだれでも入れます。 | EXACT_MATCH |
+| このみせはかいいんようです。ただし、きょうはだれでもはいれます | VALID_VARIANT |
+| この店は会員用です。ただし、今日は誰でも入れます | VALID_VARIANT |
+| この店は会員のための店です。ただし、きょうはだれでも入れます | VALID_VARIANT |
+| この店は会員しか入れません。ただし、きょうはだれでも入れます | VALID_VARIANT |
+| このみせはかいいんしかはいれません。ただし、きょうはだれでもはいれます | VALID_VARIANT |
+| この店は会員用です。つまり、きょうはだれでも入れます。 | CONTEXT_MISMATCH |
+
+#### Prova: Leia o texto. O que diminuiu para a metade?
+
+`ex-exam-m6-3-prova-22` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **os jovens que leem jornal todo dia** · as pessoas que leem no celular · os jornais de Tóquio · as notícias
+
+
+## Simulado JLPT N3
+
+Mínimo interno: 70% por seção. Simulado interno do Michi, com as 3 seções e os tempos do JLPT N3, mas com menos questões. A nota não equivale à nota oficial do JLPT; o mínimo de 70% por seção é uma regra do curso.
+
+### Conhecimento da língua: vocabulário (30 min) (30 min)
+
+#### Prova: Como se lê a palavra destacada? 【環境】の問題について話し合った。
+
+`ex-exam-n3-simulado-prova-01` · VOCABULARY_CONTEXT · habilidade MEANING
+
+Opções: **かんきょう** · かんけい · がんきょう · かんきょ
+
+
+#### Prova: Como se lê a palavra destacada? レポートの【締め切り】はあしたです。
+
+`ex-exam-n3-simulado-prova-02` · VOCABULARY_CONTEXT · habilidade MEANING
+
+Opções: **しめきり** · しめぎり · ていきり · しまきり
+
+
+#### Prova: Como se escreve a palavra destacada? 会議の【しりょう】をコピーしてください。
+
+`ex-exam-n3-simulado-prova-03` · VOCABULARY_CONTEXT · habilidade MEANING
+
+Opções: **資料** · 試料 · 資量 · 使料
+
+
+#### Prova: Como se escreve a palavra destacada? 参加者が去年より【へった】。
+
+`ex-exam-n3-simulado-prova-04` · VOCABULARY_CONTEXT · habilidade MEANING
+
+Opções: **減った** · 経った · 滅った · 飼った
+
+
+#### Prova: Complete: その日は（　）が悪いので、別の日にしてもらえませんか。
+
+`ex-exam-n3-simulado-prova-05` · VOCABULARY_CONTEXT · habilidade MEANING
+
+Opções: **都合** · 場所 · 予約 · 様子
+
+
+#### Prova: Qual frase tem o mesmo sentido? 「どうぞ、遠慮しないで食べてください。」
+
+`ex-exam-n3-simulado-prova-06` · VOCABULARY_CONTEXT · habilidade MEANING
+
+Opções: **どうぞ、たくさん食べてください。** · どうぞ、少しだけ食べてください。 · どうぞ、ゆっくり食べてください。 · どうぞ、あとで食べてください。
+
+
+#### Prova: Em qual frase 「やり直す」 está bem usado?
+
+`ex-exam-n3-simulado-prova-07` · VOCABULARY_CONTEXT · habilidade MEANING
+
+Opções: **間違えたので、最初からやり直します。** · 初めて日本に行くので、やり直します。 · 雨がやり直して、晴れました。 · このケーキはやり直しておいしいです。
+
+
+### Conhecimento da língua: gramática e leitura (70 min) (70 min)
+
+#### Prova: Complete: 電車が遅れた（　）、会議に間に合わなかった。
+
+`ex-exam-n3-simulado-prova-08` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **せいで** · おかげで · わりに · うちに
+
+
+#### Prova: Complete: あんなにまじめな人が、うそをつく（　）。
+
+`ex-exam-n3-simulado-prova-09` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **はずがない** · に違いない · わけだ · おそれがある
+
+
+#### Prova: Complete: 彼は日本語（　）、韓国語も話せる。
+
+`ex-exam-n3-simulado-prova-10` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **だけでなく** · に対して · について · として
+
+
+#### Prova: Ordene: ★ é a terceira palavra. 体の ___ ___ ★ ___ 。 (調子が / 帰らせて / 悪いので / いただけませんか)
+
+`ex-exam-n3-simulado-prova-11` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **帰らせて** · 調子が · 悪いので · いただけませんか
+
+
+#### Prova: Complete: 日本にいる（　）、富士山に登りたい。
+
+`ex-exam-n3-simulado-prova-12` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **うちに** · たびに · とおりに · せいで
+
+
+#### Prova: Complete: 鍵さえ（　）、部屋に入れたのに。
+
+`ex-exam-n3-simulado-prova-13` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **あれば** · あるので · あっても · あるのに
+
+
+#### Prova: Leia o aviso. O que pode acontecer se o lixo for colocado em outro dia?
+
+`ex-exam-n3-simulado-prova-14` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **pode não ser recolhido** · vai haver multa · será recolhido no dia seguinte · nada
+
+
+#### Prova: Leia o texto. Qual é a opinião do autor sobre trabalhar de casa?
+
+`ex-exam-n3-simulado-prova-15` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **é prático, mas é preciso criar chances de conversar** · é melhor do que ir ao escritório em tudo · deveria ser proibido · só serve para quem mora longe
+
+
+#### Prova: Leia o texto. Que palavra introduz o lado negativo?
+
+`ex-exam-n3-simulado-prova-16` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **その反面** · つまり · 最近 · ので
+
+
+### Escuta (40 min) (40 min, nota separada)
+
+#### Prova: Ouça. Quando vai ser a reunião?
+
+`ex-exam-n3-simulado-prova-17` · LISTENING_CHOICE · habilidade LISTENING
+
+Opções: **quinta à tarde** · amanhã · quarta à tarde · foi cancelada
+
+
+#### Prova: Ouça. O que a pessoa achou do restaurante?
+
+`ex-exam-n3-simulado-prova-18` · LISTENING_CHOICE · habilidade LISTENING
+
+Opções: **bom pelo preço, mas teve que esperar muito** · caro e ruim · vazio e barato · pouca comida
+
+
+#### Prova: Ouça. O que o aviso diz?
+
+`ex-exam-n3-simulado-prova-19` · LISTENING_CHOICE · habilidade LISTENING
+
+Opções: **os trens podem parar depois das três** · os trens já pararam · o tufão já passou · as aulas foram canceladas
+
+
+#### Prova: Ouça. Até quando o aluno tem que apresentar?
+
+`ex-exam-n3-simulado-prova-20` · LISTENING_CHOICE · habilidade LISTENING
+
+Opções: **até a segunda da semana depois da próxima** · até a semana que vem · até amanhã · não precisa mais apresentar
+
+
+#### Prova: Ouça. Por que o Ken não vem à festa?
+
+`ex-exam-n3-simulado-prova-21` · LISTENING_CHOICE · habilidade LISTENING
+
+Opções: **está meio resfriado** · tem trabalho · esqueceu · não gosta de festa
 
 

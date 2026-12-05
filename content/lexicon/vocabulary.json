@@ -19393,6 +19393,923 @@
     "examples": []
   },
   {
+    "id": "b2085821-696b-5d70-8fbb-76549976f9f6",
+    "canonical_key": "vocab-yomikiru",
+    "title": "読み切る (ler até o fim)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "読み切る",
+    "reading_kana": "よみきる",
+    "meanings_pt": [
+      "ler até o fim"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "36d4d395-14b7-5031-9555-6c8ca40e39aa",
+      "8bfee238-48ac-5eea-bd3d-6ee02d4ac189"
+    ],
+    "examples": []
+  },
+  {
+    "id": "bae74dc2-e2f8-58af-b61f-bdf0107c3338",
+    "canonical_key": "vocab-tsukaikiru",
+    "title": "使い切る (usar tudo, gastar até acabar)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "使い切る",
+    "reading_kana": "つかいきる",
+    "meanings_pt": [
+      "usar tudo, gastar até acabar"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "06a62f4e-4c1c-5639-af85-c10628841d8b",
+      "8bfee238-48ac-5eea-bd3d-6ee02d4ac189"
+    ],
+    "examples": []
+  },
+  {
+    "id": "360f2114-0923-579f-b2f3-ea76ebc56944",
+    "canonical_key": "vocab-kakinaosu",
+    "title": "書き直す (reescrever)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "書き直す",
+    "reading_kana": "かきなおす",
+    "meanings_pt": [
+      "reescrever"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "706d1911-de60-5a3f-89c2-5a06462a6fed",
+      "95ee79b6-1a54-50d3-ae54-8fdbab305118"
+    ],
+    "examples": []
+  },
+  {
+    "id": "1bd1d3fc-e606-5df1-a2ab-02260802c1bf",
+    "canonical_key": "vocab-yarinaosu",
+    "title": "やり直す (refazer, começar de novo)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "やり直す",
+    "reading_kana": "やりなおす",
+    "meanings_pt": [
+      "refazer, começar de novo"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "95ee79b6-1a54-50d3-ae54-8fdbab305118"
+    ],
+    "examples": []
+  },
+  {
+    "id": "a96e03bd-e700-5a96-9442-bdf9f4275aa6",
+    "canonical_key": "vocab-furidasu",
+    "title": "降り出す (começar a chover)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "降り出す",
+    "reading_kana": "ふりだす",
+    "meanings_pt": [
+      "começar a chover"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "a100b9c1-bf7a-5600-a6d7-e7dc5282bd99",
+      "9975f709-8431-5b9e-89ab-aac19224f614"
+    ],
+    "examples": []
+  },
+  {
+    "id": "e9f30e03-6387-5562-adc3-15ae875981cb",
+    "canonical_key": "vocab-nakidasu",
+    "title": "泣き出す (desatar a chorar)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "泣き出す",
+    "reading_kana": "なきだす",
+    "meanings_pt": [
+      "desatar a chorar"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "256df4ae-43ca-58ab-8208-53801ae597ab",
+      "9975f709-8431-5b9e-89ab-aac19224f614"
+    ],
+    "examples": []
+  },
+  {
+    "id": "b9bb4a23-0b67-573d-9e62-36932fbbcecb",
+    "canonical_key": "vocab-shinpai",
+    "title": "心配 (preocupação)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "心配",
+    "reading_kana": "しんぱい",
+    "meanings_pt": [
+      "preocupação"
+    ],
+    "part_of_speech": "NOUN",
+    "usage_notes": "心配する = preocupar-se.",
+    "kanji_ids": [
+      "2de69c28-b3a9-5bf1-a11e-a97a43474797",
+      "00ab3dd2-9650-5ad7-8b52-9486e91393fa"
+    ],
+    "examples": []
+  },
+  {
+    "id": "51ae8ecf-d4b1-52cb-8585-b7138227be0a",
+    "canonical_key": "vocab-nemui",
+    "title": "眠い (com sono)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "眠い",
+    "reading_kana": "ねむい",
+    "meanings_pt": [
+      "com sono"
+    ],
+    "part_of_speech": "I_ADJECTIVE",
+    "kanji_ids": [
+      "03686250-a0e3-5cfa-a89f-506ea8cbb211"
+    ],
+    "examples": []
+  },
+  {
+    "id": "aad655d2-69f9-5544-99d1-c41e23fda448",
+    "canonical_key": "vocab-sabishii",
+    "title": "寂しい (sozinho, com saudade)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "寂しい",
+    "reading_kana": "さびしい",
+    "meanings_pt": [
+      "sozinho, com saudade",
+      "solitário"
+    ],
+    "part_of_speech": "I_ADJECTIVE",
+    "kanji_ids": [
+      "d98b71de-84c2-58a0-84ca-72199175ab86"
+    ],
+    "examples": []
+  },
+  {
+    "id": "dcaaa860-3aeb-5873-b2a2-8124c0dab320",
+    "canonical_key": "vocab-fushigi",
+    "title": "不思議 (estranho, misterioso)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "不思議",
+    "reading_kana": "ふしぎ",
+    "meanings_pt": [
+      "estranho, misterioso"
+    ],
+    "part_of_speech": "NA_ADJECTIVE",
+    "kanji_ids": [
+      "fd9a372b-6a3a-5007-b4ac-cdc60c71ca02",
+      "acc96321-227f-5b0d-bcb7-0efe5f304da6",
+      "38d158f8-9305-5643-88b4-4f60a28d8bac"
+    ],
+    "examples": []
+  },
+  {
+    "id": "e9bde6b9-6f25-5683-85fd-3874a8f1d4ea",
+    "canonical_key": "vocab-tsugou",
+    "title": "都合 (conveniência, disponibilidade)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "都合",
+    "reading_kana": "つごう",
+    "meanings_pt": [
+      "conveniência, disponibilidade"
+    ],
+    "part_of_speech": "NOUN",
+    "usage_notes": "都合が悪い = não poder (por compromisso).",
+    "kanji_ids": [
+      "e650073c-ab49-5f56-a538-01b5e3d926ca",
+      "265e4f72-c82d-518d-b211-e0d66ab501c0"
+    ],
+    "examples": []
+  },
+  {
+    "id": "75b06bd0-168e-56a6-a18a-4bbb8872c18d",
+    "canonical_key": "vocab-enryo",
+    "title": "遠慮 (reserva, cerimônia)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "遠慮",
+    "reading_kana": "えんりょ",
+    "meanings_pt": [
+      "reserva, cerimônia",
+      "abster-se"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "bde72a2c-cf77-561b-bad8-b0363fd6c1c6",
+      "3af23b94-d020-52d4-9de4-17599bfd8e53"
+    ],
+    "examples": []
+  },
+  {
+    "id": "43dfedaf-2d0b-521f-9cb5-8462654ef8a3",
+    "canonical_key": "vocab-moushiwakenai",
+    "title": "申し訳ない (sinto muito (formal))",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "申し訳ない",
+    "reading_kana": "もうしわけない",
+    "meanings_pt": [
+      "sinto muito (formal)"
+    ],
+    "part_of_speech": "I_ADJECTIVE",
+    "kanji_ids": [
+      "0ad2a2ef-3664-5e5f-94ed-f6787398d3b0",
+      "8d1946ff-b88a-5262-9917-fed0fd069e87"
+    ],
+    "examples": []
+  },
+  {
+    "id": "23a551f7-68ad-5446-9835-5e438bbd2467",
+    "canonical_key": "vocab-kyuuka",
+    "title": "休暇 (folga, férias (do trabalho))",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "休暇",
+    "reading_kana": "きゅうか",
+    "meanings_pt": [
+      "folga, férias (do trabalho)"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "d8c8e002-b100-5836-b81f-5f043fd34a8c",
+      "666072bf-f55b-52d1-81be-cb8e5f0e9e24"
+    ],
+    "examples": []
+  },
+  {
+    "id": "71cb8171-4636-56d3-9c5f-779a1fd7e5a9",
+    "canonical_key": "vocab-kaigi",
+    "title": "会議 (reunião)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "会議",
+    "reading_kana": "かいぎ",
+    "meanings_pt": [
+      "reunião"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "54e446a1-1024-5d72-814b-6b1874e667a4",
+      "38d158f8-9305-5643-88b4-4f60a28d8bac"
+    ],
+    "examples": []
+  },
+  {
+    "id": "609128fe-8fa6-5cd9-807a-8daf0c59ed64",
+    "canonical_key": "vocab-shiryou",
+    "title": "資料 (material, documento)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "資料",
+    "reading_kana": "しりょう",
+    "meanings_pt": [
+      "material, documento"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "23453ad4-7211-5eb3-b6b4-b4081b79ce59",
+      "9810300a-dd88-5c60-b55b-a2f9ac668b89"
+    ],
+    "examples": []
+  },
+  {
+    "id": "b6c625d6-2df9-5c3a-b973-c3ce662c8ec2",
+    "canonical_key": "vocab-okashii",
+    "title": "おかしい (estranho)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "おかしい",
+    "reading_kana": "おかしい",
+    "meanings_pt": [
+      "estranho",
+      "engraçado"
+    ],
+    "part_of_speech": "I_ADJECTIVE",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "18282b30-784a-571e-911c-6e094d14e18c",
+    "canonical_key": "vocab-shimekiri",
+    "title": "締め切り (prazo final)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "締め切り",
+    "reading_kana": "しめきり",
+    "meanings_pt": [
+      "prazo final"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "12a8777a-17b1-5921-ad43-84abf94eeb4f",
+      "8bfee238-48ac-5eea-bd3d-6ee02d4ac189"
+    ],
+    "examples": []
+  },
+  {
+    "id": "359ce4e1-4154-5579-af74-795443b22da4",
+    "canonical_key": "vocab-kekka",
+    "title": "結果 (resultado)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "結果",
+    "reading_kana": "けっか",
+    "meanings_pt": [
+      "resultado"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "24320877-b631-54cb-8485-a82aa0ea11fa",
+      "ff12caef-c8c7-5970-969e-426a9b8f43d3"
+    ],
+    "examples": []
+  },
+  {
+    "id": "a3006987-d3d8-5a74-b57a-3dd404589859",
+    "canonical_key": "vocab-chousa",
+    "title": "調査 (pesquisa, levantamento)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "調査",
+    "reading_kana": "ちょうさ",
+    "meanings_pt": [
+      "pesquisa, levantamento"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "29508dc1-3dd7-58a2-8ef2-30d9c0e92f68",
+      "5b2de6d4-5910-5ceb-ac9f-7a07effd47dc"
+    ],
+    "examples": []
+  },
+  {
+    "id": "37c1c667-67b6-5b0a-9faf-9f56127df4d0",
+    "canonical_key": "vocab-sanka",
+    "title": "参加 (participação)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "参加",
+    "reading_kana": "さんか",
+    "meanings_pt": [
+      "participação"
+    ],
+    "part_of_speech": "NOUN",
+    "usage_notes": "参加する = participar.",
+    "kanji_ids": [
+      "ae68640e-e5df-5417-893a-8019ffaafe78",
+      "91cdd75c-66b6-5bd4-b920-8cc32a1f76b5"
+    ],
+    "examples": []
+  },
+  {
+    "id": "ee563be9-0825-5d5b-aa74-ed2934a39a6a",
+    "canonical_key": "vocab-muryou",
+    "title": "無料 (grátis)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "無料",
+    "reading_kana": "むりょう",
+    "meanings_pt": [
+      "grátis"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "4eaf2aaa-65c1-595e-82d0-69e7e436e94a",
+      "9810300a-dd88-5c60-b55b-a2f9ac668b89"
+    ],
+    "examples": []
+  },
+  {
+    "id": "2100b3e9-2697-5a29-964b-62f0ff3e3a9c",
+    "canonical_key": "vocab-heru",
+    "title": "減る (diminuir)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "減る",
+    "reading_kana": "へる",
+    "meanings_pt": [
+      "diminuir"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "8496f763-695b-5270-a462-c859dff72558"
+    ],
+    "examples": []
+  },
+  {
+    "id": "3e6a727f-49de-598e-8776-0ce429c98c6a",
+    "canonical_key": "vocab-hotondo",
+    "title": "ほとんど (quase todo)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "ほとんど",
+    "reading_kana": "ほとんど",
+    "meanings_pt": [
+      "quase todo",
+      "quase (não)"
+    ],
+    "part_of_speech": "ADVERB",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
     "id": "b0546429-869a-5280-89b5-8a893487a798",
     "canonical_key": "vocab-imasu",
     "title": "います (há, está (pessoas e animais))",

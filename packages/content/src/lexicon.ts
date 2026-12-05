@@ -15,6 +15,7 @@ import { GRAMMAR_M5C, WORDS_M5C } from './lexicon-m5c.ts';
 import { GRAMMAR_M5D, WORDS_M5D } from './lexicon-m5d.ts';
 import { GRAMMAR_M6A, WORDS_M6A } from './lexicon-m6a.ts';
 import { GRAMMAR_M6B, WORDS_M6B } from './lexicon-m6b.ts';
+import { GRAMMAR_M6C, WORDS_M6C } from './lexicon-m6c.ts';
 
 const SOURCES = [SRC.michi, SRC.nihongoEasy];
 
@@ -80,11 +81,12 @@ export const WORDS: W[] = [
   ...WORDS_M5D,
   ...WORDS_M6A,
   ...WORDS_M6B,
+  ...WORDS_M6C,
   { key: 'imasu', w: 'います', r: 'います', pt: ['há, está (pessoas e animais)'], pos: 'VERB', verb: 'ICHIDAN', note: 'Forma de dicionário: いる. Para seres vivos que se mexem.' },
 ];
 
 export const vocabId = (k: string) => uid('vocab-' + k);
-const WORD_LEVEL = new Map<string, Level>([...[...WORDS_M5A, ...WORDS_M5B, ...WORDS_M5C, ...WORDS_M5D].map((w) => [w.key, 'N4'] as const), ...[...WORDS_M6A, ...WORDS_M6B].map((w) => [w.key, 'N3'] as const)]);
+const WORD_LEVEL = new Map<string, Level>([...[...WORDS_M5A, ...WORDS_M5B, ...WORDS_M5C, ...WORDS_M5D].map((w) => [w.key, 'N4'] as const), ...[...WORDS_M6A, ...WORDS_M6B, ...WORDS_M6C].map((w) => [w.key, 'N3'] as const)]);
 
 // ---------- Kanji ----------
 
@@ -249,5 +251,6 @@ export const GRAMMAR: GrammarPoint[] = [
   ...GRAMMAR_M5D.map(([key, title, p]) => g(key, title, p, 'N4')),
   ...GRAMMAR_M6A.map(([key, title, p]) => g(key, title, p, 'N3')),
   ...GRAMMAR_M6B.map(([key, title, p]) => g(key, title, p, 'N3')),
+  ...GRAMMAR_M6C.map(([key, title, p]) => g(key, title, p, 'N3')),
 ];
 export const grammarId = (k: string) => uid('grammar-' + k);
