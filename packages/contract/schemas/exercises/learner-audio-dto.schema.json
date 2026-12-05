@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://michi.local/schemas/v1.2.1/exercises/learner-audio-dto.schema.json",
+  "$id": "https://michi.local/schemas/v1.3.0/exercises/learner-audio-dto.schema.json",
   "title": "LearnerAudioDTO",
   "type": "object",
   "required": [

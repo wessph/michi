@@ -15,7 +15,7 @@ export function base(id: string, key: string, type: string, extra: Record<string
   return {
     id, canonical_key: key, content_type: type, title: key, level_scope: ['N5'], jlpt_alignment: 'N5_REFERENCE',
     workflow_status: 'AI_GENERATED', linguistic_review_status: 'NOT_REVIEWED', pedagogical_review_status: 'NOT_REVIEWED',
-    publication_authorized: false, allowed_environments: ['PRIVATE_PROTOTYPE'], content_version: 1, contract_version: '1.2.1',
+    publication_authorized: false, allowed_environments: ['PRIVATE_PROTOTYPE'], content_version: 1, contract_version: '1.3.0',
     source_ids: ['30000000-0000-4000-8000-000000000001'], prerequisite_ids: [], created_at: iso, updated_at: iso, created_by: 'ai', ...extra,
   };
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://michi.local/schemas/v1.2.1/exercises/learner-text-dto.schema.json",
+  "$id": "https://michi.local/schemas/v1.3.0/exercises/learner-text-dto.schema.json",
   "title": "LearnerTextDTO",
   "type": "object",
   "required": [

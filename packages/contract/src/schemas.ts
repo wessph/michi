@@ -1,4 +1,4 @@
-// Carrega todos os schemas v1.2.1 num Ajv 2020-12 em modo estrito.
+// Carrega todos os schemas v1.3.0 num Ajv 2020-12 em modo estrito.
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -11,7 +11,7 @@ const Ajv2020 = requireCjs('ajv/dist/2020.js').default as typeof Ajv2020Type;
 const addFormats = requireCjs('ajv-formats').default as (a: Ajv2020Type) => void;
 
 export const SCHEMA_DIR = join(dirname(fileURLToPath(import.meta.url)), '..', 'schemas');
-export const SCHEMA_BASE = 'https://michi.local/schemas/v1.2.1/';
+export const SCHEMA_BASE = 'https://michi.local/schemas/v1.3.0/';
 
 function listSchemaFiles(dir: string): string[] {
   return readdirSync(dir).flatMap((f) => {

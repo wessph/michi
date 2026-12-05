@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://michi.local/schemas/v1.2.1/pedagogy/kanji.schema.json",
+  "$id": "https://michi.local/schemas/v1.3.0/pedagogy/kanji.schema.json",
   "title": "KanjiItem",
   "type": "object",
   "allOf": [

@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://michi.local/schemas/v1.2.1/common/enums.schema.json",
-  "title": "Enums oficiais v1.2.1",
+  "$id": "https://michi.local/schemas/v1.3.0/common/enums.schema.json",
+  "title": "Enums oficiais v1.3.0",
   "$defs": {
     "ContentType": {
       "type": "string",
@@ -46,6 +46,9 @@
       "type": "string",
       "enum": [
         "N5",
+        "N4",
+        "N3",
+        "N2",
         "BASIC_SUPPORT"
       ]
     },
@@ -53,6 +56,9 @@
       "type": "string",
       "enum": [
         "N5_REFERENCE",
+        "N4_REFERENCE",
+        "N3_REFERENCE",
+        "N2_REFERENCE",
         "BASIC_NOT_CLASSIFIED",
         "OUT_OF_SCOPE",
         "UNCONFIRMED"
@@ -310,7 +316,10 @@
         "N5_PART_A",
         "N5_PART_B",
         "N5_PART_C",
-        "N5_MOCK"
+        "N5_MOCK",
+        "N4_MOCK",
+        "N3_MOCK",
+        "N2_MOCK"
       ]
     },
     "ExamSectionKind": {

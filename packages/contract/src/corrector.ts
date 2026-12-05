@@ -1,4 +1,4 @@
-// Corretor de referência v1.2.1. Ordem fixa (seção 5.4 do CONTRATO.md):
+// Corretor de referência v1.3.0. Ordem fixa (seção 5.4 do CONTRATO.md):
 // 1 portão de modalidade → 2 normalização e pontuação → 3 portão de escrita → 4 resposta exata →
 // 5 variantes proibidas → 6 variantes aceitas → 7 slots → 8 ortografia → 9 revisão humana.
 import type {
@@ -11,7 +11,7 @@ import { aggregateTarget, evaluateSlot } from './slots.ts';
 import { validateExerciseSemantics } from './semantics.ts';
 import { countKatakana, editDistance, isKanjiChar, isKatakanaChar, kanjiSet, latinRuns, toHiragana } from './text.ts';
 
-export const CONTRACT_VERSION = '1.2.1' as const;
+export const CONTRACT_VERSION = '1.3.0' as const;
 
 export type GateErrorCode =
   | 'IME_COMPOSITION_INCOMPLETE'

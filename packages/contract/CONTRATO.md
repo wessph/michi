@@ -12,7 +12,12 @@
 
 ---
 
-## 0. O que mudou da 1.2.0 para a 1.2.1
+## 0. O que mudou da 1.2.1 para a 1.3.0
+
+* Níveis acima do N5 (módulos 5 a 7 e trilha de kanji): `LevelScope` ganha `N4`, `N3` e `N2`; `JlptAlignment` ganha `N4_REFERENCE`, `N3_REFERENCE` e `N2_REFERENCE`; `ExamKind` ganha `N4_MOCK`, `N3_MOCK` e `N2_MOCK`.
+* `contract_version` passa a ser `1.3.0` em todos os schemas. Mudança só aditiva; a normalização continua `jp-norm-v1.2.0`.
+
+## 0a. O que mudou da 1.2.0 para a 1.2.1
 
 * `module_code` (lição e prova) aceita também `N5_COMPLEMENT`, o complemento do N5 que vem depois do Módulo 4. Padrão: `^(M[0-9]+(_COMPLEMENT)?|N5_COMPLEMENT)$`.
 * `contract_version` passa a ser `1.2.1` em todos os schemas. A normalização não mudou e continua `jp-norm-v1.2.0`.

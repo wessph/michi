@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://michi.local/schemas/v1.2.1/correction/error-detail.schema.json",
+  "$id": "https://michi.local/schemas/v1.3.0/correction/error-detail.schema.json",
   "title": "CorrectionErrorDetail",
   "type": "object",
   "required": [

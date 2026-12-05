@@ -182,7 +182,7 @@ describe('Modelos novos da v1.2', () => {
 });
 
 
-describe('1.2.1: module_code', () => {
+describe('1.3.0: module_code', () => {
   it.each([['M0', true], ['M1', true], ['M3_COMPLEMENT', true], ['N5_COMPLEMENT', true], ['N4', false], ['m1', false]])('%s → %s', async (code, ok) => {
     const { validate } = await import('../src/schemas.ts');
     const { baseContent } = await import('./fixtures.ts');

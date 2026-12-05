@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://michi.local/schemas/v1.2.1/correction/slot-evaluation.schema.json",
+  "$id": "https://michi.local/schemas/v1.3.0/correction/slot-evaluation.schema.json",
   "title": "SlotEvaluationResult",
   "type": "object",
   "required": [

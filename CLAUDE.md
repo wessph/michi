@@ -27,7 +27,7 @@ docker compose -f docker-compose.prod.yml up -d --build   # production (server o
 
 ## Architecture (details: `context/arquitetura.md`)
 
-* `packages/contract` — `@michi/contract` 1.2.1, the single source of truth: JSON Schemas, generated types, normalizer, deterministic corrector (kuromoji), governance, FSRS, DTOs, tutor filters. ESM, compiled to `dist/`.
+* `packages/contract` — `@michi/contract` 1.3.0, the single source of truth: JSON Schemas, generated types, normalizer, deterministic corrector (kuromoji), governance, FSRS, DTOs, tutor filters. ESM, compiled to `dist/`.
 * `packages/content` — content authored in TypeScript (deterministic UUIDs from canonical keys) → `content/*.json`.
 * `apps/api` — NestJS (SWC → CJS, loads the ESM contract via `require(esm)`), Drizzle + Postgres 17. Schema `src/db/schema.ts`, importer `src/content/importer.ts`.
 * `apps/web` — React 19 + Vite, PWA. Design tokens in `context/design-system/tokens.css`; rules in `context/design-system.md`.

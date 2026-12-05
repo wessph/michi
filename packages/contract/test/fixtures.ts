@@ -11,7 +11,7 @@ export function baseContent(contentType: string, extra: Record<string, unknown> 
     id: randomUUID(), canonical_key: 'n5-test-item-001', content_type: contentType, title: 'Item de teste',
     level_scope: ['N5'], jlpt_alignment: 'N5_REFERENCE', workflow_status: 'AI_GENERATED',
     linguistic_review_status: 'NOT_REVIEWED', pedagogical_review_status: 'NOT_REVIEWED', publication_authorized: false,
-    allowed_environments: ['PRIVATE_PROTOTYPE'], content_version: 1, contract_version: '1.2.1', source_ids: ['src-ai'],
+    allowed_environments: ['PRIVATE_PROTOTYPE'], content_version: 1, contract_version: '1.3.0', source_ids: ['src-ai'],
     prerequisite_ids: [], created_at: iso, updated_at: iso, created_by: 'ai', ...extra,
   };
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://michi.local/schemas/v1.2.1/correction/correction-result.schema.json",
+  "$id": "https://michi.local/schemas/v1.3.0/correction/correction-result.schema.json",
   "title": "CorrectionResult",
   "type": "object",
   "required": [
@@ -46,7 +46,7 @@
       "minLength": 1
     },
     "contract_version": {
-      "const": "1.2.1"
+      "const": "1.3.0"
     },
     "normalization_profile": {
       "const": "jp-norm-v1.2.0"

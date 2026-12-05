@@ -8,7 +8,7 @@ import type {
 
 const NAMESPACE = 'michi-content-v1';
 export const CREATED_AT = '2026-12-04T12:00:00.000Z';
-export const CONTRACT = '1.2.1' as const;
+export const CONTRACT = '1.3.0' as const;
 
 /** Deterministic UUID v5-style id (SHA-1 of namespace + key). */
 export function uid(key: string): string {

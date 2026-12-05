@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://michi.local/schemas/v1.2.1/exercises/exercise-definition.schema.json",
+  "$id": "https://michi.local/schemas/v1.3.0/exercises/exercise-definition.schema.json",
   "title": "ExerciseDefinition",
   "type": "object",
   "allOf": [

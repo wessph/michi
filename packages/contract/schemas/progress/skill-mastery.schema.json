@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://michi.local/schemas/v1.2.1/progress/skill-mastery.schema.json",
+  "$id": "https://michi.local/schemas/v1.3.0/progress/skill-mastery.schema.json",
   "title": "SkillMastery",
   "type": "object",
   "required": [

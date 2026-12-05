@@ -7,7 +7,7 @@ Maintained with Claude Code: see [`CLAUDE.md`](CLAUDE.md) and the agentic workfl
 
 | Folder | What it is |
 |---|---|
-| `packages/contract` | Data contract v1.2.1: JSON Schemas, generated types, reference corrector and tests. See `packages/contract/CONTRATO.md` (pt-BR). |
+| `packages/contract` | Data contract v1.3.0: JSON Schemas, generated types, reference corrector and tests. See `packages/contract/CONTRATO.md` (pt-BR). |
 | `apps/api` | NestJS back end (Postgres 17 + Drizzle, kuromoji analyzer, content importer) |
 | `apps/web` | React + Vite front end |
 | `content/` | Versioned course content (JSON validated by the contract), imported with `pnpm content:import` |

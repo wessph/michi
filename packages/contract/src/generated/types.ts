@@ -5,8 +5,8 @@ export type ContentType = 'GRAMMAR' | 'VOCABULARY' | 'KANJI' | 'KANA' | 'LESSON'
 export type WorkflowStatus = 'AI_GENERATED' | 'SELF_CHECKED' | 'CHANGES_REQUIRED' | 'APPROVED';
 export type ReviewDimensionStatus = 'NOT_REVIEWED' | 'PASSED' | 'CHANGES_REQUIRED';
 export type PublicationEnvironment = 'PRIVATE_PROTOTYPE' | 'EDUCATIONAL_INTERNAL' | 'PUBLIC_DISTRIBUTION';
-export type LevelScope = 'N5' | 'BASIC_SUPPORT';
-export type JlptAlignment = 'N5_REFERENCE' | 'BASIC_NOT_CLASSIFIED' | 'OUT_OF_SCOPE' | 'UNCONFIRMED';
+export type LevelScope = 'N5' | 'N4' | 'N3' | 'N2' | 'BASIC_SUPPORT';
+export type JlptAlignment = 'N5_REFERENCE' | 'N4_REFERENCE' | 'N3_REFERENCE' | 'N2_REFERENCE' | 'BASIC_NOT_CLASSIFIED' | 'OUT_OF_SCOPE' | 'UNCONFIRMED';
 export type PartOfSpeech = 'NOUN' | 'VERB' | 'I_ADJECTIVE' | 'NA_ADJECTIVE' | 'ADVERB' | 'PARTICLE' | 'PRONOUN' | 'COUNTER' | 'CONJUNCTION' | 'EXPRESSION' | 'AUXILIARY';
 export type VerbClass = 'GODAN' | 'ICHIDAN' | 'IRREGULAR';
 export type UsageScope = 'PRIVATE_ONLY' | 'ATTRIBUTION_REQUIRED' | 'LICENSED' | 'PERMISSION_REQUIRED' | 'UNKNOWN';
@@ -30,7 +30,7 @@ export type RubricType = 'PRODUCTION_RUBRIC' | 'RECOGNITION_RUBRIC' | 'MULTIPLE_
 export type SrsCardState = 'NEW' | 'LEARNING' | 'REVIEW' | 'RELEARNING';
 export type SrsRating = 'AGAIN' | 'HARD' | 'GOOD' | 'EASY';
 export type SrsRatingSource = 'SERVER_SUGGESTED' | 'LEARNER_SELF';
-export type ExamKind = 'MODULE_TEST' | 'BLOCK_REVIEW' | 'N5_PART_A' | 'N5_PART_B' | 'N5_PART_C' | 'N5_MOCK';
+export type ExamKind = 'MODULE_TEST' | 'BLOCK_REVIEW' | 'N5_PART_A' | 'N5_PART_B' | 'N5_PART_C' | 'N5_MOCK' | 'N4_MOCK' | 'N3_MOCK' | 'N2_MOCK';
 export type ExamSectionKind = 'KANA' | 'VOCABULARY' | 'GRAMMAR_READING' | 'READING' | 'LISTENING' | 'PRODUCTION';
 export type MasteryStatus = 'INSUFFICIENT_DATA' | 'LEARNING' | 'CONSOLIDATING' | 'MASTERED';
 export type ReviewBadge = 'REVIEWED' | 'NOT_REVIEWED';
@@ -80,8 +80,8 @@ title: string
 /**
  * @minItems 1
  */
-level_scope: ("N5" | "BASIC_SUPPORT")[]
-jlpt_alignment: ("N5_REFERENCE" | "BASIC_NOT_CLASSIFIED" | "OUT_OF_SCOPE" | "UNCONFIRMED")
+level_scope: ("N5" | "N4" | "N3" | "N2" | "BASIC_SUPPORT")[]
+jlpt_alignment: ("N5_REFERENCE" | "N4_REFERENCE" | "N3_REFERENCE" | "N2_REFERENCE" | "BASIC_NOT_CLASSIFIED" | "OUT_OF_SCOPE" | "UNCONFIRMED")
 workflow_status: ("AI_GENERATED" | "SELF_CHECKED" | "CHANGES_REQUIRED" | "APPROVED")
 linguistic_review_status: ("NOT_REVIEWED" | "PASSED" | "CHANGES_REQUIRED")
 pedagogical_review_status: ("NOT_REVIEWED" | "PASSED" | "CHANGES_REQUIRED")
@@ -91,7 +91,7 @@ publication_authorized: boolean
  */
 allowed_environments: ("PRIVATE_PROTOTYPE" | "EDUCATIONAL_INTERNAL" | "PUBLIC_DISTRIBUTION")[]
 content_version: number
-contract_version: "1.2.1"
+contract_version: "1.3.0"
 /**
  * @minItems 1
  */
@@ -422,7 +422,7 @@ attempt_id: string
 exercise_id: string
 content_version: number
 answer_policy_version: string
-contract_version: "1.2.1"
+contract_version: "1.3.0"
 normalization_profile: "jp-norm-v1.2.0"
 analyzer_profile: string
 unicode_version: string
@@ -474,7 +474,7 @@ learner_id: string
 exercise_id: string
 content_version: number
 answer_policy_version: string
-contract_version: "1.2.1"
+contract_version: "1.3.0"
 normalization_profile: "jp-norm-v1.2.0"
 analyzer_profile: string
 request: CorrectionRequest
@@ -527,7 +527,7 @@ scheduled_due_at: string
 }
 export type ExamDefinition = (BaseContentProperties & {
 content_type?: "EXAM"
-exam_kind: ("MODULE_TEST" | "BLOCK_REVIEW" | "N5_PART_A" | "N5_PART_B" | "N5_PART_C" | "N5_MOCK")
+exam_kind: ("MODULE_TEST" | "BLOCK_REVIEW" | "N5_PART_A" | "N5_PART_B" | "N5_PART_C" | "N5_MOCK" | "N4_MOCK" | "N3_MOCK" | "N2_MOCK")
 module_code?: string
 internal_pass_threshold: number
 /**
@@ -582,7 +582,7 @@ computed_at: string
 }
 export type TutorContext = {
 learner_id: string
-learner_scope: ("N5" | "BASIC_SUPPORT")
+learner_scope: ("N5" | "N4" | "N3" | "N2" | "BASIC_SUPPORT")
 environment: ("PRIVATE_PROTOTYPE" | "EDUCATIONAL_INTERNAL" | "PUBLIC_DISTRIBUTION")
 mode: ("EXPLAIN" | "CORRECT" | "ROLEPLAY" | "REVIEW")
 language: "pt-BR"
@@ -601,7 +601,7 @@ publication_authorized_required: boolean
 /**
  * @minItems 1
  */
-level_scope: ("N5" | "BASIC_SUPPORT")[]
+level_scope: ("N5" | "N4" | "N3" | "N2" | "BASIC_SUPPORT")[]
 }
 }
 export type TutorResponse = {

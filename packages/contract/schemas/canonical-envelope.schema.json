@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://michi.local/schemas/v1.2.1/canonical-envelope.schema.json",
-  "title": "Envelope canônico v1.2.1",
+  "$id": "https://michi.local/schemas/v1.3.0/canonical-envelope.schema.json",
+  "title": "Envelope canônico v1.3.0",
   "type": "object",
   "required": [
     "schema_type",
