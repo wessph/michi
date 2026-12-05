@@ -1,0 +1,163 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/exercises/accepted-variant.schema.json",
+  "title": "AcceptedVariant",
+  "type": "object",
+  "required": [
+    "variant_id",
+    "condition_pt",
+    "acceptance_condition",
+    "target_score_effect",
+    "authored_by"
+  ],
+  "properties": {
+    "variant_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "condition_pt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "acceptance_condition": {
+      "type": "object",
+      "required": [
+        "rule_type"
+      ],
+      "properties": {
+        "rule_type": {
+          "$ref": "../common/enums.schema.json#/$defs/AcceptanceRuleType"
+        },
+        "feature_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "requires_kanji_not_yet_taught": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^\\p{Script=Han}$"
+          },
+          "minItems": 1
+        },
+        "allowed_for_skills": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/enums.schema.json#/$defs/SkillType"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "type": "object",
+            "required": [
+              "rule_type"
+            ],
+            "properties": {
+              "rule_type": {
+                "const": "KANA_BEFORE_KANJI_TAUGHT"
+              }
+            }
+          },
+          "then": {
+            "type": "object",
+            "required": [
+              "requires_kanji_not_yet_taught"
+            ],
+            "properties": {
+              "requires_kanji_not_yet_taught": true
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "required": [
+              "rule_type"
+            ],
+            "properties": {
+              "rule_type": {
+                "const": "KATAKANA_AS_HIRAGANA"
+              }
+            }
+          },
+          "then": {
+            "type": "object",
+            "required": [
+              "allowed_for_skills"
+            ],
+            "properties": {
+              "allowed_for_skills": {
+                "items": {
+                  "not": {
+                    "const": "KANA"
+                  }
+                },
+                "type": "array"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "target_score_effect": {
+      "enum": [
+        "FULL",
+        "PARTIAL"
+      ]
+    },
+    "authored_by": {
+      "type": "string",
+      "minLength": 1
+    },
+    "approved_by": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "acceptance_condition"
+        ],
+        "properties": {
+          "acceptance_condition": {
+            "type": "object",
+            "required": [
+              "rule_type"
+            ],
+            "properties": {
+              "rule_type": {
+                "enum": [
+                  "OPTIONAL_TOPIC_OMISSION",
+                  "POLITE_VARIANT",
+                  "EXPLICIT_ALIAS"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "required": [
+          "text"
+        ],
+        "properties": {
+          "text": true
+        }
+      }
+    }
+  ]
+}

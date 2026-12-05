@@ -1,0 +1,15 @@
+{
+  "name": "michi",
+  "private": true,
+  "description": "Aplicação web de estudo de japonês em forma de trilha",
+  "scripts": {
+    "test": "pnpm -r test",
+    "build": "pnpm -r build",
+    "dev:api": "pnpm --filter @michi/api dev",
+    "dev:web": "pnpm --filter @michi/web dev",
+    "db:up": "docker compose up -d db",
+    "content:import": "pnpm --filter @michi/api build && pnpm --filter @michi/api content:import",
+    "db:migrate": "pnpm --filter @michi/api build && pnpm --filter @michi/api db:migrate"
+  },
+  "packageManager": "pnpm@10.26.2"
+}

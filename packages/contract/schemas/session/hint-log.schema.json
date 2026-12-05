@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/session/hint-log.schema.json",
+  "title": "HintLogEntry",
+  "type": "object",
+  "required": [
+    "id",
+    "learner_id",
+    "exercise_session_id",
+    "exercise_id",
+    "hint_index",
+    "opened_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "learner_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "exercise_session_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "exercise_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "hint_index": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "opened_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": false
+}

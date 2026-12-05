@@ -1,0 +1,175 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/exercises/answer-policy.schema.json",
+  "title": "AnswerPolicy",
+  "type": "object",
+  "required": [
+    "answer_policy_version",
+    "target_feature_ids",
+    "required_feature_ids",
+    "optional_feature_ids",
+    "target_slots",
+    "accepted_variants",
+    "forbidden_variants",
+    "orthography_mode",
+    "punctuation_mode",
+    "allowed_terminal_punctuation",
+    "spacing_mode",
+    "allowed_scripts",
+    "register",
+    "allow_llm_semantic_fallback",
+    "rubric"
+  ],
+  "properties": {
+    "answer_policy_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "target_feature_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "required_feature_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "optional_feature_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "target_slots": {
+      "type": "array",
+      "items": {
+        "$ref": "target-slot.schema.json"
+      }
+    },
+    "accepted_variants": {
+      "type": "array",
+      "items": {
+        "$ref": "accepted-variant.schema.json"
+      }
+    },
+    "forbidden_variants": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "orthography_mode": {
+      "$ref": "../common/enums.schema.json#/$defs/OrthographyMode"
+    },
+    "punctuation_mode": {
+      "$ref": "../common/enums.schema.json#/$defs/PunctuationMode"
+    },
+    "allowed_terminal_punctuation": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "。",
+          "？",
+          "！"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "spacing_mode": {
+      "$ref": "../common/enums.schema.json#/$defs/SpacingMode"
+    },
+    "allowed_scripts": {
+      "type": "array",
+      "items": {
+        "$ref": "../common/enums.schema.json#/$defs/AllowedScript"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "allowed_latin_tokens": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "register": {
+      "$ref": "../common/enums.schema.json#/$defs/RegisterType"
+    },
+    "allow_llm_semantic_fallback": {
+      "type": "boolean"
+    },
+    "rubric": {
+      "type": "object",
+      "required": [
+        "rubric_type",
+        "meaning_weight",
+        "target_grammar_weight",
+        "general_grammar_weight",
+        "orthography_weight"
+      ],
+      "properties": {
+        "rubric_type": {
+          "$ref": "../common/enums.schema.json#/$defs/RubricType"
+        },
+        "meaning_weight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "target_grammar_weight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "general_grammar_weight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "orthography_weight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "allowed_latin_tokens"
+        ],
+        "properties": {
+          "allowed_latin_tokens": true
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "allowed_scripts": {
+            "contains": {
+              "const": "LATIN_PROPER"
+            },
+            "type": "array"
+          }
+        }
+      }
+    }
+  ]
+}

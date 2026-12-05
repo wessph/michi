@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/pedagogy/kana.schema.json",
+  "title": "KanaItem",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../common/base-content.schema.json#/$defs/BaseContentProperties"
+    },
+    {
+      "$ref": "../common/base-content.schema.json#/$defs/Governance"
+    }
+  ],
+  "required": [
+    "character",
+    "script",
+    "kind",
+    "sound_reference_pt",
+    "minimal_pairs"
+  ],
+  "properties": {
+    "content_type": {
+      "const": "KANA"
+    },
+    "character": {
+      "type": "string",
+      "pattern": "^[\\p{Script=Hiragana}\\p{Script=Katakana}ー]{1,3}$"
+    },
+    "script": {
+      "$ref": "../common/enums.schema.json#/$defs/KanaScript"
+    },
+    "kind": {
+      "$ref": "../common/enums.schema.json#/$defs/KanaKind"
+    },
+    "sound_reference_pt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "romaji_reference": {
+      "type": "string",
+      "minLength": 1
+    },
+    "audio_asset_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "stroke_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "minimal_pairs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "word_a",
+          "word_b",
+          "meaning_a_pt",
+          "meaning_b_pt",
+          "contrast"
+        ],
+        "properties": {
+          "word_a": {
+            "type": "string",
+            "minLength": 1
+          },
+          "word_b": {
+            "type": "string",
+            "minLength": 1
+          },
+          "meaning_a_pt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "meaning_b_pt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "contrast": {
+            "$ref": "../common/enums.schema.json#/$defs/PhonologicalContrast"
+          },
+          "audio_a_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "audio_b_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "unevaluatedProperties": false
+}

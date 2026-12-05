@@ -1,0 +1,255 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/assessment/exam-definition.schema.json",
+  "title": "ExamDefinition",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../common/base-content.schema.json#/$defs/BaseContentProperties"
+    },
+    {
+      "$ref": "../common/base-content.schema.json#/$defs/Governance"
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "exam_kind"
+        ],
+        "properties": {
+          "exam_kind": {
+            "const": "N5_MOCK"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "sections": {
+            "minItems": 3,
+            "maxItems": 3,
+            "prefixItems": [
+              {
+                "type": "object",
+                "required": [
+                  "section_kind",
+                  "time_limit_minutes"
+                ],
+                "properties": {
+                  "section_kind": {
+                    "const": "VOCABULARY"
+                  },
+                  "time_limit_minutes": {
+                    "const": 20
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "required": [
+                  "section_kind",
+                  "time_limit_minutes"
+                ],
+                "properties": {
+                  "section_kind": {
+                    "const": "GRAMMAR_READING"
+                  },
+                  "time_limit_minutes": {
+                    "const": 40
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "required": [
+                  "section_kind",
+                  "time_limit_minutes"
+                ],
+                "properties": {
+                  "section_kind": {
+                    "const": "LISTENING"
+                  },
+                  "time_limit_minutes": {
+                    "const": 30
+                  }
+                }
+              }
+            ],
+            "type": "array"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "exam_kind"
+        ],
+        "properties": {
+          "exam_kind": {
+            "const": "N5_PART_C"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "sections": {
+            "allOf": [
+              {
+                "contains": {
+                  "type": "object",
+                  "required": [
+                    "section_kind"
+                  ],
+                  "properties": {
+                    "section_kind": {
+                      "const": "READING"
+                    }
+                  }
+                },
+                "type": "array"
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "required": [
+                    "section_kind"
+                  ],
+                  "properties": {
+                    "section_kind": {
+                      "const": "LISTENING"
+                    }
+                  }
+                },
+                "type": "array"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "exam_kind"
+        ],
+        "properties": {
+          "exam_kind": {
+            "enum": [
+              "MODULE_TEST",
+              "BLOCK_REVIEW"
+            ]
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "required": [
+          "module_code"
+        ],
+        "properties": {
+          "module_code": true
+        }
+      }
+    }
+  ],
+  "required": [
+    "exam_kind",
+    "internal_pass_threshold",
+    "sections",
+    "official_score_disclaimer_pt"
+  ],
+  "properties": {
+    "content_type": {
+      "const": "EXAM"
+    },
+    "exam_kind": {
+      "$ref": "../common/enums.schema.json#/$defs/ExamKind"
+    },
+    "module_code": {
+      "type": "string",
+      "pattern": "^(M[0-9]+(_COMPLEMENT)?|N5_COMPLEMENT)$"
+    },
+    "internal_pass_threshold": {
+      "type": "number",
+      "minimum": 0.5,
+      "maximum": 1
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "section_id",
+          "section_kind",
+          "title_pt",
+          "time_limit_minutes",
+          "exercise_ids",
+          "reported_separately"
+        ],
+        "properties": {
+          "section_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "section_kind": {
+            "$ref": "../common/enums.schema.json#/$defs/ExamSectionKind"
+          },
+          "title_pt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "time_limit_minutes": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 120
+          },
+          "exercise_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "reported_separately": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "type": "object",
+              "required": [
+                "section_kind"
+              ],
+              "properties": {
+                "section_kind": {
+                  "const": "LISTENING"
+                }
+              }
+            },
+            "then": {
+              "type": "object",
+              "properties": {
+                "reported_separately": {
+                  "const": true
+                }
+              }
+            }
+          }
+        ]
+      },
+      "minItems": 1
+    },
+    "official_score_disclaimer_pt": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "unevaluatedProperties": false
+}

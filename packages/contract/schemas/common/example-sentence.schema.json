@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/common/example-sentence.schema.json",
+  "title": "ExampleSentence",
+  "type": "object",
+  "required": [
+    "id",
+    "ja",
+    "reading_kana",
+    "pt",
+    "source_ids"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ja": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reading_kana": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "notes_pt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "audio_asset_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": false
+}

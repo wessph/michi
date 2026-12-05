@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/exercises/learner-exercise-dto.schema.json",
+  "title": "LearnerExerciseDTO",
+  "type": "object",
+  "required": [
+    "exercise_id",
+    "content_version",
+    "lesson_id",
+    "exercise_type",
+    "prompt_direction",
+    "target_skill",
+    "allowed_input_modes",
+    "allow_romaji_hint",
+    "total_hints_available",
+    "review_badge"
+  ],
+  "properties": {
+    "exercise_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "content_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "lesson_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "exercise_type": {
+      "$ref": "../common/enums.schema.json#/$defs/ExerciseType"
+    },
+    "prompt_direction": {
+      "$ref": "../common/enums.schema.json#/$defs/PromptDirection"
+    },
+    "prompt_pt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "prompt_ja": {
+      "type": "string",
+      "minLength": 1
+    },
+    "context_pt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_skill": {
+      "$ref": "../common/enums.schema.json#/$defs/SkillType"
+    },
+    "allowed_input_modes": {
+      "type": "array",
+      "items": {
+        "$ref": "../common/enums.schema.json#/$defs/InputMode"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "allow_romaji_hint": {
+      "type": "boolean"
+    },
+    "options": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "text"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 2
+    },
+    "shuffled_tokens": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 2
+    },
+    "audio": {
+      "$ref": "learner-audio-dto.schema.json"
+    },
+    "text": {
+      "$ref": "learner-text-dto.schema.json"
+    },
+    "total_hints_available": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "review_badge": {
+      "$ref": "../common/enums.schema.json#/$defs/ReviewBadge"
+    }
+  },
+  "additionalProperties": false
+}

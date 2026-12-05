@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/pedagogy/lesson.schema.json",
+  "title": "LessonItem",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../common/base-content.schema.json#/$defs/BaseContentProperties"
+    },
+    {
+      "$ref": "../common/base-content.schema.json#/$defs/Governance"
+    }
+  ],
+  "required": [
+    "module_code",
+    "sequence",
+    "learning_objectives_pt",
+    "estimated_minutes",
+    "content_item_ids",
+    "exercise_ids"
+  ],
+  "properties": {
+    "content_type": {
+      "const": "LESSON"
+    },
+    "module_code": {
+      "type": "string",
+      "pattern": "^(M[0-9]+(_COMPLEMENT)?|N5_COMPLEMENT)$"
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "learning_objectives_pt": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "estimated_minutes": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 90
+    },
+    "content_item_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "exercise_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "is_transition_content": {
+      "type": "boolean"
+    }
+  },
+  "unevaluatedProperties": false
+}

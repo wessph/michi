@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/correction/slot-evaluation.schema.json",
+  "title": "SlotEvaluationResult",
+  "type": "object",
+  "required": [
+    "slot_id",
+    "role",
+    "status",
+    "required",
+    "expected_texts",
+    "analysis_fallback"
+  ],
+  "properties": {
+    "slot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "role": {
+      "$ref": "../common/enums.schema.json#/$defs/SlotRole"
+    },
+    "status": {
+      "$ref": "../common/enums.schema.json#/$defs/SlotEvaluationStatus"
+    },
+    "required": {
+      "type": "boolean"
+    },
+    "found_text": {
+      "type": "string"
+    },
+    "expected_texts": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "token_start_index": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "token_end_index": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "analysis_fallback": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "required"
+        ],
+        "properties": {
+          "required": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "not": {
+              "const": "SKIPPED_OPTIONAL"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

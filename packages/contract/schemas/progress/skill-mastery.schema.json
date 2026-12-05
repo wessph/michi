@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/progress/skill-mastery.schema.json",
+  "title": "SkillMastery",
+  "type": "object",
+  "required": [
+    "learner_id",
+    "skill_type",
+    "attempts",
+    "recent_accuracy",
+    "retention_estimate",
+    "mastery_index",
+    "status",
+    "computed_at"
+  ],
+  "properties": {
+    "learner_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "skill_type": {
+      "$ref": "../common/enums.schema.json#/$defs/SkillType"
+    },
+    "attempts": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "recent_accuracy": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "retention_estimate": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "mastery_index": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "status": {
+      "$ref": "../common/enums.schema.json#/$defs/MasteryStatus"
+    },
+    "computed_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "attempts"
+        ],
+        "properties": {
+          "attempts": {
+            "maximum": 9,
+            "type": "number"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "const": "INSUFFICIENT_DATA"
+          },
+          "mastery_index": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "not": {
+              "const": "INSUFFICIENT_DATA"
+            }
+          },
+          "mastery_index": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  ]
+}

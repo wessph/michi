@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/correction/learner-attempt.schema.json",
+  "title": "LearnerAttempt",
+  "type": "object",
+  "required": [
+    "id",
+    "learner_id",
+    "exercise_id",
+    "content_version",
+    "answer_policy_version",
+    "contract_version",
+    "normalization_profile",
+    "analyzer_profile",
+    "request",
+    "result",
+    "created_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "learner_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "exercise_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "content_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "answer_policy_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contract_version": {
+      "const": "1.2.1"
+    },
+    "normalization_profile": {
+      "const": "jp-norm-v1.2.0"
+    },
+    "analyzer_profile": {
+      "type": "string",
+      "minLength": 1
+    },
+    "request": {
+      "$ref": "correction-request.schema.json"
+    },
+    "result": {
+      "$ref": "correction-result.schema.json"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": false
+}

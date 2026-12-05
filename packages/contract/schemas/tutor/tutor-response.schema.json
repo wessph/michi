@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/tutor/tutor-response.schema.json",
+  "title": "TutorResponse",
+  "type": "object",
+  "required": [
+    "intent",
+    "answer_pt",
+    "explanation_pt",
+    "grammar_status",
+    "scope_status",
+    "confidence",
+    "evidence_refs",
+    "unreviewed_evidence",
+    "suggested_next_step"
+  ],
+  "properties": {
+    "intent": {
+      "$ref": "../common/enums.schema.json#/$defs/TutorIntent"
+    },
+    "answer_pt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "judgment": {
+      "$ref": "../common/enums.schema.json#/$defs/ResultCode"
+    },
+    "corrected_japanese": {
+      "type": "string",
+      "minLength": 1
+    },
+    "explanation_pt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "grammar_status": {
+      "enum": [
+        "APPROVED_CONTENT",
+        "UNREVIEWED_CONTENT",
+        "INSUFFICIENT_EVIDENCE"
+      ]
+    },
+    "scope_status": {
+      "enum": [
+        "ALREADY_STUDIED",
+        "NEW_CONTENT",
+        "OUT_OF_SCOPE"
+      ]
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "unreviewed_evidence": {
+      "type": "boolean"
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "content_item_id",
+          "content_version",
+          "title",
+          "workflow_status"
+        ],
+        "properties": {
+          "content_item_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "content_version": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "workflow_status": {
+            "$ref": "../common/enums.schema.json#/$defs/WorkflowStatus"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "suggested_next_step": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "evidence_refs"
+        ],
+        "properties": {
+          "evidence_refs": {
+            "contains": {
+              "type": "object",
+              "required": [
+                "workflow_status"
+              ],
+              "properties": {
+                "workflow_status": {
+                  "not": {
+                    "const": "APPROVED"
+                  }
+                }
+              }
+            },
+            "type": "array"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "unreviewed_evidence": {
+            "const": true
+          },
+          "grammar_status": {
+            "not": {
+              "const": "APPROVED_CONTENT"
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "grammar_status"
+        ],
+        "properties": {
+          "grammar_status": {
+            "enum": [
+              "APPROVED_CONTENT",
+              "UNREVIEWED_CONTENT"
+            ]
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "evidence_refs": {
+            "minItems": 1,
+            "type": "array"
+          }
+        }
+      }
+    }
+  ]
+}

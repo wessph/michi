@@ -1,0 +1,425 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/common/enums.schema.json",
+  "title": "Enums oficiais v1.2.1",
+  "$defs": {
+    "ContentType": {
+      "type": "string",
+      "enum": [
+        "GRAMMAR",
+        "VOCABULARY",
+        "KANJI",
+        "KANA",
+        "LESSON",
+        "EXERCISE",
+        "TEXT",
+        "AUDIO",
+        "EXAM"
+      ]
+    },
+    "WorkflowStatus": {
+      "type": "string",
+      "enum": [
+        "AI_GENERATED",
+        "SELF_CHECKED",
+        "CHANGES_REQUIRED",
+        "APPROVED"
+      ]
+    },
+    "ReviewDimensionStatus": {
+      "type": "string",
+      "enum": [
+        "NOT_REVIEWED",
+        "PASSED",
+        "CHANGES_REQUIRED"
+      ]
+    },
+    "PublicationEnvironment": {
+      "type": "string",
+      "enum": [
+        "PRIVATE_PROTOTYPE",
+        "EDUCATIONAL_INTERNAL",
+        "PUBLIC_DISTRIBUTION"
+      ]
+    },
+    "LevelScope": {
+      "type": "string",
+      "enum": [
+        "N5",
+        "BASIC_SUPPORT"
+      ]
+    },
+    "JlptAlignment": {
+      "type": "string",
+      "enum": [
+        "N5_REFERENCE",
+        "BASIC_NOT_CLASSIFIED",
+        "OUT_OF_SCOPE",
+        "UNCONFIRMED"
+      ]
+    },
+    "PartOfSpeech": {
+      "type": "string",
+      "enum": [
+        "NOUN",
+        "VERB",
+        "I_ADJECTIVE",
+        "NA_ADJECTIVE",
+        "ADVERB",
+        "PARTICLE",
+        "PRONOUN",
+        "COUNTER",
+        "CONJUNCTION",
+        "EXPRESSION",
+        "AUXILIARY"
+      ]
+    },
+    "VerbClass": {
+      "type": "string",
+      "enum": [
+        "GODAN",
+        "ICHIDAN",
+        "IRREGULAR"
+      ]
+    },
+    "UsageScope": {
+      "type": "string",
+      "enum": [
+        "PRIVATE_ONLY",
+        "ATTRIBUTION_REQUIRED",
+        "LICENSED",
+        "PERMISSION_REQUIRED",
+        "UNKNOWN"
+      ]
+    },
+    "SourceType": {
+      "type": "string",
+      "enum": [
+        "BOOK",
+        "WEBSITE",
+        "VIDEO",
+        "AUDIO",
+        "ORIGINAL_AI",
+        "TEACHER"
+      ]
+    },
+    "SkillType": {
+      "type": "string",
+      "enum": [
+        "KANA",
+        "KANJI_RECOGNITION",
+        "READING",
+        "MEANING",
+        "GRAMMAR",
+        "PRODUCTION",
+        "LISTENING"
+      ]
+    },
+    "PromptDirection": {
+      "type": "string",
+      "enum": [
+        "KANJI_TO_READING",
+        "KANJI_TO_MEANING",
+        "MEANING_TO_JP",
+        "AUDIO_TO_MEANING",
+        "AUDIO_TO_WRITING",
+        "JP_TO_PT",
+        "CONTEXT_TO_JP",
+        "JP_TRANSFORM"
+      ]
+    },
+    "ExerciseType": {
+      "type": "string",
+      "enum": [
+        "KANA_RECOGNITION",
+        "KANJI_READING",
+        "VOCABULARY_CONTEXT",
+        "PARTICLE_CLOZE",
+        "GRAMMAR_SELECTION",
+        "SENTENCE_ORDERING",
+        "JP_PRODUCTION",
+        "JP_COMPREHENSION",
+        "LISTENING_CHOICE",
+        "LISTENING_RESPONSE",
+        "TEXT_INFORMATION_RETRIEVAL",
+        "FREE_RESPONSE"
+      ]
+    },
+    "InputMode": {
+      "type": "string",
+      "enum": [
+        "IME_JAPANESE",
+        "MULTIPLE_CHOICE",
+        "TOKEN_ORDER",
+        "TEXT_LATIN_ALLOWED"
+      ]
+    },
+    "RegisterType": {
+      "type": "string",
+      "enum": [
+        "STANDARD_POLITE",
+        "PLAIN",
+        "CASUAL",
+        "CONTEXTUAL"
+      ]
+    },
+    "OrthographyMode": {
+      "type": "string",
+      "enum": [
+        "STRICT",
+        "TEACHING_FLEXIBLE",
+        "READING_ONLY"
+      ]
+    },
+    "PunctuationMode": {
+      "type": "string",
+      "enum": [
+        "OPTIONAL",
+        "STRICT",
+        "IGNORE_TERMINAL"
+      ]
+    },
+    "SpacingMode": {
+      "type": "string",
+      "enum": [
+        "IGNORE",
+        "PRESERVE_NORMALIZED"
+      ]
+    },
+    "AllowedScript": {
+      "type": "string",
+      "enum": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS",
+        "LATIN_PROPER"
+      ]
+    },
+    "SlotRole": {
+      "type": "string",
+      "enum": [
+        "TOPIC_PARTICLE",
+        "SUBJECT_PARTICLE",
+        "OBJECT_PARTICLE",
+        "TIME_PARTICLE",
+        "DESTINATION_PARTICLE",
+        "LOCATION_ACTION_PARTICLE",
+        "COMPANION_PARTICLE",
+        "POSSESSIVE_PARTICLE",
+        "VERB_CONJUGATION",
+        "ADJECTIVE_CONJUGATION",
+        "CUSTOM_GRAMMAR_SLOT"
+      ]
+    },
+    "SlotValidationMode": {
+      "type": "string",
+      "enum": [
+        "MORPHOLOGICAL",
+        "EXACT_TOKEN",
+        "INFLECTION"
+      ]
+    },
+    "AmbiguityPolicy": {
+      "type": "string",
+      "enum": [
+        "NEEDS_REVIEW",
+        "FAIL_TARGET"
+      ]
+    },
+    "SlotEvaluationStatus": {
+      "type": "string",
+      "enum": [
+        "PASSED",
+        "PARTICLE_OMITTED",
+        "PARTICLE_ERROR",
+        "CONJUGATION_ERROR",
+        "AMBIGUOUS_ANCHOR",
+        "UNMATCHED_STRUCTURE",
+        "SKIPPED_OPTIONAL"
+      ]
+    },
+    "ResultCode": {
+      "type": "string",
+      "enum": [
+        "EXACT_MATCH",
+        "VALID_VARIANT",
+        "PARTICLE_ERROR",
+        "PARTICLE_OMITTED",
+        "CONJUGATION_ERROR",
+        "LEXICAL_ERROR",
+        "ORTHOGRAPHY_ERROR",
+        "READING_ERROR",
+        "WORD_ORDER_ERROR",
+        "CONTEXT_MISMATCH",
+        "OUT_OF_SCOPE_FORM",
+        "TYPO_ONLY",
+        "INCOMPLETE",
+        "NEEDS_REVIEW"
+      ]
+    },
+    "AcceptanceRuleType": {
+      "type": "string",
+      "enum": [
+        "OPTIONAL_TOPIC_OMISSION",
+        "KANA_BEFORE_KANJI_TAUGHT",
+        "KATAKANA_AS_HIRAGANA",
+        "POLITE_VARIANT",
+        "EXPLICIT_ALIAS"
+      ]
+    },
+    "RubricType": {
+      "type": "string",
+      "enum": [
+        "PRODUCTION_RUBRIC",
+        "RECOGNITION_RUBRIC",
+        "MULTIPLE_CHOICE_RUBRIC",
+        "FREE_RESPONSE_RUBRIC"
+      ]
+    },
+    "SrsCardState": {
+      "type": "string",
+      "enum": [
+        "NEW",
+        "LEARNING",
+        "REVIEW",
+        "RELEARNING"
+      ]
+    },
+    "SrsRating": {
+      "type": "string",
+      "enum": [
+        "AGAIN",
+        "HARD",
+        "GOOD",
+        "EASY"
+      ]
+    },
+    "SrsRatingSource": {
+      "type": "string",
+      "enum": [
+        "SERVER_SUGGESTED",
+        "LEARNER_SELF"
+      ]
+    },
+    "ExamKind": {
+      "type": "string",
+      "enum": [
+        "MODULE_TEST",
+        "BLOCK_REVIEW",
+        "N5_PART_A",
+        "N5_PART_B",
+        "N5_PART_C",
+        "N5_MOCK"
+      ]
+    },
+    "ExamSectionKind": {
+      "type": "string",
+      "enum": [
+        "KANA",
+        "VOCABULARY",
+        "GRAMMAR_READING",
+        "READING",
+        "LISTENING",
+        "PRODUCTION"
+      ]
+    },
+    "MasteryStatus": {
+      "type": "string",
+      "enum": [
+        "INSUFFICIENT_DATA",
+        "LEARNING",
+        "CONSOLIDATING",
+        "MASTERED"
+      ]
+    },
+    "ReviewBadge": {
+      "type": "string",
+      "enum": [
+        "REVIEWED",
+        "NOT_REVIEWED"
+      ]
+    },
+    "TutorMode": {
+      "type": "string",
+      "enum": [
+        "EXPLAIN",
+        "CORRECT",
+        "ROLEPLAY",
+        "REVIEW"
+      ]
+    },
+    "TutorIntent": {
+      "type": "string",
+      "enum": [
+        "EXPLANATION",
+        "CORRECTION",
+        "PRACTICE",
+        "OUT_OF_SCOPE"
+      ]
+    },
+    "KanaScript": {
+      "type": "string",
+      "enum": [
+        "HIRAGANA",
+        "KATAKANA"
+      ]
+    },
+    "KanaKind": {
+      "type": "string",
+      "enum": [
+        "BASIC",
+        "DAKUTEN",
+        "HANDAKUTEN",
+        "YOON",
+        "SOKUON",
+        "LONG_VOWEL",
+        "SYLLABIC_N"
+      ]
+    },
+    "PhonologicalContrast": {
+      "type": "string",
+      "enum": [
+        "SOKUON",
+        "LONG_VOWEL",
+        "DAKUTEN",
+        "YOON",
+        "SYLLABIC_N",
+        "PITCH_NOT_GRADED"
+      ]
+    },
+    "TextBand": {
+      "type": "string",
+      "enum": [
+        "SENTENCE",
+        "DIALOGUE",
+        "SHORT_80",
+        "MEDIUM_250",
+        "NOTICE_250"
+      ]
+    },
+    "RecordingType": {
+      "type": "string",
+      "enum": [
+        "NATIVE",
+        "TEACHER",
+        "TTS"
+      ]
+    },
+    "SpeedLabel": {
+      "type": "string",
+      "enum": [
+        "NATURAL",
+        "SLOW"
+      ]
+    },
+    "ReadingType": {
+      "type": "string",
+      "enum": [
+        "ON",
+        "KUN",
+        "SPECIAL"
+      ]
+    }
+  }
+}

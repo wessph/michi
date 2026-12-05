@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/pedagogy/vocabulary.schema.json",
+  "title": "VocabularyItem",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../common/base-content.schema.json#/$defs/BaseContentProperties"
+    },
+    {
+      "$ref": "../common/base-content.schema.json#/$defs/Governance"
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "part_of_speech"
+        ],
+        "properties": {
+          "part_of_speech": {
+            "const": "VERB"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "required": [
+          "verb_class"
+        ],
+        "properties": {
+          "verb_class": true
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "part_of_speech"
+        ],
+        "properties": {
+          "part_of_speech": {
+            "not": {
+              "const": "VERB"
+            }
+          }
+        }
+      },
+      "then": {
+        "not": {
+          "type": "object",
+          "required": [
+            "verb_class"
+          ],
+          "properties": {
+            "verb_class": true
+          }
+        }
+      }
+    }
+  ],
+  "required": [
+    "written_form",
+    "reading_kana",
+    "meanings_pt",
+    "part_of_speech",
+    "kanji_ids",
+    "examples"
+  ],
+  "properties": {
+    "content_type": {
+      "const": "VOCABULARY"
+    },
+    "written_form": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reading_kana": {
+      "type": "string",
+      "pattern": "^[\\p{Script=Hiragana}\\p{Script=Katakana}ー]+$"
+    },
+    "romaji": {
+      "type": "string",
+      "minLength": 1
+    },
+    "meanings_pt": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "part_of_speech": {
+      "$ref": "../common/enums.schema.json#/$defs/PartOfSpeech"
+    },
+    "verb_class": {
+      "$ref": "../common/enums.schema.json#/$defs/VerbClass"
+    },
+    "usage_notes": {
+      "type": "string",
+      "minLength": 1
+    },
+    "audio_asset_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kanji_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "examples": {
+      "type": "array",
+      "items": {
+        "$ref": "../common/example-sentence.schema.json"
+      }
+    }
+  },
+  "unevaluatedProperties": false
+}

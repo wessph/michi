@@ -1,0 +1,154 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/tutor/tutor-context.schema.json",
+  "title": "TutorContext",
+  "type": "object",
+  "required": [
+    "learner_id",
+    "learner_scope",
+    "environment",
+    "mode",
+    "language",
+    "completed_lesson_ids",
+    "studied_grammar_ids",
+    "studied_vocabulary_ids",
+    "introduced_kanji_ids",
+    "mastered_kanji_ids",
+    "recent_error_codes",
+    "retrieval_filter"
+  ],
+  "properties": {
+    "learner_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "learner_scope": {
+      "$ref": "../common/enums.schema.json#/$defs/LevelScope"
+    },
+    "environment": {
+      "$ref": "../common/enums.schema.json#/$defs/PublicationEnvironment"
+    },
+    "mode": {
+      "$ref": "../common/enums.schema.json#/$defs/TutorMode"
+    },
+    "language": {
+      "const": "pt-BR"
+    },
+    "completed_lesson_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "studied_grammar_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "studied_vocabulary_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "introduced_kanji_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "mastered_kanji_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "recent_error_codes": {
+      "type": "array",
+      "items": {
+        "$ref": "../common/enums.schema.json#/$defs/ResultCode"
+      }
+    },
+    "retrieval_filter": {
+      "type": "object",
+      "required": [
+        "allowed_workflow_statuses",
+        "publication_authorized_required",
+        "level_scope"
+      ],
+      "properties": {
+        "allowed_workflow_statuses": {
+          "type": "array",
+          "items": {
+            "allOf": [
+              {
+                "$ref": "../common/enums.schema.json#/$defs/WorkflowStatus"
+              },
+              {
+                "not": {
+                  "const": "CHANGES_REQUIRED"
+                }
+              }
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "publication_authorized_required": {
+          "type": "boolean"
+        },
+        "level_scope": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/enums.schema.json#/$defs/LevelScope"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "environment"
+        ],
+        "properties": {
+          "environment": {
+            "not": {
+              "const": "PRIVATE_PROTOTYPE"
+            }
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "retrieval_filter": {
+            "type": "object",
+            "properties": {
+              "allowed_workflow_statuses": {
+                "const": [
+                  "APPROVED"
+                ]
+              },
+              "publication_authorized_required": {
+                "const": true
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

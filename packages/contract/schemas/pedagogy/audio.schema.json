@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/pedagogy/audio.schema.json",
+  "title": "AudioAsset",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../common/base-content.schema.json#/$defs/BaseContentProperties"
+    },
+    {
+      "$ref": "../common/base-content.schema.json#/$defs/Governance"
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "recording_type"
+        ],
+        "properties": {
+          "recording_type": {
+            "const": "TTS"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "allowed_environments": {
+            "items": {
+              "const": "PRIVATE_PROTOTYPE"
+            },
+            "type": "array"
+          }
+        }
+      }
+    }
+  ],
+  "required": [
+    "storage_uri",
+    "duration_ms",
+    "language",
+    "speaker_description",
+    "recording_type",
+    "speed_label",
+    "script_ja",
+    "script_kana",
+    "translation_pt"
+  ],
+  "properties": {
+    "content_type": {
+      "const": "AUDIO"
+    },
+    "storage_uri": {
+      "type": "string",
+      "minLength": 1
+    },
+    "duration_ms": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "language": {
+      "const": "ja-JP"
+    },
+    "speaker_description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "recording_type": {
+      "$ref": "../common/enums.schema.json#/$defs/RecordingType"
+    },
+    "speed_label": {
+      "$ref": "../common/enums.schema.json#/$defs/SpeedLabel"
+    },
+    "script_ja": {
+      "type": "string",
+      "minLength": 1
+    },
+    "script_kana": {
+      "type": "string",
+      "minLength": 1
+    },
+    "translation_pt": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "unevaluatedProperties": false
+}

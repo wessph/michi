@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/common/source.schema.json",
+  "title": "SourceItem",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "source_type",
+    "creator_or_owner",
+    "url_or_reference",
+    "license_name",
+    "usage_scope",
+    "allowed_environments",
+    "checked_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_type": {
+      "$ref": "enums.schema.json#/$defs/SourceType"
+    },
+    "creator_or_owner": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url_or_reference": {
+      "type": "string",
+      "minLength": 1
+    },
+    "license_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "usage_scope": {
+      "$ref": "enums.schema.json#/$defs/UsageScope"
+    },
+    "allowed_environments": {
+      "type": "array",
+      "items": {
+        "$ref": "enums.schema.json#/$defs/PublicationEnvironment"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "permission_evidence": {
+      "type": "string",
+      "minLength": 1
+    },
+    "checked_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "usage_scope"
+        ],
+        "properties": {
+          "usage_scope": {
+            "const": "PERMISSION_REQUIRED"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "required": [
+          "permission_evidence"
+        ],
+        "properties": {
+          "permission_evidence": true
+        }
+      }
+    }
+  ]
+}

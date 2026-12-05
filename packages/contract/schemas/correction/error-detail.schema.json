@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/correction/error-detail.schema.json",
+  "title": "CorrectionErrorDetail",
+  "type": "object",
+  "required": [
+    "span",
+    "start_offset",
+    "end_offset",
+    "error_type",
+    "explanation_pt"
+  ],
+  "properties": {
+    "span": {
+      "type": "string"
+    },
+    "start_offset": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "end_offset": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "error_type": {
+      "$ref": "../common/enums.schema.json#/$defs/ResultCode"
+    },
+    "expected": {
+      "type": "string",
+      "minLength": 1
+    },
+    "slot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "explanation_pt": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "additionalProperties": false
+}

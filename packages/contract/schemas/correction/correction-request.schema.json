@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/correction/correction-request.schema.json",
+  "title": "CorrectionRequest",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "attempt_id",
+        "exercise_session_id",
+        "exercise_id",
+        "content_version",
+        "input_mode",
+        "client_submitted_at",
+        "raw_input",
+        "composition_completed"
+      ],
+      "properties": {
+        "attempt_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "exercise_session_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "exercise_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "content_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "client_submitted_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "input_mode": {
+          "const": "IME_JAPANESE"
+        },
+        "raw_input": {
+          "type": "string"
+        },
+        "composition_completed": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "attempt_id",
+        "exercise_session_id",
+        "exercise_id",
+        "content_version",
+        "input_mode",
+        "client_submitted_at",
+        "selected_option_id"
+      ],
+      "properties": {
+        "attempt_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "exercise_session_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "exercise_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "content_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "client_submitted_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "input_mode": {
+          "const": "MULTIPLE_CHOICE"
+        },
+        "selected_option_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "attempt_id",
+        "exercise_session_id",
+        "exercise_id",
+        "content_version",
+        "input_mode",
+        "client_submitted_at",
+        "ordered_tokens"
+      ],
+      "properties": {
+        "attempt_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "exercise_session_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "exercise_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "content_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "client_submitted_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "input_mode": {
+          "const": "TOKEN_ORDER"
+        },
+        "ordered_tokens": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "attempt_id",
+        "exercise_session_id",
+        "exercise_id",
+        "content_version",
+        "input_mode",
+        "client_submitted_at",
+        "raw_input"
+      ],
+      "properties": {
+        "attempt_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "exercise_session_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "exercise_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "content_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "client_submitted_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "input_mode": {
+          "const": "TEXT_LATIN_ALLOWED"
+        },
+        "raw_input": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  ]
+}

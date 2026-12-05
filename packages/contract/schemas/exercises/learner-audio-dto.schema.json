@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/exercises/learner-audio-dto.schema.json",
+  "title": "LearnerAudioDTO",
+  "type": "object",
+  "required": [
+    "audio_id",
+    "content_version",
+    "audio_url",
+    "duration_ms",
+    "speed_label",
+    "recording_type"
+  ],
+  "properties": {
+    "audio_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "content_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "audio_url": {
+      "type": "string",
+      "minLength": 1
+    },
+    "duration_ms": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "speed_label": {
+      "$ref": "../common/enums.schema.json#/$defs/SpeedLabel"
+    },
+    "recording_type": {
+      "$ref": "../common/enums.schema.json#/$defs/RecordingType"
+    },
+    "max_replays": {
+      "type": "integer",
+      "minimum": 1
+    }
+  },
+  "additionalProperties": false
+}

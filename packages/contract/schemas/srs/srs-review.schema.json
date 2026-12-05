@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/srs/srs-review.schema.json",
+  "title": "SrsReview",
+  "type": "object",
+  "required": [
+    "id",
+    "card_id",
+    "reviewed_at",
+    "rating",
+    "rating_source",
+    "response_time_ms",
+    "server_hints_used_count",
+    "was_answer_revealed",
+    "input_error_override",
+    "state_before",
+    "state_after",
+    "scheduled_due_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "card_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "attempt_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "reviewed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "rating": {
+      "$ref": "../common/enums.schema.json#/$defs/SrsRating"
+    },
+    "rating_source": {
+      "$ref": "../common/enums.schema.json#/$defs/SrsRatingSource"
+    },
+    "response_time_ms": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "server_hints_used_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "was_answer_revealed": {
+      "type": "boolean"
+    },
+    "input_error_override": {
+      "type": "boolean"
+    },
+    "result_code": {
+      "$ref": "../common/enums.schema.json#/$defs/ResultCode"
+    },
+    "state_before": {
+      "$ref": "../common/enums.schema.json#/$defs/SrsCardState"
+    },
+    "state_after": {
+      "$ref": "../common/enums.schema.json#/$defs/SrsCardState"
+    },
+    "scheduled_due_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "rating_source"
+        ],
+        "properties": {
+          "rating_source": {
+            "const": "SERVER_SUGGESTED"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "required": [
+          "attempt_id",
+          "result_code"
+        ],
+        "properties": {
+          "rating": {
+            "not": {
+              "const": "EASY"
+            }
+          },
+          "attempt_id": true,
+          "result_code": true
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "was_answer_revealed"
+        ],
+        "properties": {
+          "was_answer_revealed": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "rating": {
+            "const": "AGAIN"
+          }
+        }
+      }
+    }
+  ]
+}

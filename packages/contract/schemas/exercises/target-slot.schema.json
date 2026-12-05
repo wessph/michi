@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/exercises/target-slot.schema.json",
+  "title": "TargetSlot",
+  "type": "object",
+  "required": [
+    "slot_id",
+    "role",
+    "expected",
+    "required",
+    "validation_mode",
+    "ambiguity_policy"
+  ],
+  "properties": {
+    "slot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "role": {
+      "$ref": "../common/enums.schema.json#/$defs/SlotRole"
+    },
+    "expected": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "expected_kana": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "forbidden": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "required": {
+      "type": "boolean"
+    },
+    "preceding_anchor": {
+      "type": "string",
+      "minLength": 1
+    },
+    "preceding_anchor_kana": {
+      "type": "string",
+      "minLength": 1
+    },
+    "following_anchor": {
+      "type": "string",
+      "minLength": 1
+    },
+    "following_anchor_kana": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_lemma": {
+      "type": "string",
+      "minLength": 1
+    },
+    "validation_mode": {
+      "$ref": "../common/enums.schema.json#/$defs/SlotValidationMode"
+    },
+    "ambiguity_policy": {
+      "$ref": "../common/enums.schema.json#/$defs/AmbiguityPolicy"
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "role"
+        ],
+        "properties": {
+          "role": {
+            "enum": [
+              "TOPIC_PARTICLE",
+              "SUBJECT_PARTICLE",
+              "OBJECT_PARTICLE",
+              "TIME_PARTICLE",
+              "DESTINATION_PARTICLE",
+              "LOCATION_ACTION_PARTICLE",
+              "COMPANION_PARTICLE",
+              "POSSESSIVE_PARTICLE"
+            ]
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "validation_mode": {
+            "const": "MORPHOLOGICAL"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "role"
+        ],
+        "properties": {
+          "role": {
+            "enum": [
+              "VERB_CONJUGATION",
+              "ADJECTIVE_CONJUGATION"
+            ]
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "required": [
+          "target_lemma"
+        ],
+        "properties": {
+          "validation_mode": {
+            "const": "INFLECTION"
+          },
+          "target_lemma": true
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "role"
+        ],
+        "properties": {
+          "role": {
+            "const": "CUSTOM_GRAMMAR_SLOT"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "validation_mode": {
+            "enum": [
+              "EXACT_TOKEN",
+              "MORPHOLOGICAL"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

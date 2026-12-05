@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/pedagogy/grammar.schema.json",
+  "title": "GrammarPoint",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../common/base-content.schema.json#/$defs/BaseContentProperties"
+    },
+    {
+      "$ref": "../common/base-content.schema.json#/$defs/Governance"
+    }
+  ],
+  "required": [
+    "formation_rule",
+    "meaning_pt",
+    "usage_conditions",
+    "register",
+    "contrast_points",
+    "common_errors",
+    "examples"
+  ],
+  "properties": {
+    "content_type": {
+      "const": "GRAMMAR"
+    },
+    "formation_rule": {
+      "type": "string",
+      "minLength": 1
+    },
+    "meaning_pt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "usage_conditions": {
+      "type": "string",
+      "minLength": 1
+    },
+    "register": {
+      "$ref": "../common/enums.schema.json#/$defs/RegisterType"
+    },
+    "contrast_points": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "common_errors": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "examples": {
+      "type": "array",
+      "items": {
+        "$ref": "../common/example-sentence.schema.json"
+      },
+      "minItems": 1
+    }
+  },
+  "unevaluatedProperties": false
+}

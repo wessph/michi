@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/srs/srs-card.schema.json",
+  "title": "SrsCard",
+  "type": "object",
+  "required": [
+    "id",
+    "learner_id",
+    "content_item_id",
+    "skill_type",
+    "prompt_direction",
+    "scheduler",
+    "scheduler_version",
+    "desired_retention",
+    "due_at",
+    "stability",
+    "difficulty",
+    "elapsed_days",
+    "scheduled_days",
+    "learning_steps",
+    "reps",
+    "lapses",
+    "state"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "learner_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "content_item_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "skill_type": {
+      "$ref": "../common/enums.schema.json#/$defs/SkillType"
+    },
+    "prompt_direction": {
+      "$ref": "../common/enums.schema.json#/$defs/PromptDirection"
+    },
+    "scheduler": {
+      "const": "FSRS"
+    },
+    "scheduler_version": {
+      "const": "ts-fsrs@6.0.1/FSRS-6"
+    },
+    "desired_retention": {
+      "type": "number",
+      "minimum": 0.7,
+      "maximum": 0.99
+    },
+    "due_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "stability": {
+      "type": "number",
+      "minimum": 0
+    },
+    "difficulty": {
+      "type": "number",
+      "minimum": 0
+    },
+    "elapsed_days": {
+      "type": "number",
+      "minimum": 0
+    },
+    "scheduled_days": {
+      "type": "number",
+      "minimum": 0
+    },
+    "learning_steps": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "reps": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "lapses": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "state": {
+      "$ref": "../common/enums.schema.json#/$defs/SrsCardState"
+    },
+    "last_reviewed_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": false
+}

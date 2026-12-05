@@ -1,0 +1,35 @@
+# Desenvolvimento local do Michi. Portas diferentes das do outro projeto (5432/3000).
+name: michi
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: michi
+      POSTGRES_USER: michi
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-michi_dev}
+    ports:
+      - "127.0.0.1:5434:5432"
+    volumes:
+      - michi_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U michi -d michi"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    env_file: .env
+    environment:
+      DATABASE_URL: postgres://michi:${POSTGRES_PASSWORD:-michi_dev}@db:5432/michi
+      PORT: "3100"
+    ports:
+      - "127.0.0.1:3100:3100"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  michi_db:

@@ -1,0 +1,202 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/common/base-content.schema.json",
+  "title": "BaseContent (composável)",
+  "$defs": {
+    "BaseContentProperties": {
+      "type": "object",
+      "required": [
+        "id",
+        "canonical_key",
+        "content_type",
+        "title",
+        "level_scope",
+        "jlpt_alignment",
+        "workflow_status",
+        "linguistic_review_status",
+        "pedagogical_review_status",
+        "publication_authorized",
+        "allowed_environments",
+        "content_version",
+        "contract_version",
+        "source_ids",
+        "prerequisite_ids",
+        "created_at",
+        "updated_at",
+        "created_by"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "canonical_key": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "content_type": {
+          "$ref": "enums.schema.json#/$defs/ContentType"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "level_scope": {
+          "type": "array",
+          "items": {
+            "$ref": "enums.schema.json#/$defs/LevelScope"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "jlpt_alignment": {
+          "$ref": "enums.schema.json#/$defs/JlptAlignment"
+        },
+        "workflow_status": {
+          "$ref": "enums.schema.json#/$defs/WorkflowStatus"
+        },
+        "linguistic_review_status": {
+          "$ref": "enums.schema.json#/$defs/ReviewDimensionStatus"
+        },
+        "pedagogical_review_status": {
+          "$ref": "enums.schema.json#/$defs/ReviewDimensionStatus"
+        },
+        "publication_authorized": {
+          "type": "boolean"
+        },
+        "allowed_environments": {
+          "type": "array",
+          "items": {
+            "$ref": "enums.schema.json#/$defs/PublicationEnvironment"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "content_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "contract_version": {
+          "const": "1.2.1"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "prerequisite_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "created_by": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewed_by": {
+          "type": "string",
+          "minLength": 1
+        },
+        "review_notes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "Governance": {
+      "allOf": [
+        {
+          "if": {
+            "type": "object",
+            "required": [
+              "workflow_status"
+            ],
+            "properties": {
+              "workflow_status": {
+                "const": "APPROVED"
+              }
+            }
+          },
+          "then": {
+            "type": "object",
+            "required": [
+              "reviewed_by"
+            ],
+            "properties": {
+              "linguistic_review_status": {
+                "const": "PASSED"
+              },
+              "pedagogical_review_status": {
+                "const": "PASSED"
+              },
+              "reviewed_by": true
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "required": [
+              "publication_authorized"
+            ],
+            "properties": {
+              "publication_authorized": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "workflow_status": {
+                "const": "APPROVED"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "required": [
+              "workflow_status"
+            ],
+            "properties": {
+              "workflow_status": {
+                "const": "CHANGES_REQUIRED"
+              }
+            }
+          },
+          "then": {
+            "type": "object",
+            "required": [
+              "review_notes"
+            ],
+            "properties": {
+              "review_notes": {
+                "type": "array",
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

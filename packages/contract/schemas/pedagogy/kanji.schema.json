@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/pedagogy/kanji.schema.json",
+  "title": "KanjiItem",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../common/base-content.schema.json#/$defs/BaseContentProperties"
+    },
+    {
+      "$ref": "../common/base-content.schema.json#/$defs/Governance"
+    }
+  ],
+  "required": [
+    "character",
+    "meanings_pt",
+    "on_readings",
+    "kun_readings",
+    "word_examples"
+  ],
+  "properties": {
+    "content_type": {
+      "const": "KANJI"
+    },
+    "character": {
+      "type": "string",
+      "pattern": "^\\p{Script=Han}$"
+    },
+    "meanings_pt": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "on_readings": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "kun_readings": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "stroke_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "word_examples": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "vocabulary_id",
+          "written_form",
+          "reading_kana",
+          "meaning_pt",
+          "reading_type"
+        ],
+        "properties": {
+          "vocabulary_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "written_form": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reading_kana": {
+            "type": "string",
+            "minLength": 1
+          },
+          "meaning_pt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reading_type": {
+            "$ref": "../common/enums.schema.json#/$defs/ReadingType"
+          },
+          "okurigana": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "unevaluatedProperties": false
+}

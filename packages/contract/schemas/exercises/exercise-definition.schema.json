@@ -1,0 +1,353 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/exercises/exercise-definition.schema.json",
+  "title": "ExerciseDefinition",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../common/base-content.schema.json#/$defs/BaseContentProperties"
+    },
+    {
+      "$ref": "../common/base-content.schema.json#/$defs/Governance"
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "input_modes"
+        ],
+        "properties": {
+          "input_modes": {
+            "contains": {
+              "const": "IME_JAPANESE"
+            },
+            "type": "array"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "required": [
+          "answer_policy",
+          "canonical_reading_kana"
+        ],
+        "properties": {
+          "answer_policy": true,
+          "canonical_reading_kana": true
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "input_modes"
+        ],
+        "properties": {
+          "input_modes": {
+            "contains": {
+              "const": "TEXT_LATIN_ALLOWED"
+            },
+            "type": "array"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "required": [
+          "answer_policy"
+        ],
+        "properties": {
+          "answer_policy": true
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "input_modes"
+        ],
+        "properties": {
+          "input_modes": {
+            "contains": {
+              "const": "MULTIPLE_CHOICE"
+            },
+            "type": "array"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "required": [
+          "options"
+        ],
+        "properties": {
+          "options": {
+            "contains": {
+              "type": "object",
+              "properties": {
+                "is_correct": {
+                  "const": true
+                }
+              },
+              "required": [
+                "is_correct"
+              ]
+            },
+            "minContains": 1,
+            "maxContains": 1,
+            "type": "array"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "input_modes"
+        ],
+        "properties": {
+          "input_modes": {
+            "contains": {
+              "const": "TOKEN_ORDER"
+            },
+            "type": "array"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "required": [
+          "order_tokens"
+        ],
+        "properties": {
+          "order_tokens": true
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "exercise_type"
+        ],
+        "properties": {
+          "exercise_type": {
+            "enum": [
+              "LISTENING_CHOICE",
+              "LISTENING_RESPONSE"
+            ]
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "required": [
+          "audio_asset_id"
+        ],
+        "properties": {
+          "audio_asset_id": true
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "exercise_type"
+        ],
+        "properties": {
+          "exercise_type": {
+            "enum": [
+              "TEXT_INFORMATION_RETRIEVAL"
+            ]
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "required": [
+          "text_id"
+        ],
+        "properties": {
+          "text_id": true
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "exercise_type"
+        ],
+        "properties": {
+          "exercise_type": {
+            "enum": [
+              "KANJI_READING",
+              "KANA_RECOGNITION"
+            ]
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "input_modes": {
+            "not": {
+              "contains": {
+                "const": "TEXT_LATIN_ALLOWED"
+              },
+              "type": "array"
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "prompt_direction"
+        ],
+        "properties": {
+          "prompt_direction": {
+            "const": "JP_TRANSFORM"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "required": [
+          "prompt_ja",
+          "prompt_pt"
+        ],
+        "properties": {
+          "prompt_ja": true,
+          "prompt_pt": true
+        }
+      }
+    }
+  ],
+  "required": [
+    "lesson_id",
+    "exercise_type",
+    "prompt_direction",
+    "target_skill",
+    "target_content_ids",
+    "input_modes",
+    "canonical_answer",
+    "hints_pt"
+  ],
+  "properties": {
+    "content_type": {
+      "const": "EXERCISE"
+    },
+    "lesson_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "exercise_type": {
+      "$ref": "../common/enums.schema.json#/$defs/ExerciseType"
+    },
+    "prompt_direction": {
+      "$ref": "../common/enums.schema.json#/$defs/PromptDirection"
+    },
+    "prompt_pt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "prompt_ja": {
+      "type": "string",
+      "minLength": 1
+    },
+    "context_pt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_skill": {
+      "$ref": "../common/enums.schema.json#/$defs/SkillType"
+    },
+    "target_content_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "input_modes": {
+      "type": "array",
+      "items": {
+        "$ref": "../common/enums.schema.json#/$defs/InputMode"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "canonical_answer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "canonical_reading_kana": {
+      "type": "string",
+      "pattern": "^[\\p{Script=Hiragana}\\p{Script=Katakana}ー、。？！ 0-9A-Za-z]+$"
+    },
+    "answer_policy": {
+      "$ref": "answer-policy.schema.json"
+    },
+    "options": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "text",
+          "is_correct"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "is_correct": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 2
+    },
+    "order_tokens": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 2
+    },
+    "audio_asset_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "text_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "hints_pt": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "max_audio_replays": {
+      "type": "integer",
+      "minimum": 1
+    }
+  },
+  "unevaluatedProperties": false
+}

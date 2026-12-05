@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/assessment/exam-result.schema.json",
+  "title": "ExamResult",
+  "type": "object",
+  "required": [
+    "id",
+    "exam_id",
+    "content_version",
+    "learner_id",
+    "started_at",
+    "finished_at",
+    "section_results",
+    "overall_internal_percent",
+    "passed_internal",
+    "attempt_ids"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "exam_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "content_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "learner_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "started_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "finished_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "section_results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "section_id",
+          "section_kind",
+          "raw_score",
+          "max_score",
+          "percent",
+          "passed_internal",
+          "time_used_seconds"
+        ],
+        "properties": {
+          "section_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "section_kind": {
+            "$ref": "../common/enums.schema.json#/$defs/ExamSectionKind"
+          },
+          "raw_score": {
+            "type": "number",
+            "minimum": 0
+          },
+          "max_score": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "percent": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "passed_internal": {
+            "type": "boolean"
+          },
+          "time_used_seconds": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "overall_internal_percent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "passed_internal": {
+      "type": "boolean"
+    },
+    "readiness_note_pt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "attempt_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uuid"
+      }
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,528 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://michi.local/schemas/v1.2.1/canonical-envelope.schema.json",
+  "title": "Envelope canônico v1.2.1",
+  "type": "object",
+  "required": [
+    "schema_type",
+    "payload"
+  ],
+  "properties": {
+    "schema_type": {
+      "enum": [
+        "SourceItem",
+        "GrammarPoint",
+        "VocabularyItem",
+        "KanjiItem",
+        "KanaItem",
+        "LessonItem",
+        "TextItem",
+        "AudioAsset",
+        "ExerciseDefinition",
+        "LearnerExerciseDTO",
+        "LearnerTextDTO",
+        "LearnerAudioDTO",
+        "CorrectionRequest",
+        "CorrectionResult",
+        "LearnerAttempt",
+        "HintLogEntry",
+        "SrsCard",
+        "SrsReview",
+        "ExamDefinition",
+        "ExamResult",
+        "SkillMastery",
+        "TutorContext",
+        "TutorResponse"
+      ]
+    },
+    "payload": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "SourceItem"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "common/source.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "GrammarPoint"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "pedagogy/grammar.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "VocabularyItem"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "pedagogy/vocabulary.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "KanjiItem"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "pedagogy/kanji.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "KanaItem"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "pedagogy/kana.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "LessonItem"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "pedagogy/lesson.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "TextItem"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "pedagogy/text.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "AudioAsset"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "pedagogy/audio.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "ExerciseDefinition"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "exercises/exercise-definition.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "LearnerExerciseDTO"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "exercises/learner-exercise-dto.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "LearnerTextDTO"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "exercises/learner-text-dto.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "LearnerAudioDTO"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "exercises/learner-audio-dto.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "CorrectionRequest"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "correction/correction-request.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "CorrectionResult"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "correction/correction-result.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "LearnerAttempt"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "correction/learner-attempt.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "HintLogEntry"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "session/hint-log.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "SrsCard"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "srs/srs-card.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "SrsReview"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "srs/srs-review.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "ExamDefinition"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "assessment/exam-definition.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "ExamResult"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "assessment/exam-result.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "SkillMastery"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "progress/skill-mastery.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "TutorContext"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "tutor/tutor-context.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": [
+          "schema_type"
+        ],
+        "properties": {
+          "schema_type": {
+            "const": "TutorResponse"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "$ref": "tutor/tutor-response.schema.json"
+          }
+        }
+      }
+    }
+  ]
+}
