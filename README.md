@@ -1,27 +1,42 @@
 # Michi
 
-Aplicação web de estudo de japonês em forma de trilha (JLPT N5 primeiro).
+A personal web application for studying Japanese as a trail (JLPT N5 first).
+The learner-facing interface is in Brazilian Portuguese.
 
-| Pasta | O que é |
+| Folder | What it is |
 |---|---|
-| `packages/contract` | Contrato de dados v1.2.0: schemas JSON, tipos gerados, corretor de referência e testes. Leia `packages/contract/CONTRATO.md`. |
-| `apps/api` | (a criar) back-end NestJS |
-| `apps/web` | (a criar) front-end React |
+| `packages/contract` | Data contract v1.2.1: JSON Schemas, generated types, reference corrector and tests. See `packages/contract/CONTRATO.md` (pt-BR). |
+| `apps/api` | NestJS back end (Postgres 17 + Drizzle, kuromoji analyzer, content importer) |
+| `apps/web` | React + Vite front end |
+| `content/` | Versioned course content (JSON validated by the contract), imported with `pnpm content:import` |
+| `docs/` | MVP plan (`PLANO_MVP.md`) and the source-material inventory (`fontes-lidas.md`), in pt-BR |
 
-```sh
-pnpm install
-pnpm --filter @michi/contract test       # suíte do contrato
-pnpm --filter @michi/contract types      # regenera os tipos depois de mudar um schema
-pnpm --filter @michi/contract typecheck
-```
+## Running locally
 
-## Rodar localmente
+Requirements: Node 24, pnpm 10, Docker.
 
 ```bash
+cp .env.example .env            # then fill in the tutor API keys (never commit .env)
 pnpm install
-docker compose up -d --build   # Postgres 17 (porta 5434) + API (porta 3100), aplica migrações
-pnpm dev:web                    # tela em http://localhost:5173 (proxy /v1 → API)
-pnpm -r test                    # contrato + API (precisa do banco no ar)
+docker compose up -d --build    # Postgres 17 (port 5434) + API (port 3100); applies migrations
+pnpm content:import             # loads content/ into the database
+pnpm dev:web                    # UI at http://localhost:5173 (proxies /v1 to the API)
 ```
 
-Para desenvolver a API fora do Docker: `pnpm db:up`, depois `pnpm dev:api` (lê o `.env` da raiz).
+To work on the API outside Docker: `pnpm db:up`, then `pnpm dev:api` (reads the root `.env`).
+
+## Tests
+
+```bash
+pnpm -r test                    # contract + API (the API tests need the database running)
+```
+
+The API tests use a separate `michi_test` database, created automatically in the same Postgres container.
+
+## Contract
+
+```bash
+pnpm --filter @michi/contract test
+pnpm --filter @michi/contract types   # regenerate types after changing a schema
+pnpm --filter @michi/contract build   # compile to dist/ (the API consumes the build)
+```
