@@ -10,7 +10,7 @@ The detailed plan (pt-BR) is in [`../plano-mvp.md`](../plano-mvp.md). Each stage
 | [3](etapa-3.md) | API | Done (2026-12-05) |
 | [4](etapa-4.md) | Web application | Done (2026-12-05); phone/PC test pending |
 | [5](etapa-5.md) | Tutor | Done (2026-12-05) |
-| [6](etapa-6.md) | Local wrap-up (backup, export, limitations) | In progress |
-| [7](etapa-7.md) | Server (files only; deploy needs a go-ahead) | Pending |
+| [6](etapa-6.md) | Local wrap-up (backup, export, limitations) | Done (2026-12-05) |
+| [7](etapa-7.md) | Server (files only; deploy needs a go-ahead) | In progress |
 
 Teacher approval of the MVP content is a separate milestone (see `plano-mvp.md` §5).
