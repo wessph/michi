@@ -52,7 +52,7 @@ describe('tutor', () => {
     await app.get(AuthService).createUser('aluna@example.com', 'senha-de-teste');
     const r = await request(app.getHttpServer()).post('/v1/auth/login').send({ email: 'aluna@example.com', password: 'senha-de-teste' });
     cookie = String(r.headers['set-cookie']).split(';')[0]!;
-  }, 60_000);
+  }, 240_000);
   beforeEach(() => (app.get(TutorService) as any).asked.clear());
   afterAll(async () => {
     await app?.close();

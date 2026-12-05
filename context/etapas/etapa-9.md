@@ -75,3 +75,12 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
   awaiting the learner's approval).
 * The content build now refuses dangling references (an id that points to no item).
 * Playwright API server timeout raised to 240 s: the e2e database now imports about 10 000 items.
+
+## Module 5 complete and module 6 started (2026-12-05)
+* M5 (N4) complete: 22 lessons, Provas 5.1–5.4 and the JLPT N4 mock (`N4_MOCK`, 3 timed sections, 5 TTS listening clips
+  in `src/audio-n4.ts`). Files: `lessons-m5a..d.ts`, `lexicon-m5a..d.ts`, `mock-n4.ts`.
+* M6 (N3) lessons 1–5 and Prova 6.1 (`lessons-m6a.ts`, `lexicon-m6a.ts`); lessons 6–16, Provas 6.2/6.3 and the N3 mock
+  stay PLANNED.
+* Reviews: `context/pesquisas/revisao-m5.md`, `revisao-m6.md`. Groq is rate-limited for the day; its reviews of these
+  batches will be adjudicated when they arrive.
+* Test timeouts raised (API hooks 240 s): importing the whole content takes over a minute.

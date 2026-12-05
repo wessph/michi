@@ -430,5 +430,185 @@
     "script_ja": "こんばん、いっしょにばんごはんを食べませんか。いいですね。食べましょう。",
     "script_kana": "こんばん、いっしょにばんごはんをたべませんか。いいですね。たべましょう。",
     "translation_pt": "Não quer jantar comigo hoje à noite? Boa! Vamos jantar."
+  },
+  {
+    "id": "a3f40b4c-83c9-5e1f-a734-13ea2fc30ae5",
+    "canonical_key": "audio-n4-s-1",
+    "title": "Áudio: o horário da reunião",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n4-s-1.wav",
+    "duration_ms": 6971,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "すみません、あしたの会議は何時からですか。十時からの予定でしたが、十一時に変わったそうですよ。",
+    "script_kana": "すみません、あしたのかいぎはなんじからですか。じゅうじからのよていでしたが、じゅういちじにかわったそうですよ。",
+    "translation_pt": "Com licença, a reunião de amanhã é a partir de que horas? Era para ser às dez, mas dizem que mudou para as onze."
+  },
+  {
+    "id": "43f65420-5edc-5125-8424-db597be04061",
+    "canonical_key": "audio-n4-s-2",
+    "title": "Áudio: a bolsa nova",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n4-s-2.wav",
+    "duration_ms": 6171,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "このかばん、とても軽くて持ちやすいですね。ええ、でも少し高すぎると思います。",
+    "script_kana": "このかばん、とてもかるくてもちやすいですね。ええ、でもすこしたかすぎるとおもいます。",
+    "translation_pt": "Esta bolsa é bem leve e fácil de carregar, né. É, mas acho que é um pouco cara demais."
+  },
+  {
+    "id": "1f519f74-f5ea-5528-af7e-de903cb84014",
+    "canonical_key": "audio-n4-s-3",
+    "title": "Áudio: o caminho para a estação",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n4-s-3.wav",
+    "duration_ms": 7211,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "駅までどうやって行けばいいですか。この道をまっすぐ行って、二つ目の角を右に曲がると、駅が見えますよ。",
+    "script_kana": "えきまでどうやっていけばいいですか。このみちをまっすぐいって、ふたつめのかどをみぎにまがると、えきがみえますよ。",
+    "translation_pt": "Como faço para ir até a estação? Siga reto por esta rua e, virando à direita na segunda esquina, você vê a estação."
+  },
+  {
+    "id": "d376b6cd-4e24-5193-b60d-1fc9b94826f5",
+    "canonical_key": "audio-n4-s-4",
+    "title": "Áudio: a longa espera",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n4-s-4.wav",
+    "duration_ms": 9531,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "きのうは駅で一時間も待たされたんです。それは大変でしたね。電車が止まっていたんですか。いいえ、友だちが寝坊したんです。",
+    "script_kana": "きのうはえきでいちじかんもまたされたんです。それはたいへんでしたね。でんしゃがとまっていたんですか。いいえ、ともだちがねぼうしたんです。",
+    "translation_pt": "Ontem me fizeram esperar uma hora na estação. Que chato. O trem estava parado? Não, minha amiga perdeu a hora."
+  },
+  {
+    "id": "82e03e19-c6bb-5e7e-934d-0ccc96114e8d",
+    "canonical_key": "audio-n4-s-5",
+    "title": "Áudio: o pedido no café",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n4-s-5.wav",
+    "duration_ms": 9802,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "いらっしゃいませ。お飲み物は何になさいますか。コーヒーをお願いします。それから、このケーキもお願いします。",
+    "script_kana": "いらっしゃいませ。おのみものはなにになさいますか。コーヒーをおねがいします。それから、このケーキもおねがいします。",
+    "translation_pt": "Bem-vindo. O que deseja beber? Um café, por favor. E este bolo também, por favor."
   }
 ]

@@ -3318,7 +3318,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "dd9073f4-b9d1-5cc8-82d8-62329251b266",
-      "941ad5dc-2f97-5d39-b29b-b9d388603ff3"
+      "a7ac5547-f02e-5d9a-81e2-b04dabdde908"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -10673,7 +10673,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "07d673f9-34d1-5c03-9aee-773199b9c698",
-      "c8fec9b8-532e-5542-a252-748be3387788"
+      "10810b25-de2e-5a46-b769-55e0e53cc136"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -10812,7 +10812,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "07d673f9-34d1-5c03-9aee-773199b9c698",
-      "c8fec9b8-532e-5542-a252-748be3387788"
+      "10810b25-de2e-5a46-b769-55e0e53cc136"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -21238,7 +21238,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "c9d95829-6c95-52a8-849d-c773e2a487f9",
-      "9eab3a3c-05e5-55e3-adb5-a113d8eb08f4"
+      "5a68f1fb-5c39-51fa-98df-8b54531724c5"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -22433,7 +22433,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "05797787-d9be-58f2-aaf0-f999e82f22d4",
-      "90628cd5-a4bf-5c16-86a0-938b9b3f65bb"
+      "c9161e65-f167-5c34-8fd4-b1bb67bc380a"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -22572,7 +22572,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "05797787-d9be-58f2-aaf0-f999e82f22d4",
-      "90628cd5-a4bf-5c16-86a0-938b9b3f65bb"
+      "c9161e65-f167-5c34-8fd4-b1bb67bc380a"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -25793,7 +25793,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "f8e38897-5479-50e8-8c0f-9426b97c2ade",
-      "25d7a8a4-da62-591f-acfa-7a5fce7336a6"
+      "009ccbc0-4944-5511-ba8e-b1bfe1d148bc"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -25932,7 +25932,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "f8e38897-5479-50e8-8c0f-9426b97c2ade",
-      "25d7a8a4-da62-591f-acfa-7a5fce7336a6"
+      "009ccbc0-4944-5511-ba8e-b1bfe1d148bc"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -26633,7 +26633,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "9fce018f-9237-530f-917f-53b6c7fb17b3",
-      "a1712bd3-18fd-5586-b84b-f65c99bbce4f"
+      "b3b5c574-9a74-58ad-8ed2-835a87df76ea"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -26772,7 +26772,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "9fce018f-9237-530f-917f-53b6c7fb17b3",
-      "a1712bd3-18fd-5586-b84b-f65c99bbce4f"
+      "b3b5c574-9a74-58ad-8ed2-835a87df76ea"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -27678,7 +27678,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "61c8f221-3664-53a5-b054-5336275ca584",
-      "5a42484f-f07d-5992-b9c0-44dc166d6b67"
+      "de710b0d-98b6-5b46-bdbb-7094f32f5add"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -44198,7 +44198,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "10df1edc-6c81-5baa-9f1e-099aaf2aae62",
-      "69b4cf10-ce72-5ae8-ad36-10b7526e8900"
+      "2c6689b9-2d38-5d94-9e08-aa1e1c7d9e18"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -45113,7 +45113,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "d92568ee-2692-5e2c-ad67-223a5a949912",
-      "cafc8be1-9d6a-5405-b096-6ea3214a5c97"
+      "ceab7f27-9a9a-5eff-a531-96e543c7c322"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -45252,7 +45252,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "d92568ee-2692-5e2c-ad67-223a5a949912",
-      "cafc8be1-9d6a-5405-b096-6ea3214a5c97"
+      "ceab7f27-9a9a-5eff-a531-96e543c7c322"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -50433,7 +50433,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "ce3a4bcd-1575-5548-b33c-a827718a758b",
-      "670ed97b-c38f-58b9-b5f0-37c8e95b10a6"
+      "9bc0f4be-281c-569e-b677-c0cd1cb2c859"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -50572,7 +50572,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "ce3a4bcd-1575-5548-b33c-a827718a758b",
-      "670ed97b-c38f-58b9-b5f0-37c8e95b10a6"
+      "9bc0f4be-281c-569e-b677-c0cd1cb2c859"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -54913,7 +54913,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "417231a7-6392-5bcf-b502-07cbdee4f998",
-      "8cc6344a-11c5-5585-9993-f20f9de8ee42"
+      "e92e7c76-85ce-5c63-858a-5ba4d1ce54ce"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -55052,7 +55052,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "417231a7-6392-5bcf-b502-07cbdee4f998",
-      "8cc6344a-11c5-5585-9993-f20f9de8ee42"
+      "e92e7c76-85ce-5c63-858a-5ba4d1ce54ce"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -55398,7 +55398,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "a0b394d5-88ea-5520-9870-06bcc17ba4b2",
-      "9dcc5f36-ccdd-5bad-85b7-1249140c18ab"
+      "aa5e0812-5061-57c7-b1af-89b39c844c9f"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -57078,7 +57078,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "50c9c728-a5d3-562b-8661-b0b032048576",
-      "8fe4cfec-d189-5670-bce9-f7a278ca069b"
+      "687d335e-7b71-5bec-bc30-05623ce93079"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -64713,7 +64713,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "59c96a67-ea52-5167-a499-82621a6d7838",
-      "9f4827a3-6338-523d-a11a-b353d08f9fee"
+      "c5aadd99-655e-5956-b3e8-ba6322817cde"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -64852,7 +64852,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "59c96a67-ea52-5167-a499-82621a6d7838",
-      "9f4827a3-6338-523d-a11a-b353d08f9fee"
+      "c5aadd99-655e-5956-b3e8-ba6322817cde"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -65758,7 +65758,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "4e08dcfd-59fb-55a5-bd94-39f153b8ea2e",
-      "f4865b3b-37bd-5d9d-b06e-70f150b4cfa1"
+      "1875d82b-425d-5351-9828-87edad155b42"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -70313,7 +70313,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "46f4ab46-a987-541d-abea-23e60dfef3fa",
-      "b970672b-b865-5cf2-9e87-de37102d9265"
+      "4b003abd-68b0-58e6-83fc-6d7e2530b0b9"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -70452,7 +70452,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "46f4ab46-a987-541d-abea-23e60dfef3fa",
-      "b970672b-b865-5cf2-9e87-de37102d9265"
+      "4b003abd-68b0-58e6-83fc-6d7e2530b0b9"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -75633,7 +75633,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "d2de440b-5ae7-5eac-934f-e57e41f39a7f",
-      "ede0abd4-d876-5814-aa16-15052d61e6c8"
+      "8aedd76d-941f-5ff1-bf5f-cc5714bbaa39"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -75772,7 +75772,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "d2de440b-5ae7-5eac-934f-e57e41f39a7f",
-      "ede0abd4-d876-5814-aa16-15052d61e6c8"
+      "8aedd76d-941f-5ff1-bf5f-cc5714bbaa39"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -85918,7 +85918,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "0ef75417-cc08-5e1d-bf9e-36a4fc41bc8e",
-      "fc73352b-43a3-5102-b454-4ac4eb3ef8c8"
+      "8fac7180-ff75-5791-840f-a866aab183f4"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -86057,7 +86057,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "0ef75417-cc08-5e1d-bf9e-36a4fc41bc8e",
-      "fc73352b-43a3-5102-b454-4ac4eb3ef8c8"
+      "8fac7180-ff75-5791-840f-a866aab183f4"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -93683,7 +93683,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "1c3519ee-07fd-5665-83e3-82bbe72c59e5",
-      "e448cddd-93c4-5263-9b7d-dc365792c3ec"
+      "6f94d85d-36cb-57ae-85e0-f3e581bd8a57"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -105513,7 +105513,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "94994ffb-a3b2-5cda-8f7c-9b5d0eed7928",
-      "04ccaffe-3016-5ed1-a137-8f0ba6ae30a3"
+      "d397cc3e-31f9-5b27-8d87-24588beb3a77"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -105652,7 +105652,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "94994ffb-a3b2-5cda-8f7c-9b5d0eed7928",
-      "04ccaffe-3016-5ed1-a137-8f0ba6ae30a3"
+      "d397cc3e-31f9-5b27-8d87-24588beb3a77"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -110553,7 +110553,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "a1b5f4e3-b9b9-582e-8762-4826193d7c64",
-      "e2103bc8-06fd-500e-b94e-358f55e3afaf"
+      "0aba9222-58ce-57d8-8e32-fcb6bd506936"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -110692,7 +110692,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "a1b5f4e3-b9b9-582e-8762-4826193d7c64",
-      "e2103bc8-06fd-500e-b94e-358f55e3afaf"
+      "0aba9222-58ce-57d8-8e32-fcb6bd506936"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -124328,7 +124328,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "463935cb-f8e7-5323-8ba3-fd41297f0796",
-      "8e5077bb-82b6-5cc0-ad3d-4aca48c8d59c"
+      "aa035e92-73d4-56ea-b77c-e54c0697a4f0"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -150443,7 +150443,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "3198e529-5861-55df-9f0b-a54ae85a708d",
-      "668575c6-096d-54bb-bd04-65dc5957ed2f"
+      "cf8b268d-5184-5c99-8d4c-33f95c364f4c"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -150582,7 +150582,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "3198e529-5861-55df-9f0b-a54ae85a708d",
-      "668575c6-096d-54bb-bd04-65dc5957ed2f"
+      "cf8b268d-5184-5c99-8d4c-33f95c364f4c"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -150928,7 +150928,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "362acb9e-c182-5122-aa5f-cb2b663a4aed",
-      "f448613e-54e7-56df-b98e-91e397d071d9"
+      "6466d427-015d-5717-8c97-dbdb808c02f7"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -158768,7 +158768,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "0ad2a2ef-3664-5e5f-94ed-f6787398d3b0",
-      "654c0ad6-011c-5c9e-a7e9-bc20399efb79"
+      "d9e06280-eefb-55f7-a0f1-ccdbc200de50"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -158907,7 +158907,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "0ad2a2ef-3664-5e5f-94ed-f6787398d3b0",
-      "654c0ad6-011c-5c9e-a7e9-bc20399efb79"
+      "d9e06280-eefb-55f7-a0f1-ccdbc200de50"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -159813,7 +159813,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "cd7a4c5d-ec23-56ad-879b-b2d5c0634b42",
-      "39016b0a-98a5-5ddb-93b2-dac52b85a2c6"
+      "72171211-e652-525e-8a59-79718047d0c5"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -164928,7 +164928,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "07ace674-a498-5914-9db1-fb7c871c5a26",
-      "d5215125-4f17-5a02-b75f-dd225d0bbf9a"
+      "64020086-9d1a-5060-9a46-53249f5f9e78"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -165067,7 +165067,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "07ace674-a498-5914-9db1-fb7c871c5a26",
-      "d5215125-4f17-5a02-b75f-dd225d0bbf9a"
+      "64020086-9d1a-5060-9a46-53249f5f9e78"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -181783,7 +181783,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "a100b9c1-bf7a-5600-a6d7-e7dc5282bd99",
-      "a125df47-a159-5a79-9f57-013f261df8ce"
+      "edc63abc-5950-5cbf-a026-b58db4fe2ad5"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -182418,7 +182418,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "3baf2849-b347-513f-89e6-4a92f500416b",
-      "8d6dc168-493d-55f9-b52f-55e63de94d0b"
+      "64642382-d96f-56ad-9e80-f34e14a71a15"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -182557,7 +182557,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "3baf2849-b347-513f-89e6-4a92f500416b",
-      "8d6dc168-493d-55f9-b52f-55e63de94d0b"
+      "64642382-d96f-56ad-9e80-f34e14a71a15"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -185498,7 +185498,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "9df1d6ec-b851-5031-ac93-28c84ad3cb88",
-      "fd6b171c-8bb2-52f0-8e17-1acb04ca114a"
+      "ada7ec1f-9162-59db-918b-07d81561b03a"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -185637,7 +185637,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "9df1d6ec-b851-5031-ac93-28c84ad3cb88",
-      "fd6b171c-8bb2-52f0-8e17-1acb04ca114a"
+      "ada7ec1f-9162-59db-918b-07d81561b03a"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -186058,7 +186058,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "fd17fedc-6709-52c6-a8c6-ea0fd1125855",
-      "f87d2203-7ed4-5c56-a2be-163016bb02da"
+      "5b29f33c-4872-59e1-ae09-1ce289405914"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -186197,7 +186197,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "fd17fedc-6709-52c6-a8c6-ea0fd1125855",
-      "f87d2203-7ed4-5c56-a2be-163016bb02da"
+      "5b29f33c-4872-59e1-ae09-1ce289405914"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -189623,7 +189623,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "6cb20a3e-7670-55e9-a129-6d4883f283cd",
-      "a76f60f0-85f6-5e73-8583-8ce06d452d81"
+      "8790b3c7-3e37-5a1e-9ced-0a5b3a22fc99"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -189698,7 +189698,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "04612f28-92a3-5051-be56-99f5112fc4ff",
-      "96fbcebf-dd43-5e07-86f6-006ef87ec325"
+      "a3fb44ad-d21c-592b-a161-9f44128fcee1"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -189837,7 +189837,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "04612f28-92a3-5051-be56-99f5112fc4ff",
-      "96fbcebf-dd43-5e07-86f6-006ef87ec325"
+      "a3fb44ad-d21c-592b-a161-9f44128fcee1"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -199703,7 +199703,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "9e7f2afe-d470-5787-b5b2-980c97532158",
-      "20ddce4b-47e7-58c6-a7cc-4d6f8d67388c"
+      "c32cfb4f-614a-5b93-8408-13d659d6a303"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -199842,7 +199842,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "9e7f2afe-d470-5787-b5b2-980c97532158",
-      "20ddce4b-47e7-58c6-a7cc-4d6f8d67388c"
+      "c32cfb4f-614a-5b93-8408-13d659d6a303"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -211798,7 +211798,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "a767fb7e-df16-5fcd-8455-da09fbf120f5",
-      "4acbc0d4-dda1-5d97-9abb-6ec1e17bc904"
+      "1a587386-d91b-5f87-a01a-aa1aa22f58ae"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -211937,7 +211937,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "a767fb7e-df16-5fcd-8455-da09fbf120f5",
-      "4acbc0d4-dda1-5d97-9abb-6ec1e17bc904"
+      "1a587386-d91b-5f87-a01a-aa1aa22f58ae"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -219843,7 +219843,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "3f75c3e4-3764-5614-be7e-cd0f4dd99df9",
-      "b85c0dc3-ee3a-5579-a4e8-9612fe2c62f8"
+      "0ddb806f-bb4e-5f08-b493-d872af899fa6"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -221593,7 +221593,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "28c4434f-dcf0-5568-aeed-16baf8efc3b2",
-      "30b11052-6cd0-558b-99a5-fffc10c1d09a"
+      "612b9b73-2289-52b4-9215-205e5db9cdac"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -221732,7 +221732,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "28c4434f-dcf0-5568-aeed-16baf8efc3b2",
-      "30b11052-6cd0-558b-99a5-fffc10c1d09a"
+      "612b9b73-2289-52b4-9215-205e5db9cdac"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -223123,7 +223123,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "92714491-5ebf-575c-93a8-945c9769def7",
-      "d3ad6579-03b3-5fff-a415-21d1f1eb25e7"
+      "0d5e8c01-c197-5121-828b-8e0f6e1a9b3d"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -223262,7 +223262,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "92714491-5ebf-575c-93a8-945c9769def7",
-      "d3ad6579-03b3-5fff-a415-21d1f1eb25e7"
+      "0d5e8c01-c197-5121-828b-8e0f6e1a9b3d"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -233203,7 +233203,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "4720c2ed-eccd-5137-910f-caaf05415346",
-      "28bc5dc6-680b-5db9-b030-73539758b218"
+      "7ea80b10-248e-5a47-ac5c-a93128ad67cb"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -233342,7 +233342,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "4720c2ed-eccd-5137-910f-caaf05415346",
-      "28bc5dc6-680b-5db9-b030-73539758b218"
+      "7ea80b10-248e-5a47-ac5c-a93128ad67cb"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -234808,7 +234808,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "bfde4a80-6130-5851-a46b-409d4fd27c82",
-      "5e5d2167-bbbe-538a-a654-2ab188196032"
+      "d68e5d28-531b-5f17-bdf2-f1255b024c6f"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -263778,7 +263778,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "19411be2-025b-55ea-922a-fa69f4aef99c",
-      "205aedc6-8fdd-5b28-8890-cf9659305cf4"
+      "d9f6cb67-521e-5111-98dd-0059fbeeafb2"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -263917,7 +263917,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "19411be2-025b-55ea-922a-fa69f4aef99c",
-      "205aedc6-8fdd-5b28-8890-cf9659305cf4"
+      "d9f6cb67-521e-5111-98dd-0059fbeeafb2"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -269098,7 +269098,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "66da8d07-bcf9-5879-acba-dcc06fb08d29",
-      "deff9642-0bd3-5f68-9c45-1e0f24b177c3"
+      "1922bcff-89b0-5194-979a-edcc4bf64a51"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -269237,7 +269237,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "66da8d07-bcf9-5879-acba-dcc06fb08d29",
-      "deff9642-0bd3-5f68-9c45-1e0f24b177c3"
+      "1922bcff-89b0-5194-979a-edcc4bf64a51"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"

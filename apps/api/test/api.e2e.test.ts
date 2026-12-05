@@ -40,7 +40,7 @@ describe('study API', () => {
     app = mod.createNestApplication();
     await app.init();
     await app.get(AuthService).createUser('aluna@example.com', 'senha-de-teste');
-  }, 60_000);
+  }, 240_000);
   afterAll(async () => {
     await app?.close();
     await pool.end();
@@ -87,7 +87,12 @@ describe('study API', () => {
     const m5 = r.body.modules.find((m: any) => m.code === 'M5');
     expect(m5.sections[0].units[0]).toMatchObject({ kind: 'LESSON', status: 'LOCKED', marker: '1' });
     expect(m5.sections[1].units[6]).toMatchObject({ kind: 'EXAM', status: 'LOCKED', title: expect.stringContaining('Prova 5.2') });
-    expect(m5.sections[2].units[0]).toMatchObject({ status: 'PLANNED', marker: '12' });
+    expect(m5.sections[2].units[0]).toMatchObject({ kind: 'LESSON', status: 'LOCKED', marker: '12' });
+    expect(m5.sections.flatMap((s: any) => s.units).some((u: any) => u.status === 'PLANNED')).toBe(false);
+    expect(m5.sections[3].units.at(-1)).toMatchObject({ kind: 'EXAM', title: expect.stringContaining('Simulado JLPT N4') });
+    const m6 = r.body.modules.find((m: any) => m.code === 'M6');
+    expect(m6.sections[0].units[0]).toMatchObject({ kind: 'LESSON', status: 'LOCKED', marker: '1' });
+    expect(m6.sections[1].units[0]).toMatchObject({ status: 'PLANNED', marker: '6' });
     expect(r.body.modules.some((m: any) => m.sections.some((s: any) => s.units.some((u: any) => /Grupo \d/.test(u.title))))).toBe(false);
     expect(r.body.modules.find((m: any) => m.code === 'M2').status).toBe('LOCKED');
     expect(r.body.modules.find((m: any) => m.code === 'M3').status).toBe('LOCKED');

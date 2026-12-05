@@ -1004,44 +1004,6 @@
     ]
   },
   {
-    "id": "941ad5dc-2f97-5d39-b29b-b9d388603ff3",
-    "canonical_key": "vocab-kj-b4e15eacdcce",
-    "title": "社長 (presidente de empresa)",
-    "level_scope": [
-      "N5"
-    ],
-    "jlpt_alignment": "N5_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "社長",
-    "reading_kana": "しゃちょう",
-    "meanings_pt": [
-      "presidente de empresa"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "9c094da7-e2c0-5458-9263-f398a28b668b",
-      "dd9073f4-b9d1-5cc8-82d8-62329251b266"
-    ],
-    "examples": []
-  },
-  {
     "id": "e816376b-b906-5c3c-8e00-27f65ab10c12",
     "canonical_key": "vocab-kj-a79b3483c986",
     "title": "会長 (presidente, conselheiro)",
@@ -1787,44 +1749,6 @@
     "part_of_speech": "ADVERB",
     "kanji_ids": [
       "a8d7f3f2-9431-545a-abc6-a9895e860373",
-      "06656be0-61ab-5d81-a865-20a8f60ad63b"
-    ],
-    "examples": []
-  },
-  {
-    "id": "a6da0ded-4f08-5853-82d1-ae1fadf505b6",
-    "canonical_key": "vocab-kj-02252717688e",
-    "title": "来月 (mês que vem)",
-    "level_scope": [
-      "N5"
-    ],
-    "jlpt_alignment": "N5_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "来月",
-    "reading_kana": "らいげつ",
-    "meanings_pt": [
-      "mês que vem"
-    ],
-    "part_of_speech": "ADVERB",
-    "kanji_ids": [
-      "5feff7f7-d3b4-58f6-89ea-1202438f5171",
       "06656be0-61ab-5d81-a865-20a8f60ad63b"
     ],
     "examples": []
@@ -3714,55 +3638,6 @@
     "examples": []
   },
   {
-    "id": "c8fec9b8-532e-5542-a252-748be3387788",
-    "canonical_key": "vocab-kj-ff6e89c051e7",
-    "title": "子ども (criança)",
-    "level_scope": [
-      "N5"
-    ],
-    "jlpt_alignment": "N5_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "子ども",
-    "reading_kana": "こども",
-    "meanings_pt": [
-      "criança"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "07d673f9-34d1-5c03-9aee-773199b9c698"
-    ],
-    "examples": [
-      {
-        "id": "01424b24-13ad-5b21-a506-01bd9aa19608",
-        "ja": "子どもみたいだな。",
-        "reading_kana": "こどもみたいだな。",
-        "pt": "Você parece criança.",
-        "notes_pt": "Frase do Tatoeba nº 11281222 (DJ_Saidez); tradução nº 8953900 (Rodrigopredja). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
     "id": "cc34ca86-990a-5771-8c2c-22394b1a7425",
     "canonical_key": "vocab-kj-9621133adc9d",
     "title": "子 (criança, filho)",
@@ -4609,44 +4484,6 @@
         ]
       }
     ]
-  },
-  {
-    "id": "82d776d8-99e7-584b-b790-0ea5b4e3899d",
-    "canonical_key": "vocab-kj-c525d1979f18",
-    "title": "人気 (popularidade)",
-    "level_scope": [
-      "N5"
-    ],
-    "jlpt_alignment": "N5_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "人気",
-    "reading_kana": "にんき",
-    "meanings_pt": [
-      "popularidade"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "49a385d9-c0be-52f3-b10a-d8690c0c8524",
-      "2701dd6e-5dfe-556d-8a97-2982efbe5e28"
-    ],
-    "examples": []
   },
   {
     "id": "750f53d3-6abb-5914-872c-6b84c6dcf03b",
@@ -7836,44 +7673,6 @@
     "examples": []
   },
   {
-    "id": "9eab3a3c-05e5-55e3-adb5-a113d8eb08f4",
-    "canonical_key": "vocab-kj-4fb5121f53b0",
-    "title": "聞こえる (ser audível, ouvir-se)",
-    "level_scope": [
-      "N5"
-    ],
-    "jlpt_alignment": "N5_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "聞こえる",
-    "reading_kana": "きこえる",
-    "meanings_pt": [
-      "ser audível, ouvir-se"
-    ],
-    "part_of_speech": "VERB",
-    "verb_class": "ICHIDAN",
-    "kanji_ids": [
-      "c9d95829-6c95-52a8-849d-c773e2a487f9"
-    ],
-    "examples": []
-  },
-  {
     "id": "8eba49c8-7875-598d-b351-167c0651940b",
     "canonical_key": "vocab-kj-3761f07c6d5f",
     "title": "新聞 (jornal)",
@@ -8370,55 +8169,6 @@
       "6c20ffdc-ac48-5446-96b3-6317e65a1d16"
     ],
     "examples": []
-  },
-  {
-    "id": "90628cd5-a4bf-5c16-86a0-938b9b3f65bb",
-    "canonical_key": "vocab-kj-facecec70a30",
-    "title": "足 (pé, perna)",
-    "level_scope": [
-      "N5"
-    ],
-    "jlpt_alignment": "N5_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "足",
-    "reading_kana": "あし",
-    "meanings_pt": [
-      "pé, perna"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "05797787-d9be-58f2-aaf0-f999e82f22d4"
-    ],
-    "examples": [
-      {
-        "id": "c667beb3-67fd-5f27-bc2e-e122e7911ee7",
-        "ja": "あげたお金で足りた？",
-        "reading_kana": "あげたおかねでたりた？",
-        "pt": "O dinheiro que eu lhe dei foi suficiente?",
-        "notes_pt": "Frase do Tatoeba nº 8720197 (small_snow); tradução nº 11619508 (psykomies). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
   },
   {
     "id": "7050ecba-abc4-5a77-bff2-cfb7a00fa147",
@@ -9477,43 +9227,6 @@
     "examples": []
   },
   {
-    "id": "25d7a8a4-da62-591f-acfa-7a5fce7336a6",
-    "canonical_key": "vocab-kj-6c9ea0e08ded",
-    "title": "右 (direita)",
-    "level_scope": [
-      "N5"
-    ],
-    "jlpt_alignment": "N5_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "右",
-    "reading_kana": "みぎ",
-    "meanings_pt": [
-      "direita"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "f8e38897-5479-50e8-8c0f-9426b97c2ade"
-    ],
-    "examples": []
-  },
-  {
     "id": "f08d7b0f-1db0-523c-9733-e709244cf01f",
     "canonical_key": "vocab-kj-96d2d1ea4184",
     "title": "右手 (mão direita)",
@@ -9790,43 +9503,6 @@
     "examples": []
   },
   {
-    "id": "a1712bd3-18fd-5586-b84b-f65c99bbce4f",
-    "canonical_key": "vocab-kj-db51c208990d",
-    "title": "左 (esquerda)",
-    "level_scope": [
-      "N5"
-    ],
-    "jlpt_alignment": "N5_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "左",
-    "reading_kana": "ひだり",
-    "meanings_pt": [
-      "esquerda"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "9fce018f-9237-530f-917f-53b6c7fb17b3"
-    ],
-    "examples": []
-  },
-  {
     "id": "225b9d28-a3a6-56a0-b8c3-2dcb480eb191",
     "canonical_key": "vocab-kj-f86007d24281",
     "title": "左手 (mão esquerda)",
@@ -10060,44 +9736,6 @@
     "part_of_speech": "NOUN",
     "kanji_ids": [
       "61c8f221-3664-53a5-b054-5336275ca584"
-    ],
-    "examples": []
-  },
-  {
-    "id": "5a42484f-f07d-5992-b9c0-44dc166d6b67",
-    "canonical_key": "vocab-kj-0cd49cb2c352",
-    "title": "駅前 (em frente à estação)",
-    "level_scope": [
-      "N5"
-    ],
-    "jlpt_alignment": "N5_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "駅前",
-    "reading_kana": "えきまえ",
-    "meanings_pt": [
-      "em frente à estação"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "61c8f221-3664-53a5-b054-5336275ca584",
-      "93189be5-e068-5d13-a172-bd870d014077"
     ],
     "examples": []
   },
@@ -14501,45 +14139,6 @@
     ]
   },
   {
-    "id": "7f2e511f-1b9b-5711-ab57-0849b3b2380d",
-    "canonical_key": "vocab-kj-c1957be9487c",
-    "title": "思い出す (lembrar, recordar)",
-    "level_scope": [
-      "N4"
-    ],
-    "jlpt_alignment": "N4_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "思い出す",
-    "reading_kana": "おもいだす",
-    "meanings_pt": [
-      "lembrar, recordar"
-    ],
-    "part_of_speech": "VERB",
-    "verb_class": "GODAN",
-    "kanji_ids": [
-      "acc96321-227f-5b0d-bcb7-0efe5f304da6",
-      "9975f709-8431-5b9e-89ab-aac19224f614"
-    ],
-    "examples": []
-  },
-  {
     "id": "5e463f8c-9e28-5e1c-a5f7-bcfd26581ebd",
     "canonical_key": "vocab-kj-abe6f3d9288b",
     "title": "家 (casa, lar)",
@@ -15534,45 +15133,6 @@
     "examples": []
   },
   {
-    "id": "39bc7737-b533-57f0-8e77-df53f732427c",
-    "canonical_key": "vocab-kj-84574bb4a026",
-    "title": "世界中 (no mundo todo)",
-    "level_scope": [
-      "N4"
-    ],
-    "jlpt_alignment": "N4_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "世界中",
-    "reading_kana": "せかいじゅう",
-    "meanings_pt": [
-      "no mundo todo"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "f6d0bdcf-f7cf-5a6d-bb86-6462d6dfc37b",
-      "fada30c6-7e5f-5281-baa3-fa882a079c53",
-      "d537cbfb-1512-5a59-b6f1-44860e523970"
-    ],
-    "examples": []
-  },
-  {
     "id": "f913d72f-9a85-5d66-92e0-c55bbaa3b849",
     "canonical_key": "vocab-kj-31c56ae99224",
     "title": "生産 (produção)",
@@ -16214,44 +15774,6 @@
     "examples": []
   },
   {
-    "id": "69b4cf10-ce72-5ae8-ad36-10b7526e8900",
-    "canonical_key": "vocab-kj-5827b4a18294",
-    "title": "考え方 (modo de pensar)",
-    "level_scope": [
-      "N4"
-    ],
-    "jlpt_alignment": "N4_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "考え方",
-    "reading_kana": "かんがえかた",
-    "meanings_pt": [
-      "modo de pensar"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "10df1edc-6c81-5baa-9f1e-099aaf2aae62",
-      "28316aa3-08dd-5ba3-bc92-bd26b874fb9c"
-    ],
-    "examples": []
-  },
-  {
     "id": "574f0c9d-0c58-5148-b5f5-aee968834a85",
     "canonical_key": "vocab-kj-29b0a35df170",
     "title": "思考 (pensamento, raciocínio)",
@@ -16677,44 +16199,6 @@
         ]
       }
     ]
-  },
-  {
-    "id": "cafc8be1-9d6a-5405-b096-6ea3214a5c97",
-    "canonical_key": "vocab-kj-45a74b36260e",
-    "title": "知る (saber, conhecer)",
-    "level_scope": [
-      "N4"
-    ],
-    "jlpt_alignment": "N4_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "知る",
-    "reading_kana": "しる",
-    "meanings_pt": [
-      "saber, conhecer"
-    ],
-    "part_of_speech": "VERB",
-    "verb_class": "GODAN",
-    "kanji_ids": [
-      "d92568ee-2692-5e2c-ad67-223a5a949912"
-    ],
-    "examples": []
   },
   {
     "id": "aa12c1bf-a7fa-5620-98e6-8486277d3270",
@@ -18825,56 +18309,6 @@
     "examples": []
   },
   {
-    "id": "670ed97b-c38f-58b9-b5f0-37c8e95b10a6",
-    "canonical_key": "vocab-kj-8046652e3f75",
-    "title": "住む (morar, residir)",
-    "level_scope": [
-      "N4"
-    ],
-    "jlpt_alignment": "N4_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "住む",
-    "reading_kana": "すむ",
-    "meanings_pt": [
-      "morar, residir"
-    ],
-    "part_of_speech": "VERB",
-    "verb_class": "GODAN",
-    "kanji_ids": [
-      "ce3a4bcd-1575-5548-b33c-a827718a758b"
-    ],
-    "examples": [
-      {
-        "id": "2312bb82-fa56-5b27-bcd3-0ba3404b046e",
-        "ja": "月は住むのによい所ではない。",
-        "reading_kana": "つきはすむのによいところではない。",
-        "pt": "A lua não é um bom lugar para se morar.",
-        "notes_pt": "Frase do Tatoeba nº 175639 (\\N); tradução nº 1341115 (kazenochikara). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
     "id": "c9bfb04f-5fff-5e2c-90c0-d4dd7c0c7826",
     "canonical_key": "vocab-kj-ece3568ed75e",
     "title": "住民 (morador, residente)",
@@ -19630,44 +19064,6 @@
     ]
   },
   {
-    "id": "3e99aade-d0a3-5db7-b882-ffc00f8e0be3",
-    "canonical_key": "vocab-kj-48ececb249c2",
-    "title": "中止 (cancelamento, suspensão)",
-    "level_scope": [
-      "N4"
-    ],
-    "jlpt_alignment": "N4_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "中止",
-    "reading_kana": "ちゅうし",
-    "meanings_pt": [
-      "cancelamento, suspensão"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "d537cbfb-1512-5a59-b6f1-44860e523970",
-      "371b3a27-b190-57b6-b6ec-7ed046ab9afd"
-    ],
-    "examples": []
-  },
-  {
     "id": "ac13090f-87cc-5c8e-9fd1-653e846f6a05",
     "canonical_key": "vocab-kj-4fa13b6afc83",
     "title": "送金 (remessa de dinheiro)",
@@ -20325,56 +19721,6 @@
     ]
   },
   {
-    "id": "8cc6344a-11c5-5585-9993-f20f9de8ee42",
-    "canonical_key": "vocab-kj-e2d501370a41",
-    "title": "起きる (acordar, levantar-se)",
-    "level_scope": [
-      "N4"
-    ],
-    "jlpt_alignment": "N4_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "起きる",
-    "reading_kana": "おきる",
-    "meanings_pt": [
-      "acordar, levantar-se"
-    ],
-    "part_of_speech": "VERB",
-    "verb_class": "ICHIDAN",
-    "kanji_ids": [
-      "417231a7-6392-5bcf-b502-07cbdee4f998"
-    ],
-    "examples": [
-      {
-        "id": "f2ea209a-b88c-54f6-a4c2-238b37261a21",
-        "ja": "学校の日は何時に起きるの？",
-        "reading_kana": "がっこうのひはなんじにおきるの？",
-        "pt": "A que horas você se levanta em dias de escola?",
-        "notes_pt": "Frase do Tatoeba nº 10291212 (small_snow); tradução nº 1697876 (alexmarcelo). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
     "id": "2430b404-392e-56e6-830b-d773adcbb078",
     "canonical_key": "vocab-kj-a1094bf01e5a",
     "title": "起こす (acordar alguém, provocar)",
@@ -20447,44 +19793,6 @@
     "verb_class": "GODAN",
     "kanji_ids": [
       "417231a7-6392-5bcf-b502-07cbdee4f998"
-    ],
-    "examples": []
-  },
-  {
-    "id": "9dcc5f36-ccdd-5bad-85b7-1249140c18ab",
-    "canonical_key": "vocab-kj-0118ed530b2b",
-    "title": "着く (chegar)",
-    "level_scope": [
-      "N4"
-    ],
-    "jlpt_alignment": "N4_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "着く",
-    "reading_kana": "つく",
-    "meanings_pt": [
-      "chegar"
-    ],
-    "part_of_speech": "VERB",
-    "verb_class": "GODAN",
-    "kanji_ids": [
-      "a0b394d5-88ea-5520-9870-06bcc17ba4b2"
     ],
     "examples": []
   },
@@ -21086,44 +20394,6 @@
     "part_of_speech": "NOUN",
     "kanji_ids": [
       "38c47851-b30d-51eb-9102-4fd748b580da",
-      "265e4f72-c82d-518d-b211-e0d66ab501c0"
-    ],
-    "examples": []
-  },
-  {
-    "id": "8fe4cfec-d189-5670-bce9-f7a278ca069b",
-    "canonical_key": "vocab-kj-b74d99fb4024",
-    "title": "試合 (partida, jogo)",
-    "level_scope": [
-      "N4"
-    ],
-    "jlpt_alignment": "N4_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "試合",
-    "reading_kana": "しあい",
-    "meanings_pt": [
-      "partida, jogo"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "50c9c728-a5d3-562b-8661-b0b032048576",
       "265e4f72-c82d-518d-b211-e0d66ab501c0"
     ],
     "examples": []
@@ -24394,56 +23664,6 @@
     "examples": []
   },
   {
-    "id": "9f4827a3-6338-523d-a11a-b353d08f9fee",
-    "canonical_key": "vocab-kj-09f9268ca875",
-    "title": "教室 (sala de aula)",
-    "level_scope": [
-      "N4"
-    ],
-    "jlpt_alignment": "N4_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "教室",
-    "reading_kana": "きょうしつ",
-    "meanings_pt": [
-      "sala de aula"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "61a4cab3-a26b-5b63-9919-a86b32c0c3c4",
-      "59c96a67-ea52-5167-a499-82621a6d7838"
-    ],
-    "examples": [
-      {
-        "id": "125559a7-4398-5915-9812-3e15084d4f60",
-        "ja": "学校の教室でどたばたするな。",
-        "reading_kana": "がっこうのきょうしつでどたばたするな。",
-        "pt": "Não dê pisadas barulhentas na sala de aula da escola!",
-        "notes_pt": "Frase do Tatoeba nº 2673923 (WestofEden); tradução nº 2676881 (vitoreiji). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
     "id": "5e3d8f6c-92b0-5c48-9cec-800327cf3154",
     "canonical_key": "vocab-kj-65dc98b20ca2",
     "title": "研究室 (laboratório, gabinete)",
@@ -24796,44 +24016,6 @@
         ]
       }
     ]
-  },
-  {
-    "id": "f4865b3b-37bd-5d9d-b06e-70f150b4cfa1",
-    "canonical_key": "vocab-kj-32f96e30d124",
-    "title": "台風 (tufão)",
-    "level_scope": [
-      "N4"
-    ],
-    "jlpt_alignment": "N4_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "台風",
-    "reading_kana": "たいふう",
-    "meanings_pt": [
-      "tufão"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "23dd5e68-23ee-5ada-bd21-00bf6edb8102",
-      "4e08dcfd-59fb-55a5-bd94-39f153b8ea2e"
-    ],
-    "examples": []
   },
   {
     "id": "c331a7c3-930d-5103-8f3f-e8702ec13f2f",
@@ -26659,44 +25841,6 @@
     "kanji_ids": [
       "e85366ae-819d-5a7c-b4f7-106f456a6064",
       "129f5023-375d-5281-a378-dfc783063426"
-    ],
-    "examples": []
-  },
-  {
-    "id": "b970672b-b865-5cf2-9e87-de37102d9265",
-    "canonical_key": "vocab-kj-9b1e6073206c",
-    "title": "習う (aprender, estudar)",
-    "level_scope": [
-      "N4"
-    ],
-    "jlpt_alignment": "N4_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "習う",
-    "reading_kana": "ならう",
-    "meanings_pt": [
-      "aprender, estudar"
-    ],
-    "part_of_speech": "VERB",
-    "verb_class": "GODAN",
-    "kanji_ids": [
-      "46f4ab46-a987-541d-abea-23e60dfef3fa"
     ],
     "examples": []
   },
@@ -28691,55 +27835,6 @@
       "0288a095-8ff7-5a3f-8ba8-dca96b1dacea"
     ],
     "examples": []
-  },
-  {
-    "id": "ede0abd4-d876-5814-aa16-15052d61e6c8",
-    "canonical_key": "vocab-kj-21e18ba40879",
-    "title": "冬 (inverno)",
-    "level_scope": [
-      "N4"
-    ],
-    "jlpt_alignment": "N4_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "冬",
-    "reading_kana": "ふゆ",
-    "meanings_pt": [
-      "inverno"
-    ],
-    "part_of_speech": "ADVERB",
-    "kanji_ids": [
-      "d2de440b-5ae7-5eac-934f-e57e41f39a7f"
-    ],
-    "examples": [
-      {
-        "id": "4aacb82c-e0c1-5ada-819a-ff2958ff1ec1",
-        "ja": "冬は去りました。",
-        "reading_kana": "ふゆはさりました。",
-        "pt": "O inverno se foi.",
-        "notes_pt": "Frase do Tatoeba nº 124349 (\\N); tradução nº 884317 (alexmarcelo). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
   },
   {
     "id": "e6b0c7af-3d88-5923-ae1f-d14106aa2faf",
@@ -31422,56 +30517,6 @@
     ]
   },
   {
-    "id": "fc73352b-43a3-5102-b454-4ac4eb3ef8c8",
-    "canonical_key": "vocab-kj-41fe4e403b11",
-    "title": "本当 (verdade)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "本当",
-    "reading_kana": "ほんとう",
-    "meanings_pt": [
-      "verdade"
-    ],
-    "part_of_speech": "NA_ADJECTIVE",
-    "kanji_ids": [
-      "af519a3e-f674-51d5-a8c8-77e0f51fbaa5",
-      "0ef75417-cc08-5e1d-bf9e-36a4fc41bc8e"
-    ],
-    "examples": [
-      {
-        "id": "e88c800e-59f7-5a86-a86c-66984f16786c",
-        "ja": "その話の一部は本当です。",
-        "reading_kana": "そのはなしのいちぶはほんとうです。",
-        "pt": "Uma parte da história é verídica.",
-        "notes_pt": "Frase do Tatoeba nº 206056 (\\N); tradução nº 1019110 (alexmarcelo). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
     "id": "548fa92f-bde0-5622-be06-8ad905f0828d",
     "canonical_key": "vocab-kj-b9d2b417c139",
     "title": "当たる (acertar)",
@@ -33929,56 +32974,6 @@
       "ff5e01fd-4809-5bc9-9f02-dec71bc19877"
     ],
     "examples": []
-  },
-  {
-    "id": "e448cddd-93c4-5263-9b7d-dc365792c3ec",
-    "canonical_key": "vocab-kj-cf2528062840",
-    "title": "日記 (diário)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "日記",
-    "reading_kana": "にっき",
-    "meanings_pt": [
-      "diário"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "1708b8e8-742c-53e0-b2fa-9ed3912191a9",
-      "1c3519ee-07fd-5665-83e3-82bbe72c59e5"
-    ],
-    "examples": [
-      {
-        "id": "2be1ec44-29dd-5619-9f9f-3c7c25b51ee2",
-        "ja": "毎日日記をつけなければならない。",
-        "reading_kana": "まいにちにっきをつけなければならない。",
-        "pt": "Eu devo escrever no meu diário todo dia.",
-        "notes_pt": "Frase do Tatoeba nº 81272 (mookeee); tradução nº 7863407 (JGGG). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
   },
   {
     "id": "8f4f1a67-4339-5d7d-8ac9-f4f8b6b7bb4e",
@@ -37503,44 +36498,6 @@
     "examples": []
   },
   {
-    "id": "64df7dbf-8b1b-5c20-b3d0-d057199b0d00",
-    "canonical_key": "vocab-kj-d33a1c4243ee",
-    "title": "参る (ir, vir (humilde))",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "参る",
-    "reading_kana": "まいる",
-    "meanings_pt": [
-      "ir, vir (humilde)"
-    ],
-    "part_of_speech": "VERB",
-    "verb_class": "GODAN",
-    "kanji_ids": [
-      "ae68640e-e5df-5417-893a-8019ffaafe78"
-    ],
-    "examples": []
-  },
-  {
     "id": "ea799036-f216-583d-93b5-4a2a34a7c38d",
     "canonical_key": "vocab-kj-a21469010ba8",
     "title": "利用 (uso, utilização)",
@@ -38800,55 +37757,6 @@
       "00b5bde9-379d-58ea-91a6-7a587b3a6765"
     ],
     "examples": []
-  },
-  {
-    "id": "04ccaffe-3016-5ed1-a137-8f0ba6ae30a3",
-    "canonical_key": "vocab-kj-ccff0e66b2f5",
-    "title": "次 (próximo)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "次",
-    "reading_kana": "つぎ",
-    "meanings_pt": [
-      "próximo"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "94994ffb-a3b2-5cda-8f7c-9b5d0eed7928"
-    ],
-    "examples": [
-      {
-        "id": "68fae5e6-3359-5eb9-ae0e-31bd5c7883f4",
-        "ja": "次はトムだ。",
-        "reading_kana": "つぎはトムだ。",
-        "pt": "O próximo é o Tom.",
-        "notes_pt": "Frase do Tatoeba nº 5692157 (Zetsuji); tradução nº 5694016 (Bibiaaf5c). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
   },
   {
     "id": "34a16cfd-9382-517d-be20-d0f875880293",
@@ -40570,44 +39478,6 @@
     "kanji_ids": [
       "d7c33a4d-ea22-54fb-98e4-f760fa9392a9",
       "3f231e3e-8fb1-5e0f-9920-36158aec58bf"
-    ],
-    "examples": []
-  },
-  {
-    "id": "e2103bc8-06fd-500e-b94e-358f55e3afaf",
-    "canonical_key": "vocab-kj-895501f6c01d",
-    "title": "物価 (custo de vida)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "物価",
-    "reading_kana": "ぶっか",
-    "meanings_pt": [
-      "custo de vida"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "e44ce462-810a-5126-8c83-b43c09d6bd87",
-      "a1b5f4e3-b9b9-582e-8762-4826193d7c64"
     ],
     "examples": []
   },
@@ -42452,44 +41322,6 @@
     "part_of_speech": "NOUN",
     "kanji_ids": [
       "50a2596f-946b-5af4-863e-37245093dea8",
-      "814201f2-aab0-5b70-9891-39fcf2176f07"
-    ],
-    "examples": []
-  },
-  {
-    "id": "48b55569-9747-5043-a245-0eb6c125b84e",
-    "canonical_key": "vocab-kj-13e3f5f6ea09",
-    "title": "合格 (aprovação)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "合格",
-    "reading_kana": "ごうかく",
-    "meanings_pt": [
-      "aprovação"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "265e4f72-c82d-518d-b211-e0d66ab501c0",
       "814201f2-aab0-5b70-9891-39fcf2176f07"
     ],
     "examples": []
@@ -44528,56 +43360,6 @@
         "reading_kana": "どうぞ、ごじゆうにみてください。",
         "pt": "Por favor, olhe à vontade.",
         "notes_pt": "Frase do Tatoeba nº 2461914 (flavio78); tradução nº 2461925 (flavio78). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "8e5077bb-82b6-5cc0-ad3d-4aca48c8d59c",
-    "canonical_key": "vocab-kj-b593255c5cf1",
-    "title": "理由 (motivo)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "理由",
-    "reading_kana": "りゆう",
-    "meanings_pt": [
-      "motivo"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "9cb4ce73-b370-57d4-8ff4-68d013463dd1",
-      "463935cb-f8e7-5323-8ba3-fd41297f0796"
-    ],
-    "examples": [
-      {
-        "id": "d18a4ed3-eae2-5c78-a579-0e954dacea9f",
-        "ja": "その理由が知りたいんだ。",
-        "reading_kana": "そのりゆうがしりたいんだ。",
-        "pt": "Eu quero saber esse motivo.",
-        "notes_pt": "Frase do Tatoeba nº 11661689 (bunbuku); tradução nº 11661847 (psykomies). CC BY 2.0 FR.",
         "source_ids": [
           "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
         ]
@@ -55024,44 +53806,6 @@
     "examples": []
   },
   {
-    "id": "668575c6-096d-54bb-bd04-65dc5957ed2f",
-    "canonical_key": "vocab-kj-d7e8b1772c88",
-    "title": "守る (proteger)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "守る",
-    "reading_kana": "まもる",
-    "meanings_pt": [
-      "proteger"
-    ],
-    "part_of_speech": "VERB",
-    "verb_class": "GODAN",
-    "kanji_ids": [
-      "3198e529-5861-55df-9f0b-a54ae85a708d"
-    ],
-    "examples": []
-  },
-  {
     "id": "449a3017-bb5d-5a55-825b-c3e0fc1e113d",
     "canonical_key": "vocab-kj-2fc9b31811c9",
     "title": "守備 (defesa)",
@@ -55180,55 +53924,6 @@
         "reading_kana": "わたしはそのわかものがすきだ。",
         "pt": "Eu gosto daquele jovem.",
         "notes_pt": "Frase do Tatoeba nº 160056 (\\N); tradução nº 2676092 (vitoreiji). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "f448613e-54e7-56df-b98e-91e397d071d9",
-    "canonical_key": "vocab-kj-2cd9164bbe29",
-    "title": "若い (jovem)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "若い",
-    "reading_kana": "わかい",
-    "meanings_pt": [
-      "jovem"
-    ],
-    "part_of_speech": "I_ADJECTIVE",
-    "kanji_ids": [
-      "362acb9e-c182-5122-aa5f-cb2b663a4aed"
-    ],
-    "examples": [
-      {
-        "id": "e5be2e38-0358-570d-bcf4-b0325f3051c1",
-        "ja": "若いうちにたくさんの本を読んどいたほうがいい。",
-        "reading_kana": "わかいうちにたくさんのほんをよんどいたほうがいい。",
-        "pt": "É melhor ler muitos livros enquanto for jovem.",
-        "notes_pt": "Frase do Tatoeba nº 1632332 (mookeee); tradução nº 12294331 (Covered). CC BY 2.0 FR.",
         "source_ids": [
           "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
         ]
@@ -57219,56 +55914,6 @@
     "examples": []
   },
   {
-    "id": "d5215125-4f17-5a02-b75f-dd225d0bbf9a",
-    "canonical_key": "vocab-kj-bbc11b39e47e",
-    "title": "値段 (preço)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "値段",
-    "reading_kana": "ねだん",
-    "meanings_pt": [
-      "preço"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "07ace674-a498-5914-9db1-fb7c871c5a26",
-      "a3bed81e-e85d-52e4-bf7f-2502fa08632f"
-    ],
-    "examples": [
-      {
-        "id": "ff2b036a-ba60-5292-89f6-a8f5fba733fd",
-        "ja": "野菜の値段は日々変わる。",
-        "reading_kana": "やさいのねだんはひびかわる。",
-        "pt": "O preço das verduras muda a cada dia.",
-        "notes_pt": "Frase do Tatoeba nº 79598 (small_snow); tradução nº 7866233 (JGGG). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
     "id": "0d463e2a-d733-5021-a877-d0b25f679742",
     "canonical_key": "vocab-kj-8d2adfd14850",
     "title": "横 (horizontal)",
@@ -58039,44 +56684,6 @@
     "examples": []
   },
   {
-    "id": "654c0ad6-011c-5c9e-a7e9-bc20399efb79",
-    "canonical_key": "vocab-kj-1f9cee5c28a9",
-    "title": "申す (dizer)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "申す",
-    "reading_kana": "もうす",
-    "meanings_pt": [
-      "dizer"
-    ],
-    "part_of_speech": "VERB",
-    "verb_class": "GODAN",
-    "kanji_ids": [
-      "0ad2a2ef-3664-5e5f-94ed-f6787398d3b0"
-    ],
-    "examples": []
-  },
-  {
     "id": "958c9a50-5540-53c4-8e05-1722d05a6cff",
     "canonical_key": "vocab-kj-ae957e73ed02",
     "title": "申請 (solicitação)",
@@ -58434,56 +57041,6 @@
         "reading_kana": "いまくうこうにいます。",
         "pt": "Agora eu estou no aeroporto.",
         "notes_pt": "Frase do Tatoeba nº 788209 (kenken); tradução nº 390777 (brauliobezerra). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "39016b0a-98a5-5ddb-93b2-dac52b85a2c6",
-    "canonical_key": "vocab-kj-87175758d67e",
-    "title": "空港 (aeroporto)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "空港",
-    "reading_kana": "くうこう",
-    "meanings_pt": [
-      "aeroporto"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "812feef8-fcc6-587c-8f6c-804085cdaac9",
-      "cd7a4c5d-ec23-56ad-879b-b2d5c0634b42"
-    ],
-    "examples": [
-      {
-        "id": "a5e8fe55-eabb-55f4-91a7-fc4a0845a84e",
-        "ja": "空港へどう行けばよいのか教えて下さい。",
-        "reading_kana": "くうこうへどういけばよいのかおしえてください。",
-        "pt": "Por favor, diga-me como ir para o aeroporto.",
-        "notes_pt": "Frase do Tatoeba nº 179337 (bunbuku); tradução nº 7754827 (asphodel). CC BY 2.0 FR.",
         "source_ids": [
           "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
         ]
@@ -67442,56 +65999,6 @@
     "examples": []
   },
   {
-    "id": "a125df47-a159-5a79-9f57-013f261df8ce",
-    "canonical_key": "vocab-kj-0d65d520c2a5",
-    "title": "降る (chover, cair)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "降る",
-    "reading_kana": "ふる",
-    "meanings_pt": [
-      "chover, cair"
-    ],
-    "part_of_speech": "VERB",
-    "verb_class": "GODAN",
-    "kanji_ids": [
-      "a100b9c1-bf7a-5600-a6d7-e7dc5282bd99"
-    ],
-    "examples": [
-      {
-        "id": "71df9c6c-1c99-5531-86e1-9d0e899ea43e",
-        "ja": "明日、雨が降るのだろうか。",
-        "reading_kana": "あした、あめがふるのだろうか。",
-        "pt": "Será que vai chover amanhã?",
-        "notes_pt": "Frase do Tatoeba nº 80669 (\\N); tradução nº 2509383 (toshymaeda). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
     "id": "39298eef-989f-5da8-b479-922097709882",
     "canonical_key": "vocab-kj-f6297eeea8d5",
     "title": "以降 (a partir de)",
@@ -67793,44 +66300,6 @@
         ]
       }
     ]
-  },
-  {
-    "id": "8d6dc168-493d-55f9-b52f-55e63de94d0b",
-    "canonical_key": "vocab-kj-80a8677c3e95",
-    "title": "並ぶ (enfileirar-se)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "並ぶ",
-    "reading_kana": "ならぶ",
-    "meanings_pt": [
-      "enfileirar-se"
-    ],
-    "part_of_speech": "VERB",
-    "verb_class": "GODAN",
-    "kanji_ids": [
-      "3baf2849-b347-513f-89e6-4a92f500416b"
-    ],
-    "examples": []
   },
   {
     "id": "11434f2b-1f5f-57f7-8653-438375beb5c0",
@@ -69095,56 +67564,6 @@
     "examples": []
   },
   {
-    "id": "fd6b171c-8bb2-52f0-8e17-1acb04ca114a",
-    "canonical_key": "vocab-kj-c2451099e1e6",
-    "title": "事故 (acidente)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "事故",
-    "reading_kana": "じこ",
-    "meanings_pt": [
-      "acidente"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "ff5e01fd-4809-5bc9-9f02-dec71bc19877",
-      "9df1d6ec-b851-5031-ac93-28c84ad3cb88"
-    ],
-    "examples": [
-      {
-        "id": "76cd270d-84e8-5617-b125-ce0daff95b63",
-        "ja": "連日交通事故が起きる。",
-        "reading_kana": "れんじつこうつうじこがおきる。",
-        "pt": "Acidentes de tráfico acontecem todos os dias.",
-        "notes_pt": "Frase do Tatoeba nº 77416 (mookeee); tradução nº 7866326 (JGGG). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
     "id": "60015711-a4f5-524b-a398-a28139062653",
     "canonical_key": "vocab-kj-f30a2e08be85",
     "title": "故意 (intenção, intencional)",
@@ -69332,56 +67751,6 @@
       "baa166e6-4d16-5f17-9261-a1b928f742f6"
     ],
     "examples": []
-  },
-  {
-    "id": "f87d2203-7ed4-5c56-a2be-163016bb02da",
-    "canonical_key": "vocab-kj-fb8890b6f2df",
-    "title": "給料 (salário)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "給料",
-    "reading_kana": "きゅうりょう",
-    "meanings_pt": [
-      "salário"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "fd17fedc-6709-52c6-a8c6-ea0fd1125855",
-      "9810300a-dd88-5c60-b55b-a2f9ac668b89"
-    ],
-    "examples": [
-      {
-        "id": "d5cf0e5a-ce4d-5d38-becf-2d9925c9facd",
-        "ja": "彼らは給料を上げるように要求した。",
-        "reading_kana": "かれらはきゅうりょうをあげるようにようきゅうした。",
-        "pt": "Eles fizeram um pedido de aumento de salário.",
-        "notes_pt": "Frase do Tatoeba nº 97345 (\\N); tradução nº 1591547 (elencw). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
   },
   {
     "id": "f42ad9e7-baa6-5d26-98f0-e9c24d8425fc",
@@ -70036,56 +68405,6 @@
       "90d5d419-d2f9-5907-9587-adad621cfaa7"
     ],
     "examples": []
-  },
-  {
-    "id": "5cd12166-5bc1-5081-9ed9-f860485d7517",
-    "canonical_key": "vocab-kj-b081c6debbec",
-    "title": "就職 (conseguir emprego)",
-    "level_scope": [
-      "N2"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "就職",
-    "reading_kana": "しゅうしょく",
-    "meanings_pt": [
-      "conseguir emprego"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "2e56cc76-78f1-5575-aa0b-8b5dd0ff9970",
-      "ba2d807d-d760-58a6-aadb-e90a3a2c2553"
-    ],
-    "examples": [
-      {
-        "id": "e7adb885-11cb-5107-972b-179d25712a20",
-        "ja": "兄は大企業に就職した。",
-        "reading_kana": "あにはだいきぎょうにしゅうしょくした。",
-        "pt": "Meu irmão mais velho conseguiu um emprego em uma grande empresa.",
-        "notes_pt": "Frase do Tatoeba nº 176573 (arnab); tradução nº 10308487 (WesleyJP07). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
   },
   {
     "id": "cd769155-4670-5edb-99f1-f61813db7540",
@@ -70863,56 +69182,6 @@
     "examples": []
   },
   {
-    "id": "a76f60f0-85f6-5e73-8583-8ce06d452d81",
-    "canonical_key": "vocab-kj-2e0ca17bbf13",
-    "title": "辞書 (dicionário)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "辞書",
-    "reading_kana": "じしょ",
-    "meanings_pt": [
-      "dicionário"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "6cb20a3e-7670-55e9-a129-6d4883f283cd",
-      "706d1911-de60-5a3f-89c2-5a06462a6fed"
-    ],
-    "examples": [
-      {
-        "id": "1e14ee26-00b7-5ed3-a64c-7b9d748f9c11",
-        "ja": "辞書にもいろいろある。",
-        "reading_kana": "じしょにもいろいろある。",
-        "pt": "Há dicionários e dicionários.",
-        "notes_pt": "Frase do Tatoeba nº 149665 (\\N); tradução nº 882244 (alexmarcelo). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
     "id": "d8824593-a7bd-5b23-a739-726844b99b17",
     "canonical_key": "vocab-kj-e8e1c30b251c",
     "title": "辞任 (renúncia, demissão)",
@@ -70947,44 +69216,6 @@
     "kanji_ids": [
       "6cb20a3e-7670-55e9-a129-6d4883f283cd",
       "90d5d419-d2f9-5907-9587-adad621cfaa7"
-    ],
-    "examples": []
-  },
-  {
-    "id": "96fbcebf-dd43-5e07-86f6-006ef87ec325",
-    "canonical_key": "vocab-kj-e322e8d79bae",
-    "title": "将来 (futuro)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "将来",
-    "reading_kana": "しょうらい",
-    "meanings_pt": [
-      "futuro"
-    ],
-    "part_of_speech": "ADVERB",
-    "kanji_ids": [
-      "04612f28-92a3-5051-be56-99f5112fc4ff",
-      "5feff7f7-d3b4-58f6-89ea-1202438f5171"
     ],
     "examples": []
   },
@@ -74139,44 +72370,6 @@
         ]
       }
     ]
-  },
-  {
-    "id": "20ddce4b-47e7-58c6-a7cc-4d6f8d67388c",
-    "canonical_key": "vocab-kj-abb84bfb9f98",
-    "title": "込む (estar lotado)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "込む",
-    "reading_kana": "こむ",
-    "meanings_pt": [
-      "estar lotado"
-    ],
-    "part_of_speech": "VERB",
-    "verb_class": "GODAN",
-    "kanji_ids": [
-      "9e7f2afe-d470-5787-b5b2-980c97532158"
-    ],
-    "examples": []
   },
   {
     "id": "5cbe575c-6e5a-544c-a2f0-73fdd1cce94c",
@@ -77741,44 +75934,6 @@
     "examples": []
   },
   {
-    "id": "4acbc0d4-dda1-5d97-9abb-6ec1e17bc904",
-    "canonical_key": "vocab-kj-ec2683aa5e48",
-    "title": "踏む (pisar)",
-    "level_scope": [
-      "N2"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "踏む",
-    "reading_kana": "ふむ",
-    "meanings_pt": [
-      "pisar"
-    ],
-    "part_of_speech": "VERB",
-    "verb_class": "GODAN",
-    "kanji_ids": [
-      "a767fb7e-df16-5fcd-8455-da09fbf120f5"
-    ],
-    "examples": []
-  },
-  {
     "id": "4c51450d-46d4-53f5-aadd-35f47a845fc0",
     "canonical_key": "vocab-kj-e438734c2327",
     "title": "踏切 (passagem de nível)",
@@ -80779,44 +78934,6 @@
     "examples": []
   },
   {
-    "id": "b85c0dc3-ee3a-5579-a4e8-9612fe2c62f8",
-    "canonical_key": "vocab-kj-c62cdbb5b9bf",
-    "title": "規則 (regra)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "規則",
-    "reading_kana": "きそく",
-    "meanings_pt": [
-      "regra"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "bbd6890e-d415-5791-94a5-0be5495dd1d2",
-      "3f75c3e4-3764-5614-be7e-cd0f4dd99df9"
-    ],
-    "examples": []
-  },
-  {
     "id": "17df0d96-83c5-552f-89e1-7eeca364c32e",
     "canonical_key": "vocab-kj-aa79980075f9",
     "title": "法則 (lei)",
@@ -81499,56 +79616,6 @@
     "examples": []
   },
   {
-    "id": "30b11052-6cd0-558b-99a5-fffc10c1d09a",
-    "canonical_key": "vocab-kj-0506b2063747",
-    "title": "健康 (saúde)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "健康",
-    "reading_kana": "けんこう",
-    "meanings_pt": [
-      "saúde"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "cb15fa71-03ff-5894-81d2-067915f23330",
-      "28c4434f-dcf0-5568-aeed-16baf8efc3b2"
-    ],
-    "examples": [
-      {
-        "id": "3e7f8919-5c3d-5bd2-b790-caf3f13be1ab",
-        "ja": "運動は健康にいい。",
-        "reading_kana": "うんどうはけんこうにいい。",
-        "pt": "Exercício é bom para a saúde.",
-        "notes_pt": "Frase do Tatoeba nº 189404 (bunbuku); tradução nº 10010088 (WesleyJP07). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
     "id": "2f7e0b90-9fc9-5beb-827b-d1c260114d32",
     "canonical_key": "vocab-kj-e95f40965469",
     "title": "測定 (medição)",
@@ -82006,56 +80073,6 @@
         "reading_kana": "わたしのゆうじんはスピードいはんでたいほされた。",
         "pt": "Meu amigo foi preso por dirigir em excesso de velocidade.",
         "notes_pt": "Frase do Tatoeba nº 162492 (\\N); tradução nº 980174 (helmfer). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "d3ad6579-03b3-5fff-a415-21d1f1eb25e7",
-    "canonical_key": "vocab-kj-be6454fb71ae",
-    "title": "結婚 (casamento)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "結婚",
-    "reading_kana": "けっこん",
-    "meanings_pt": [
-      "casamento"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "24320877-b631-54cb-8485-a82aa0ea11fa",
-      "92714491-5ebf-575c-93a8-945c9769def7"
-    ],
-    "examples": [
-      {
-        "id": "e9f4e0df-82af-5b14-b0b6-9e42ae17d85f",
-        "ja": "彼女は結婚したのかしら。",
-        "reading_kana": "かのじょはけっこんしたのかしら。",
-        "pt": "Será que ela casou?",
-        "notes_pt": "Frase do Tatoeba nº 90293 (small_snow); tradução nº 985593 (helmfer). CC BY 2.0 FR.",
         "source_ids": [
           "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
         ]
@@ -85024,43 +83041,6 @@
     "examples": []
   },
   {
-    "id": "28bc5dc6-680b-5db9-b030-73539758b218",
-    "canonical_key": "vocab-kj-52489aaa8df8",
-    "title": "角 (esquina, canto)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "角",
-    "reading_kana": "かど",
-    "meanings_pt": [
-      "esquina, canto"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "4720c2ed-eccd-5137-910f-caaf05415346"
-    ],
-    "examples": []
-  },
-  {
     "id": "d82ed34a-8cd1-51c3-ad56-c55d2a743942",
     "canonical_key": "vocab-kj-8b197cd5f8aa",
     "title": "角度 (ângulo)",
@@ -85447,44 +83427,6 @@
       "música, canção"
     ],
     "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "bfde4a80-6130-5851-a46b-409d4fd27c82"
-    ],
-    "examples": []
-  },
-  {
-    "id": "5e5d2167-bbbe-538a-a654-2ab188196032",
-    "canonical_key": "vocab-kj-2aa8506213af",
-    "title": "曲がる (virar, dobrar)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "曲がる",
-    "reading_kana": "まがる",
-    "meanings_pt": [
-      "virar, dobrar"
-    ],
-    "part_of_speech": "VERB",
-    "verb_class": "GODAN",
     "kanji_ids": [
       "bfde4a80-6130-5851-a46b-409d4fd27c82"
     ],
@@ -96084,56 +94026,6 @@
     ]
   },
   {
-    "id": "205aedc6-8fdd-5b28-8890-cf9659305cf4",
-    "canonical_key": "vocab-kj-55cdd0ec7f94",
-    "title": "約束 (promessa)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "約束",
-    "reading_kana": "やくそく",
-    "meanings_pt": [
-      "promessa"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "c63f6d04-f1ef-5d49-8186-91299e97a0d8",
-      "19411be2-025b-55ea-922a-fa69f4aef99c"
-    ],
-    "examples": [
-      {
-        "id": "2bc4f866-90bc-546b-89e5-625d90e5ad9a",
-        "ja": "彼はいつも約束の時間を守る。",
-        "reading_kana": "かれはいつもやくそくのじかんをまもる。",
-        "pt": "Ele sempre cumpre seus compromissos pontualmente.",
-        "notes_pt": "Frase do Tatoeba nº 114445 (\\N); tradução nº 811508 (helmfer). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
     "id": "be6de06c-b782-5582-af78-05a9359b6ee0",
     "canonical_key": "vocab-kj-2593ce6c8caf",
     "title": "花束 (buquê)",
@@ -97564,56 +95456,6 @@
       "93e98b19-e76f-5903-b012-be34ca4fa70a"
     ],
     "examples": []
-  },
-  {
-    "id": "deff9642-0bd3-5f68-9c45-1e0f24b177c3",
-    "canonical_key": "vocab-kj-ecc9ab4c9cbc",
-    "title": "届く (chegar)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "届く",
-    "reading_kana": "とどく",
-    "meanings_pt": [
-      "chegar"
-    ],
-    "part_of_speech": "VERB",
-    "verb_class": "GODAN",
-    "kanji_ids": [
-      "66da8d07-bcf9-5879-acba-dcc06fb08d29"
-    ],
-    "examples": [
-      {
-        "id": "30109b82-b031-5273-ae7b-41778ebc95db",
-        "ja": "君から手紙が届くのが楽しみです。",
-        "reading_kana": "きみからてがみがとどくのがたのしみです。",
-        "pt": "Estou ansioso para receber a sua carta!",
-        "notes_pt": "Frase do Tatoeba nº 179088 (bunbuku); tradução nº 5172341 (ruitherferrao). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
   },
   {
     "id": "503820b1-0909-5c21-bb06-2f0d2c32b1f5",

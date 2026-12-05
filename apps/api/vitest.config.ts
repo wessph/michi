@@ -11,6 +11,6 @@ export default defineConfig({
     setupFiles: ['test/support/setup-env.ts'],
     fileParallelism: false,
     testTimeout: 30000,
-    hookTimeout: 60000,
+    hookTimeout: 240000, // importing the whole content (about 10 000 items) takes over a minute
   },
 });

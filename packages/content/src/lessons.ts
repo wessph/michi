@@ -7,6 +7,7 @@ import { countVisibleCharacters, type AudioAsset, type ExamDefinition, type Less
 import { GRAMMAR, grammarId, kanjiId, vocabId } from './lexicon.ts';
 import { SRC, V, base, clozeSlot, exercise, mc, particleSlot, policy, uid, type AcceptedVariantT, type AuthoredExercise, type Case, type Stage } from './lib.ts';
 import { AUDIO_N5 } from './audio-n5.ts';
+import { AUDIO_N4 } from './audio-n4.ts';
 
 const SOURCES = [SRC.michi, SRC.nihongoEasy];
 
@@ -55,6 +56,7 @@ export const AUDIO_SPECS: AudioSpec[] = [
   { key: 'audio-n5c-06-terebi', title: 'Áudio: o que tem no quarto', ja: 'へやにテレビがあります。', kana: 'へやにテレビがあります。', pt: 'Tem uma televisão no quarto.' },
   { key: 'audio-n5c-06-quarto', title: 'Áudio: o meu quarto', ja: TEXTS[2]!.text_ja, kana: TEXTS[2]!.reading_kana, pt: TEXTS[2]!.translation_pt, slow: true },
   ...AUDIO_N5,
+  ...AUDIO_N4,
 ];
 const AUDIO_MANIFEST = join(dirname(fileURLToPath(import.meta.url)), '..', 'data', 'audio.json');
 

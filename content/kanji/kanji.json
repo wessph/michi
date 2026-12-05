@@ -238,7 +238,7 @@
         "reading_type": "KUN"
       },
       {
-        "vocabulary_id": "941ad5dc-2f97-5d39-b29b-b9d388603ff3",
+        "vocabulary_id": "a7ac5547-f02e-5d9a-81e2-b04dabdde908",
         "written_form": "社長",
         "reading_kana": "しゃちょう",
         "meaning_pt": "presidente de empresa",
@@ -372,7 +372,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "941ad5dc-2f97-5d39-b29b-b9d388603ff3",
+        "vocabulary_id": "a7ac5547-f02e-5d9a-81e2-b04dabdde908",
         "written_form": "社長",
         "reading_kana": "しゃちょう",
         "meaning_pt": "presidente da empresa",
@@ -435,7 +435,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "a6da0ded-4f08-5853-82d1-ae1fadf505b6",
+        "vocabulary_id": "d33b809c-556d-5182-ac91-2a880b754f3f",
         "written_form": "来月",
         "reading_kana": "らいげつ",
         "meaning_pt": "mês que vem",
@@ -1465,7 +1465,7 @@
     "stroke_count": 3,
     "word_examples": [
       {
-        "vocabulary_id": "c8fec9b8-532e-5542-a252-748be3387788",
+        "vocabulary_id": "10810b25-de2e-5a46-b769-55e0e53cc136",
         "written_form": "子ども",
         "reading_kana": "こども",
         "meaning_pt": "criança",
@@ -1806,7 +1806,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "82d776d8-99e7-584b-b790-0ea5b4e3899d",
+        "vocabulary_id": "99c262b4-069f-5394-8ff7-c74ffce398ad",
         "written_form": "人気",
         "reading_kana": "にんき",
         "meaning_pt": "popularidade",
@@ -3502,7 +3502,7 @@
         "reading_type": "KUN"
       },
       {
-        "vocabulary_id": "9eab3a3c-05e5-55e3-adb5-a113d8eb08f4",
+        "vocabulary_id": "5a68f1fb-5c39-51fa-98df-8b54531724c5",
         "written_form": "聞こえる",
         "reading_kana": "きこえる",
         "meaning_pt": "ser audível, ouvir-se",
@@ -3750,7 +3750,7 @@
     "stroke_count": 7,
     "word_examples": [
       {
-        "vocabulary_id": "90628cd5-a4bf-5c16-86a0-938b9b3f65bb",
+        "vocabulary_id": "c9161e65-f167-5c34-8fd4-b1bb67bc380a",
         "written_form": "足",
         "reading_kana": "あし",
         "meaning_pt": "pé, perna",
@@ -4430,7 +4430,7 @@
     "stroke_count": 5,
     "word_examples": [
       {
-        "vocabulary_id": "25d7a8a4-da62-591f-acfa-7a5fce7336a6",
+        "vocabulary_id": "009ccbc0-4944-5511-ba8e-b1bfe1d148bc",
         "written_form": "右",
         "reading_kana": "みぎ",
         "meaning_pt": "direita",
@@ -4617,7 +4617,7 @@
     "stroke_count": 5,
     "word_examples": [
       {
-        "vocabulary_id": "a1712bd3-18fd-5586-b84b-f65c99bbce4f",
+        "vocabulary_id": "b3b5c574-9a74-58ad-8ed2-835a87df76ea",
         "written_form": "左",
         "reading_kana": "ひだり",
         "meaning_pt": "esquerda",
@@ -4802,7 +4802,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "5a42484f-f07d-5992-b9c0-44dc166d6b67",
+        "vocabulary_id": "de710b0d-98b6-5b46-bdbb-7094f32f5add",
         "written_form": "駅前",
         "reading_kana": "えきまえ",
         "meaning_pt": "em frente à estação",
@@ -7547,7 +7547,7 @@
         "reading_type": "KUN"
       },
       {
-        "vocabulary_id": "7f2e511f-1b9b-5711-ab57-0849b3b2380d",
+        "vocabulary_id": "667f5f9a-2447-5d21-9b28-7cec64ef7811",
         "written_form": "思い出す",
         "reading_kana": "おもいだす",
         "meaning_pt": "lembrar, recordar",
@@ -8118,7 +8118,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "39bc7737-b533-57f0-8e77-df53f732427c",
+        "vocabulary_id": "598b7c6d-12a1-5ee1-9b89-3fa1b6bdeb7d",
         "written_form": "世界中",
         "reading_kana": "せかいじゅう",
         "meaning_pt": "no mundo todo",
@@ -8566,7 +8566,7 @@
         "reading_type": "KUN"
       },
       {
-        "vocabulary_id": "69b4cf10-ce72-5ae8-ad36-10b7526e8900",
+        "vocabulary_id": "2c6689b9-2d38-5d94-9e08-aa1e1c7d9e18",
         "written_form": "考え方",
         "reading_kana": "かんがえかた",
         "meaning_pt": "modo de pensar",
@@ -8816,7 +8816,7 @@
     "stroke_count": 8,
     "word_examples": [
       {
-        "vocabulary_id": "cafc8be1-9d6a-5405-b096-6ea3214a5c97",
+        "vocabulary_id": "ceab7f27-9a9a-5eff-a531-96e543c7c322",
         "written_form": "知る",
         "reading_kana": "しる",
         "meaning_pt": "saber, conhecer",
@@ -10030,7 +10030,7 @@
     "stroke_count": 7,
     "word_examples": [
       {
-        "vocabulary_id": "670ed97b-c38f-58b9-b5f0-37c8e95b10a6",
+        "vocabulary_id": "9bc0f4be-281c-569e-b677-c0cd1cb2c859",
         "written_form": "住む",
         "reading_kana": "すむ",
         "meaning_pt": "morar, residir",
@@ -10565,7 +10565,7 @@
         "reading_type": "KUN"
       },
       {
-        "vocabulary_id": "3e99aade-d0a3-5db7-b882-ffc00f8e0be3",
+        "vocabulary_id": "c7c73c09-33e4-559e-b201-5d4c7ced5d99",
         "written_form": "中止",
         "reading_kana": "ちゅうし",
         "meaning_pt": "cancelamento, suspensão",
@@ -11079,7 +11079,7 @@
     "stroke_count": 10,
     "word_examples": [
       {
-        "vocabulary_id": "8cc6344a-11c5-5585-9993-f20f9de8ee42",
+        "vocabulary_id": "e92e7c76-85ce-5c63-858a-5ba4d1ce54ce",
         "written_form": "起きる",
         "reading_kana": "おきる",
         "meaning_pt": "acordar, levantar-se",
@@ -11152,7 +11152,7 @@
         "reading_type": "KUN"
       },
       {
-        "vocabulary_id": "9dcc5f36-ccdd-5bad-85b7-1249140c18ab",
+        "vocabulary_id": "aa5e0812-5061-57c7-b1af-89b39c844c9f",
         "written_form": "着く",
         "reading_kana": "つく",
         "meaning_pt": "chegar",
@@ -11533,7 +11533,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "8fe4cfec-d189-5670-bce9-f7a278ca069b",
+        "vocabulary_id": "687d335e-7b71-5bec-bc30-05623ce93079",
         "written_form": "試合",
         "reading_kana": "しあい",
         "meaning_pt": "partida, jogo",
@@ -13322,7 +13322,7 @@
     "stroke_count": 9,
     "word_examples": [
       {
-        "vocabulary_id": "9f4827a3-6338-523d-a11a-b353d08f9fee",
+        "vocabulary_id": "c5aadd99-655e-5956-b3e8-ba6322817cde",
         "written_form": "教室",
         "reading_kana": "きょうしつ",
         "meaning_pt": "sala de aula",
@@ -13522,7 +13522,7 @@
         "reading_type": "KUN"
       },
       {
-        "vocabulary_id": "f4865b3b-37bd-5d9d-b06e-70f150b4cfa1",
+        "vocabulary_id": "1875d82b-425d-5351-9828-87edad155b42",
         "written_form": "台風",
         "reading_kana": "たいふう",
         "meaning_pt": "tufão",
@@ -14573,7 +14573,7 @@
     "stroke_count": 11,
     "word_examples": [
       {
-        "vocabulary_id": "b970672b-b865-5cf2-9e87-de37102d9265",
+        "vocabulary_id": "4b003abd-68b0-58e6-83fc-6d7e2530b0b9",
         "written_form": "習う",
         "reading_kana": "ならう",
         "meaning_pt": "aprender, estudar",
@@ -15709,7 +15709,7 @@
     "stroke_count": 5,
     "word_examples": [
       {
-        "vocabulary_id": "ede0abd4-d876-5814-aa16-15052d61e6c8",
+        "vocabulary_id": "8aedd76d-941f-5ff1-bf5f-cc5714bbaa39",
         "written_form": "冬",
         "reading_kana": "ふゆ",
         "meaning_pt": "inverno",
@@ -17800,7 +17800,7 @@
     "stroke_count": 6,
     "word_examples": [
       {
-        "vocabulary_id": "fc73352b-43a3-5102-b454-4ac4eb3ef8c8",
+        "vocabulary_id": "8fac7180-ff75-5791-840f-a866aab183f4",
         "written_form": "本当",
         "reading_kana": "ほんとう",
         "meaning_pt": "verdade",
@@ -19417,7 +19417,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "e448cddd-93c4-5263-9b7d-dc365792c3ec",
+        "vocabulary_id": "6f94d85d-36cb-57ae-85e0-f3e581bd8a57",
         "written_form": "日記",
         "reading_kana": "にっき",
         "meaning_pt": "diário",
@@ -21435,7 +21435,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "64df7dbf-8b1b-5c20-b3d0-d057199b0d00",
+        "vocabulary_id": "0db41231-22ce-51e8-91f0-29e55173bc8d",
         "written_form": "参る",
         "reading_kana": "まいる",
         "meaning_pt": "ir, vir (humilde)",
@@ -22182,7 +22182,7 @@
     "stroke_count": 6,
     "word_examples": [
       {
-        "vocabulary_id": "04ccaffe-3016-5ed1-a137-8f0ba6ae30a3",
+        "vocabulary_id": "d397cc3e-31f9-5b27-8d87-24588beb3a77",
         "written_form": "次",
         "reading_kana": "つぎ",
         "meaning_pt": "próximo",
@@ -23268,7 +23268,7 @@
     "stroke_count": 8,
     "word_examples": [
       {
-        "vocabulary_id": "e2103bc8-06fd-500e-b94e-358f55e3afaf",
+        "vocabulary_id": "0aba9222-58ce-57d8-8e32-fcb6bd506936",
         "written_form": "物価",
         "reading_kana": "ぶっか",
         "meaning_pt": "custo de vida",
@@ -24556,7 +24556,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "48b55569-9747-5043-a245-0eb6c125b84e",
+        "vocabulary_id": "74edb14a-86ab-5f8c-860f-b6cdd0762f54",
         "written_form": "合格",
         "reading_kana": "ごうかく",
         "meaning_pt": "aprovação",
@@ -26096,7 +26096,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "8e5077bb-82b6-5cc0-ad3d-4aca48c8d59c",
+        "vocabulary_id": "aa035e92-73d4-56ea-b77c-e54c0697a4f0",
         "written_form": "理由",
         "reading_kana": "りゆう",
         "meaning_pt": "motivo",
@@ -31965,7 +31965,7 @@
     "stroke_count": 6,
     "word_examples": [
       {
-        "vocabulary_id": "668575c6-096d-54bb-bd04-65dc5957ed2f",
+        "vocabulary_id": "cf8b268d-5184-5c99-8d4c-33f95c364f4c",
         "written_form": "守る",
         "reading_kana": "まもる",
         "meaning_pt": "proteger",
@@ -32040,7 +32040,7 @@
         "reading_type": "KUN"
       },
       {
-        "vocabulary_id": "f448613e-54e7-56df-b98e-91e397d071d9",
+        "vocabulary_id": "6466d427-015d-5717-8c97-dbdb808c02f7",
         "written_form": "若い",
         "reading_kana": "わかい",
         "meaning_pt": "jovem",
@@ -33259,7 +33259,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "d5215125-4f17-5a02-b75f-dd225d0bbf9a",
+        "vocabulary_id": "64020086-9d1a-5060-9a46-53249f5f9e78",
         "written_form": "値段",
         "reading_kana": "ねだん",
         "meaning_pt": "preço",
@@ -33743,7 +33743,7 @@
     "stroke_count": 5,
     "word_examples": [
       {
-        "vocabulary_id": "654c0ad6-011c-5c9e-a7e9-bc20399efb79",
+        "vocabulary_id": "d9e06280-eefb-55f7-a0f1-ccdbc200de50",
         "written_form": "申す",
         "reading_kana": "もうす",
         "meaning_pt": "dizer",
@@ -33941,7 +33941,7 @@
         "reading_type": "KUN"
       },
       {
-        "vocabulary_id": "39016b0a-98a5-5ddb-93b2-dac52b85a2c6",
+        "vocabulary_id": "72171211-e652-525e-8a59-79718047d0c5",
         "written_form": "空港",
         "reading_kana": "くうこう",
         "meaning_pt": "aeroporto",
@@ -35127,7 +35127,7 @@
     "stroke_count": 10,
     "word_examples": [
       {
-        "vocabulary_id": "d5215125-4f17-5a02-b75f-dd225d0bbf9a",
+        "vocabulary_id": "64020086-9d1a-5060-9a46-53249f5f9e78",
         "written_form": "値段",
         "reading_kana": "ねだん",
         "meaning_pt": "preço",
@@ -38880,7 +38880,7 @@
         "reading_type": "KUN"
       },
       {
-        "vocabulary_id": "a125df47-a159-5a79-9f57-013f261df8ce",
+        "vocabulary_id": "edc63abc-5950-5cbf-a026-b58db4fe2ad5",
         "written_form": "降る",
         "reading_kana": "ふる",
         "meaning_pt": "chover, cair",
@@ -39067,7 +39067,7 @@
     "stroke_count": 8,
     "word_examples": [
       {
-        "vocabulary_id": "8d6dc168-493d-55f9-b52f-55e63de94d0b",
+        "vocabulary_id": "64642382-d96f-56ad-9e80-f34e14a71a15",
         "written_form": "並ぶ",
         "reading_kana": "ならぶ",
         "meaning_pt": "enfileirar-se",
@@ -39777,7 +39777,7 @@
     "stroke_count": 9,
     "word_examples": [
       {
-        "vocabulary_id": "fd6b171c-8bb2-52f0-8e17-1acb04ca114a",
+        "vocabulary_id": "ada7ec1f-9162-59db-918b-07d81561b03a",
         "written_form": "事故",
         "reading_kana": "じこ",
         "meaning_pt": "acidente",
@@ -39906,7 +39906,7 @@
     "stroke_count": 12,
     "word_examples": [
       {
-        "vocabulary_id": "f87d2203-7ed4-5c56-a2be-163016bb02da",
+        "vocabulary_id": "5b29f33c-4872-59e1-ae09-1ce289405914",
         "written_form": "給料",
         "reading_kana": "きゅうりょう",
         "meaning_pt": "salário",
@@ -40243,7 +40243,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "5cd12166-5bc1-5081-9ed9-f860485d7517",
+        "vocabulary_id": "e2b7e389-f121-54e4-9634-24bbfe396921",
         "written_form": "就職",
         "reading_kana": "しゅうしょく",
         "meaning_pt": "conseguir emprego",
@@ -40673,7 +40673,7 @@
         "reading_type": "KUN"
       },
       {
-        "vocabulary_id": "a76f60f0-85f6-5e73-8583-8ce06d452d81",
+        "vocabulary_id": "8790b3c7-3e37-5a1e-9ced-0a5b3a22fc99",
         "written_form": "辞書",
         "reading_kana": "じしょ",
         "meaning_pt": "dicionário",
@@ -40734,7 +40734,7 @@
     "stroke_count": 10,
     "word_examples": [
       {
-        "vocabulary_id": "96fbcebf-dd43-5e07-86f6-006ef87ec325",
+        "vocabulary_id": "a3fb44ad-d21c-592b-a161-9f44128fcee1",
         "written_form": "将来",
         "reading_kana": "しょうらい",
         "meaning_pt": "futuro",
@@ -42792,7 +42792,7 @@
     "stroke_count": 5,
     "word_examples": [
       {
-        "vocabulary_id": "20ddce4b-47e7-58c6-a7cc-4d6f8d67388c",
+        "vocabulary_id": "c32cfb4f-614a-5b93-8408-13d659d6a303",
         "written_form": "込む",
         "reading_kana": "こむ",
         "meaning_pt": "estar lotado",
@@ -45289,7 +45289,7 @@
     "stroke_count": 15,
     "word_examples": [
       {
-        "vocabulary_id": "4acbc0d4-dda1-5d97-9abb-6ec1e17bc904",
+        "vocabulary_id": "1a587386-d91b-5f87-a01a-aa1aa22f58ae",
         "written_form": "踏む",
         "reading_kana": "ふむ",
         "meaning_pt": "pisar",
@@ -47032,7 +47032,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "b85c0dc3-ee3a-5579-a4e8-9612fe2c62f8",
+        "vocabulary_id": "0ddb806f-bb4e-5f08-b493-d872af899fa6",
         "written_form": "規則",
         "reading_kana": "きそく",
         "meaning_pt": "regra",
@@ -47468,7 +47468,7 @@
     "stroke_count": 11,
     "word_examples": [
       {
-        "vocabulary_id": "30b11052-6cd0-558b-99a5-fffc10c1d09a",
+        "vocabulary_id": "612b9b73-2289-52b4-9215-205e5db9cdac",
         "written_form": "健康",
         "reading_kana": "けんこう",
         "meaning_pt": "saúde",
@@ -47803,7 +47803,7 @@
     "stroke_count": 11,
     "word_examples": [
       {
-        "vocabulary_id": "d3ad6579-03b3-5fff-a415-21d1f1eb25e7",
+        "vocabulary_id": "0d5e8c01-c197-5121-828b-8e0f6e1a9b3d",
         "written_form": "結婚",
         "reading_kana": "けっこん",
         "meaning_pt": "casamento",
@@ -49848,7 +49848,7 @@
     "stroke_count": 7,
     "word_examples": [
       {
-        "vocabulary_id": "28bc5dc6-680b-5db9-b030-73539758b218",
+        "vocabulary_id": "7ea80b10-248e-5a47-ac5c-a93128ad67cb",
         "written_form": "角",
         "reading_kana": "かど",
         "meaning_pt": "esquina, canto",
@@ -50139,7 +50139,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "5e5d2167-bbbe-538a-a654-2ab188196032",
+        "vocabulary_id": "d68e5d28-531b-5f17-bdf2-f1255b024c6f",
         "written_form": "曲がる",
         "reading_kana": "まがる",
         "meaning_pt": "virar, dobrar",
@@ -56412,7 +56412,7 @@
     "stroke_count": 7,
     "word_examples": [
       {
-        "vocabulary_id": "205aedc6-8fdd-5b28-8890-cf9659305cf4",
+        "vocabulary_id": "d9f6cb67-521e-5111-98dd-0059fbeeafb2",
         "written_form": "約束",
         "reading_kana": "やくそく",
         "meaning_pt": "promessa",
@@ -57482,7 +57482,7 @@
     "stroke_count": 8,
     "word_examples": [
       {
-        "vocabulary_id": "deff9642-0bd3-5f68-9c45-1e0f24b177c3",
+        "vocabulary_id": "1922bcff-89b0-5194-979a-edcc4bf64a51",
         "written_form": "届く",
         "reading_kana": "とどく",
         "meaning_pt": "chegar",

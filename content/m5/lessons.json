@@ -671,5 +671,906 @@
       "b0db948a-7e6e-56cf-87ed-8311c3218b41",
       "f38b9ced-be44-5983-acbc-9bc2eed224d9"
     ]
+  },
+  {
+    "id": "90ca813d-f1a5-53ed-98db-2a4430d0c6da",
+    "canonical_key": "lesson-m5-12",
+    "title": "と e なら (× たら)",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "cdb4ca02-7c57-5d42-9b2e-e60c37cfec81"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M5",
+    "sequence": 12,
+    "learning_objectives_pt": [
+      "Usar と para consequências naturais e caminhos.",
+      "Usar なら para aconselhar sobre o tema do outro.",
+      "Saber quando só たら serve (convites e pedidos)."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "88c68146-0977-5534-bd2e-f54f9a1da024",
+      "4043fe3f-6da4-5855-9dec-a3d4d6b02179",
+      "d9cb1d09-8695-54f0-a7e0-b7fbf79b4d7e",
+      "d68e5d28-531b-5f17-bdf2-f1255b024c6f",
+      "7ea80b10-248e-5a47-ac5c-a93128ad67cb",
+      "009ccbc0-4944-5511-ba8e-b1bfe1d148bc",
+      "b3b5c574-9a74-58ad-8ed2-835a87df76ea",
+      "8aedd76d-941f-5ff1-bf5f-cc5714bbaa39",
+      "9dd35229-4129-59e8-a35f-d61179300284",
+      "73ac050c-4249-5526-b698-a8703be5f8c3"
+    ],
+    "exercise_ids": [
+      "d1d4af61-59fa-5869-8638-03b76121f77d",
+      "638d9f2e-99e5-5d28-a98b-fdf9978b6bb0",
+      "480a5f88-daaa-5ede-a84c-9c0c20ede6fa",
+      "ac193211-fdbf-5dc0-8b2f-6570ece56134",
+      "0cec49af-d094-5df8-9850-352ab8c3690b",
+      "d2386013-95b9-50d6-94d0-78bde3bd658a",
+      "9d426d4f-88de-5266-81e5-aba2f570246b",
+      "ddf8aca1-23c3-5d2a-9e75-e33847d73c99"
+    ]
+  },
+  {
+    "id": "9c8bc1d0-7be4-5ee7-a11f-ce90e7c323e6",
+    "canonical_key": "lesson-m5-13",
+    "title": "ために × ように; ようにする, ようになる",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "90ca813d-f1a5-53ed-98db-2a4430d0c6da"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M5",
+    "sequence": 13,
+    "learning_objectives_pt": [
+      "Dar a finalidade com ために e ように.",
+      "Falar de hábitos (ようにしている) e de mudanças (ようになった)."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "e14c2b0d-60ea-52b5-b2e2-d2aaf9b72c67",
+      "7982c40b-0d45-5e5e-a387-f4c0867d9aca",
+      "612b9b73-2289-52b4-9215-205e5db9cdac",
+      "a3fb44ad-d21c-592b-a161-9f44128fcee1",
+      "920dc045-e666-540f-91fd-2c656743dca5",
+      "8ec43473-c068-539a-9bed-aad48a4cb862",
+      "5a68f1fb-5c39-51fa-98df-8b54531724c5",
+      "1d726e4d-6aee-5745-9382-b22c51cff8a6",
+      "293cfca1-b12c-5bf2-b48f-4f183593c23c"
+    ],
+    "exercise_ids": [
+      "cf86309d-d136-5990-83d6-550d90cfe514",
+      "a6627150-60ea-5e6e-b65f-8b3dc60d81e2",
+      "80e49681-fb41-55b7-8c2f-0c73bbfbe5fc",
+      "e1bb8751-51b4-5782-aee8-79e6923af093",
+      "c5fa3393-2527-5650-82f3-0e2b1491aa39",
+      "6ff0b8df-c857-52a5-b870-b3209c188749",
+      "cf953a76-62c3-5656-9c99-91237cf791c9",
+      "0a43eee3-92f8-519c-bfb0-84a9f44a387a",
+      "1b581f35-1296-550e-af45-7a58ec53fe99"
+    ]
+  },
+  {
+    "id": "f183c86f-ad26-5700-b437-3d42da699a7e",
+    "canonical_key": "lesson-m5-14",
+    "title": "そうだ (ouvi dizer) × そう (parece)",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "9c8bc1d0-7be4-5ee7-a11f-ce90e7c323e6"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M5",
+    "sequence": 14,
+    "learning_objectives_pt": [
+      "Passar adiante uma informação com そうです e 〜によると.",
+      "Não confundir com a aparência (降りそう, おいしそう)."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "6db1280a-76be-5a9d-8dab-4253dea0b277",
+      "7a358157-9a98-5623-b04c-c4ecef583f43",
+      "46780ece-50d0-542b-9188-00647a397569",
+      "1875d82b-425d-5351-9828-87edad155b42",
+      "0d5e8c01-c197-5121-828b-8e0f6e1a9b3d",
+      "d33b809c-556d-5182-ac91-2a880b754f3f",
+      "edc63abc-5950-5cbf-a026-b58db4fe2ad5",
+      "a2cb7cc6-2e75-55da-b90d-5b5ffcc77481"
+    ],
+    "exercise_ids": [
+      "b1daf05a-f126-5bb0-a5bf-42e5275ed98c",
+      "1c25cd51-9ddb-5942-95dc-bf1e7800a825",
+      "30b198c0-f508-5f0d-ac34-8d32506afd88",
+      "041b0aef-e2ae-507f-8012-e173435c64d5",
+      "05b80f3c-8cec-5367-ae06-a4cdd53b829d",
+      "62780693-b701-53c3-adb8-48084746229f",
+      "1c07054e-5660-5268-a989-7ced682f8ac7",
+      "f2722494-9df3-518b-9efc-2a585f3479d7"
+    ]
+  },
+  {
+    "id": "3be16a1f-65d5-5c69-8d27-b5f2bc51e0da",
+    "canonical_key": "lesson-m5-15",
+    "title": "かもしれない, らしい e ようだ",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "f183c86f-ad26-5700-b437-3d42da699a7e"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M5",
+    "sequence": 15,
+    "learning_objectives_pt": [
+      "Dizer \"talvez\" com かもしれない.",
+      "Distinguir らしい (ouvi falar) de ようだ (eu observo)."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "609a6b3c-704f-5c44-8387-f605eff095c9",
+      "1970f086-9c92-5e72-9256-ad7ff5e82eb0",
+      "ada7ec1f-9162-59db-918b-07d81561b03a",
+      "c32cfb4f-614a-5b93-8408-13d659d6a303",
+      "99c262b4-069f-5394-8ff7-c74ffce398ad",
+      "64642382-d96f-56ad-9e80-f34e14a71a15",
+      "c5aadd99-655e-5956-b3e8-ba6322817cde",
+      "e39b7b8c-6ce3-5a4f-ab0d-e1e0ccc91ab2"
+    ],
+    "exercise_ids": [
+      "3a1062c2-9858-5ac9-aceb-d2ca19a25e4d",
+      "f9bc47ec-c86a-54c2-aa19-433e0ef99e8d",
+      "f2b3f543-8341-5b28-8818-54a38a20e685",
+      "0ecba6ff-963a-59e2-ab46-eab0adc43738",
+      "2b8915f8-93cc-5d75-a40e-6271c9b22328",
+      "2afa416e-bac9-5051-887b-3555dc11a4e9",
+      "812d3e1b-7b83-52cb-a438-179e846b8435",
+      "9ee6dc0b-ec77-58e5-b632-6535fb0d21ec",
+      "b7c4bbdf-a881-5781-89da-f8d18b1a3d34"
+    ]
+  },
+  {
+    "id": "25e792c9-2929-5c27-b627-73ac582ea340",
+    "canonical_key": "lesson-m5-16",
+    "title": "Perguntas dentro da frase: か e かどうか",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "3be16a1f-65d5-5c69-8d27-b5f2bc51e0da"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M5",
+    "sequence": 16,
+    "learning_objectives_pt": [
+      "Encaixar perguntas com palavra interrogativa + か.",
+      "Perguntar \"se\" com かどうか."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "28ad121d-2401-5b3a-b5d9-2fa6037aa14f",
+      "162bb63a-73de-56eb-8c1b-46e49488a0a2",
+      "ceab7f27-9a9a-5eff-a531-96e543c7c322",
+      "8fac7180-ff75-5791-840f-a866aab183f4",
+      "72171211-e652-525e-8a59-79718047d0c5",
+      "d397cc3e-31f9-5b27-8d87-24588beb3a77",
+      "93cdc53d-20dd-5134-843b-aa1c8be67180"
+    ],
+    "exercise_ids": [
+      "7078ff1f-7859-5a02-9a8f-4c26834761ca",
+      "a12046dd-91d0-5bce-9684-0557a6648ed4",
+      "4aedc434-b8fe-504f-9e14-9b25e6804f3e",
+      "4fb26bb1-8267-56fa-8ee3-0c62646ccd7a",
+      "187bfee0-7d5b-53c1-9fa4-2a399df0f8f7",
+      "2cbce064-63fa-5dd2-bb20-d0549d590d5f",
+      "883c6e22-4f54-5d1a-a3eb-bf41287e84a8"
+    ]
+  },
+  {
+    "id": "1962b5a9-790e-5f55-8246-8bfc3c17b3b5",
+    "canonical_key": "lesson-m5-17",
+    "title": "ところだ e たばかり",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "25e792c9-2929-5c27-b627-73ac582ea340"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M5",
+    "sequence": 17,
+    "learning_objectives_pt": [
+      "Dizer se a ação vai começar, está acontecendo ou acabou (ところ).",
+      "Dizer que fez algo há pouco (たばかり)."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "f2e5d88b-0ce8-503b-b889-3c7654889af0",
+      "f87d2c00-e417-5bd1-8e0f-285fe12e6a11",
+      "aa5e0812-5061-57c7-b1af-89b39c844c9f",
+      "2a1ce23e-5721-51d7-bb2f-4a85810cf8dd",
+      "e92e7c76-85ce-5c63-858a-5ba4d1ce54ce",
+      "de710b0d-98b6-5b46-bdbb-7094f32f5add",
+      "30b5aefd-0951-5d34-90d5-51ecc2a30ef7"
+    ],
+    "exercise_ids": [
+      "ba9548f8-ca09-5195-8aff-007beb77db80",
+      "cf962d10-2e20-564f-8e06-e4fa5c7659eb",
+      "1412c2a4-66ae-5d4f-926c-754aa6fc83f8",
+      "9480e224-abfb-514b-864e-b785a37839a6",
+      "11eb1df6-09fd-577c-8dbd-b321a645971a",
+      "e7200478-a274-5701-aebf-d32888448b6d",
+      "67ca62e6-e585-5704-8172-11274e68c6d3",
+      "01ccb394-3d85-581c-825f-dd6b43a8b3a0"
+    ]
+  },
+  {
+    "id": "683abb66-11b0-5af8-98cc-9f1a1abdb7cd",
+    "canonical_key": "lesson-m5-18",
+    "title": "Voz passiva",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "3a285371-cd18-55d9-93c8-b587b221cac9"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M5",
+    "sequence": 18,
+    "learning_objectives_pt": [
+      "Formar a passiva dos três grupos.",
+      "Contar o que fizeram com você (足を踏まれた) e fatos gerais (世界中で読まれている)."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "7e177952-3de7-549e-96ee-4d9c488a7851",
+      "60be4e67-1909-51ec-9f93-2f4ccb1b989b",
+      "66cf4d3c-bae7-5f82-9ac1-c060003e6c77",
+      "3d4a0b53-aa0a-50cf-9561-1dcfde25de4b",
+      "1a587386-d91b-5f87-a01a-aa1aa22f58ae",
+      "af73c95f-2394-54fc-a3a4-79b9882438c6",
+      "c9161e65-f167-5c34-8fd4-b1bb67bc380a",
+      "598b7c6d-12a1-5ee1-9b89-3fa1b6bdeb7d",
+      "6f33f3f1-c5bc-5338-9169-23e68de1dd3d"
+    ],
+    "exercise_ids": [
+      "6f275711-86e3-5c9d-b73d-83ea185e3e93",
+      "4eabe2c4-fc45-51fe-bf7f-4ef4c35b98d3",
+      "be2f06ff-eecd-5cbc-a9c9-eee24a97a1ad",
+      "61eaecbc-74a4-580a-8c56-4e5d09151eeb",
+      "45cfbf9e-7c9f-5e9a-96a9-8435c6e82251",
+      "debaee55-bd9f-5a9f-987d-505979f8df78",
+      "7cb18d23-c3f3-5604-9ffa-961b9d5c2873",
+      "b35b7848-367b-59e7-80c5-c069a250b9c3",
+      "544ecb2d-affe-57cc-902a-5bd79a85be41"
+    ]
+  },
+  {
+    "id": "eff9b255-c3c5-5590-84c8-56268d420272",
+    "canonical_key": "lesson-m5-19",
+    "title": "Causativa e させてください",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "683abb66-11b0-5af8-98cc-9f1a1abdb7cd"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M5",
+    "sequence": 19,
+    "learning_objectives_pt": [
+      "Dizer que alguém fez ou deixou outra pessoa fazer algo.",
+      "Pedir permissão com 〜させてください."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "79c9259a-d558-5b55-ad73-98c931062677",
+      "1829e1e0-886b-5679-aaca-f1b630055c47",
+      "10810b25-de2e-5a46-b769-55e0e53cc136",
+      "8790b3c7-3e37-5a1e-9ced-0a5b3a22fc99",
+      "4b003abd-68b0-58e6-83fc-6d7e2530b0b9",
+      "e9205acd-c3b4-5c6c-8af0-47d42714238f"
+    ],
+    "exercise_ids": [
+      "09a54c68-8ae6-57f6-9df9-b94a6f1ae579",
+      "a028ae98-bbf1-5ba6-9a35-ef5c6d026fe2",
+      "64c47328-142b-5b16-b55c-4a932ff751d6",
+      "edfff858-f6a7-598d-a39c-2a27dd6789aa",
+      "86ba0a9b-1af1-5997-9042-4b8d57467575",
+      "569919cf-18e6-5e14-a878-1ce837115901",
+      "2db1271d-e1f8-5659-a5e1-2fef87363bc2",
+      "b39e33bf-e55a-5361-8571-396a419abbe6",
+      "89c8d7d1-f526-581b-86e7-b6bc2a26e349"
+    ]
+  },
+  {
+    "id": "2885edb9-11d3-51ca-af02-4bb17a7be424",
+    "canonical_key": "lesson-m5-20",
+    "title": "Causativa-passiva",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "eff9b255-c3c5-5590-84c8-56268d420272"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M5",
+    "sequence": 20,
+    "learning_objectives_pt": [
+      "Dizer que foi obrigado a fazer algo (待たされた, 飲まされた)."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "2d1f2f1f-99d4-51e4-9131-f763e3b5e79d",
+      "b44e2811-353e-5c72-ab89-29acf8b59565",
+      "0f9cf02f-2f68-5200-81f0-d6e30c58767e",
+      "dccb67e1-57ee-5682-aa32-3674ffc1e0b7",
+      "f0b300bd-fddd-5ef9-89ef-8b721e3a4537",
+      "293003e9-a205-5e76-9ed7-f76fa8668bf4"
+    ],
+    "exercise_ids": [
+      "6874708c-1d2b-5dc0-8639-586d6b5c68e2",
+      "31d32be2-1bbc-5e01-b8c8-fa0b127eb0c8",
+      "d8b48a91-7b39-538c-aef0-c86b567c5dd5",
+      "6c3b098d-18dd-5ba5-8624-d855ffaab1e2",
+      "db055b5c-1d3f-5e46-ba66-eab70b3fb4aa",
+      "495a417a-e4f5-58eb-bbf5-12ebdafceb83",
+      "16d4db48-dade-550a-8e5f-38c21f15b397",
+      "5217cd67-a47f-5d92-b6de-de796aab70b2"
+    ]
+  },
+  {
+    "id": "003ba163-8c74-5e70-8dea-e874e9edc104",
+    "canonical_key": "lesson-m5-21",
+    "title": "Keigo 1: linguagem de respeito",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "2885edb9-11d3-51ca-af02-4bb17a7be424"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M5",
+    "sequence": 21,
+    "learning_objectives_pt": [
+      "Usar os verbos especiais de respeito (いらっしゃる, おっしゃる, 召し上がる…).",
+      "Formar お〜になる e お〜ください."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "94322af8-b01e-559a-9ad6-02f6321c89ed",
+      "b4b3dc71-8798-5f63-b7dc-f2ee3797f35d",
+      "1350a034-dc41-5b3e-8670-2c464d733332",
+      "00779d2d-6109-5b74-88f8-bdbae7dec929",
+      "2d28b69b-270e-5c61-b0d4-e1e606666fb7",
+      "6f77ddc5-8c81-566e-8a33-fc7b2f1ec6fb",
+      "07e96b34-ffd2-5527-8b99-ea47767b75a6",
+      "a7ac5547-f02e-5d9a-81e2-b04dabdde908",
+      "8dbc2694-3b89-5952-bf85-b6619c4610af",
+      "913c0b86-573d-54cb-8caf-91035920c20f"
+    ],
+    "exercise_ids": [
+      "0472850b-eda8-5ce1-9142-bc6e08c8c4a4",
+      "c14cec41-434f-5d8c-ba09-f95b1b62a89c",
+      "bb47210b-f651-51b1-aa30-201fca60094a",
+      "f2e4f9b4-3253-5ea8-93c8-3d66a6b5d61d",
+      "c4f28a30-7f9c-5adf-a7e9-fc7b9f34677e",
+      "66dde177-f4f6-5c29-adea-96f2af8d4bcf",
+      "b4043c6b-40c2-5556-b155-9796a94ba2cb",
+      "d435fec3-73bc-5f3f-b91d-543f1f27f43b",
+      "07e2e691-f01a-5b93-aece-332a096ece76"
+    ]
+  },
+  {
+    "id": "fe00bff8-d168-5538-a71a-52f57b11c2b4",
+    "canonical_key": "lesson-m5-22",
+    "title": "Keigo 2: linguagem humilde",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "003ba163-8c74-5e70-8dea-e874e9edc104"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M5",
+    "sequence": 22,
+    "learning_objectives_pt": [
+      "Falar das próprias ações com humildade (参る, 申す, いただく…).",
+      "Oferecer ajuda com お〜する."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "e6e5ee00-1636-51d3-9b1b-786018876351",
+      "794d2667-5110-5a1a-8972-aabed1551e00",
+      "0db41231-22ce-51e8-91f0-29e55173bc8d",
+      "d9e06280-eefb-55f7-a0f1-ccdbc200de50",
+      "5602e872-6daa-571d-9457-2432f2ec6d7b",
+      "05fb82c2-8f5a-534b-9925-85e667493628",
+      "1e29c79e-d933-56d4-820d-9aa70e708e7b",
+      "fe753bdd-a5f6-598b-b8f9-4d3ebcea046f",
+      "dfce3ac7-f0dd-5a36-8749-507e325d7f39",
+      "469e1ef1-eea5-5ceb-b438-ec304a8ff6d4"
+    ],
+    "exercise_ids": [
+      "4c0386e8-ed41-5d37-99d1-232f74dcc0ad",
+      "51e7bd89-bdc6-54db-bc37-4e2e48276a02",
+      "367843ec-fdc1-5137-a92e-482608df1bec",
+      "cd01489c-9bd8-524c-bac9-ae50f7b5a6c5",
+      "3d68a4c6-c85e-5fae-b81e-6b3ae3f085e0",
+      "644b857e-6259-5192-b97f-f07aa5445a23",
+      "9512fd6f-7442-530b-88cc-ec14e791b92c",
+      "7e1358ed-254f-5dc8-aebb-89f29cedf48f",
+      "87c68665-dc3e-5a09-9a8c-4221dfb04a9e"
+    ]
+  },
+  {
+    "id": "f389bc0d-efd7-5123-a206-d9f9cbb0a758",
+    "canonical_key": "lesson-m6-01",
+    "title": "わけだ, わけではない, わけがない",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "4d595e7c-6863-5b88-8a9b-452535497a7c"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M6",
+    "sequence": 1,
+    "learning_objectives_pt": [
+      "Tirar conclusões com わけだ.",
+      "Negar em parte com わけではない e com força com わけがない."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "7763b70a-3f0c-5e91-857b-49fd0a6ce424",
+      "89ee60a4-e512-527f-b975-8803402e2681",
+      "9bc0f4be-281c-569e-b677-c0cd1cb2c859",
+      "aa035e92-73d4-56ea-b77c-e54c0697a4f0",
+      "64020086-9d1a-5060-9a46-53249f5f9e78",
+      "74edb14a-86ab-5f8c-860f-b6cdd0762f54",
+      "5b29f33c-4872-59e1-ae09-1ce289405914",
+      "0aba9222-58ce-57d8-8e32-fcb6bd506936"
+    ],
+    "exercise_ids": [
+      "137ccacf-e9d5-581a-823d-41200be939df",
+      "a783b808-b741-5a72-b18d-e0388d2ef0d8",
+      "f17ec9c4-c511-5e1a-bd7e-a7cd12474663",
+      "7a8957a4-8dab-5e40-b0d8-1b09c4893314",
+      "4e5b67d4-800a-5a7f-9309-f3ba6e7f0b1a",
+      "d469f5ed-9f00-5106-bd89-6ef138f5d564",
+      "d1c053ac-2207-5a27-8b2d-944af2eef55b",
+      "3d0f2c40-7f79-57a7-9cab-05fd63bea2e2"
+    ]
+  },
+  {
+    "id": "8584c98a-2530-5788-8fcb-16b641bf8f57",
+    "canonical_key": "lesson-m6-02",
+    "title": "はずだ, はずがない, べきだ",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "f389bc0d-efd7-5123-a206-d9f9cbb0a758"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M6",
+    "sequence": 2,
+    "learning_objectives_pt": [
+      "Dizer o que deve acontecer (はず) e o que não pode ser (はずがない).",
+      "Dizer o que se deve fazer (べき)."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "27c5e4f9-4010-5b28-a583-41f6ecec0f96",
+      "7792cfa4-da1c-5a4c-a247-353c69b13d01",
+      "1922bcff-89b0-5194-979a-edcc4bf64a51",
+      "d9f6cb67-521e-5111-98dd-0059fbeeafb2",
+      "cf8b268d-5184-5c99-8d4c-33f95c364f4c",
+      "a9591698-a850-58ca-9c26-504a2c84c233",
+      "61b9bec6-a5e5-5774-a808-fbd60a2eec3f"
+    ],
+    "exercise_ids": [
+      "9a123e9f-6a6f-5e64-941f-28c24eda67d0",
+      "9b1c309e-28b9-501c-809d-34256dd590e0",
+      "9c10a4a4-f7a0-5570-9fd4-1eb06210fbf8",
+      "e43ca924-f5c0-562d-8fdb-80fdb4204a52",
+      "e64a585d-63e6-58c4-872e-61e6e91b9ec1",
+      "40f8180d-1aa0-5f1c-9c9d-e66f679c3aeb",
+      "ba3a3fd8-5fdb-54ab-b97e-398d98517e58",
+      "1b41a8b0-52be-56b5-b2ef-0604c6ae873f"
+    ]
+  },
+  {
+    "id": "e168fee7-37dc-5eaf-9826-19e1b40db830",
+    "canonical_key": "lesson-m6-03",
+    "title": "ことにしている, ことになっている",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "8584c98a-2530-5788-8fcb-16b641bf8f57"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M6",
+    "sequence": 3,
+    "learning_objectives_pt": [
+      "Falar de hábitos que você decidiu.",
+      "Explicar regras e combinados."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "94861c22-e8ea-50a3-8fd2-89932b01ab82",
+      "8e3e37ca-0c1d-524f-8f9e-4d23f6a4308f",
+      "70a23fa5-66fd-575b-af18-2eff3c45b3a8",
+      "0ddb806f-bb4e-5f08-b493-d872af899fa6",
+      "6f94d85d-36cb-57ae-85e0-f3e581bd8a57",
+      "482cbedd-7f7d-5961-96d9-b154816eafec",
+      "e2b7e389-f121-54e4-9634-24bbfe396921"
+    ],
+    "exercise_ids": [
+      "d39f3126-69c2-55fb-9492-4d2d1ffd10bf",
+      "29a80184-9eb4-5981-92db-af19c14781e4",
+      "c9df8891-979e-5f4c-8982-f5ca562680a2",
+      "bff02ef8-6636-59ff-b32e-aa1d16bebdfa",
+      "1f9c336e-2d82-58e3-96f5-2549cb2e0353",
+      "fbe5bfb5-ca8d-5b13-8feb-a62c1fc338ba",
+      "93755bde-bdaa-5aba-86d2-ec3dfa1e0f77",
+      "2ba307df-4b69-5feb-a5b0-03a700cad8ba"
+    ]
+  },
+  {
+    "id": "fe58ab5d-f07c-57ef-8ff5-c55abd7c94d1",
+    "canonical_key": "lesson-m6-04",
+    "title": "おかげで × せいで; によって",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "e168fee7-37dc-5eaf-9826-19e1b40db830"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M6",
+    "sequence": 4,
+    "learning_objectives_pt": [
+      "Agradecer com おかげで e culpar com せいで.",
+      "Dizer que algo varia com によって."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "978049c1-2105-552e-ae06-0aeb2f12cc63",
+      "e3c23cc1-5300-523f-97e0-c540b326a10d",
+      "c7c73c09-33e4-559e-b201-5d4c7ced5d99",
+      "687d335e-7b71-5bec-bc30-05623ce93079",
+      "84f09f5d-235c-5ccd-9256-5f11b9fe02aa",
+      "2786df83-6e89-57bd-809c-b35776db3464",
+      "98421048-b9ea-5192-8e33-8399ded2e1b5",
+      "2c6689b9-2d38-5d94-9e08-aa1e1c7d9e18"
+    ],
+    "exercise_ids": [
+      "e0721f7b-26c0-5274-9b03-0f854b84861b",
+      "9f973c7f-c5f6-5ad6-9985-d9031a2aeaa7",
+      "b655efd8-84b4-59f3-b5de-2a573fd82174",
+      "9617272f-25ee-5314-8646-7c77f62b69de",
+      "d5d8b058-96e5-50a4-9cf2-e2dfd555d6de",
+      "d20de51d-9282-5cf6-8e78-772c6fb1dfce",
+      "e4f93334-6283-5995-81f8-3a592b0ae9c3",
+      "ca9e4f72-1fe0-534e-9c20-facb46bfc78e"
+    ]
+  },
+  {
+    "id": "037f2a21-5ef5-549f-9802-c16d8a418d42",
+    "canonical_key": "lesson-m6-05",
+    "title": "うちに, あいだに, たびに, とおりに",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "fe58ab5d-f07c-57ef-8ff5-c55abd7c94d1"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M6",
+    "sequence": 5,
+    "learning_objectives_pt": [
+      "Situar ações no tempo com うちに e あいだに.",
+      "Dizer \"toda vez que\" e \"do jeito que\"."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "74d45dba-e843-5590-a14a-18455b1d75a5",
+      "bd468109-288f-58e5-9e8d-84c6e85aa8a9",
+      "6466d427-015d-5717-8c97-dbdb808c02f7",
+      "760c9f1a-5c1c-56e6-8683-045dc643cf36",
+      "a2f242b1-f3d6-53f7-89c0-1df9dcfd92c7",
+      "667f5f9a-2447-5d21-9b28-7cec64ef7811",
+      "d6850fd7-cc13-592e-8b9e-d565055db336",
+      "4ec65515-b48c-5403-a4ff-41ce5953b1d4"
+    ],
+    "exercise_ids": [
+      "cd2c36c3-ac1e-5a7a-b983-4769795ba55e",
+      "98adaf6b-4009-56a7-ad05-1cfca4621a58",
+      "ac7043a9-4106-522e-8115-1e3e2598444a",
+      "7ee2f293-cbc9-5ec1-a9dd-d012b8ab98d2",
+      "825d4519-8882-5c1b-8577-a1daa64db5b8",
+      "788b8a29-c63a-5fb6-9ad0-113133e99162",
+      "725b23eb-98a8-5aed-85e0-a6f759fd1bde",
+      "7ae648b4-84ee-5785-bce9-0fe5bf22a6c8"
+    ]
   }
 ]

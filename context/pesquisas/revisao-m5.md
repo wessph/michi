@@ -19,3 +19,21 @@ Accepted:
 Rejected (wrong or style only): Gemini — 着る "is group 2" (course convention above). Groq — 連れる "is godan" (it is
 ichidan); 開きました "is transitive" (it is intransitive); 窓が開いてあります "is correct" (てある needs a transitive verb);
 九時半 "read くじじゅうはん" (it is くじはん); "a Maria" unnatural (common in pt-BR); 冷やしときました for a grammar example.
+
+## Batches 2–4 — lessons 6–22, Provas 5.2–5.4 and the N4 mock (2026-12-05)
+
+Gemini reviewed each batch whole; Groq hit its daily token limit (the kanji review used most of it), so its chunked
+review of these batches runs later and is logged here when it arrives.
+
+Accepted:
+* Gemini (Prova 5.3, item 14): the answer だ was visible in the prompt. Now the learner turns （先生） into 先生だ.
+* Own checks: reading of 母は花を was はははな (missing は) in the birthday text; fixed. All other kuromoji differences
+  are its known misreadings (角 かく, 日本 にっぽん, 開いて ひらいて, 二人 ににん, 辛い つらい).
+* JMdict: every new word found, except expressions (熱を出す, 元気がない, どうすればいい) and 拝見する (JMdict lists 拝見).
+
+Rejected: Gemini asked again to rename "grupo 5 / grupo 1" to "grupo 1 / grupo 2" (4 times). The course keeps the
+convention of the learner's books (see the top of this file).
+
+N4 mock: 20 questions in the 3 sections and times of the JLPT N4 (25/55/35 min), listening reported separately. Its 5
+clips were made with the same TTS voice (Kore); the last one used `gemini-3.8-flash-tts` because the daily quota of the
+usual TTS model ran out.

@@ -282,25 +282,31 @@ export const PLAN: PlanModule[] = [
     ],
   },
   {
-    code: 'M6', number: '6', title: 'N3', subtitle: 'Em preparação: roteiro definido, textos e áudios mais longos', level: 'N3', color: 'var(--pri)',
-    sections: [{ title: 'Lições', units: [...topics(1, [
-        'わけだ, わけではない, わけがない',
-        'はずだ, はずがない, べきだ',
-        'ことにしている, ことになっている',
-        'おかげで × せいで; によって',
-        'うちに, あいだに, たびに, とおりに',
+    code: 'M6', number: '6', title: 'N3', subtitle: 'Do básico ao intermediário: 16 lições, 3 provas e o simulado', level: 'N3', color: 'var(--pri)',
+    sections: [
+      { title: 'Lições 1 a 5', units: [...topics(1, [
+        { title: 'わけだ, わけではない, わけがない', key: 'lesson-m6-01', marker: '' },
+        { title: 'はずだ, はずがない, べきだ', key: 'lesson-m6-02', marker: '' },
+        { title: 'ことにしている, ことになっている', key: 'lesson-m6-03', marker: '' },
+        { title: 'おかげで × せいで; によって', key: 'lesson-m6-04', marker: '' },
+        { title: 'うちに, あいだに, たびに, とおりに', key: 'lesson-m6-05', marker: '' },
+      ]), exam('Prova 6.1', '試', 'exam-m6-1')] },
+      { title: 'Lições 6 a 11', units: [...topics(6, [
         'わりに, にしては, 反面, 一方',
         'がち, 気味, っぽい',
         'に違いない, おそれがある',
         'について, に関して, に対して, として',
         'だけでなく, ばかりでなく, に限らず',
         'さえ〜ば, しかない',
+      ]), exam('Prova 6.2')] },
+      { title: 'Lições 12 a 16', units: [...topics(12, [
         'Verbos compostos: きる, なおす, だす, かける',
         'たまらない, しょうがない, てならない',
         'Pedidos educados e recusas',
         'Fala casual contraída: とく, なきゃ, って',
         'Conectores de leitura: つまり, したがって, ただし',
-      ]), exam('Simulado JLPT N3')] }],
+      ]), exam('Prova 6.3'), exam('Simulado JLPT N3')] },
+    ],
   },
   {
     code: 'M7', number: '7', title: 'N2 e fluência', subtitle: 'Em preparação: do estudante ao falante', level: 'N2', color: 'var(--pri)',
