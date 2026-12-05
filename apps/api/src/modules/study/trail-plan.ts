@@ -1,0 +1,218 @@
+// The whole trail as designed (prototype approved 2026-12-04): levels → modules → sections → units.
+// A unit with `key` points to real content (canonical_key); without it, the topic is planned and shown as "Em preparação".
+// Real content that is not listed here still appears, at the end of its module (see StudyService.trail).
+
+export interface PlanLink {
+  title: string;
+  note: string;
+  url: string;
+  action: string;
+}
+
+export interface PlanUnit {
+  title: string;
+  key?: string;
+  marker: string;
+  exam?: boolean;
+  videos?: PlanLink[];
+}
+
+export interface PlanSection {
+  title: string;
+  units: PlanUnit[];
+}
+
+export interface PlanModule {
+  code: string;
+  number: string;
+  title: string;
+  subtitle: string;
+  level: string;
+  color: string;
+  sections: PlanSection[];
+  links?: { heading: string; intro?: string; items: PlanLink[]; note?: string };
+  parallel?: { title: string; text: string }[];
+}
+
+const yt = (title: string, note: string, url: string, action = 'Assistir no YouTube'): PlanLink => ({ title, note, url, action });
+const LINKS_NOTE = 'Links encontrados por busca. O conteúdo dos vídeos ainda precisa ser conferido.';
+const TEACHERS = {
+  heading: 'Professores nativos',
+  intro: 'O vídeo de cada tema fica dentro da lição. Para procurar outros:',
+  items: [
+    yt('Canal VideoAulas de Japonês', 'Descrito como professores japoneses que ensinam em português.', 'https://www.youtube.com/c/VideoAulasdeJapones', 'Abrir o canal'),
+    yt('Canal do Tanaka Sensei (Tamo Junto)', 'Apresenta-se como professor japonês que fala português.', 'https://www.youtube.com/@tamojuntoaprendajaponescom6021', 'Abrir o canal'),
+  ],
+  note: LINKS_NOTE,
+};
+
+const topics = (from: number, titles: (string | PlanUnit)[]): PlanUnit[] =>
+  titles.map((t, i) => (typeof t === 'string' ? { title: t, marker: String(from + i) } : { ...t, marker: String(from + i) }));
+const exam = (title: string, marker = '試', key?: string): PlanUnit => ({ title, marker, exam: true, ...(key ? { key } : {}) });
+
+export const LEVELS = [
+  { code: 'N5', title: 'Nível N5', subtitle: 'Iniciante: kana, as suas 4 apostilas e o complemento, com simulado no fim', modules: ['M0', 'M1', 'M2', 'M3', 'M4', 'N5_COMPLEMENT'] },
+  { code: 'N4', title: 'Nível N4', subtitle: 'Básico: a montar depois do N5, com material extra', modules: ['M5'] },
+  { code: 'N3', title: 'Nível N3', subtitle: 'Intermediário', modules: ['M6'] },
+  { code: 'N2', title: 'Nível N2', subtitle: 'Avançado, rumo à fluência', modules: ['M7'] },
+];
+
+export const PLAN: PlanModule[] = [
+  {
+    code: 'M0', number: '0', title: 'Kana', subtitle: 'Base do N5: ler e escrever hiragana e katakana', level: 'N5', color: 'var(--acc)',
+    sections: [
+      {
+        title: 'Hiragana',
+        units: [
+          { title: 'Hiragana: あ, か e さ', key: 'lesson-m0-hiragana-1', marker: 'あ' },
+          { title: 'Hiragana: た, な e は', key: 'lesson-m0-hiragana-2', marker: 'た' },
+          { title: 'Hiragana: ま, や, ら, わ e ん', key: 'lesson-m0-hiragana-3', marker: 'ま' },
+          { title: 'Hiragana: dakuten e handakuten', key: 'lesson-m0-hiragana-4', marker: 'が' },
+          { title: 'Hiragana: sons combinados, っ e vogais longas', key: 'lesson-m0-hiragana-5', marker: 'きゃ' },
+          exam('Prova de hiragana', '試', 'exam-m0-hiragana'),
+        ],
+      },
+      {
+        title: 'Katakana',
+        units: [
+          { title: 'Katakana: ア, カ e サ', key: 'lesson-m0-katakana-1', marker: 'ア' },
+          { title: 'Katakana: タ, ナ e ハ', key: 'lesson-m0-katakana-2', marker: 'タ' },
+          { title: 'Katakana: マ, ヤ, ラ, ワ e ン', key: 'lesson-m0-katakana-3', marker: 'マ' },
+          { title: 'Katakana: dakuten e handakuten', key: 'lesson-m0-katakana-4', marker: 'ガ' },
+          { title: 'Katakana: sons combinados, ッ e ー', key: 'lesson-m0-katakana-5', marker: 'キャ' },
+          { title: 'Katakana estendido', key: 'lesson-m0-katakana-6', marker: 'ファ' },
+          exam('Prova de katakana e sons', '試', 'exam-m0-katakana'),
+        ],
+      },
+    ],
+    links: {
+      heading: 'Aulas de katakana',
+      items: [
+        yt('Escreva seu nome em katakana', 'Em português. O título diz que é ensinada por uma japonesa.', 'https://www.youtube.com/watch?v=cSCRZwNGfkM'),
+        yt('Ler e escrever o katakana', 'Em português. Origem de quem ensina não confirmada.', 'https://www.youtube.com/watch?v=KI-WPQMh_3I'),
+      ],
+      note: LINKS_NOTE,
+    },
+  },
+  {
+    code: 'M1', number: '1', title: 'Fundamentos', subtitle: 'Base do N5, tópicos 1 a 10', level: 'N5', color: 'var(--m1)',
+    sections: [
+      {
+        title: 'Tópicos 1 a 5',
+        units: [
+          ...topics(1, [
+            {
+              title: 'Frases afirmativas (は e です)', key: 'lesson-m1-01', marker: '',
+              videos: [
+                yt('Tópico 1: X は Y です', 'Japanese Ammo with Misa, professora japonesa. Explicação em inglês.', 'https://www.youtube.com/watch?v=GUymRdqBglo'),
+                yt('Tópico 1: partícula は com です', 'Em português. Origem de quem ensina não confirmada.', 'https://www.youtube.com/watch?v=-oPdiADqToQ'),
+              ],
+            },
+            { title: 'Pergunta e resposta (か)', key: 'lesson-m1-02', marker: '' },
+            { title: 'Partícula の', marker: '', videos: [yt('Partícula の', 'Explicação em inglês.', 'https://www.youtube.com/watch?v=Qyc_i3Q72Fw', 'Ver vídeo (inglês)')] },
+            'Adjetivos い no passado',
+            'Estrutura verbal e を',
+          ]),
+          exam('Prova 1.1'),
+        ],
+      },
+      {
+        title: 'Tópicos 6 a 10',
+        units: [...topics(6, ['Grupos verbais', 'Presente, futuro e passado', 'Partícula に', 'Verbo する', 'Negativos']), exam('Prova final do módulo 1')],
+      },
+    ],
+    links: TEACHERS,
+  },
+  {
+    code: 'M2', number: '2', title: 'Conectando ideias', subtitle: 'Base do N5, tópicos 11 a 20', level: 'N5', color: 'var(--m2)',
+    sections: [
+      { title: 'Tópicos 11 a 15', units: [...topics(11, ['Partícula と', 'Partícula で', 'Forma て', 'Soma de orações', 'Gerúndio (ています)']), exam('Prova 2.1')] },
+      { title: 'Tópicos 16 a 20', units: [...topics(16, ['ましょう e desejos', 'Forma curta', 'けど e から', 'Substantivação (こと, の)', 'Comparação']), exam('Prova final do módulo 2')] },
+    ],
+    links: TEACHERS,
+  },
+  {
+    code: 'M3', number: '3', title: 'Expressando-se', subtitle: 'Base do N5, tópicos 21 a 30', level: 'N5', color: 'var(--m3)',
+    sections: [
+      { title: 'Tópicos 21 a 25', units: [...topics(21, ['Já fiz (たことがある)', 'É melhor (たほうがいい)', 'なる: mudança', 'Ir fazer algo (に行く)', 'Opinião (と思う)']), exam('Prova 3.1')] },
+      { title: 'Tópicos 26 a 30', units: [...topics(26, ['Intenção (つもり)', 'Listagem (たり)', 'Quando (とき)', 'Precisar (ひつよう)', 'Oração adjetiva']), exam('Prova 3.2 e final')] },
+    ],
+    links: TEACHERS,
+  },
+  {
+    code: 'M4', number: '4', title: 'Nuances', subtitle: 'Base do N5, tópicos 31 a 40', level: 'N5', color: 'var(--m4)',
+    sections: [
+      { title: 'Tópicos 31 a 35', units: [...topics(31, ['Forma volitiva', 'Forma potencial', 'Condicional たら', 'Contadores', 'Sem fazer (ないで)']), exam('Prova 4.1')] },
+      { title: 'Tópicos 36 a 40', units: [...topics(36, ['Enquanto (ながら)', 'Parece que (そう, みたい)', 'てしまう e ちゃう', 'Volitiva + と思う', 'ことにする, ことになる']), exam('Prova final do módulo 4')] },
+    ],
+    links: TEACHERS,
+  },
+  {
+    code: 'N5_COMPLEMENT', number: '＋', title: 'Completar o N5',
+    subtitle: 'O que falta nas apostilas, as provas A, B e C e o simulado N5', level: 'N5', color: 'var(--m4)',
+    sections: [
+      {
+        title: 'Lições 1 a 6',
+        units: [
+          ...topics(1, [
+            'Isto, isso, aqui e ali',
+            'Perguntas: o quê, quem, onde, como, por quê',
+            'Substantivos no passado e negativo',
+            'Adjetivos な',
+            'Números, preços, horas e datas',
+            { title: 'あります e います', key: 'lesson-n5c-06', marker: '' },
+          ]),
+          exam('Miniprova: lições 1, 2 e あります/います', '試', 'exam-mvp-mini'),
+          exam('Revisão do bloco 1'),
+        ],
+      },
+      {
+        title: 'Lições 7 a 12',
+        units: [
+          ...topics(7, ['が, も, へ e や', 'から〜まで, ね e よ', 'てください e ないでください', 'てもいいです e てはいけません', 'なくてはいけません e なくてもいいです', 'ませんか, ましょう e ましょうか']),
+          exam('Revisão do bloco 2'),
+        ],
+      },
+      {
+        title: 'Lições 13 a 16',
+        units: [
+          ...topics(13, ['まえに, あとで e てから', 'もう e まだ', 'でしょう', 'より, いちばん, どちら e じょうず']),
+          exam('Revisão do bloco 3'),
+          exam('Prova A: vocabulário, kanji e escrita', '験'),
+          exam('Prova B: gramática e composição', '験'),
+          exam('Prova C: leitura e escuta, com notas separadas', '験'),
+          exam('Simulado JLPT N5: 3 seções cronometradas'),
+        ],
+      },
+    ],
+    parallel: [
+      { title: 'Kanji', text: 'Meta interna de cerca de 100 kanji, sempre dentro de palavras. Não existe lista oficial do JLPT.' },
+      { title: 'Vocabulário', text: 'Meta interna de cerca de 800 palavras, com fonte registrada, em cartões por habilidade' },
+      { title: 'Escuta e leitura', text: 'Textos de 80 a 250 caracteres, avisos e os 4 tipos de escuta do N5' },
+      { title: 'Treino JLPT', text: 'Questões no formato da prova: escolha, lacuna, ordenar, avisos e áudio' },
+    ],
+  },
+  {
+    code: 'M5', number: '5', title: 'Rumo ao N4', subtitle: 'A montar depois do N5, com material extra (talvez o Marugoto). Tópicos provisórios', level: 'N4', color: 'var(--pri)',
+    sections: [{ title: 'Lições', units: [...topics(1, ['Voz passiva', 'Causativa', 'Condicionais ば e なら', 'Dar e receber', 'Introdução ao keigo']), exam('Simulado JLPT N4')] }],
+  },
+  {
+    code: 'M6', number: '6', title: 'N3', subtitle: 'Textos e áudios mais longos', level: 'N3', color: 'var(--pri)',
+    sections: [{ title: 'Lições', units: [...topics(1, ['Leitura do cotidiano', 'Escuta em velocidade natural', 'Expressões e gírias']), exam('Simulado JLPT N3')] }],
+  },
+  {
+    code: 'M7', number: '7', title: 'N2 e fluência', subtitle: 'Do estudante ao falante', level: 'N2', color: 'var(--pri)',
+    sections: [{ title: 'Lições', units: [...topics(1, ['Keigo no trabalho', 'Debates e opiniões', 'Notícias e séries sem legenda']), exam('Simulado JLPT N2')] }],
+  },
+];
+
+/** Where a piece of real content sits in the plan (module, marker, videos). */
+export function placeOf(key: string) {
+  for (const m of PLAN) {
+    for (const s of m.sections) {
+      const u = s.units.find((x) => x.key === key);
+      if (u) return { module: m, section: s, unit: u };
+    }
+  }
+  return null;
+}

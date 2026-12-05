@@ -57,3 +57,28 @@ export function romajiToKana(input: string, opts: { katakana?: boolean; final?: 
   }
   return opts.katakana ? toKatakana(out) : out;
 }
+
+// Reading aid: kana → Hepburn romaji (shown only when the learner turns romaji on).
+const PREFERRED = new Set(['shi', 'ji', 'chi', 'tsu', 'fu', 'wo', 'sha', 'shu', 'sho', 'ja', 'ju', 'jo', 'cha', 'chu', 'cho', 'di', 'du']);
+const BACK: Record<string, string> = { ...Object.fromEntries(Object.entries(V).map(([r, k]) => [k, r])), ん: 'n', ー: '-', '、': ', ', '。': '.' };
+for (const [r, k] of Object.entries(T)) {
+  if (!/^[a-z]+$/.test(r) || r === 'nn' || /^[xl]/.test(r)) continue;
+  if (!BACK[k] || PREFERRED.has(r)) BACK[k] = r;
+}
+
+export function kanaToRomaji(input: string): string {
+  const s = input.replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
+  let out = '';
+  for (let i = 0; i < s.length; i++) {
+    const two = s.slice(i, i + 2);
+    if (s[i] === 'っ') {
+      const next = BACK[s.slice(i + 1, i + 3)] ?? BACK[s[i + 1] ?? ''] ?? '';
+      out += next.startsWith('ch') ? 't' : next[0] ?? '';
+      continue;
+    }
+    if (s[i] === 'ー') { out += out.at(-1) ?? ''; continue; }
+    if (BACK[two]) { out += BACK[two]; i++; continue; }
+    out += BACK[s[i]!] ?? s[i];
+  }
+  return out;
+}

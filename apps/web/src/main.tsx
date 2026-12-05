@@ -7,6 +7,7 @@ import { Shell, usePalette } from './components/Shell';
 import { Login } from './pages/Login';
 import { Today } from './pages/Today';
 import { Trail } from './pages/Trail';
+import { Module } from './pages/Module';
 import { Lesson } from './pages/Lesson';
 import { Kana } from './pages/Kana';
 import { Review } from './pages/Review';
@@ -18,6 +19,7 @@ function Routes() {
   const { path } = useRouter();
   let m;
   if ((m = match('/licao/:id', path))) return <Lesson id={m.id!} />;
+  if ((m = match('/trilha/:modulo', path))) return <Module slug={m.modulo!} />;
   if ((m = match('/prova/:id', path))) return <Exam id={m.id!} />;
   switch (path) {
     case '/trilha': return <Trail />;

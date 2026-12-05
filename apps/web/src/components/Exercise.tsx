@@ -48,9 +48,11 @@ interface Props {
   examAttemptId?: string;
   onDone?: (r: { correct: boolean; code: string }) => void;
   nextLabel?: string;
+  hero?: boolean; // Today: big prompt, squared writing grid, no card
+  actions?: React.ReactNode;
 }
 
-export function Exercise({ id, dto: given, examAttemptId, onDone, nextLabel = 'Próximo' }: Props) {
+export function Exercise({ id, dto: given, examAttemptId, onDone, nextLabel = 'Próximo', hero, actions }: Props) {
   const [dto, setDto] = useState<ExerciseDTO | null>(given ?? null);
   const [loadErr, setLoadErr] = useState<string | null>(null);
   const session = useMemo(newSessionId, [id, given?.exercise_id]);
@@ -112,13 +114,20 @@ export function Exercise({ id, dto: given, examAttemptId, onDone, nextLabel = 'P
   const cls = !res ? '' : good ? 'good' : res.result_code === 'NEEDS_REVIEW' ? 'rev' : 'bad';
 
   return (
-    <section className="card stack" aria-label="Exercício">
-      <div className="between">
-        <span className="small mut">{dto.title !== dto.prompt_pt ? dto.title : ''}</span>
-        <Badge badge={dto.review_badge} />
-      </div>
+    <section className={hero ? 'col' : 'card stack'} style={hero ? { gap: 18 } : undefined} aria-label="Exercício">
+      {!hero && (
+        <div className="between">
+          <span className="small mut">{dto.title !== dto.prompt_pt ? dto.title : ''}</span>
+          <Badge badge={dto.review_badge} />
+        </div>
+      )}
       {dto.context_pt && <p className="mut">{dto.context_pt}</p>}
-      {dto.prompt_pt && <h2>{dto.prompt_pt}</h2>}
+      {dto.prompt_pt && (hero ? <h1>{dto.prompt_pt}</h1> : <h2>{dto.prompt_pt}</h2>)}
+      {hero && (mode === 'IME_JAPANESE') && (
+        <div className="genko" aria-hidden="true">
+          {[...value].concat(Array(Math.max(0, 16 - [...value].length)).fill('')).map((c, i) => <span key={i}>{c}</span>)}
+        </div>
+      )}
       {dto.prompt_ja && <Ja>{dto.prompt_ja}</Ja>}
       {dto.text && (
         <div className="stack">
@@ -142,6 +151,7 @@ export function Exercise({ id, dto: given, examAttemptId, onDone, nextLabel = 'P
               onChange={setValue}
               disabled={busy || done}
               onSubmit={(v, ok) => send(mode === 'IME_JAPANESE' ? { raw_input: v, composition_completed: ok } : { raw_input: v })}
+              actions={actions}
             />
           )}
           {mode === 'MULTIPLE_CHOICE' && (
@@ -167,7 +177,7 @@ export function Exercise({ id, dto: given, examAttemptId, onDone, nextLabel = 'P
               </div>
               <div className="wrap">
                 <button type="button" className="btn" disabled={!tokens.length || done} onClick={() => setTokens((a) => a.slice(0, -1))}>Desfazer</button>
-                <button type="button" className="btn pri" disabled={tokens.length !== dto.shuffled_tokens!.length || busy || done} onClick={() => send({ ordered_tokens: tokens })}>Corrigir</button>
+                <button type="button" className="btn pri" disabled={tokens.length !== dto.shuffled_tokens!.length || busy || done} onClick={() => send({ ordered_tokens: tokens })}>Verificar</button>
               </div>
             </div>
           )}

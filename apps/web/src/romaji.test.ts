@@ -17,3 +17,15 @@ describe('romajiToKana', () => {
   it('katakana mode', () => expect(r('ko-hi-', { katakana: true })).toBe('コーヒー'));
   it('keeps kana already typed', () => expect(r('これはhon')).toBe('これはほn'));
 });
+
+import { kanaToRomaji } from './romaji';
+describe('kanaToRomaji', () => {
+  it('reads common words in Hepburn', () => {
+    expect(kanaToRomaji('がくせい')).toBe('gakusei');
+    expect(kanaToRomaji('きって')).toBe('kitte');
+    expect(kanaToRomaji('しゃしん')).toBe('shashin');
+    expect(kanaToRomaji('ラーメン')).toBe('raamen');
+    expect(kanaToRomaji('おちゃ')).toBe('ocha');
+    expect(kanaToRomaji('つくえ')).toBe('tsukue');
+  });
+});

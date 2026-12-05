@@ -19,6 +19,7 @@ import { DB, type Db } from '../../db/db.module';
 import { attemptFlags, attempts, examAttempts, hintLog, lessonProgress, srsCards, srsReviews, tutorMessages, users } from '../../db/schema';
 import { ContentService, stageOf, type Item } from '../content/content.service';
 import { SrsService, retrievability } from './srs.service';
+import { LEVELS, PLAN, placeOf } from './trail-plan';
 
 export const LESSON_STEPS = [
   { key: 'revisao', title: 'Revisão' },
@@ -33,7 +34,7 @@ export const LESSON_STEPS = [
 ] as const;
 
 const SKILLS: SkillType[] = ['KANA', 'KANJI_RECOGNITION', 'READING', 'MEANING', 'GRAMMAR', 'PRODUCTION', 'LISTENING'];
-export type UnitStatus = 'LOCKED' | 'AVAILABLE' | 'IN_PROGRESS' | 'COMPLETED';
+export type UnitStatus = 'LOCKED' | 'AVAILABLE' | 'IN_PROGRESS' | 'COMPLETED' | 'PLANNED';
 
 @Injectable()
 export class StudyService {
@@ -60,26 +61,64 @@ export class StudyService {
 
   async trail(userId: string) {
     const s = await this.state(userId);
-    const exams = this.content.exams();
-    const units: any[] = [];
-    for (const l of this.content.lessons()) {
-      const p = s.progress.get(l.id);
-      const status: UnitStatus = p?.completedAt ? 'COMPLETED' : !this.satisfied(l.prerequisite_ids, s) ? 'LOCKED' : p ? 'IN_PROGRESS' : 'AVAILABLE';
-      units.push({ kind: 'LESSON', id: l.id, title: l.title, module_code: l.module_code, sequence: l.sequence, status, current_step: p?.currentStep ?? 0, estimated_minutes: l.estimated_minutes, review_badge: this.content.visible(l).badge });
-      // An exam comes right after the lesson that is its prerequisite.
-      for (const e of exams.filter((x) => x.prerequisite_ids.includes(l.id))) units.push(this.examUnit(e, s));
+    const titleOf = (id: string) => this.content.find(id)?.title;
+    const real = (key: string) => {
+      const it = this.content.byCanonicalKey(key);
+      if (!it) return null;
+      if (it.content_type === 'LESSON') return this.lessonUnit(it as unknown as LessonItem, s);
+      if (it.content_type === 'EXAM') return this.examUnit(it as unknown as ExamDefinition, s);
+      return null;
+    };
+    const placed = new Set<string>();
+    const modules = PLAN.map((m) => {
+      const sections = m.sections.map((sec, si) => ({
+        title: sec.title,
+        units: sec.units.map((u, ui) => {
+          const r = u.key ? real(u.key) : null;
+          if (r) placed.add(r.id);
+          const base = { marker: u.marker, videos: u.videos ?? [] };
+          if (r) return { ...r, ...base, after: r.prerequisite_ids.map(titleOf).filter(Boolean) };
+          return { kind: u.exam ? 'EXAM' : 'LESSON', id: `plano-${m.code}-${si}-${ui}`, title: u.title, module_code: m.code, status: 'PLANNED' as const, planned: true, ...base, after: [] };
+        }),
+      }));
+      return { ...m, sections };
+    });
+    // Real content missing from the plan still shows, at the end of its module.
+    const extra = [...this.content.lessons().map((l) => this.lessonUnit(l, s)), ...this.content.exams().map((e) => this.examUnit(e, s))].filter((u) => !placed.has(u.id));
+    for (const u of extra) {
+      const m = modules.find((x) => x.code === u.module_code) ?? modules[0]!;
+      let sec = m.sections.find((x) => x.title === 'Outras lições');
+      if (!sec) m.sections.push((sec = { title: 'Outras lições', units: [] }));
+      sec.units.push({ ...u, marker: u.kind === 'EXAM' ? '試' : '・', videos: [], after: u.prerequisite_ids.map(titleOf).filter(Boolean) } as any);
     }
-    // Exams whose prerequisites are not lessons (or are missing) go at the end of their module.
-    for (const e of exams) if (!units.some((u) => u.id === e.id)) units.push(this.examUnit(e, s));
-    const modules = [...new Set(units.map((u) => u.module_code))].map((code) => ({ code, units: units.filter((u) => u.module_code === code) }));
-    return { track: 'MVP_TRACK', modules };
+    const out = modules.map((m) => {
+      const units = m.sections.flatMap((x) => x.units) as any[];
+      const lessons = units.filter((u) => u.kind === 'LESSON');
+      const realUnits = units.filter((u) => !u.planned);
+      const status = !realUnits.length ? 'PLANNED'
+        : realUnits.every((u) => u.status === 'COMPLETED') && realUnits.length === units.length ? 'COMPLETED'
+        : realUnits.some((u) => u.status === 'IN_PROGRESS' || u.status === 'COMPLETED') ? 'IN_PROGRESS'
+        : realUnits.some((u) => u.status === 'AVAILABLE') ? 'AVAILABLE' : 'LOCKED';
+      return {
+        code: m.code, number: m.number, title: m.title, subtitle: m.subtitle, level: m.level, color: m.color, status,
+        lessons_total: lessons.length, lessons_done: lessons.filter((u) => u.status === 'COMPLETED').length,
+        sections: m.sections, units, links: m.links ?? null, parallel: m.parallel ?? [],
+      };
+    });
+    return { track: 'MVP_TRACK', levels: LEVELS, modules: out };
+  }
+
+  private lessonUnit(l: LessonItem, s: Awaited<ReturnType<StudyService['state']>>) {
+    const p = s.progress.get(l.id);
+    const status: UnitStatus = p?.completedAt ? 'COMPLETED' : !this.satisfied(l.prerequisite_ids, s) ? 'LOCKED' : p ? 'IN_PROGRESS' : 'AVAILABLE';
+    return { kind: 'LESSON', id: l.id, title: l.title, module_code: l.module_code, sequence: l.sequence, status, current_step: p?.currentStep ?? 0, estimated_minutes: l.estimated_minutes, objective_pt: l.learning_objectives_pt[0] ?? null, prerequisite_ids: l.prerequisite_ids, review_badge: this.content.visible(l).badge };
   }
 
   private examUnit(e: ExamDefinition, s: Awaited<ReturnType<StudyService['state']>>) {
     const tries = s.examAttempts.filter((a) => a.examId === e.id);
     const best = tries.map((t) => t.result as ExamResult).sort((a, b) => b.overall_internal_percent - a.overall_internal_percent)[0];
     const status: UnitStatus = s.passedExams.has(e.id) ? 'COMPLETED' : this.satisfied(e.prerequisite_ids, s) ? (tries.length ? 'IN_PROGRESS' : 'AVAILABLE') : 'LOCKED';
-    return { kind: 'EXAM', id: e.id, title: e.title, module_code: e.module_code ?? 'M1', status, attempts: tries.length, best_percent: best?.overall_internal_percent ?? null, review_badge: this.content.visible(e).badge };
+    return { kind: 'EXAM', id: e.id, title: e.title, module_code: e.module_code ?? 'M1', status, prerequisite_ids: e.prerequisite_ids, attempts: tries.length, best_percent: best?.overall_internal_percent ?? null, review_badge: this.content.visible(e).badge };
   }
 
   // ---------- Lesson ----------
@@ -118,6 +157,10 @@ export class StudyService {
     return {
       lesson: { id: l.id, content_version: l.content_version, title: l.title, module_code: l.module_code, sequence: l.sequence, learning_objectives_pt: l.learning_objectives_pt, estimated_minutes: l.estimated_minutes, review_badge: this.content.visible(l).badge },
       progress: { current_step: p?.currentStep ?? 0, completed_at: p?.completedAt?.toISOString() ?? null },
+      place: (() => {
+        const at = placeOf(l.canonical_key);
+        return at ? { module_code: at.module.code, module_number: at.module.number, module_title: at.module.title, color: at.module.color, marker: at.unit.marker, videos: at.unit.videos ?? [], channels: at.module.links?.heading === 'Professores nativos' ? at.module.links.items : [] } : null;
+      })(),
       steps,
     };
   }
@@ -178,6 +221,12 @@ export class StudyService {
       daily_goal_minutes: user?.dailyGoalMinutes ?? 15,
       attempts_last_36h: done?.n ?? 0,
       daily_word: this.dailyWord(today),
+      where: (() => {
+        const m = trail.modules.find((x) => x.units.some((u: any) => u.id === next?.id)) ?? trail.modules[0]!;
+        return { module_code: m.code, number: m.number, title: m.title, lessons_done: m.lessons_done, lessons_total: m.lessons_total };
+      })(),
+      weak_kana: await this.weakKana(userId),
+      warmup_exercise_id: this.warmup(units, today),
     };
   }
 
@@ -215,6 +264,21 @@ export class StudyService {
       return { ...computeMastery(userId, skill, graded, retention, now), cards: cards.filter((c) => c.skill_type === skill).length };
     });
     return { skills, kana: this.kanaBoard(cards) };
+  }
+
+  /** Letters the learner got wrong after learning them (FSRS lapses), most lapses first. */
+  private async weakKana(userId: string) {
+    const cards = (await this.srs.cards(userId)).filter((c) => c.skill_type === 'KANA' && (c.lapses > 0 || c.state === 'RELEARNING'));
+    return cards.sort((a, b) => b.lapses - a.lapses).slice(0, 8).map((c) => this.content.find(c.content_item_id)).filter((k): k is Item => !!k).map((k) => (k as unknown as KanaItem).character);
+  }
+
+  /** One typed-sentence exercise from a finished lesson for the Today card; it changes every day. */
+  private warmup(units: any[], today: string): string | null {
+    const done = units.filter((u) => u.kind === 'LESSON' && u.status === 'COMPLETED').map((u) => this.content.find(u.id)).filter(Boolean) as unknown as LessonItem[];
+    const pool = done.flatMap((l) => this.content.exercisesOf(l)).filter((e) => ['producao', 'livre', 'guiado'].includes(stageOf(e.canonical_key) ?? '') && e.input_modes.includes('IME_JAPANESE'));
+    if (!pool.length) return null;
+    const day = Number(today.replaceAll('-', ''));
+    return pool[day % pool.length]!.id;
   }
 
   /** Per-letter state for the kana tables. */

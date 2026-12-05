@@ -75,7 +75,7 @@ body{overflow-x:hidden}
 .unit[aria-disabled=true]{opacity:.55;cursor:not-allowed}
 .unit .st{margin-left:auto;font-size:14px;font-weight:600;color:var(--mut);white-space:nowrap}
 .unit.cur{border-color:var(--pri)}
-.mod{border-left:5px solid var(--m1);padding-left:16px}
+
 .kana-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:8px}
 .kana-cell{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:72px;border-radius:8px;border:1.5px solid var(--line);background:var(--paper)}
 .kana-cell .jp{font-size:28px;line-height:1.2}
@@ -98,3 +98,24 @@ input.t{min-height:48px;border-radius:8px;border:2px solid var(--line);backgroun
 .unit{flex-wrap:wrap}.unit .ttl{flex:1 1 220px;min-width:0}
 .unit .ico{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:1.5px solid var(--line);flex:0 0 auto}
 .unit.done .ico{border-color:var(--ok);color:var(--ok)}
+
+/* Trail and module pages (ported from the approved design) */
+.modrow{display:flex;gap:16px;align-items:center;padding:18px 20px;border-radius:12px;background:var(--card);text-decoration:none}
+.modnum{flex:0 0 44px;height:44px;border:2px solid;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:20px}
+.volta{align-self:flex-start;font-weight:600}
+.passo{position:relative;display:flex;gap:16px;padding-bottom:12px}
+.passo:before{content:'';position:absolute;left:23px;top:0;bottom:0;width:3px;background:var(--line)}
+.passo.feito:before{background:var(--pri)}
+.passo.ult:before{bottom:auto;height:34px}
+.no{position:relative;flex:0 0 49px;height:49px;margin-top:10px;border-radius:50%;box-sizing:border-box;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:19px;background:var(--bg);border:3px solid var(--line);color:var(--mut)}
+.feito .no{background:var(--pri);border-color:var(--pri);color:var(--onpri)}
+.atual .no,.aberto .no{border-color:var(--pri);color:var(--pri)}
+.atual .no{box-shadow:0 0 0 6px var(--soft)}
+.prova .no{border-radius:10px}
+.caixa{flex:1;min-width:0;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;min-height:69px;box-sizing:border-box;padding:12px 18px;border-radius:12px}
+.caixa b{display:block;font-size:18px}
+.feito .caixa,.aberto .caixa{background:var(--card)}
+.atual .caixa{background:var(--card);border:2px solid var(--pri)}
+.prova .caixa{border:2px dashed var(--line)}
+.fechado .caixa b{color:var(--mut);font-weight:600}
+.linkrow{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:12px}

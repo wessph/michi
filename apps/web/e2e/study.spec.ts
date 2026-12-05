@@ -15,7 +15,7 @@ async function login(page: Page) {
   await page.getByLabel('E-mail').fill(E2E_USER.email);
   await page.getByLabel('Senha').fill(E2E_USER.password);
   await page.getByRole('button', { name: 'Entrar' }).click();
-  await expect(page.getByRole('heading', { name: 'Hoje' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Seu plano de hoje' })).toBeVisible();
 }
 
 /** Answers the exercise on screen with the content's own answer key (or a wrong answer). */
@@ -31,7 +31,7 @@ async function answer(page: Page, id: string, correct = true) {
   } else {
     const order: string[] = correct ? ex.order_tokens : [...ex.order_tokens].reverse();
     for (const t of order) await card.getByRole('button', { name: t, exact: true }).and(page.locator(':enabled')).first().click();
-    await card.getByRole('button', { name: 'Corrigir' }).click();
+    await card.getByRole('button', { name: 'Verificar' }).click();
   }
 }
 
@@ -56,19 +56,18 @@ test('wrong password shows an error', async ({ page }) => {
 });
 
 test('kana lesson: 9 steps, every exercise corrected, lesson completed', async ({ page }) => {
+  test.setTimeout(240_000);
   const ids = trackExercises(page);
   await login(page);
-  await page.getByRole('link', { name: 'Começar' }).click();
+  await page.getByRole('link', { name: /^Lição nova:/ }).click();
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Hiragana');
   await expect(page.getByRole('navigation', { name: 'Passos da lição' }).getByRole('button')).toHaveCount(9);
 
+  const START = /^(Começar os guiados|Começar os exercícios|Começar a produção|Fazer o mini-teste)$/;
   let answered = 0;
   for (let guard = 0; guard < 2000; guard++) {
-    const finish = page.getByRole('button', { name: 'Concluir lição' });
-    const next = page.getByRole('button', { name: 'Próximo passo' });
     const card = page.getByRole('region', { name: 'Exercício' });
-    await expect(card.or(next).or(finish).first()).toBeVisible();
-    if (await finish.isVisible()) { await finish.click(); break; }
+    const start = page.getByRole('button', { name: START });
     if (await card.isVisible()) {
       await expect.poll(() => ids.length).toBeGreaterThan(answered);
       const id = ids[ids.length - 1]!;
@@ -81,13 +80,23 @@ test('kana lesson: 9 steps, every exercise corrected, lesson completed', async (
         await expect(status.getByRole('button', { name: 'Minha resposta também está certa' })).toBeVisible();
       } else await expect(status).toContainText('✓');
       answered++;
-      await status.getByRole('button', { name: 'Próximo' }).click();
+      await status.getByRole('button', { name: /^(Próxima|Terminar)$/ }).click();
+      await expect(card.or(page.getByText(/Você terminou os/)).first()).toBeVisible();
       continue;
     }
-    if (await next.isVisible()) await next.click();
-    else await page.waitForTimeout(100); // between steps: the exercise is still loading
+    if (await start.isVisible()) {
+      await start.click();
+      await expect(card).toBeVisible();
+      continue;
+    }
+    const finish = page.getByRole('button', { name: 'Concluir lição' });
+    if (await finish.isVisible()) { await finish.click(); break; }
+    const steps = page.getByRole('navigation', { name: 'Passos da lição' });
+    const before = await steps.locator('[aria-current="step"]').textContent();
+    await page.getByRole('button', { name: 'Próximo passo' }).click();
+    await expect(steps.locator('[aria-current="step"]')).not.toHaveText(before!);
   }
-  await expect(page.getByRole('heading', { name: 'Lição concluída' })).toBeVisible();
+  await expect(page.getByText(/lição concluída/)).toBeVisible();
   await expect(page.getByText(/itens entraram na sua revisão/)).toBeVisible();
   expect(answered).toBeGreaterThan(5);
 });
@@ -101,16 +110,18 @@ test('Japanese field: Enter while composing does not submit', async ({ page }) =
   test.skip(!imeId, 'no IME exercise in the first lesson');
   const ex = EXERCISES.get(imeId)!;
   await page.goto(`/licao/${lesson.id}`);
+  ids.length = 0; // Today's warm-up exercise is not part of the lesson
   // jump to the step that holds this exercise
   const stage = ex.canonical_key.match(/-(guiado|livre|producao|avaliacao)-/)[1];
-  await page.getByRole('button', { name: new RegExp(`Passo ${['guiado', 'livre', 'producao', 'avaliacao'].indexOf(stage) + 6}:`) }).click();
+  await page.getByRole('navigation', { name: 'Passos da lição' }).getByRole('button', { name: new RegExp(`^${['guiado', 'livre', 'producao', 'avaliacao'].indexOf(stage) + 6}\\.`) }).click();
+  await page.getByRole('button', { name: /^(Começar os guiados|Começar os exercícios|Começar a produção|Fazer o mini-teste)$/ }).click();
   const field = page.getByLabel('Sua resposta');
   for (let seen = 0, i = 0; i < 40; i++) {
     await expect.poll(() => ids.length).toBeGreaterThan(seen);
     seen = ids.length;
     if (ids.at(-1) === imeId) break;
     await answer(page, ids.at(-1)!, true);
-    await page.getByRole('button', { name: 'Próximo', exact: true }).click();
+    await page.getByRole('button', { name: /^(Próxima|Terminar)$/ }).click();
   }
   await field.focus();
   await field.dispatchEvent('compositionstart', { data: '' });
@@ -152,7 +163,8 @@ test('mini exam: timer, answers saved, result per section with answer key', asyn
 
   await login(page);
   await page.getByRole('link', { name: 'Trilha' }).click();
-  await page.getByRole('link', { name: /Prova: .*Miniprova/ }).click();
+  await page.getByRole('link', { name: /Completar o N5/ }).click();
+  await page.locator('.passo', { hasText: 'Miniprova' }).getByRole('link', { name: 'Abrir prova' }).click();
   const started = page.waitForResponse((r) => r.url().endsWith('/start'));
   await page.getByRole('button', { name: 'Começar a prova' }).click();
   await (await started).json();

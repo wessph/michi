@@ -49,3 +49,16 @@ export function Audio({ url, label = 'Ouvir', maxReplays }: { url: string; label
     </button>
   );
 }
+
+/** Browser speech synthesis in Japanese (no recorded audio yet). Only study text is spoken. */
+export function say(text: string) {
+  try {
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'ja-JP';
+    u.rate = 0.85;
+    speechSynthesis.cancel();
+    speechSynthesis.speak(u);
+  } catch {
+    /* no speech support */
+  }
+}

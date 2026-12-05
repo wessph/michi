@@ -70,6 +70,20 @@ describe('study API', () => {
     expect(units.find((u: any) => u.kind === 'EXAM' && u.id === MINI.id).status).toBe('LOCKED');
   });
 
+  it('trail follows the approved design: levels, 9 modules, planned topics shown as PLANNED', async () => {
+    const r = await get('/v1/trail').expect(200);
+    expect(r.body.levels.map((l: any) => l.code)).toEqual(['N5', 'N4', 'N3', 'N2']);
+    expect(r.body.modules.map((m: any) => m.code)).toEqual(['M0', 'M1', 'M2', 'M3', 'M4', 'N5_COMPLEMENT', 'M5', 'M6', 'M7']);
+    const m1 = r.body.modules.find((m: any) => m.code === 'M1');
+    expect(m1.lessons_total).toBe(10);
+    expect(m1.sections[0].units[0].id).toBe(LESSON_M1.id);
+    expect(m1.sections[0].units[2]).toMatchObject({ status: 'PLANNED', title: 'Partícula の', marker: '3' });
+    expect(r.body.modules.find((m: any) => m.code === 'M2').status).toBe('PLANNED');
+    const l = await get(`/v1/lessons/${LESSON_M1.id}`).expect(200);
+    expect(l.body.place).toMatchObject({ module_code: 'M1', marker: '1' });
+    expect(l.body.place.videos.length).toBe(2);
+  });
+
   it('lesson has the 9 steps; exercise view never carries the answer', async () => {
     const l = await get(`/v1/lessons/${LESSON_M1.id}`).expect(200);
     expect(l.body.steps.map((s: any) => s.key)).toEqual(['revisao', 'situacao', 'explicacao', 'exemplos', 'vocabulario', 'guiado', 'livre', 'producao', 'avaliacao']);

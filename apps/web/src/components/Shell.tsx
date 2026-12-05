@@ -5,14 +5,19 @@ import { Link, useRouter } from '../router';
 const NAV: [string, string, string][] = [
   ['/', 'Hoje', 'M3 11l9-7 9 7M5 10v10h14V10'],
   ['/trilha', 'Trilha', 'M6 20c0-5 12-4 12-9S6 9 6 4M6 4h.01M6 20h.01'],
+  ['/exercicios', 'Exercícios', 'M4 20h4L19 9l-4-4L4 16zM13 7l4 4'],
   ['/kana', 'Kana', 'M5 5h14v14H5zM12 5v14M5 12h14'],
   ['/revisao', 'Revisão', 'M20 11a8 8 0 0 0-15-3M5 4v4h4M4 13a8 8 0 0 0 15 3M19 20v-4h-4'],
-  ['/progresso', 'Progresso', 'M5 20v-6M12 20V5M19 20v-10'],
+  ['/provas', 'Provas', 'M7 3h10v18H7zM10 8h4M10 12h4M10 16h2'],
+  ['/treino-jlpt', 'Treino JLPT', 'M4 4h16v16H4zM8 9l2 2 4-4M8 15h8'],
+  ['/pratica', 'Prática', 'M4 14v-2a8 8 0 0 1 16 0v2M4 14h4v6H4zM16 14h4v6h-4z'],
   ['/tutor', 'Tutor IA', 'M4 5h16v11H10l-5 4v-4H4z'],
+  ['/biblioteca', 'Biblioteca', 'M5 4h5v16H5zM10 4h4v16h-4M15 5l4-1 2 15-4 1z'],
+  ['/progresso', 'Progresso', 'M5 20v-6M12 20V5M19 20v-10'],
 ];
 const PALS: [string, string, string][] = [
-  ['mizu', 'Menta', 'linear-gradient(135deg,#17302b 50%,#6fd3bd 50%)'],
   ['sumi', 'Carvão', 'linear-gradient(135deg,#20252b 50%,#ff9a45 50%)'],
+  ['mizu', 'Menta', 'linear-gradient(135deg,#17302b 50%,#6fd3bd 50%)'],
   ['sakura', 'Sakura', 'linear-gradient(135deg,#fdf5f8 50%,#9c2d62 50%)'],
 ];
 
@@ -23,10 +28,11 @@ export const Icon = ({ d }: { d: string }) => (
 );
 
 export function usePalette() {
-  const [pal, setPal] = useState(() => localStorage.getItem('michi-pal') ?? 'mizu');
+  // v2 key: the first build saved Menta as default; the approved design defaults to Carvão (sumi).
+  const [pal, setPal] = useState(() => localStorage.getItem('michi-pal-v2') ?? 'sumi');
   useEffect(() => {
-    localStorage.setItem('michi-pal', pal);
-    const bg = { mizu: '#17302b', sumi: '#20252b', sakura: '#fdf5f8' }[pal] ?? '#17302b';
+    localStorage.setItem('michi-pal-v2', pal);
+    const bg = { mizu: '#17302b', sumi: '#20252b', sakura: '#fdf5f8' }[pal] ?? '#20252b';
     document.querySelector('meta[name=theme-color]')?.setAttribute('content', bg);
     document.body.style.background = bg;
   }, [pal]);
@@ -38,7 +44,7 @@ export function Shell({ children, pal, setPal, onLogout }: { children: React.Rea
   const [rail, setRail] = useState(() => localStorage.getItem('michi-rail') === '1');
   const [drawer, setDrawer] = useState(false);
   useEffect(() => setDrawer(false), [path]);
-  const active = (to: string) => (to === '/' ? path === '/' : path.startsWith(to) || (to === '/trilha' && (path.startsWith('/licao') || path.startsWith('/prova'))));
+  const active = (to: string) => (to === '/' ? path === '/' : path.startsWith(to) || (to === '/trilha' && path.startsWith('/licao')) || (to === '/provas' && path.startsWith('/prova/')));
 
   return (
     <div className={`shell${rail ? ' rail' : ''}${drawer ? ' drawer' : ''}`}>

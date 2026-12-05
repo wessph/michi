@@ -12,7 +12,7 @@ export default defineConfig({
   use: { baseURL: 'http://localhost:5174', locale: 'pt-BR', trace: 'retain-on-failure' },
   projects: [
     { name: 'desktop', use: { ...devices['Desktop Chrome'] } },
-    { name: 'phone', use: { ...devices['Pixel 7'] }, testMatch: /layout\.spec/ },
+    { name: 'phone', use: { ...devices['Pixel 7'] }, testMatch: /(layout|screens)\.spec/ },
   ],
   webServer: [
     {

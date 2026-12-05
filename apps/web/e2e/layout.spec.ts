@@ -11,8 +11,8 @@ test('no horizontal scroll; menu works', async ({ page, isMobile }) => {
   await page.getByLabel('E-mail').fill(E2E_USER.email);
   await page.getByLabel('Senha').fill(E2E_USER.password);
   await page.getByRole('button', { name: 'Entrar' }).click();
-  await expect(page.getByRole('heading', { name: 'Hoje' })).toBeVisible();
-  for (const path of ['/', '/trilha', '/kana', '/progresso', '/revisao', `/licao/${lesson.id}`]) {
+  await expect(page.getByRole('heading', { name: 'Seu plano de hoje' })).toBeVisible();
+  for (const path of ['/', '/trilha', '/trilha/m0', '/trilha/m1', '/trilha/n5-complement', '/kana', '/progresso', '/revisao', `/licao/${lesson.id}`]) {
     await page.goto(path);
     await expect(page.locator('main h1').first()).toBeVisible();
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
