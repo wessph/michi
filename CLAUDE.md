@@ -16,6 +16,7 @@ pnpm --filter @michi/content build      # validate content, write content/ and d
 pnpm --filter @michi/content test       # exercise cases through the real corrector
 pnpm content:import                     # import content/ into Postgres (versioned, audited)
 pnpm --filter @michi/api test           # uses the separate michi_test database (needs the db up)
+pnpm --filter @michi/api user:create <email>  # the single account (password prompted or MICHI_PASSWORD)
 pnpm -r test
 ```
 
@@ -44,6 +45,8 @@ Subagents in `.claude/agents` (→ `context/agents`): `pesquisador-japones` (web
 ## Gotchas
 
 * Ports 5432/3000 belong to another local project; Michi uses 5434 and 3100.
-* kuromoji mis-segments kana-only sentences (e.g. うえにほん → にほん); the corrector falls back on readings — always add an all-kana case.
+* kuromoji may mis-segment kana-only sentences (it handled つくえのうえにほん correctly, but don't rely on it); always add an all-kana case.
+* Content ids are UUID v5; never validate route ids as v4 only.
+* After `pnpm content:import` against a running API, call `POST /v1/content/reload` (or restart): content is cached in memory.
 * `content_version` is decided by the database on import, not by the file.
 * PCM from Gemini TTS is 24 kHz 16-bit mono; wrap it in WAV.
