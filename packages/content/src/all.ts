@@ -2,19 +2,33 @@
 import type { BaseContentProperties } from '@michi/contract';
 import { buildDaily } from './daily.ts';
 import { buildKana } from './kana.ts';
+import { buildLessons, buildAudio } from './lessons.ts';
+import { buildLexicon } from './lexicon.ts';
 import type { AuthoredExercise } from './lib.ts';
 
 export interface OutFile { path: string; items: (BaseContentProperties & Record<string, any>)[] }
 
 export function collect() {
   const kana = buildKana();
-  const exercises: AuthoredExercise[] = [...kana.exercises];
+  const katakanaExam = kana.exams.find((e) => e.canonical_key === 'exam-m0-katakana')!;
+  const lex = buildLexicon();
+  const mvp = buildLessons(katakanaExam.id);
+  const audio = buildAudio();
+  const exercises: AuthoredExercise[] = [...kana.exercises, ...mvp.exercises];
   const files: OutFile[] = [
     { path: 'm0-kana/kana.json', items: kana.items },
     { path: 'm0-kana/exercises.json', items: kana.exercises.map((e) => e.def) },
     { path: 'm0-kana/lessons.json', items: kana.lessons },
     { path: 'm0-kana/exams.json', items: kana.exams },
+    { path: 'lexicon/vocabulary.json', items: lex.vocabulary },
+    { path: 'lexicon/kanji.json', items: lex.kanji },
+    { path: 'lexicon/grammar.json', items: mvp.grammar },
+    { path: 'mvp/texts.json', items: mvp.texts },
+    { path: 'mvp/audio.json', items: audio.assets },
+    { path: 'mvp/exercises.json', items: mvp.exercises.map((e) => e.def) },
+    { path: 'mvp/lessons.json', items: mvp.lessons },
+    { path: 'mvp/exams.json', items: [mvp.exam] },
     { path: 'daily/palavras-do-dia.json', items: buildDaily() },
   ];
-  return { files, exercises };
+  return { files, exercises, audioProblems: audio.problems };
 }

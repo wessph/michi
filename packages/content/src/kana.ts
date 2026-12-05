@@ -24,16 +24,17 @@ const PT: Record<string, string> = {
   pa: 'pá', pi: 'pi', pu: 'pu', pe: 'pê', po: 'pô',
 };
 
-const YOON_PT: Record<string, string> = {
-  k: 'qui', g: 'gui', sh: 'x', j: 'dj', ch: 'tch', n: 'ni', h: 'ri aspirado + ', b: 'bi', p: 'pi', m: 'mi', r: 'ri (r de "caro") + ',
+const YOON_CONS: Record<string, string> = {
+  k: 'qui', g: 'gui', sh: 'x', j: 'dj', ch: 'tch', n: 'ni', h: 'ri', b: 'bi', p: 'pi', m: 'mi', r: 'ri',
 };
 
+/** kya → "quiá numa sílaba só"; h- and r- get a note about the consonant. */
 function yoonPt(r: string): string {
   const v = r.slice(-1);
-  const vowel = v === 'a' ? 'á' : v === 'u' ? 'ú' : 'ô';
   const cons = r.slice(0, -1).replace(/y$/, '');
-  if (cons === 'sh' || cons === 'j' || cons === 'ch') return `${YOON_PT[cons]}${vowel} numa sílaba só`;
-  return `${YOON_PT[cons]}${YOON_PT[cons]!.endsWith('+ ') ? 'i' : ''}${vowel === 'á' ? 'á' : vowel}`.replace('ri aspirado + iá', 'riá aspirado').replace('ri (r de "caro") + i', 'ri') + ' numa sílaba só';
+  const vowel = v === 'a' ? 'á' : v === 'u' ? 'ú' : 'ô';
+  const note = cons === 'h' ? ' (r aspirado e leve, como em "rato")' : cons === 'r' ? ' (r de "caro")' : '';
+  return `${YOON_CONS[cons]}${vowel} numa sílaba só${note}`;
 }
 
 const ROWS: [string, string, string[], number][] = [

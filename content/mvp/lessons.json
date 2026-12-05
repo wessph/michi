@@ -1,0 +1,213 @@
+[
+  {
+    "id": "ba974d90-56cf-5cd0-b639-8ffe8cbeb58f",
+    "canonical_key": "lesson-m1-01",
+    "title": "Eu sou estudante: は e です",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "ebd75d02-c885-5870-980f-b838839c5733"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M1",
+    "sequence": 1,
+    "learning_objectives_pt": [
+      "Dizer o que algo ou alguém é com は e です.",
+      "Descrever com adjetivos い + です.",
+      "Ler 日本人, 学生 e 先生."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "f7d5a2f4-335f-59c3-ba3c-474b1401c743",
+      "e59e9c27-1e71-5473-9bf8-68e941a2617b",
+      "2266c27c-4fbd-5c58-9a4c-cdae54f3d2aa",
+      "1fbb8307-96c4-50a2-a7a5-9909e45e0f75",
+      "0121cef2-cb19-52ec-a769-7cc9a44ee783",
+      "8da2fcf3-5364-57d5-96bb-58bc33ad5ad5",
+      "45eea55c-0c17-5a46-9458-ddce798f9e62",
+      "afddb239-18cf-5e20-bd77-6dc205a3ead0",
+      "6a4bc1f8-a53e-5579-b629-1aa6b60454cb",
+      "a09d01f8-5d5c-58ae-a798-b9559474be74",
+      "9fb25f6e-1801-5d64-818e-341d18a968eb",
+      "bca5abc5-61df-5e49-b6e7-08f1b0f1c821",
+      "997a2ddd-a4b9-5980-9f78-97e713da30a2",
+      "06de9dfa-b3a4-58d8-8abc-ed59280f0957",
+      "f4b45cdb-e5ef-5188-a9ad-29ff226fecda",
+      "73c95fd1-c7b9-5c53-b952-94dcbb7d03a7",
+      "9d14a472-9eb5-587c-ae29-84848ab3f9ac",
+      "f60d82e3-0016-5a0f-a58f-934682130f52",
+      "b355c1b6-defd-544a-a0db-8b4324067bc1",
+      "e22eb9e8-b7c0-5a08-91b9-21f75af881b1",
+      "73bf6559-d65a-58cd-9f62-143fcd9f8dd3",
+      "1708b8e8-742c-53e0-b2fa-9ed3912191a9",
+      "af519a3e-f674-51d5-a8c8-77e0f51fbaa5",
+      "49a385d9-c0be-52f3-b10a-d8690c0c8524",
+      "0288a095-8ff7-5a3f-8ba8-dca96b1dacea",
+      "055dadec-8c09-5fc9-bc6d-f74d2a722c1c",
+      "ec50206f-1b05-5eaf-9be5-f7eb62534ccc"
+    ],
+    "exercise_ids": [
+      "5ee61031-2f04-588b-be53-fc6273f181ff",
+      "e4fb209c-07ba-5e05-ab43-13246349cef1",
+      "60cc41f9-ea12-5005-b274-2cf257bae971",
+      "06fabb1f-a791-5d3d-9c90-94ab19797844",
+      "41dcf873-7b0c-53eb-bff1-68aa3239ebc0",
+      "06a1e6d7-e218-504c-99af-7a276c14702a",
+      "2c822d50-e665-5f67-b736-206db75a949b",
+      "b1be843b-c180-5b5c-a240-91d23bd82b3b",
+      "75181953-9946-5fec-a640-163e7e11ff91"
+    ]
+  },
+  {
+    "id": "14f9df3b-42d9-5990-accb-0a11e3810fc1",
+    "canonical_key": "lesson-m1-02",
+    "title": "O que é isto? Perguntas com か",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "ba974d90-56cf-5cd0-b639-8ffe8cbeb58f"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M1",
+    "sequence": 2,
+    "learning_objectives_pt": [
+      "Fazer perguntas com か.",
+      "Perguntar \"o quê\" (なん) e \"quem\" (だれ).",
+      "Responder はい、そうです e いいえ、ちがいます."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "d2a05f2e-b952-5819-b805-8c3dd6949401",
+      "8602d9e3-3d36-5ac2-86a7-dd208b58b257",
+      "5973dec8-014f-51a6-93c8-487228f4149d",
+      "cd429f44-ecf6-5b88-a3ba-0da1d4137c0a",
+      "8cb18805-dbf1-5de9-84a9-d43f44f4f3a1",
+      "209efb5f-050b-514f-a6a3-d8c1a936a681",
+      "8d7ce336-62a8-55e6-8a76-682c7a7ac761",
+      "99f80b26-fc7b-5a97-b505-1b0bf9b9b999",
+      "8a0df7d3-e8a3-52f5-b4fe-9898fa28dd69",
+      "9b4c980c-bf9e-5bd9-bcc6-e3e059344310",
+      "dbb3336c-f243-5adc-b098-a3cad5522800",
+      "11d441db-f3b2-52a8-a5b4-baebec18ab1f",
+      "dcb8ff28-ec0d-5e44-8b9a-4fbe00aa5568"
+    ],
+    "exercise_ids": [
+      "7912290b-fbec-5b1b-9eb1-435e6ac4e234",
+      "f1c40fe6-eef6-5719-939f-45cb23a170ea",
+      "c1c8204d-e562-551f-bb2e-5288e4ea19b6",
+      "db8751a3-2627-5249-b5a3-ed953295a057",
+      "5c13a27b-c285-580a-ba04-7d74e648a0da",
+      "f4593f82-46b8-5cca-8f19-14eb27142c71",
+      "a6cbc7bb-8d70-5995-9aac-fa583cec04f6",
+      "db2fdd27-fa49-5c8d-9d9a-3a48f24caf86",
+      "e5e79caf-1aeb-54fb-836d-60cac93a6a50"
+    ]
+  },
+  {
+    "id": "caadb131-4acb-554d-8b8d-e93c1cee8c99",
+    "canonical_key": "lesson-n5c-06",
+    "title": "Tem um gato embaixo da cadeira: あります e います",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "14f9df3b-42d9-5990-accb-0a11e3810fc1"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "N5_COMPLEMENT",
+    "sequence": 6,
+    "learning_objectives_pt": [
+      "Dizer que algo existe num lugar (あります/います).",
+      "Dizer onde algo está (上, 下, 中, となり, まえ, うしろ).",
+      "Escolher あります para coisas e います para seres vivos."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "34b5da6c-3621-59f5-8c49-6e48d6446931",
+      "bd651593-d6de-5d84-9ff2-09d341db8345",
+      "6731f1f8-2dce-546e-a008-cf94b6827922",
+      "1c8b68df-dd42-5072-a194-e78783426bcc",
+      "ea5c6191-a3c1-5f0d-9aa3-df2458f7e94d",
+      "bb7233d8-5a74-5cb3-9879-d5c6a27400f9",
+      "df46a069-72b9-5234-ae4c-20f78b5452ab",
+      "928ed467-5c07-5bd2-84d2-b69c70922efc",
+      "313fb7cf-6fc5-5f06-8b85-3103bd78cdaf",
+      "ae9a8c44-0697-5662-a462-540afd148f58",
+      "c9c954d1-2b80-5a76-b408-67caa6942152",
+      "f0b53150-2d1a-5b5e-b067-51f62a18e835",
+      "528769dd-2dd7-5e54-a381-4f4865455163",
+      "d6a73715-3a0e-566b-a5ee-b75f512ad58a",
+      "6b26f3bd-9e9f-5d56-8bc0-08b9453042cf",
+      "b0546429-869a-5280-89b5-8a893487a798",
+      "4cbd0459-ea10-550d-9dd3-bd34cb982aac",
+      "e10732f6-b987-5997-98ec-4bf9740ba395",
+      "d537cbfb-1512-5a59-b6f1-44860e523970"
+    ],
+    "exercise_ids": [
+      "5a83314c-fd33-5eaa-a418-6cee32e6c36e",
+      "ef83e01c-7f2e-569e-b9f6-eda7e5fac71b",
+      "117e633b-c938-5879-990b-83f6dc5f8d36",
+      "d24001ac-0d86-58b2-8466-f538f79c9cdd",
+      "9e71d199-f61d-5c84-8414-06aef75135e1",
+      "0dc9578b-76a5-57c9-b7fc-d31c1529ffcc",
+      "4c390ef4-b194-5a3a-8eec-83b511811084",
+      "a0a28b8c-641a-5f6c-8eff-ca85fc8a2fca",
+      "56cf2cf3-c4aa-5b53-88bf-954db94d7fe0",
+      "7c858f0d-17df-5fbc-99a7-81ddff6c6d9e",
+      "b0c37357-26fb-5015-a123-86c21dde4375"
+    ]
+  }
+]

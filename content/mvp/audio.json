@@ -1,0 +1,110 @@
+[
+  {
+    "id": "1972aada-c108-536a-adcc-cbc12f5a483b",
+    "canonical_key": "audio-n5c-06-neko",
+    "title": "Áudio: onde está o gato",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n5c-06-neko.wav",
+    "duration_ms": 2771,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "ねこはつくえの上にいます。",
+    "script_kana": "ねこはつくえのうえにいます。",
+    "translation_pt": "O gato está em cima da mesa."
+  },
+  {
+    "id": "0fdb0677-9926-5052-be9c-e77452bd8df6",
+    "canonical_key": "audio-n5c-06-terebi",
+    "title": "Áudio: o que tem no quarto",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n5c-06-terebi.wav",
+    "duration_ms": 2011,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "へやにテレビがあります。",
+    "script_kana": "へやにテレビがあります。",
+    "translation_pt": "Tem uma televisão no quarto."
+  },
+  {
+    "id": "46587955-69de-5680-9912-1000572567a3",
+    "canonical_key": "audio-n5c-06-quarto",
+    "title": "Áudio: o meu quarto",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n5c-06-quarto.wav",
+    "duration_ms": 11811,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "SLOW",
+    "script_ja": "わたしのへやです。へやにつくえがあります。つくえの上に本があります。いすの下にねこがいます。",
+    "script_kana": "わたしのへやです。へやにつくえがあります。つくえのうえにほんがあります。いすのしたにねこがいます。",
+    "translation_pt": "É o meu quarto. No quarto tem uma mesa. Em cima da mesa tem um livro. Embaixo da cadeira tem um gato."
+  }
+]

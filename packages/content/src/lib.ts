@@ -80,8 +80,14 @@ export function policy(p: Partial<AnswerPolicy> = {}): AnswerPolicy {
   };
 }
 
-/** Particle slot between two anchors. Anchors with kanji always get a kana form. */
-export function particleSlot(id: string, role: TargetSlot['role'], expected: string[], before: [string, string?], after?: [string, string?], forbidden?: string[]): TargetSlot {
+/**
+ * Particle slot after an anchor. Anchors with kanji always get a kana form.
+ * The following anchor is only kept when `checkFollowing` is true (to disambiguate a repeated anchor): when it is set,
+ * a typo or a wrong word after the particle makes the slot UNMATCHED and the answer goes to NEEDS_REVIEW instead of
+ * reaching the orthography check or the verb slot.
+ */
+export function particleSlot(id: string, role: TargetSlot['role'], expected: string[], before: [string, string?], after?: [string, string?], forbidden?: string[], checkFollowing = false): TargetSlot {
+  if (!checkFollowing) after = undefined;
   return {
     slot_id: id, role, expected, required: true, validation_mode: 'MORPHOLOGICAL', ambiguity_policy: 'NEEDS_REVIEW',
     preceding_anchor: before[0], ...(before[1] ? { preceding_anchor_kana: before[1] } : {}),
@@ -106,7 +112,7 @@ export const V = {
   }),
   hiraganaForKatakana: (): AcceptedVariant => ({
     variant_id: 'v-katakana', condition_pt: 'Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.',
-    acceptance_condition: { rule_type: 'KATAKANA_AS_HIRAGANA' }, target_score_effect: 'FULL', authored_by: 'claude',
+    acceptance_condition: { rule_type: 'KATAKANA_AS_HIRAGANA', allowed_for_skills: ['PRODUCTION', 'GRAMMAR', 'MEANING', 'READING'] }, target_score_effect: 'FULL', authored_by: 'claude',
   }),
   alias: (id: string, text: string, condition_pt: string): AcceptedVariant => ({
     variant_id: id, text, condition_pt, acceptance_condition: { rule_type: 'EXPLICIT_ALIAS' }, target_score_effect: 'FULL', authored_by: 'claude',
@@ -149,3 +155,4 @@ export function mc(options: [string, ...string[]]) {
 
 // ---------- Re-exports of item types for the authoring files ----------
 export type { AudioAsset, ExamDefinition, GrammarPoint, KanaItem, KanjiItem, LessonItem, TextItem, VocabularyItem };
+export type AcceptedVariantT = import('@michi/contract').AcceptedVariant;

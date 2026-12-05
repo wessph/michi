@@ -38,7 +38,8 @@ Postgres content_items
 Each `JP_PRODUCTION` / IME exercise defines:
 
 * `canonical_answer` and `canonical_reading_kana`;
-* particle slots with anchors (anchors with kanji always have a kana form);
+* particle slots with anchors (anchors with kanji always have a kana form). Pass `checkFollowing = true` only for the topic particle: a following anchor detects an omitted particle, but a typo in the next word then goes to `NEEDS_REVIEW`;
+* a verb slot (`CUSTOM_GRAMMAR_SLOT`, `EXACT_TOKEN`) when the target is the verb itself (あります × います);
 * accepted variants: omitted topic, `KANA_BEFORE_KANJI_TAUGHT` for the lesson's kanji, `KATAKANA_AS_HIRAGANA` in sentences, explicit aliases (e.g. without the comma);
 * forbidden variants for forms that exist but don't fit (e.g. plain form without です in a polite exercise);
 * test cases: at least the correct answer, the all-kana answer, a variant, a typical error from the learner's patterns, and an ambiguous answer.

@@ -1,0 +1,479 @@
+[
+  {
+    "id": "1708b8e8-742c-53e0-b2fa-9ed3912191a9",
+    "canonical_key": "kanji-nichi",
+    "title": "日 (sol)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "日",
+    "meanings_pt": [
+      "sol",
+      "dia"
+    ],
+    "on_readings": [
+      "ニチ",
+      "ニ"
+    ],
+    "kun_readings": [
+      "ひ",
+      "か"
+    ],
+    "stroke_count": 4,
+    "word_examples": [
+      {
+        "vocabulary_id": "45eea55c-0c17-5a46-9458-ddce798f9e62",
+        "written_form": "日本",
+        "reading_kana": "にほん",
+        "meaning_pt": "Japão",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "afddb239-18cf-5e20-bd77-6dc205a3ead0",
+        "written_form": "日本人",
+        "reading_kana": "にほんじん",
+        "meaning_pt": "japonês, japonesa (pessoa)",
+        "reading_type": "ON"
+      }
+    ]
+  },
+  {
+    "id": "af519a3e-f674-51d5-a8c8-77e0f51fbaa5",
+    "canonical_key": "kanji-hon",
+    "title": "本 (livro)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "本",
+    "meanings_pt": [
+      "livro",
+      "origem"
+    ],
+    "on_readings": [
+      "ホン"
+    ],
+    "kun_readings": [
+      "もと"
+    ],
+    "stroke_count": 5,
+    "word_examples": [
+      {
+        "vocabulary_id": "a09d01f8-5d5c-58ae-a798-b9559474be74",
+        "written_form": "本",
+        "reading_kana": "ほん",
+        "meaning_pt": "livro",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "45eea55c-0c17-5a46-9458-ddce798f9e62",
+        "written_form": "日本",
+        "reading_kana": "にほん",
+        "meaning_pt": "Japão",
+        "reading_type": "ON"
+      }
+    ]
+  },
+  {
+    "id": "49a385d9-c0be-52f3-b10a-d8690c0c8524",
+    "canonical_key": "kanji-hito",
+    "title": "人 (pessoa)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "人",
+    "meanings_pt": [
+      "pessoa"
+    ],
+    "on_readings": [
+      "ジン",
+      "ニン"
+    ],
+    "kun_readings": [
+      "ひと"
+    ],
+    "stroke_count": 2,
+    "word_examples": [
+      {
+        "vocabulary_id": "afddb239-18cf-5e20-bd77-6dc205a3ead0",
+        "written_form": "日本人",
+        "reading_kana": "にほんじん",
+        "meaning_pt": "japonês, japonesa (pessoa)",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "6a4bc1f8-a53e-5579-b629-1aa6b60454cb",
+        "written_form": "ブラジル人",
+        "reading_kana": "ブラジルじん",
+        "meaning_pt": "brasileiro, brasileira (pessoa)",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "209efb5f-050b-514f-a6a3-d8c1a936a681",
+        "written_form": "あの人",
+        "reading_kana": "あのひと",
+        "meaning_pt": "aquela pessoa",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
+    "id": "0288a095-8ff7-5a3f-8ba8-dca96b1dacea",
+    "canonical_key": "kanji-gaku",
+    "title": "学 (estudar)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "学",
+    "meanings_pt": [
+      "estudar",
+      "aprendizado"
+    ],
+    "on_readings": [
+      "ガク"
+    ],
+    "kun_readings": [
+      "まな(ぶ)"
+    ],
+    "stroke_count": 8,
+    "word_examples": [
+      {
+        "vocabulary_id": "0121cef2-cb19-52ec-a769-7cc9a44ee783",
+        "written_form": "学生",
+        "reading_kana": "がくせい",
+        "meaning_pt": "estudante",
+        "reading_type": "ON"
+      }
+    ]
+  },
+  {
+    "id": "055dadec-8c09-5fc9-bc6d-f74d2a722c1c",
+    "canonical_key": "kanji-sei",
+    "title": "生 (vida)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "生",
+    "meanings_pt": [
+      "vida",
+      "nascer"
+    ],
+    "on_readings": [
+      "セイ",
+      "ショウ"
+    ],
+    "kun_readings": [
+      "い(きる)",
+      "う(まれる)",
+      "なま"
+    ],
+    "stroke_count": 5,
+    "word_examples": [
+      {
+        "vocabulary_id": "0121cef2-cb19-52ec-a769-7cc9a44ee783",
+        "written_form": "学生",
+        "reading_kana": "がくせい",
+        "meaning_pt": "estudante",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "8da2fcf3-5364-57d5-96bb-58bc33ad5ad5",
+        "written_form": "先生",
+        "reading_kana": "せんせい",
+        "meaning_pt": "professor(a)",
+        "reading_type": "ON"
+      }
+    ]
+  },
+  {
+    "id": "ec50206f-1b05-5eaf-9be5-f7eb62534ccc",
+    "canonical_key": "kanji-sen",
+    "title": "先 (antes)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "先",
+    "meanings_pt": [
+      "antes",
+      "à frente"
+    ],
+    "on_readings": [
+      "セン"
+    ],
+    "kun_readings": [
+      "さき"
+    ],
+    "stroke_count": 6,
+    "word_examples": [
+      {
+        "vocabulary_id": "8da2fcf3-5364-57d5-96bb-58bc33ad5ad5",
+        "written_form": "先生",
+        "reading_kana": "せんせい",
+        "meaning_pt": "professor(a)",
+        "reading_type": "ON"
+      }
+    ]
+  },
+  {
+    "id": "4cbd0459-ea10-550d-9dd3-bd34cb982aac",
+    "canonical_key": "kanji-ue",
+    "title": "上 (em cima)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "上",
+    "meanings_pt": [
+      "em cima",
+      "subir"
+    ],
+    "on_readings": [
+      "ジョウ"
+    ],
+    "kun_readings": [
+      "うえ",
+      "あ(げる)",
+      "のぼ(る)"
+    ],
+    "stroke_count": 3,
+    "word_examples": [
+      {
+        "vocabulary_id": "313fb7cf-6fc5-5f06-8b85-3103bd78cdaf",
+        "written_form": "上",
+        "reading_kana": "うえ",
+        "meaning_pt": "em cima",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
+    "id": "e10732f6-b987-5997-98ec-4bf9740ba395",
+    "canonical_key": "kanji-shita",
+    "title": "下 (embaixo)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "下",
+    "meanings_pt": [
+      "embaixo",
+      "descer"
+    ],
+    "on_readings": [
+      "カ",
+      "ゲ"
+    ],
+    "kun_readings": [
+      "した",
+      "さ(げる)",
+      "くだ(さい)"
+    ],
+    "stroke_count": 3,
+    "word_examples": [
+      {
+        "vocabulary_id": "ae9a8c44-0697-5662-a462-540afd148f58",
+        "written_form": "下",
+        "reading_kana": "した",
+        "meaning_pt": "embaixo",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
+    "id": "d537cbfb-1512-5a59-b6f1-44860e523970",
+    "canonical_key": "kanji-naka",
+    "title": "中 (dentro)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "中",
+    "meanings_pt": [
+      "dentro",
+      "meio"
+    ],
+    "on_readings": [
+      "チュウ"
+    ],
+    "kun_readings": [
+      "なか"
+    ],
+    "stroke_count": 4,
+    "word_examples": [
+      {
+        "vocabulary_id": "c9c954d1-2b80-5a76-b408-67caa6942152",
+        "written_form": "中",
+        "reading_kana": "なか",
+        "meaning_pt": "dentro",
+        "reading_type": "KUN"
+      }
+    ]
+  }
+]

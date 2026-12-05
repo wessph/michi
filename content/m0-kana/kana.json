@@ -2783,7 +2783,7 @@
     "character": "ひゃ",
     "script": "HIRAGANA",
     "kind": "YOON",
-    "sound_reference_pt": "riá aspirado numa sílaba só",
+    "sound_reference_pt": "riá numa sílaba só (r aspirado e leve, como em \"rato\")",
     "romaji_reference": "hya",
     "minimal_pairs": []
   },
@@ -2816,7 +2816,7 @@
     "character": "ひゅ",
     "script": "HIRAGANA",
     "kind": "YOON",
-    "sound_reference_pt": "ri aspirado + iú numa sílaba só",
+    "sound_reference_pt": "riú numa sílaba só (r aspirado e leve, como em \"rato\")",
     "romaji_reference": "hyu",
     "minimal_pairs": []
   },
@@ -2849,7 +2849,7 @@
     "character": "ひょ",
     "script": "HIRAGANA",
     "kind": "YOON",
-    "sound_reference_pt": "ri aspirado + iô numa sílaba só",
+    "sound_reference_pt": "riô numa sílaba só (r aspirado e leve, como em \"rato\")",
     "romaji_reference": "hyo",
     "minimal_pairs": []
   },
@@ -2981,7 +2981,7 @@
     "character": "りゃ",
     "script": "HIRAGANA",
     "kind": "YOON",
-    "sound_reference_pt": "riá numa sílaba só",
+    "sound_reference_pt": "riá numa sílaba só (r de \"caro\")",
     "romaji_reference": "rya",
     "minimal_pairs": []
   },
@@ -3014,7 +3014,7 @@
     "character": "りゅ",
     "script": "HIRAGANA",
     "kind": "YOON",
-    "sound_reference_pt": "riú numa sílaba só",
+    "sound_reference_pt": "riú numa sílaba só (r de \"caro\")",
     "romaji_reference": "ryu",
     "minimal_pairs": []
   },
@@ -3047,7 +3047,7 @@
     "character": "りょ",
     "script": "HIRAGANA",
     "kind": "YOON",
-    "sound_reference_pt": "riô numa sílaba só",
+    "sound_reference_pt": "riô numa sílaba só (r de \"caro\")",
     "romaji_reference": "ryo",
     "minimal_pairs": [
       {
@@ -6319,7 +6319,7 @@
     "character": "ヒャ",
     "script": "KATAKANA",
     "kind": "YOON",
-    "sound_reference_pt": "riá aspirado numa sílaba só",
+    "sound_reference_pt": "riá numa sílaba só (r aspirado e leve, como em \"rato\")",
     "romaji_reference": "hya",
     "minimal_pairs": []
   },
@@ -6352,7 +6352,7 @@
     "character": "ヒュ",
     "script": "KATAKANA",
     "kind": "YOON",
-    "sound_reference_pt": "ri aspirado + iú numa sílaba só",
+    "sound_reference_pt": "riú numa sílaba só (r aspirado e leve, como em \"rato\")",
     "romaji_reference": "hyu",
     "minimal_pairs": []
   },
@@ -6385,7 +6385,7 @@
     "character": "ヒョ",
     "script": "KATAKANA",
     "kind": "YOON",
-    "sound_reference_pt": "ri aspirado + iô numa sílaba só",
+    "sound_reference_pt": "riô numa sílaba só (r aspirado e leve, como em \"rato\")",
     "romaji_reference": "hyo",
     "minimal_pairs": []
   },
@@ -6517,7 +6517,7 @@
     "character": "リャ",
     "script": "KATAKANA",
     "kind": "YOON",
-    "sound_reference_pt": "riá numa sílaba só",
+    "sound_reference_pt": "riá numa sílaba só (r de \"caro\")",
     "romaji_reference": "rya",
     "minimal_pairs": []
   },
@@ -6550,7 +6550,7 @@
     "character": "リュ",
     "script": "KATAKANA",
     "kind": "YOON",
-    "sound_reference_pt": "riú numa sílaba só",
+    "sound_reference_pt": "riú numa sílaba só (r de \"caro\")",
     "romaji_reference": "ryu",
     "minimal_pairs": []
   },
@@ -6583,7 +6583,7 @@
     "character": "リョ",
     "script": "KATAKANA",
     "kind": "YOON",
-    "sound_reference_pt": "riô numa sílaba só",
+    "sound_reference_pt": "riô numa sílaba só (r de \"caro\")",
     "romaji_reference": "ryo",
     "minimal_pairs": []
   },

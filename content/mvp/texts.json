@@ -1,0 +1,225 @@
+[
+  {
+    "id": "f7d5a2f4-335f-59c3-ba3c-474b1401c743",
+    "canonical_key": "text-m1-01-apresentacao",
+    "title": "Situação: apresentação",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "たなか：はじめまして。たなかです。\nマリア：はじめまして。マリアです。ブラジル人です。\nたなか：わたしは学生です。\nマリア：わたしは先生です。",
+    "reading_kana": "たなか：はじめまして。たなかです。\nマリア：はじめまして。マリアです。ブラジルじんです。\nたなか：わたしはがくせいです。\nマリア：わたしはせんせいです。",
+    "translation_pt": "Tanaka: Muito prazer. Sou o Tanaka.\nMaria: Muito prazer. Sou a Maria. Sou brasileira.\nTanaka: Eu sou estudante.\nMaria: Eu sou professora.",
+    "character_count": 68,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Qual é a nacionalidade da Maria?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "brasileira"
+          },
+          {
+            "id": "q1-o2",
+            "text": "japonesa"
+          },
+          {
+            "id": "q1-o3",
+            "text": "americana"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "Ela diz ブラジル人です。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Quem é estudante?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "o Tanaka"
+          },
+          {
+            "id": "q2-o2",
+            "text": "a Maria"
+          },
+          {
+            "id": "q2-o3",
+            "text": "os dois"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "たなか：わたしは学生です。"
+      }
+    ]
+  },
+  {
+    "id": "d2a05f2e-b952-5819-b805-8c3dd6949401",
+    "canonical_key": "text-m1-02-o-que-e",
+    "title": "Situação: o que é isto?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "マリア：これはなんですか。\nたなか：それはおちゃです。\nマリア：あの人はだれですか。\nたなか：やまださんです。先生です。",
+    "reading_kana": "マリア：これはなんですか。\nたなか：それはおちゃです。\nマリア：あのひとはだれですか。\nたなか：やまださんです。せんせいです。",
+    "translation_pt": "Maria: O que é isto?\nTanaka: Isso é chá.\nMaria: Quem é aquela pessoa?\nTanaka: É o(a) Yamada. É professor(a).",
+    "character_count": 57,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a Maria está segurando?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "chá"
+          },
+          {
+            "id": "q1-o2",
+            "text": "café"
+          },
+          {
+            "id": "q1-o3",
+            "text": "um livro"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "それはおちゃです。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Quem é やまださん?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "professor(a)"
+          },
+          {
+            "id": "q2-o2",
+            "text": "estudante"
+          },
+          {
+            "id": "q2-o3",
+            "text": "a Maria"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "やまださんです。先生です。"
+      }
+    ]
+  },
+  {
+    "id": "34b5da6c-3621-59f5-8c49-6e48d6446931",
+    "canonical_key": "text-n5c-06-quarto",
+    "title": "Leitura: o meu quarto",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "わたしのへやです。へやにつくえがあります。つくえの上に本があります。いすの下にねこがいます。",
+    "reading_kana": "わたしのへやです。へやにつくえがあります。つくえのうえにほんがあります。いすのしたにねこがいます。",
+    "translation_pt": "É o meu quarto. No quarto tem uma mesa. Em cima da mesa tem um livro. Embaixo da cadeira tem um gato.",
+    "character_count": 46,
+    "difficulty_band": "SHORT_80",
+    "audio_asset_id": "46587955-69de-5680-9912-1000572567a3",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que há embaixo da cadeira?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "um gato"
+          },
+          {
+            "id": "q1-o2",
+            "text": "um livro"
+          },
+          {
+            "id": "q1-o3",
+            "text": "uma televisão"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "いすの下にねこがいます。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Onde está o livro?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "em cima da mesa"
+          },
+          {
+            "id": "q2-o2",
+            "text": "embaixo da cadeira"
+          },
+          {
+            "id": "q2-o3",
+            "text": "dentro da bolsa"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "つくえの上に本があります。"
+      }
+    ]
+  }
+]

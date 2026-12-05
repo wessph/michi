@@ -19,7 +19,7 @@ const SCHEMA: Record<string, SchemaType> = {
 
 export function checkAll() {
   const c = collect();
-  const problems: string[] = [...dailyProblems(loadDaily())];
+  const problems: string[] = [...dailyProblems(loadDaily()), ...c.audioProblems];
   const all = c.files.flatMap((f) => f.items);
   const ids = new Set<string>();
   for (const s of SOURCES) {

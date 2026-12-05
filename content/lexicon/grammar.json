@@ -1,0 +1,419 @@
+[
+  {
+    "id": "e59e9c27-1e71-5473-9bf8-68e941a2617b",
+    "canonical_key": "grammar-wa-desu",
+    "title": "A は B です (A é B)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[assunto] は [substantivo] です。",
+    "meaning_pt": "Diz o que o assunto é. は marca o tópico: \"falando de A, é B\". です deixa a frase educada.",
+    "usage_conditions": "Frases afirmativas no presente, em situação educada. Quando o assunto já está claro, ele pode ser omitido: 学生です。",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "は marca o tópico (do que se fala). Não é exatamente \"o sujeito\": esse papel é da partícula が, que vem depois.",
+      "Como partícula, は se escreve は mas se lê \"wa\"."
+    ],
+    "common_errors": [
+      "Esquecer です no fim: わたしは学生 soa informal; na lição use わたしは学生です。",
+      "Escrever わ no lugar de は (a pronúncia é \"wa\", a letra é は).",
+      "Escrever palavra estrangeira em hiragana: こーひー → コーヒー."
+    ],
+    "examples": [
+      {
+        "id": "0f19cc75-8f0e-5246-8274-98e95de0ef49",
+        "ja": "わたしは学生です。",
+        "reading_kana": "わたしはがくせいです。",
+        "pt": "Eu sou estudante.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "6988fdaa-8648-585a-b1e5-d9b318f4be83",
+        "ja": "たなかさんは日本人です。",
+        "reading_kana": "たなかさんはにほんじんです。",
+        "pt": "O(a) Tanaka é japonês(a).",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "f3d93529-228f-5788-958c-845c50208862",
+        "ja": "これは本です。",
+        "reading_kana": "これはほんです。",
+        "pt": "Isto é um livro.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "96d68bca-98d2-558b-8963-2c8010aa79d7",
+        "ja": "それはコーヒーです。",
+        "reading_kana": "それはコーヒーです。",
+        "pt": "Isso é café.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2266c27c-4fbd-5c58-9a4c-cdae54f3d2aa",
+    "canonical_key": "grammar-i-adj-desu",
+    "title": "Adjetivo い + です",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[assunto] は [adjetivo い] です。",
+    "meaning_pt": "Descreve o assunto: grande, pequeno, caro, gostoso. O adjetivo termina em い e vem antes de です.",
+    "usage_conditions": "Presente afirmativo educado. O い faz parte do adjetivo e não cai: おおきいです.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "Sem です a frase fica informal (くるまはおおきい).",
+      "たかい significa caro e também alto."
+    ],
+    "common_errors": [
+      "Pôr っ onde não tem: たっかい → たかい.",
+      "Esquecer です."
+    ],
+    "examples": [
+      {
+        "id": "c481f40f-fd7b-5303-a316-40d62d46f76e",
+        "ja": "くるまはおおきいです。",
+        "reading_kana": "くるまはおおきいです。",
+        "pt": "O carro é grande.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "58e959b9-afee-56e4-8039-b43ac97ebbbc",
+        "ja": "すしはおいしいです。",
+        "reading_kana": "すしはおいしいです。",
+        "pt": "O sushi é gostoso.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "f219bbbd-dbea-5620-a5d8-e0fdcc68e253",
+        "ja": "本はやすいです。",
+        "reading_kana": "ほんはやすいです。",
+        "pt": "O livro é barato.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8602d9e3-3d36-5ac2-86a7-dd208b58b257",
+    "canonical_key": "grammar-ka-question",
+    "title": "Perguntas com か; はい e いいえ",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[frase com です] + か。 → pergunta. Resposta: はい、そうです。 / いいえ、ちがいます。",
+    "meaning_pt": "か no fim transforma a frase em pergunta. A ordem das palavras não muda.",
+    "usage_conditions": "Em japonês escrito, a pergunta educada termina com か e 。 (o ？ também aparece em textos informais).",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "はい、そうです confirma; いいえ、ちがいます corrige de forma educada.",
+      "A entonação sobe no か."
+    ],
+    "common_errors": [
+      "Esquecer o か e a pergunta virar afirmação."
+    ],
+    "examples": [
+      {
+        "id": "dd6cefe3-7031-5a3d-845a-ebc6e22035e2",
+        "ja": "マリアさんは学生ですか。",
+        "reading_kana": "マリアさんはがくせいですか。",
+        "pt": "A Maria é estudante?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "432eb93a-e9d3-5035-ac83-b69bf0102fa5",
+        "ja": "はい、そうです。",
+        "reading_kana": "はい、そうです。",
+        "pt": "Sim, é.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "66713a45-c386-5cc0-a5cd-03f78a812a9d",
+        "ja": "いいえ、ちがいます。",
+        "reading_kana": "いいえ、ちがいます。",
+        "pt": "Não, não é.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5973dec8-014f-51a6-93c8-487228f4149d",
+    "canonical_key": "grammar-nan-dare",
+    "title": "なん e だれ (o quê / quem)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[assunto] は なん ですか。 / [assunto] は だれ ですか。",
+    "meaning_pt": "Palavras de pergunta ficam no lugar da resposta: これは本です → これはなんですか.",
+    "usage_conditions": "なん para coisas, だれ para pessoas. Antes de です usa-se なん (não なに).",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "なにですか não se usa; diga なんですか.",
+      "Para pessoas, だれ (ou どなた, mais formal, mais adiante)."
+    ],
+    "common_errors": [
+      "Usar なん para pessoas (あの人はなんですか).",
+      "Escrever なにですか."
+    ],
+    "examples": [
+      {
+        "id": "153a5c05-da13-583d-aec7-5b4fffc2fdae",
+        "ja": "これはなんですか。",
+        "reading_kana": "これはなんですか。",
+        "pt": "O que é isto?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "b733fd37-0396-563d-bfd7-81956102b177",
+        "ja": "あの人はだれですか。",
+        "reading_kana": "あのひとはだれですか。",
+        "pt": "Quem é aquela pessoa?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "c8f0ead9-6d08-5f41-9cf5-448660905d10",
+        "ja": "それはおちゃです。",
+        "reading_kana": "それはおちゃです。",
+        "pt": "Isso é chá.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bd651593-d6de-5d84-9ff2-09d341db8345",
+    "canonical_key": "grammar-arimasu-imasu",
+    "title": "あります e います (existir, estar)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Existência: [lugar] に [coisa] が あります / [ser vivo] が います。 Localização: [coisa] は [lugar] に あります / [ser vivo] は [lugar] に います。",
+    "meaning_pt": "あります: coisas e plantas. います: pessoas e animais. に marca o lugar onde algo está; が apresenta o que existe (informação nova).",
+    "usage_conditions": "Use existência para dizer \"tem X em tal lugar\" e localização para dizer \"X está em tal lugar\". に e が aparecem aqui só dentro destes padrões; as outras funções vêm depois.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "つくえの上に本があります (tem um livro em cima da mesa) × 本はつくえの上にあります (o livro está em cima da mesa).",
+      "ねこがいます (gato: vivo) × 本があります (livro: coisa).",
+      "Lugar de existência usa に, não で."
+    ],
+    "common_errors": [
+      "Usar あります para animais (ねこがあります).",
+      "Usar で no lugar de に (へやでテレビがあります).",
+      "Usar を (本をあります)."
+    ],
+    "examples": [
+      {
+        "id": "4430f3a0-b8fe-5c86-8eae-ca96a9d8a568",
+        "ja": "つくえの上に本があります。",
+        "reading_kana": "つくえのうえにほんがあります。",
+        "pt": "Tem um livro em cima da mesa.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "8860eead-2eac-5b33-bbd3-7f25cc022a84",
+        "ja": "いすの下にねこがいます。",
+        "reading_kana": "いすのしたにねこがいます。",
+        "pt": "Tem um gato embaixo da cadeira.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "a4c338bb-048c-54a9-9900-5ec0d95c34d7",
+        "ja": "テレビはへやにあります。",
+        "reading_kana": "テレビはへやにあります。",
+        "pt": "A televisão está no quarto.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "275bac28-6a5e-5ab8-8163-43b39ad8213c",
+        "ja": "いぬはつくえのとなりにいます。",
+        "reading_kana": "いぬはつくえのとなりにいます。",
+        "pt": "O cachorro está ao lado da mesa.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6731f1f8-2dce-546e-a008-cf94b6827922",
+    "canonical_key": "grammar-position",
+    "title": "Posição: [lugar] の 上 / 下 / 中 / となり / まえ / うしろ",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[objeto de referência] の [posição] に …",
+    "meaning_pt": "Para dizer onde: つくえの上 (em cima da mesa), かばんの中 (dentro da bolsa). の liga o objeto à posição.",
+    "usage_conditions": "Junto com あります/います e a partícula に.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "A ordem é a inversa do português: つくえの上 = \"da mesa, em cima\"."
+    ],
+    "common_errors": [
+      "Esquecer o の: つくえ上."
+    ],
+    "examples": [
+      {
+        "id": "4e24b0c8-d6da-5d19-a228-8beb47c213b7",
+        "ja": "かばんの中にペンがあります。",
+        "reading_kana": "かばんのなかにペンがあります。",
+        "pt": "Tem uma caneta dentro da bolsa.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "d39b7a84-29b1-54d5-8554-559b653b2856",
+        "ja": "へやのまえにいぬがいます。",
+        "reading_kana": "へやのまえにいぬがいます。",
+        "pt": "Tem um cachorro na frente do quarto.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  }
+]

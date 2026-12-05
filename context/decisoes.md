@@ -4,6 +4,7 @@ Newest first. Contract-level decisions (V1–V10, C1–C13, D1–D3) are detaile
 
 | Date | Decision | Decided by |
 |---|---|---|
+| 2026-12-04 | Particle slots keep the following anchor only for the topic particle (omission detection); slots before the verb have none. Contract 1.3 proposals: continue to orthography when the expected particle is found; add an existence-location role | Claude (stage 2) |
 | 2026-12-04 | Context, rules, stage docs, agents and skills live in `context/`; `.claude/agents` and `.claude/skills` are symlinks to it. Daily words and web research via skills, using only `fontes-confiaveis.md` | Learner |
 | 2026-12-04 | Commit messages, README, CLAUDE.md and context docs in English; learner-facing text in pt-BR | Learner |
 | 2026-12-04 | GitHub repo `wessph/michi`; commit and push at the end of each stage | Learner |

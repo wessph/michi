@@ -1,0 +1,14 @@
+{
+  "audio-n5c-06-neko": {
+    "file": "audio/audio-n5c-06-neko.wav",
+    "duration_ms": 2771
+  },
+  "audio-n5c-06-terebi": {
+    "file": "audio/audio-n5c-06-terebi.wav",
+    "duration_ms": 2011
+  },
+  "audio-n5c-06-quarto": {
+    "file": "audio/audio-n5c-06-quarto.wav",
+    "duration_ms": 11811
+  }
+}
