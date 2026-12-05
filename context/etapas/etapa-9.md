@@ -17,7 +17,7 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
 | 2 | M1 topics 6–10 and the M1 final exam (modelled on Prova de Revisão 1), kanji 食 見 行 花 大 | Done (2026-12-05) |
 | 3 | M2 topics 11–15 (と, で, て form, joining actions, ています) and Prova 2.1 | Done (2026-12-05) |
 | 4 | M2 topics 16–20 and the M2 final (format of Prova de Revisão 2) | Done (2026-12-05) |
-| 5–6 | M3 topics 21–30, Provas 3.1/3.2 (Provas de Revisão 3.1/3.2) | Next |
+| 5–6 | M3 topics 21–30, Provas 3.1/3.2 (Provas de Revisão 3.1/3.2) | Done (2026-12-05) |
 | 7–8 | M4 topics 31–40 and final (no review exam in the books: original) | Planned |
 | 9+ | Completar o N5: remaining lessons, Provas A/B/C, Simulado | Planned |
 
@@ -37,3 +37,8 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
 * Correctness fix: 日本をりょこうする ("travel around Japan") is valid Japanese, so を is accepted next to りょこう
   (M1 topic 9, M2 topic 16 and the M2 final); an earlier case marked it as a particle error.
 * When an answer has a natural alternative particle, prefer an explicit alias over a particle slot.
+
+## Batch 5–6 notes (module 3)
+* `src/authoring.ts` adds compact helpers (`sent`, `form`, `pick`, `read`, `tf`, `lessonItem`, `examItem`). `sent` accepts the all-kana
+  reading and comma-less forms automatically and turns the answer, reading, alternatives and first wrong sentence into test cases.
+* New kanji: 来, 言. Prova 3.1 (30 min) and Prova 3.2/final (45 min) follow the parts of the book's review exams; questions are original.

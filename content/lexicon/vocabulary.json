@@ -4724,6 +4724,1206 @@
     "examples": []
   },
   {
+    "id": "8175845e-6630-57e9-8f07-b3b2adafccee",
+    "canonical_key": "vocab-yasai",
+    "title": "やさい (legumes)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "やさい",
+    "reading_kana": "やさい",
+    "meanings_pt": [
+      "legumes",
+      "verduras"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "8176c578-6da4-5679-854d-ac627c6084a7",
+    "canonical_key": "vocab-osoku",
+    "title": "おそく (tarde (advérbio))",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "おそく",
+    "reading_kana": "おそく",
+    "meanings_pt": [
+      "tarde (advérbio)"
+    ],
+    "part_of_speech": "ADVERB",
+    "usage_notes": "Vem de おそい (atrasado, lento): おそくねました = dormi tarde.",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "bdf8921a-e444-5523-af76-e9ec15ee5104",
+    "canonical_key": "vocab-densha",
+    "title": "でんしゃ (trem)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "でんしゃ",
+    "reading_kana": "でんしゃ",
+    "meanings_pt": [
+      "trem"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "70b0444d-1b5a-5577-ac20-6821b4e02302",
+    "canonical_key": "vocab-hayaku",
+    "title": "はやく (cedo)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "はやく",
+    "reading_kana": "はやく",
+    "meanings_pt": [
+      "cedo",
+      "rápido (advérbio)"
+    ],
+    "part_of_speech": "ADVERB",
+    "usage_notes": "Vem de はやい: はやくねます = durmo cedo.",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "e413400c-8506-52e9-9e73-f8b7e676d71b",
+    "canonical_key": "vocab-machi",
+    "title": "まち (cidade)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "まち",
+    "reading_kana": "まち",
+    "meanings_pt": [
+      "cidade",
+      "bairro"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "582c638e-5a7d-5906-9dbd-18c0d7a10c30",
+    "canonical_key": "vocab-isogashii",
+    "title": "いそがしい (ocupado)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "いそがしい",
+    "reading_kana": "いそがしい",
+    "meanings_pt": [
+      "ocupado",
+      "corrido"
+    ],
+    "part_of_speech": "I_ADJECTIVE",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "aa9b898d-f3ab-5ca9-b31c-67aaeeeaff77",
+    "canonical_key": "vocab-genki",
+    "title": "げんき (bem de saúde)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "げんき",
+    "reading_kana": "げんき",
+    "meanings_pt": [
+      "bem de saúde",
+      "animado"
+    ],
+    "part_of_speech": "NA_ADJECTIVE",
+    "usage_notes": "Adjetivo な: げんきになりました.",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "fc2929d3-cc53-52da-88be-cfb8521962bf",
+    "canonical_key": "vocab-kirei",
+    "title": "きれい (bonito)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "きれい",
+    "reading_kana": "きれい",
+    "meanings_pt": [
+      "bonito",
+      "limpo"
+    ],
+    "part_of_speech": "NA_ADJECTIVE",
+    "usage_notes": "Termina em い, mas é adjetivo な: きれいになりました (não きれくなりました).",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "a26bee06-830d-5cb5-9fc8-5119869d5090",
+    "canonical_key": "vocab-yuumei",
+    "title": "ゆうめい (famoso)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "ゆうめい",
+    "reading_kana": "ゆうめい",
+    "meanings_pt": [
+      "famoso"
+    ],
+    "part_of_speech": "NA_ADJECTIVE",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "fd331bfe-f813-58ef-9d55-d820b9091acc",
+    "canonical_key": "vocab-kimasu",
+    "title": "来ます (vir)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "来ます",
+    "reading_kana": "きます",
+    "meanings_pt": [
+      "vir"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "IRREGULAR",
+    "usage_notes": "Irregular. Dicionário: 来る (くる). Forma て: 来て (きて). Negativo: 来ない (こない).",
+    "kanji_ids": [
+      "5feff7f7-d3b4-58f6-89ea-1202438f5171"
+    ],
+    "examples": []
+  },
+  {
+    "id": "935d9553-d9cc-552b-9f39-31dfb8a82f9c",
+    "canonical_key": "vocab-yasumimasu",
+    "title": "やすみます (descansar)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "やすみます",
+    "reading_kana": "やすみます",
+    "meanings_pt": [
+      "descansar",
+      "faltar (ao trabalho)"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "usage_notes": "Dicionário: やすむ. O kanji é 休.",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "280618e4-ed03-5046-90c3-d7191b459fe7",
+    "canonical_key": "vocab-doyoubi",
+    "title": "どようび (sábado)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "どようび",
+    "reading_kana": "どようび",
+    "meanings_pt": [
+      "sábado"
+    ],
+    "part_of_speech": "NOUN",
+    "usage_notes": "Dias com に: どようびに行きました.",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "e2c87e40-5538-5d5d-bb39-4a56fda0a1dd",
+    "canonical_key": "vocab-ginkou",
+    "title": "ぎんこう (banco)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "ぎんこう",
+    "reading_kana": "ぎんこう",
+    "meanings_pt": [
+      "banco"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "1ef2ec25-1395-5bde-860e-0969d173d758",
+    "canonical_key": "vocab-kafe",
+    "title": "カフェ (café (o lugar))",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "カフェ",
+    "reading_kana": "カフェ",
+    "meanings_pt": [
+      "café (o lugar)"
+    ],
+    "part_of_speech": "NOUN",
+    "usage_notes": "Também se diz きっさてん.",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "d1fbfed1-b990-5a6c-ab22-90ef0ed76b63",
+    "canonical_key": "vocab-omoimasu",
+    "title": "おもいます (achar)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "おもいます",
+    "reading_kana": "おもいます",
+    "meanings_pt": [
+      "achar",
+      "pensar"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "usage_notes": "Dicionário: おもう. O kanji é 思.",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "848fa4a7-bbd9-5398-ab6a-ffd59a9affd2",
+    "canonical_key": "vocab-iimasu",
+    "title": "言います (dizer)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "言います",
+    "reading_kana": "いいます",
+    "meanings_pt": [
+      "dizer",
+      "falar"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "usage_notes": "Dicionário: 言う (いう). Passado: 言いました.",
+    "kanji_ids": [
+      "efdd630a-87e8-56c5-8802-00fb87be0e2c"
+    ],
+    "examples": []
+  },
+  {
+    "id": "a96aa8cd-5383-5314-8549-7c0e0490dc34",
+    "canonical_key": "vocab-omoshiroi",
+    "title": "おもしろい (interessante)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "おもしろい",
+    "reading_kana": "おもしろい",
+    "meanings_pt": [
+      "interessante",
+      "engraçado",
+      "legal"
+    ],
+    "part_of_speech": "I_ADJECTIVE",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "2cd4e02c-9c96-53eb-a665-bd00a5084c22",
+    "canonical_key": "vocab-muzukashii",
+    "title": "むずかしい (difícil)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "むずかしい",
+    "reading_kana": "むずかしい",
+    "meanings_pt": [
+      "difícil"
+    ],
+    "part_of_speech": "I_ADJECTIVE",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "e975968c-d258-5f0a-81c2-283457b53132",
+    "canonical_key": "vocab-tesuto",
+    "title": "テスト (prova)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "テスト",
+    "reading_kana": "テスト",
+    "meanings_pt": [
+      "prova",
+      "teste"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "641ca50d-675a-5b99-89b9-797f1753248c",
+    "canonical_key": "vocab-toshokan",
+    "title": "としょかん (biblioteca)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "としょかん",
+    "reading_kana": "としょかん",
+    "meanings_pt": [
+      "biblioteca"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "32546630-4768-598f-bfae-f933917fcf8c",
+    "canonical_key": "vocab-ryuugaku",
+    "title": "りゅうがく (intercâmbio (estudar no exterior))",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "りゅうがく",
+    "reading_kana": "りゅうがく",
+    "meanings_pt": [
+      "intercâmbio (estudar no exterior)"
+    ],
+    "part_of_speech": "NOUN",
+    "usage_notes": "りゅうがくします = fazer intercâmbio.",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "7b128d19-56c9-53e8-b7e6-50c11eba8d1e",
+    "canonical_key": "vocab-rainen",
+    "title": "らいねん (ano que vem)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "らいねん",
+    "reading_kana": "らいねん",
+    "meanings_pt": [
+      "ano que vem"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "fd91f5bf-d90c-5c94-8163-58961a5f65db",
+    "canonical_key": "vocab-nichiyoubi",
+    "title": "にちようび (domingo)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "にちようび",
+    "reading_kana": "にちようび",
+    "meanings_pt": [
+      "domingo"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "3f60fbc1-27ea-5053-aaba-186fe7592f71",
+    "canonical_key": "vocab-ryouri",
+    "title": "りょうり (comida)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "りょうり",
+    "reading_kana": "りょうり",
+    "meanings_pt": [
+      "comida",
+      "cozinhar"
+    ],
+    "part_of_speech": "NOUN",
+    "usage_notes": "りょうりします = cozinhar.",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "8164a8bc-c18f-5b0f-98ab-ef2355f377c4",
+    "canonical_key": "vocab-ongaku",
+    "title": "おんがく (música)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "おんがく",
+    "reading_kana": "おんがく",
+    "meanings_pt": [
+      "música"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "b575f996-d691-53a5-ba4b-7d4dd33b0964",
+    "canonical_key": "vocab-kikimasu",
+    "title": "ききます (ouvir)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "ききます",
+    "reading_kana": "ききます",
+    "meanings_pt": [
+      "ouvir",
+      "escutar",
+      "perguntar"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "usage_notes": "Dicionário: きく. Forma て: きいて. Perguntar a alguém: 先生にききます.",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "911a5f67-bfc4-52d4-b3bb-f2dd71054642",
+    "canonical_key": "vocab-naraimasu",
+    "title": "ならいます (aprender (com alguém))",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "ならいます",
+    "reading_kana": "ならいます",
+    "meanings_pt": [
+      "aprender (com alguém)"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "usage_notes": "Dicionário: ならう. Negativo: ならわない.",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "673d4103-ab16-5dac-a6e3-1ef1d8a1d83a",
+    "canonical_key": "vocab-hitsuyou",
+    "title": "ひつよう (necessidade)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "ひつよう",
+    "reading_kana": "ひつよう",
+    "meanings_pt": [
+      "necessidade",
+      "necessário"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "70634abc-c77c-5cfe-877b-1d6405d17de9",
+    "canonical_key": "vocab-asatte",
+    "title": "あさって (depois de amanhã)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "あさって",
+    "reading_kana": "あさって",
+    "meanings_pt": [
+      "depois de amanhã"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "2c5c2c39-4c31-59d2-ae66-5a8479e8f076",
+    "canonical_key": "vocab-daijoubu",
+    "title": "だいじょうぶ (tudo bem)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "だいじょうぶ",
+    "reading_kana": "だいじょうぶ",
+    "meanings_pt": [
+      "tudo bem",
+      "sem problema"
+    ],
+    "part_of_speech": "NA_ADJECTIVE",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "6c658044-c03b-5069-bb79-906e6d79e9ae",
+    "canonical_key": "vocab-sumimasen",
+    "title": "すみません (desculpe)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "すみません",
+    "reading_kana": "すみません",
+    "meanings_pt": [
+      "desculpe",
+      "com licença"
+    ],
+    "part_of_speech": "EXPRESSION",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "006840cc-86ff-55cc-aa51-2dedef1f5104",
+    "canonical_key": "vocab-keeki",
+    "title": "ケーキ (bolo)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "ケーキ",
+    "reading_kana": "ケーキ",
+    "meanings_pt": [
+      "bolo"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "cf6e4c15-b9fc-5dff-ab2c-90f6251c2134",
+    "canonical_key": "vocab-hito",
+    "title": "人 (pessoa)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "人",
+    "reading_kana": "ひと",
+    "meanings_pt": [
+      "pessoa"
+    ],
+    "part_of_speech": "NOUN",
+    "usage_notes": "Sozinho, 人 se lê ひと.",
+    "kanji_ids": [
+      "49a385d9-c0be-52f3-b10a-d8690c0c8524"
+    ],
+    "examples": []
+  },
+  {
     "id": "b0546429-869a-5280-89b5-8a893487a798",
     "canonical_key": "vocab-imasu",
     "title": "います (há, está (pessoas e animais))",

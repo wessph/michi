@@ -1,0 +1,742 @@
+[
+  {
+    "id": "67a2f00b-4bbe-50ce-9fcf-48dd0c723eb6",
+    "canonical_key": "text-m3-21-experiencia",
+    "title": "Situação: você já…?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "たなか：マリアさんは日本に行ったことがありますか。\nマリア：いいえ、ありません。でも、日本のドラマを見たことがあります。\nたなか：すしを食べたことがありますか。\nマリア：はい、ブラジルで食べたことがあります。",
+    "reading_kana": "たなか：マリアさんはにほんにいったことがありますか。\nマリア：いいえ、ありません。でも、にほんのドラマをみたことがあります。\nたなか：すしをたべたことがありますか。\nマリア：はい、ブラジルでたべたことがあります。",
+    "translation_pt": "Tanaka: Maria, você já foi ao Japão?\nMaria: Não, nunca. Mas já assisti a doramas japoneses.\nTanaka: Já comeu sushi?\nMaria: Sim, já comi no Brasil.",
+    "character_count": 101,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "A Maria já foi ao Japão?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "não, nunca"
+          },
+          {
+            "id": "q1-o2",
+            "text": "sim, uma vez"
+          },
+          {
+            "id": "q1-o3",
+            "text": "vai amanhã"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "いいえ、ありません。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Onde ela comeu sushi?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "no Brasil"
+          },
+          {
+            "id": "q2-o2",
+            "text": "no Japão"
+          },
+          {
+            "id": "q2-o3",
+            "text": "nunca comeu"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "ブラジルで食べたことがあります。"
+      }
+    ]
+  },
+  {
+    "id": "61adb02f-3edb-5a38-b494-cfae3bf499a2",
+    "canonical_key": "text-m3-22-conselho",
+    "title": "Situação: um conselho",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "マリア：あしたはテストです。きょうはよるまでべんきょうします。\nたなか：はやくねたほうがいいですよ。\nマリア：そうですね。きのうもおそくねました。\nたなか：きのうもはやくねたほうがよかったですね。",
+    "reading_kana": "マリア：あしたはテストです。きょうはよるまでべんきょうします。\nたなか：はやくねたほうがいいですよ。\nマリア：そうですね。きのうもおそくねました。\nたなか：きのうもはやくねたほうがよかったですね。",
+    "translation_pt": "Maria: Amanhã tem prova. Hoje vou estudar até a noite.\nTanaka: É melhor dormir cedo.\nMaria: Pois é. Ontem também dormi tarde.\nTanaka: Ontem também era melhor ter dormido cedo.",
+    "character_count": 95,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que o Tanaka aconselha?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "dormir cedo"
+          },
+          {
+            "id": "q1-o2",
+            "text": "estudar até a noite"
+          },
+          {
+            "id": "q1-o3",
+            "text": "não fazer a prova"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "はやくねたほうがいいですよ。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Quando é a prova?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "amanhã"
+          },
+          {
+            "id": "q2-o2",
+            "text": "hoje"
+          },
+          {
+            "id": "q2-o3",
+            "text": "ontem"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "あしたはテストです。"
+      }
+    ]
+  },
+  {
+    "id": "0ab90429-ef75-575c-b164-3b3c7823e6ab",
+    "canonical_key": "text-m3-23-mudanca",
+    "title": "Leitura: a cidade mudou",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "わたしのまちはきれいになりました。あたらしいスーパーがあります。でも、スーパーのやさいはたかくなりました。ともだちのたなかさんは先生になりました。",
+    "reading_kana": "わたしのまちはきれいになりました。あたらしいスーパーがあります。でも、スーパーのやさいはたかくなりました。ともだちのたなかさんはせんせいになりました。",
+    "translation_pt": "A minha cidade ficou bonita. Tem um supermercado novo. Mas os legumes do supermercado ficaram caros. Meu amigo Tanaka virou professor.",
+    "character_count": 73,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que ficou caro?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "os legumes"
+          },
+          {
+            "id": "q1-o2",
+            "text": "o supermercado"
+          },
+          {
+            "id": "q1-o3",
+            "text": "a cidade"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "やさいはたかくなりました。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que o Tanaka virou?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "professor"
+          },
+          {
+            "id": "q2-o2",
+            "text": "estudante"
+          },
+          {
+            "id": "q2-o3",
+            "text": "famoso"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "たなかさんは先生になりました。"
+      }
+    ]
+  },
+  {
+    "id": "1f92d51d-483f-5ce4-ba7d-7e8567932558",
+    "canonical_key": "text-m3-24-sabado",
+    "title": "Leitura: sábado",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "どようびにとしょかんにべんきょうしに行きました。それから、ともだちとレストランにばんごはんを食べに行きました。よる、ともだちはいえにえいがを見に来ました。",
+    "reading_kana": "どようびにとしょかんにべんきょうしにいきました。それから、ともだちとレストランにばんごはんをたべにいきました。よる、ともだちはいえにえいがをみにきました。",
+    "translation_pt": "No sábado fui à biblioteca estudar. Depois fui com um amigo ao restaurante jantar. À noite, meu amigo veio em casa assistir a um filme.",
+    "character_count": 77,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Para que a pessoa foi à biblioteca?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "estudar"
+          },
+          {
+            "id": "q1-o2",
+            "text": "ler um livro"
+          },
+          {
+            "id": "q1-o3",
+            "text": "encontrar um amigo"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "としょかんにべんきょうしに行きました。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que o amigo veio fazer à noite?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "assistir a um filme"
+          },
+          {
+            "id": "q2-o2",
+            "text": "jantar"
+          },
+          {
+            "id": "q2-o3",
+            "text": "estudar"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "いえにえいがを見に来ました。"
+      }
+    ]
+  },
+  {
+    "id": "567ecea4-197a-5f18-92fb-c87ae273a0f8",
+    "canonical_key": "text-m3-25-opiniao",
+    "title": "Situação: o que você acha?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "マリア：あしたもさむいとおもいますか。\nたなか：はい、さむいとおもいます。テレビでもさむくなると言いました。\nマリア：じゃあ、いえで日本ごをべんきょうするとおもいます。\nたなか：いいですね。日本ごはおもしろいとおもいます。",
+    "reading_kana": "マリア：あしたもさむいとおもいますか。\nたなか：はい、さむいとおもいます。テレビでもさむくなるといいました。\nマリア：じゃあ、いえでにほんごをべんきょうするとおもいます。\nたなか：いいですね。にほんごはおもしろいとおもいます。",
+    "translation_pt": "Maria: Você acha que amanhã também vai fazer frio?\nTanaka: Acho que sim. Na TV também disseram que vai esfriar.\nMaria: Então acho que vou estudar japonês em casa.\nTanaka: Boa. Acho o japonês interessante.",
+    "character_count": 108,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que disseram na TV?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "que vai esfriar"
+          },
+          {
+            "id": "q1-o2",
+            "text": "que vai fazer calor"
+          },
+          {
+            "id": "q1-o3",
+            "text": "que vai chover"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "さむくなると言いました。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que a Maria acha que vai fazer?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "estudar japonês em casa"
+          },
+          {
+            "id": "q2-o2",
+            "text": "ir à praia"
+          },
+          {
+            "id": "q2-o3",
+            "text": "assistir TV"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "いえで日本ごをべんきょうするとおもいます。"
+      }
+    ]
+  },
+  {
+    "id": "2cd6e6a6-79d9-5cd5-8d4d-f4bf2e968960",
+    "canonical_key": "text-m3-26-planos",
+    "title": "Situação: planos para o ano",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "たなか：らいねん、なにをするつもりですか。\nマリア：日本にりゅうがくするつもりです。大学で日本ごをべんきょうします。\nたなか：いいですね。しごとは？\nマリア：しごとはやすみます。ブラジルにかえるつもりはありません。",
+    "reading_kana": "たなか：らいねん、なにをするつもりですか。\nマリア：にほんにりゅうがくするつもりです。だいがくでにほんごをべんきょうします。\nたなか：いいですね。しごとは？\nマリア：しごとはやすみます。ブラジルにかえるつもりはありません。",
+    "translation_pt": "Tanaka: O que você pretende fazer no ano que vem?\nMaria: Pretendo fazer intercâmbio no Japão. Vou estudar japonês na faculdade.\nTanaka: Que legal. E o trabalho?\nMaria: Vou me afastar do trabalho. Não pretendo voltar ao Brasil.",
+    "character_count": 104,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a Maria pretende fazer?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "intercâmbio no Japão"
+          },
+          {
+            "id": "q1-o2",
+            "text": "trabalhar no Brasil"
+          },
+          {
+            "id": "q1-o3",
+            "text": "viajar pela Europa"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "日本にりゅうがくするつもりです。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Ela pretende voltar ao Brasil?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "não"
+          },
+          {
+            "id": "q2-o2",
+            "text": "sim"
+          },
+          {
+            "id": "q2-o3",
+            "text": "não diz"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "ブラジルにかえるつもりはありません。"
+      }
+    ]
+  },
+  {
+    "id": "c33cf554-6f5f-58b1-bd0c-cf2e4a4a71ce",
+    "canonical_key": "text-m3-27-fimdesemana",
+    "title": "Leitura: o fim de semana",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "どようびはともだちとうみに行きました。うみでおよいだり、ごはんを食べたりしました。にちようびはいえでおんがくをきいたり、本をよんだりしました。",
+    "reading_kana": "どようびはともだちとうみにいきました。うみでおよいだり、ごはんをたべたりしました。にちようびはいえでおんがくをきいたり、ほんをよんだりしました。",
+    "translation_pt": "No sábado fui à praia com amigos. Na praia nadamos, comemos etc. No domingo, em casa, ouvi música, li livros etc.",
+    "character_count": 71,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que fizeram na praia?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "nadaram e comeram"
+          },
+          {
+            "id": "q1-o2",
+            "text": "leram livros"
+          },
+          {
+            "id": "q1-o3",
+            "text": "ouviram música"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "およいだり、ごはんを食べたりしました。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Onde a pessoa ficou no domingo?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "em casa"
+          },
+          {
+            "id": "q2-o2",
+            "text": "na praia"
+          },
+          {
+            "id": "q2-o3",
+            "text": "no parque"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "にちようびはいえで…"
+      }
+    ]
+  },
+  {
+    "id": "afd6045e-4e09-50d5-b03c-a0b5c4885175",
+    "canonical_key": "text-m3-28-quando",
+    "title": "Leitura: quando…",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "わたしはしごとに行くとき、でんしゃでおんがくをききます。さむいとき、カフェでコーヒーをのみます。日本にりょこうしたときは、とてもたのしかったです。",
+    "reading_kana": "わたしはしごとにいくとき、でんしゃでおんがくをききます。さむいとき、カフェでコーヒーをのみます。にほんにりょこうしたときは、とてもたのしかったです。",
+    "translation_pt": "Quando vou ao trabalho, ouço música no trem. Quando está frio, tomo café num café. Quando viajei para o Japão, foi muito divertido.",
+    "character_count": 73,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a pessoa faz no trem?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "ouve música"
+          },
+          {
+            "id": "q1-o2",
+            "text": "lê livros"
+          },
+          {
+            "id": "q1-o3",
+            "text": "dorme"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "でんしゃでおんがくをききます。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Quando ela toma café?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "quando está frio"
+          },
+          {
+            "id": "q2-o2",
+            "text": "quando vai ao trabalho"
+          },
+          {
+            "id": "q2-o3",
+            "text": "no Japão"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "さむいとき、カフェでコーヒーをのみます。"
+      }
+    ]
+  },
+  {
+    "id": "c4473c64-ad0e-50ba-b14e-2925187a4335",
+    "canonical_key": "text-m3-29-precisa",
+    "title": "Situação: preciso…",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "マリア：あした、いっしょにこうえんに行きませんか。\nたなか：すみません。あしたはぎんこうに行くひつようがあります。\nマリア：あさってはどうですか。\nたなか：あさってはだいじょうぶです。しごとに行くひつようはありません。",
+    "reading_kana": "マリア：あした、いっしょにこうえんにいきませんか。\nたなか：すみません。あしたはぎんこうにいくひつようがあります。\nマリア：あさってはどうですか。\nたなか：あさってはだいじょうぶです。しごとにいくひつようはありません。",
+    "translation_pt": "Maria: Amanhã, não quer ir comigo ao parque?\nTanaka: Desculpe. Amanhã preciso ir ao banco.\nMaria: E depois de amanhã?\nTanaka: Depois de amanhã está tudo bem. Não preciso ir ao trabalho.",
+    "character_count": 106,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Aonde o Tanaka precisa ir amanhã?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "ao banco"
+          },
+          {
+            "id": "q1-o2",
+            "text": "ao trabalho"
+          },
+          {
+            "id": "q1-o3",
+            "text": "ao parque"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "ぎんこうに行くひつようがあります。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Quando ele pode ir ao parque?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "depois de amanhã"
+          },
+          {
+            "id": "q2-o2",
+            "text": "amanhã"
+          },
+          {
+            "id": "q2-o3",
+            "text": "hoje"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "あさってはだいじょうぶです。"
+      }
+    ]
+  },
+  {
+    "id": "166fb313-8049-5a16-b099-be3aba6c3613",
+    "canonical_key": "text-m3-30-pessoas",
+    "title": "Leitura: as pessoas da foto",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "すしを食べている人はたなかさんです。たなかさんはきのう日本から来た人です。となりにいる人はすずきさんです。すずきさんはねこがすきな人です。",
+    "reading_kana": "すしをたべているひとはたなかさんです。たなかさんはきのうにほんからきたひとです。となりにいるひとはすずきさんです。すずきさんはねこがすきなひとです。",
+    "translation_pt": "A pessoa que está comendo sushi é o Tanaka. O Tanaka é a pessoa que veio do Japão ontem. A pessoa que está ao lado é a Suzuki. A Suzuki é uma pessoa que gosta de gatos.",
+    "character_count": 69,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Quem está comendo sushi?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "o Tanaka"
+          },
+          {
+            "id": "q1-o2",
+            "text": "a Suzuki"
+          },
+          {
+            "id": "q1-o3",
+            "text": "ninguém"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "すしを食べている人はたなかさんです。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Do que a Suzuki gosta?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "de gatos"
+          },
+          {
+            "id": "q2-o2",
+            "text": "de sushi"
+          },
+          {
+            "id": "q2-o3",
+            "text": "do Japão"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "ねこがすきな人です。"
+      }
+    ]
+  }
+]

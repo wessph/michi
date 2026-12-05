@@ -1,0 +1,539 @@
+[
+  {
+    "id": "fe114378-357b-5bd9-81cc-8cfd350ed35a",
+    "canonical_key": "lesson-m3-21",
+    "title": "Já fiz (たことがある)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "0c186a73-f2eb-5437-80ff-a7b23c65547a"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M3",
+    "sequence": 21,
+    "learning_objectives_pt": [
+      "Contar experiências com たことがあります.",
+      "Dizer o que nunca fez com たことがありません."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "67a2f00b-4bbe-50ce-9fcf-48dd0c723eb6",
+      "04dc2cc3-f050-5a77-9364-20620c7c4b7e"
+    ],
+    "exercise_ids": [
+      "3b35663b-94e8-5008-b1c4-04a7caf35953",
+      "a5da2591-ecd0-576a-9164-ceb1566ea239",
+      "481d5e33-dd01-5cdb-aa0f-37e892ae7382",
+      "a000bbfe-a3cc-536a-9519-e2c3d8a1ddc5",
+      "e5e6d803-2f3e-53f4-925e-8ea2cbc5667f",
+      "3dc83f9b-e265-549b-bdfd-c132f9f0e756",
+      "14eb3e53-0c38-5ac6-9d2f-fb2b76c55517",
+      "3d555184-9984-5321-8774-6d0fb37d12ea",
+      "6d962ec3-7f4a-5af9-b5c3-561572388a10"
+    ]
+  },
+  {
+    "id": "faa2ea3b-0e17-5ec4-91eb-4dd99912566e",
+    "canonical_key": "lesson-m3-22",
+    "title": "É melhor (たほうがいい)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "fe114378-357b-5bd9-81cc-8cfd350ed35a"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M3",
+    "sequence": 22,
+    "learning_objectives_pt": [
+      "Dar conselhos com たほうがいいです.",
+      "Dizer o que era melhor ter feito com たほうがよかったです."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "61adb02f-3edb-5a38-b494-cfae3bf499a2",
+      "36e5205e-68fe-5b87-9a97-36d9e0e211cc",
+      "8175845e-6630-57e9-8f07-b3b2adafccee",
+      "bdf8921a-e444-5523-af76-e9ec15ee5104",
+      "70b0444d-1b5a-5577-ac20-6821b4e02302",
+      "8176c578-6da4-5679-854d-ac627c6084a7"
+    ],
+    "exercise_ids": [
+      "1c6be412-a297-5f55-81a1-93eaed4040e6",
+      "45b7320d-a3bf-5fb5-bb33-a08613f2c0c4",
+      "25ba979f-a5c5-5e4e-a687-0d7f752f7103",
+      "84bdecb0-ef4e-506a-9e4b-ae4e2526ceab",
+      "5831fc63-623a-590c-afc1-28e833ce45f8",
+      "9e1fc50a-2281-5d2e-9060-528e1f7b9886",
+      "7a76904a-1bce-587d-a674-6f4843604004",
+      "76df2379-d711-5d6e-a285-bf5d7650bfbf"
+    ]
+  },
+  {
+    "id": "6fdc8341-65e0-55d9-a1fa-e40276b52b16",
+    "canonical_key": "lesson-m3-23",
+    "title": "なる: mudança",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "faa2ea3b-0e17-5ec4-91eb-4dd99912566e"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M3",
+    "sequence": 23,
+    "learning_objectives_pt": [
+      "Dizer que algo ficou ou virou outra coisa com なる.",
+      "Usar く com adjetivo い e に com adjetivo な e substantivo."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "0ab90429-ef75-575c-b164-3b3c7823e6ab",
+      "ba3075d7-871d-55b0-a81d-b91ca7e703ed",
+      "e413400c-8506-52e9-9e73-f8b7e676d71b",
+      "582c638e-5a7d-5906-9dbd-18c0d7a10c30",
+      "aa9b898d-f3ab-5ca9-b31c-67aaeeeaff77",
+      "fc2929d3-cc53-52da-88be-cfb8521962bf",
+      "a26bee06-830d-5cb5-9fc8-5119869d5090"
+    ],
+    "exercise_ids": [
+      "932e61b2-0b6b-5b90-9a6f-5f2da29044b9",
+      "64adcc69-4bc9-5f0e-ab6d-ba2528175034",
+      "9ef7da46-2388-552e-8c0b-8154b00b4cc4",
+      "064875f8-e7fa-55bf-8aa0-5d746db7f70e",
+      "1d4eca4e-7bc8-52e6-a40c-7022be37a1f1",
+      "39c0eeec-7658-5420-bced-49546e9ddca0",
+      "7bcd130b-6fe6-5786-bf17-2e13c11df1d1",
+      "178b7959-117f-58fe-8c7b-cad93f4abb1f",
+      "b8cbdd6a-f70c-51c5-885b-e1730da451c6"
+    ]
+  },
+  {
+    "id": "c9f02f76-30b4-5dad-b1a6-f60c7c9bd12e",
+    "canonical_key": "lesson-m3-24",
+    "title": "Ir fazer algo (に行く)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "6fdc8341-65e0-55d9-a1fa-e40276b52b16"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M3",
+    "sequence": 24,
+    "learning_objectives_pt": [
+      "Dizer para que se vai ou vem a um lugar: 食べに行きます.",
+      "Usar 来ます (vir) e ler o kanji 来."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "1f92d51d-483f-5ce4-ba7d-7e8567932558",
+      "292ca7fd-c31d-5fd2-a26c-ce361b33f6cf",
+      "fd331bfe-f813-58ef-9d55-d820b9091acc",
+      "280618e4-ed03-5046-90c3-d7191b459fe7",
+      "935d9553-d9cc-552b-9f39-31dfb8a82f9c",
+      "e2c87e40-5538-5d5d-bb39-4a56fda0a1dd",
+      "1ef2ec25-1395-5bde-860e-0969d173d758",
+      "5feff7f7-d3b4-58f6-89ea-1202438f5171"
+    ],
+    "exercise_ids": [
+      "bb6c17a4-91ae-50e7-b1e6-acae44f852ef",
+      "83a9e98f-80e4-50a4-9860-f925c1417cb5",
+      "6aaa14a4-f544-5e91-b135-f4f351a78a51",
+      "097c6e0d-c350-536b-99e6-055eb62ea0e5",
+      "ebdd41fe-0fab-5bc1-836b-0737e6dec9ff",
+      "b130a29b-593e-5bf6-97ea-521271c8adab",
+      "bfacdef3-b771-502c-bd84-f80ff2f203b1",
+      "5ad6bc20-5fc9-527b-953c-5b392e6a42e5",
+      "41771822-2cb8-5a45-b924-f5e2d070a8ca"
+    ]
+  },
+  {
+    "id": "b308d92c-992a-5bcc-bf90-6acf1c1dbd1c",
+    "canonical_key": "lesson-m3-25",
+    "title": "Opinião (と思う)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "c9f02f76-30b4-5dad-b1a6-f60c7c9bd12e"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M3",
+    "sequence": 25,
+    "learning_objectives_pt": [
+      "Dar opinião com とおもいます.",
+      "Contar o que alguém disse com と言いました."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "567ecea4-197a-5f18-92fb-c87ae273a0f8",
+      "b100c0b3-def9-5832-acdf-672391e20b92",
+      "d1fbfed1-b990-5a6c-ab22-90ef0ed76b63",
+      "848fa4a7-bbd9-5398-ab6a-ffd59a9affd2",
+      "a96aa8cd-5383-5314-8549-7c0e0490dc34",
+      "2cd4e02c-9c96-53eb-a665-bd00a5084c22",
+      "e975968c-d258-5f0a-81c2-283457b53132",
+      "641ca50d-675a-5b99-89b9-797f1753248c",
+      "efdd630a-87e8-56c5-8802-00fb87be0e2c"
+    ],
+    "exercise_ids": [
+      "1344d0b9-e2f8-5797-922d-a8057d423cf3",
+      "775912d4-0f71-5a6b-87c5-12b0a6a75f6f",
+      "b3549b44-6fb9-5d12-a2e5-2db215809a93",
+      "e355a4e4-f676-5abc-9875-0bc13c19f0d4",
+      "6c00cf27-3402-5bb4-b7dc-9c889803a3ae",
+      "a25ea8ea-f408-53e7-8fa7-ee8bb8d2eb35",
+      "468c0442-cfbc-5cb6-9a59-2f4b2802e590",
+      "44c92657-1d5d-5145-bfd7-816a06e6aed4"
+    ]
+  },
+  {
+    "id": "9853ea6c-7c97-5ff9-bb47-d497386935fc",
+    "canonical_key": "lesson-m3-26",
+    "title": "Intenção (つもり)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "163923ef-4abc-5a24-a627-dc9bfd93382c"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M3",
+    "sequence": 26,
+    "learning_objectives_pt": [
+      "Dizer o que pretende fazer com つもりです.",
+      "Dizer o que pretendia ou não pretende fazer."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "2cd6e6a6-79d9-5cd5-8d4d-f4bf2e968960",
+      "3931b514-51be-5cbc-b267-5b250317d3b9",
+      "32546630-4768-598f-bfae-f933917fcf8c",
+      "7b128d19-56c9-53e8-b7e6-50c11eba8d1e"
+    ],
+    "exercise_ids": [
+      "954d3ca4-511a-5e99-a28e-3b1e129238c0",
+      "467f27e6-0d3a-5fd0-a539-15897184ce95",
+      "bb8c5637-bc66-529c-a6d0-ee027fbafe4f",
+      "7dfa1cb0-88ce-5cd6-bbc8-62a4d90b1630",
+      "9676966e-df2e-5429-903c-f1792caeeed5",
+      "f2e07d36-f58e-51d8-9a9c-1e623bc28cba",
+      "7786a574-0742-57ef-9577-f33b5303620f",
+      "d0b5adcb-eca2-5165-a9f8-bd8c54af23c1"
+    ]
+  },
+  {
+    "id": "26e73120-f055-5236-9054-389572ef8073",
+    "canonical_key": "lesson-m3-27",
+    "title": "Listagem (たり)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "9853ea6c-7c97-5ff9-bb47-d497386935fc"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M3",
+    "sequence": 27,
+    "learning_objectives_pt": [
+      "Listar ações como exemplo com 〜たり〜たりします."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "c33cf554-6f5f-58b1-bd0c-cf2e4a4a71ce",
+      "dc643b36-c370-5aea-86fb-20c8df735890",
+      "3f60fbc1-27ea-5053-aaba-186fe7592f71",
+      "8164a8bc-c18f-5b0f-98ab-ef2355f377c4",
+      "b575f996-d691-53a5-ba4b-7d4dd33b0964",
+      "fd91f5bf-d90c-5c94-8163-58961a5f65db"
+    ],
+    "exercise_ids": [
+      "7388236d-c943-5048-ba28-f04fb92f3248",
+      "49be753c-fecc-55fc-9652-8d81d7fb3761",
+      "a0905620-d4d5-5584-b9a0-99f20fbcd5e0",
+      "a9fa17e1-a0ce-5aa4-96e8-66261e880a7a",
+      "4ea08eb4-3c38-5d66-8c6a-6294c7ee6b12",
+      "8ec923ed-6e7f-5f02-a330-399094f14099",
+      "dce92fc6-d998-50d5-a93d-01d57bc8499b",
+      "75ad9696-6662-5567-9e34-395742ff7d11"
+    ]
+  },
+  {
+    "id": "ebe49c85-fc4a-5226-b4f1-0ed150a8abae",
+    "canonical_key": "lesson-m3-28",
+    "title": "Quando (とき)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "26e73120-f055-5236-9054-389572ef8073"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M3",
+    "sequence": 28,
+    "learning_objectives_pt": [
+      "Dizer quando algo acontece com とき.",
+      "Escolher entre dicionário e forma た antes de とき."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "afd6045e-4e09-50d5-b03c-a0b5c4885175",
+      "a7344cfc-47eb-55ea-8b33-eb321ffb196c"
+    ],
+    "exercise_ids": [
+      "001fc39d-0e09-5f22-85df-80985f89ab33",
+      "b7261a84-c302-5071-867d-e76aea7dd0a2",
+      "035ac708-b529-51ef-b582-00f2e9c934eb",
+      "b2232f88-311b-539b-861b-964409e54cf1",
+      "627cf187-1cd0-5959-b008-90a734ad4453",
+      "8b168c32-3453-5239-8de8-5ae07b9e9cdc",
+      "2b5dcfa5-9303-5f3a-b642-b0c0ed9632fd",
+      "44761e12-ddef-5f7b-a010-a6fcd402dbbc"
+    ]
+  },
+  {
+    "id": "c428b25f-a3e6-5234-8516-0377b57648f2",
+    "canonical_key": "lesson-m3-29",
+    "title": "Precisar (ひつよう)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "ebe49c85-fc4a-5226-b4f1-0ed150a8abae"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M3",
+    "sequence": 29,
+    "learning_objectives_pt": [
+      "Dizer o que precisa fazer com ひつようがあります.",
+      "Dizer o que não precisa fazer com ひつようはありません."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "c4473c64-ad0e-50ba-b14e-2925187a4335",
+      "9e5d65ad-8d97-559d-a192-53e7254570d5",
+      "673d4103-ab16-5dac-a6e3-1ef1d8a1d83a",
+      "911a5f67-bfc4-52d4-b3bb-f2dd71054642",
+      "70634abc-c77c-5cfe-877b-1d6405d17de9",
+      "2c5c2c39-4c31-59d2-ae66-5a8479e8f076",
+      "6c658044-c03b-5069-bb79-906e6d79e9ae"
+    ],
+    "exercise_ids": [
+      "45b5a231-d6ee-5988-80d4-17951153cbf3",
+      "b8f78fed-0895-5232-b23d-96382a732bad",
+      "74f61d98-355b-5f1a-9106-6994be143ef7",
+      "2e45fdf2-2bcd-5962-a836-9c80ca588fe0",
+      "d7b14809-1838-5c41-8e55-03a968114840",
+      "d7960982-1365-581d-9a51-7e44f6e71916",
+      "d2d75363-a315-59cc-aa8d-c2406ae5dc96",
+      "7e729192-9f23-5e70-a2df-53eca61c8299"
+    ]
+  },
+  {
+    "id": "7ae8cf05-abc6-5801-9292-c640785b35a6",
+    "canonical_key": "lesson-m3-30",
+    "title": "Oração adjetiva",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "c428b25f-a3e6-5234-8516-0377b57648f2"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M3",
+    "sequence": 30,
+    "learning_objectives_pt": [
+      "Descrever um substantivo com uma frase antes dele.",
+      "Usar が dentro da oração e な com adjetivo な."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "166fb313-8049-5a16-b099-be3aba6c3613",
+      "ab67a58f-d8c8-5576-9268-ef72ad75d833",
+      "006840cc-86ff-55cc-aa51-2dedef1f5104",
+      "cf6e4c15-b9fc-5dff-ab2c-90f6251c2134"
+    ],
+    "exercise_ids": [
+      "6410e48f-4aaf-5df4-a7e3-e3cb6ba48cb9",
+      "32a46bca-9c52-5d5f-baee-e9d404695627",
+      "2a047226-0f38-5024-9032-2f0f6d7a41a2",
+      "294ddffb-e368-597c-a5f2-76648b2675d1",
+      "c2cc01b2-d618-56e5-a15a-2d2c542fd997",
+      "57235915-d9e5-5b31-98e5-49fb0fc131d3",
+      "380b0b4d-2dd5-52f0-8172-88009a136646",
+      "e5a89cb7-0c30-577d-9b81-99be3316fb5d"
+    ]
+  }
+]

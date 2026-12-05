@@ -9,15 +9,15 @@ Todo o conteúdo abaixo foi escrito com IA e está **não revisado** (`AI_GENERA
 | Tipo | Quantidade |
 |---|---|
 | KANA | 228 |
-| EXERCISE | 634 |
-| LESSON | 32 |
-| EXAM | 7 |
-| VOCABULARY | 133 |
-| KANJI | 15 |
-| GRAMMAR | 24 |
-| TEXT | 21 |
+| EXERCISE | 773 |
+| LESSON | 42 |
+| EXAM | 9 |
+| VOCABULARY | 166 |
+| KANJI | 17 |
+| GRAMMAR | 34 |
+| TEXT | 31 |
 | AUDIO | 3 |
-| Casos de teste do corretor | 617 |
+| Casos de teste do corretor | 861 |
 
 ## Módulo 0: kana
 
@@ -4508,6 +4508,1840 @@ Opções: **o supermercado** · a estação · os dois · não diz
 Dicas: (1) Procure のほうが.
 
 
+## M3 · lição 21: Já fiz (たことがある)
+
+* Contar experiências com たことがあります.
+* Dizer o que nunca fez com たことがありません.
+
+### Situação: você já…?
+
+```text
+たなか：マリアさんは日本に行ったことがありますか。
+マリア：いいえ、ありません。でも、日本のドラマを見たことがあります。
+たなか：すしを食べたことがありますか。
+マリア：はい、ブラジルで食べたことがあります。
+```
+
+*Tanaka: Maria, você já foi ao Japão?<br>Maria: Não, nunca. Mas já assisti a doramas japoneses.<br>Tanaka: Já comeu sushi?<br>Maria: Sim, já comi no Brasil.*
+
+### Gramática: Já fiz: [forma た] ことがあります
+
+**Forma:** [verbo na forma た] ことがあります (já fiz) · ことがありません (nunca fiz).
+
+Conta uma experiência: "existe a vez em que eu fiz". すしを食べたことがあります = já comi sushi.
+
+**Quando usar:** Para experiências de vida, não para o que aconteceu ontem. Pergunta: …たことがありますか.
+
+* きのうすしを食べました (comi ontem) × すしを食べたことがあります (já comi alguma vez).
+* ありません = nunca.
+* Erro comum: Usar o dicionário: 食べることがあります quer dizer "às vezes como".
+* Erro comum: Esquecer o が: 食べたことあります aparece na fala, mas na lição use が.
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| 日本に行ったことがあります。 | にほんにいったことがあります。 | Já fui ao Japão. |
+| ドラマを見たことがありません。 | ドラマをみたことがありません。 | Nunca assisti a um dorama. |
+| すしを食べたことがありますか。 | すしをたべたことがありますか。 | Você já comeu sushi? |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+
+### Exercícios
+
+#### Guiado: Como se diz "Já fui ao Japão"?
+
+`ex-lesson-m3-21-guiado-01` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **日本に行ったことがあります。** · 日本に行くことがあります。 · 日本に行きました。 · 日本に行ったことがありません。
+
+Dicas: (1) Experiência: forma た + ことがあります.
+
+
+#### Guiado: ドラマを見たことがありません quer dizer…
+
+`ex-lesson-m3-21-guiado-02` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **Nunca assisti a um dorama.** · Já assisti a um dorama. · Não assisti ao dorama ontem. · Não quero assistir a um dorama.
+
+Dicas: (1) ありません = nunca.
+
+
+#### Guiado: Escreva a forma た de よむ (ler), para usar com ことがあります.
+
+`ex-lesson-m3-21-guiado-03` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **よんだ** (よんだ)
+
+Formas que não servem aqui: よみた · よむた · よんで
+
+Dicas: (1) Parta da forma て: よんで.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| よんだ | EXACT_MATCH |
+| よみた | CONTEXT_MISMATCH |
+
+#### Sem apoio: Escreva em japonês: "Já comi sushi."
+
+`ex-lesson-m3-21-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **すしを食べたことがあります。** (すしをたべたことがあります。)
+
+Também aceito:
+
+* すしをたべたことがあります。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: すしを食べることがあります。 · すしをたべることがあります。
+
+Dicas: (1) 食べた + ことがあります.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| すしを食べたことがあります。 | EXACT_MATCH |
+| すしをたべたことがあります | VALID_VARIANT |
+| すしを食べることがあります。 | CONTEXT_MISMATCH |
+
+#### Sem apoio: Escreva em japonês: "Nunca fui a Hokkaido." (Hokkaido = ほっかいどう)
+
+`ex-lesson-m3-21-livre-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **ほっかいどうに行ったことがありません。** (ほっかいどうにいったことがありません。)
+
+Também aceito:
+
+* ほっかいどうにいったことがありません。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: ほっかいどうに行ったことがあります。 · ほっかいどうにいったことがあります。
+
+Dicas: (1) Nunca = ことがありません.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| ほっかいどうに行ったことがありません。 | EXACT_MATCH |
+| ほっかいどうにいったことがありません | VALID_VARIANT |
+| ほっかいどうに行ったことがあります。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Já viajei com os amigos."
+
+`ex-lesson-m3-21-producao-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **ともだちとりょこうしたことがあります。** (ともだちとりょこうしたことがあります。)
+
+Formas que não servem aqui: ともだちとりょこうすることがあります。
+
+Dicas: (1) りょこうした + ことがあります.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| ともだちとりょこうしたことがあります。 | EXACT_MATCH |
+| ともだちとりょこうすることがあります。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Nunca conversei com o Tanaka."
+
+`ex-lesson-m3-21-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **たなかさんとはなしたことがありません。** (たなかさんとはなしたことがありません。)
+
+Também aceito:
+
+* たなかさんと話したことがありません。 — Também está certo.
+
+Formas que não servem aqui: たなかさんとはなしたことがあります。
+
+Dicas: (1) はなす → はなした.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| たなかさんとはなしたことがありません。 | EXACT_MATCH |
+| たなかさんと話したことがありません | VALID_VARIANT |
+| たなかさんとはなしたことがあります。 | CONTEXT_MISMATCH |
+
+#### Produção: Pergunte em japonês: "Você já assistiu a anime?"
+
+`ex-lesson-m3-21-producao-03` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **アニメを見たことがありますか。** (アニメをみたことがありますか。)
+
+Também aceito:
+
+* アニメをみたことがありますか。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: アニメを見たことがあります。 · アニメをみたことがあります。
+
+Dicas: (1) Pergunta: + か.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| アニメを見たことがありますか。 | EXACT_MATCH |
+| アニメをみたことがありますか | VALID_VARIANT |
+| アニメを見たことがあります。 | CONTEXT_MISMATCH |
+
+#### Avaliação: Leia o diálogo. Onde a Maria já comeu sushi?
+
+`ex-lesson-m3-21-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **no Brasil** · no Japão · nunca comeu · em casa
+
+Dicas: (1) Procure すし.
+
+
+## M3 · lição 22: É melhor (たほうがいい)
+
+* Dar conselhos com たほうがいいです.
+* Dizer o que era melhor ter feito com たほうがよかったです.
+
+### Situação: um conselho
+
+```text
+マリア：あしたはテストです。きょうはよるまでべんきょうします。
+たなか：はやくねたほうがいいですよ。
+マリア：そうですね。きのうもおそくねました。
+たなか：きのうもはやくねたほうがよかったですね。
+```
+
+*Maria: Amanhã tem prova. Hoje vou estudar até a noite.<br>Tanaka: É melhor dormir cedo.<br>Maria: Pois é. Ontem também dormi tarde.<br>Tanaka: Ontem também era melhor ter dormido cedo.*
+
+### Gramática: É melhor: [forma た] ほうがいいです
+
+**Forma:** [verbo na forma た] ほうがいいです (é melhor fazer) · ほうがよかったです (era melhor ter feito).
+
+Conselho: "é melhor dormir". Vem da comparação (のほうが): esta opção é a melhor.
+
+**Quando usar:** No passado, só o いい muda: いい → よかった. Para "é melhor não fazer", use a forma ない: 行かないほうがいいです.
+
+* ねたほうがいいです (é melhor dormir) × ねたほうがよかったです (era melhor ter dormido).
+* Erro comum: いかったです: o passado de いい é よかった.
+* Erro comum: Usar o dicionário: ねるほうがいい existe, mas no conselho use ねたほうがいい.
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| やさいを食べたほうがいいです。 | やさいをたべたほうがいいです。 | É melhor comer legumes. |
+| でんしゃで行ったほうがいいです。 | でんしゃでいったほうがいいです。 | É melhor ir de trem. |
+| はやくねたほうがよかったです。 | はやくねたほうがよかったです。 | Era melhor ter dormido cedo. |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+| やさい | やさい | legumes; verduras |  |
+| でんしゃ | でんしゃ | trem |  |
+| はやく | はやく | cedo; rápido (advérbio) | Vem de はやい: はやくねます = durmo cedo. |
+| おそく | おそく | tarde (advérbio) | Vem de おそい (atrasado, lento): おそくねました = dormi tarde. |
+
+### Exercícios
+
+#### Guiado: Como se diz "É melhor dormir cedo"?
+
+`ex-lesson-m3-22-guiado-01` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **はやくねたほうがいいです。** · はやくねたことがあります。 · はやくねにいきます。 · はやくねたいです。
+
+Dicas: (1) Conselho: forma た + ほうがいいです.
+
+
+#### Guiado: Qual é o passado de いいです?
+
+`ex-lesson-m3-22-guiado-02` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **よかったです** · いかったです · いいでした · よいでした
+
+Dicas: (1) いい muda para よ- nas outras formas.
+
+
+#### Sem apoio: Escreva em japonês: "É melhor comer legumes."
+
+`ex-lesson-m3-22-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **やさいを食べたほうがいいです。** (やさいをたべたほうがいいです。)
+
+Também aceito:
+
+* やさいをたべたほうがいいです。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: やさいを食べたほうがよかったです。 · やさいをたべたほうがよかったです。
+
+Dicas: (1) 食べた + ほうがいいです.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| やさいを食べたほうがいいです。 | EXACT_MATCH |
+| やさいをたべたほうがいいです | VALID_VARIANT |
+| やさいを食べたほうがよかったです。 | CONTEXT_MISMATCH |
+
+#### Sem apoio: Escreva em japonês: "É melhor ir de trem."
+
+`ex-lesson-m3-22-livre-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **でんしゃで行ったほうがいいです。** (でんしゃでいったほうがいいです。)
+
+Também aceito:
+
+* でんしゃでいったほうがいいです。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: でんしゃに行ったほうがいいです。 · でんしゃにいったほうがいいです。
+
+Dicas: (1) Meio de transporte: で.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| でんしゃで行ったほうがいいです。 | EXACT_MATCH |
+| でんしゃでいったほうがいいです | VALID_VARIANT |
+| でんしゃに行ったほうがいいです。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "É melhor comer no restaurante."
+
+`ex-lesson-m3-22-producao-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **レストランで食べたほうがいいです。** (レストランでたべたほうがいいです。)
+
+Também aceito:
+
+* レストランでたべたほうがいいです。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: レストランに食べたほうがいいです。 · レストランにたべたほうがいいです。
+
+Dicas: (1) Lugar da ação: で.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| レストランで食べたほうがいいです。 | EXACT_MATCH |
+| レストランでたべたほうがいいです | VALID_VARIANT |
+| レストランに食べたほうがいいです。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Era melhor ter acordado cedo."
+
+`ex-lesson-m3-22-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **はやくおきたほうがよかったです。** (はやくおきたほうがよかったです。)
+
+Formas que não servem aqui: はやくおきたほうがいいです。 · はやくおきたほうがいいでした。
+
+Dicas: (1) Passado: ほうがよかったです.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| はやくおきたほうがよかったです。 | EXACT_MATCH |
+| はやくおきたほうがいいです。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Era melhor ter comprado pela internet."
+
+`ex-lesson-m3-22-producao-03` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **インターネットでかったほうがよかったです。** (インターネットでかったほうがよかったです。)
+
+Também aceito:
+
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: インターネットでかったほうがいいです。
+
+Dicas: (1) かう → かった.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| インターネットでかったほうがよかったです。 | EXACT_MATCH |
+| インターネットでかったほうがいいです。 | CONTEXT_MISMATCH |
+
+#### Avaliação: Leia o diálogo. O que o Tanaka aconselha?
+
+`ex-lesson-m3-22-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **dormir cedo** · estudar até a noite · faltar à prova · acordar tarde
+
+Dicas: (1) Procure ほうがいい.
+
+
+## M3 · lição 23: なる: mudança
+
+* Dizer que algo ficou ou virou outra coisa com なる.
+* Usar く com adjetivo い e に com adjetivo な e substantivo.
+
+### Leitura: a cidade mudou
+
+```text
+わたしのまちはきれいになりました。あたらしいスーパーがあります。でも、スーパーのやさいはたかくなりました。ともだちのたなかさんは先生になりました。
+```
+
+*A minha cidade ficou bonita. Tem um supermercado novo. Mas os legumes do supermercado ficaram caros. Meu amigo Tanaka virou professor.*
+
+### Gramática: Mudança: なる (ficar, virar)
+
+**Forma:** Adjetivo い: tire o い + くなります (さむくなります). Adjetivo な e substantivo: + になります (げんきになります, 先生になります).
+
+なる mostra uma mudança de estado: ficou frio, ficou famoso, virou professor.
+
+**Quando usar:** Passado: なりました (ficou). いい vira よくなります.
+
+* さむいです (está frio) × さむくなりました (ficou frio).
+* きれい é adjetivo な: きれいになりました.
+* Erro comum: さむいになりました: adjetivo い usa く.
+* Erro comum: きれくなりました: きれい é な, use きれいに.
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| きょうはさむくなりました。 | きょうはさむくなりました。 | Hoje ficou frio. |
+| へやはきれいになりました。 | へやはきれいになりました。 | O quarto ficou limpo. |
+| たなかさんは先生になりました。 | たなかさんはせんせいになりました。 | O Tanaka virou professor. |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+| まち | まち | cidade; bairro |  |
+| いそがしい | いそがしい | ocupado; corrido |  |
+| げんき | げんき | bem de saúde; animado | Adjetivo な: げんきになりました. |
+| きれい | きれい | bonito; limpo | Termina em い, mas é adjetivo な: きれいになりました (não きれくなりました). |
+| ゆうめい | ゆうめい | famoso |  |
+
+### Exercícios
+
+#### Guiado: Como se diz "Ficou frio"?
+
+`ex-lesson-m3-23-guiado-01` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **さむくなりました。** · さむいになりました。 · さむになりました。 · さむかったです。
+
+Dicas: (1) Adjetivo い: tire o い + く.
+
+
+#### Guiado: Como se diz "O quarto ficou limpo"?
+
+`ex-lesson-m3-23-guiado-02` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **へやはきれいになりました。** · へやはきれくなりました。 · へやはきれいくなりました。 · へやはきれいでした。
+
+Dicas: (1) きれい é adjetivo な.
+
+
+#### Guiado: Escreva "ficou caro" a partir de たかい (passado, educado).
+
+`ex-lesson-m3-23-guiado-03` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **たかくなりました** (たかくなりました)
+
+Formas que não servem aqui: たかいになりました · たかいくなりました · たかかったです
+
+Dicas: (1) たか + く + なりました.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| たかくなりました | EXACT_MATCH |
+| たかいになりました | CONTEXT_MISMATCH |
+
+#### Sem apoio: Escreva em japonês: "O sushi ficou caro."
+
+`ex-lesson-m3-23-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **すしはたかくなりました。** (すしはたかくなりました。)
+
+Formas que não servem aqui: すしはたかいになりました。
+
+Dicas: (1) たかい → たかく.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| すしはたかくなりました。 | EXACT_MATCH |
+| すしはたかいになりました。 | CONTEXT_MISMATCH |
+
+#### Sem apoio: Escreva em japonês: "O Suzuki ficou bem (de saúde)."
+
+`ex-lesson-m3-23-livre-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **すずきさんはげんきになりました。** (すずきさんはげんきになりました。)
+
+Formas que não servem aqui: すずきさんはげんきくなりました。
+
+Dicas: (1) げんき é adjetivo な: + に.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| すずきさんはげんきになりました。 | EXACT_MATCH |
+| すずきさんはげんきくなりました。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "O Tanaka virou professor de japonês."
+
+`ex-lesson-m3-23-producao-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **たなかさんは日本ごの先生になりました。** (たなかさんはにほんごのせんせいになりました。)
+
+Também aceito:
+
+* たなかさんはにほんごのせんせいになりました。 — Também está certo.
+* たなかさんは日本語の先生になりました。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: たなかさんは日本ごの先生くなりました。
+
+Dicas: (1) Substantivo: + になりました.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| たなかさんは日本ごの先生になりました。 | EXACT_MATCH |
+| たなかさんはにほんごのせんせいになりました | VALID_VARIANT |
+| たなかさんは日本語の先生になりました | VALID_VARIANT |
+| たなかさんは日本ごの先生くなりました。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Esta praia ficou bonita."
+
+`ex-lesson-m3-23-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **このうみはきれいになりました。** (このうみはきれいになりました。)
+
+Formas que não servem aqui: このうみはきれくなりました。
+
+Dicas: (1) この = este(a).
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| このうみはきれいになりました。 | EXACT_MATCH |
+| このうみはきれくなりました。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "O trabalho ficou corrido."
+
+`ex-lesson-m3-23-producao-03` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **しごとはいそがしくなりました。** (しごとはいそがしくなりました。)
+
+Formas que não servem aqui: しごとはいそがしいになりました。
+
+Dicas: (1) いそがしい → いそがしく.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| しごとはいそがしくなりました。 | EXACT_MATCH |
+| しごとはいそがしいになりました。 | CONTEXT_MISMATCH |
+
+#### Avaliação: Leia o texto. O que ficou caro?
+
+`ex-lesson-m3-23-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **os legumes** · o supermercado · a cidade · o sushi
+
+Dicas: (1) Procure たかく.
+
+
+## M3 · lição 24: Ir fazer algo (に行く)
+
+* Dizer para que se vai ou vem a um lugar: 食べに行きます.
+* Usar 来ます (vir) e ler o kanji 来.
+
+### Leitura: sábado
+
+```text
+どようびにとしょかんにべんきょうしに行きました。それから、ともだちとレストランにばんごはんを食べに行きました。よる、ともだちはいえにえいがを見に来ました。
+```
+
+*No sábado fui à biblioteca estudar. Depois fui com um amigo ao restaurante jantar. À noite, meu amigo veio em casa assistir a um filme.*
+
+### Gramática: Ir fazer algo: [radical] に行きます / 来ます
+
+**Forma:** [lugar] に [radical] に 行きます / 来ます. Radical = forma ます sem ます (食べ, 見, べんきょうし).
+
+Diz a finalidade do movimento: "fui ao restaurante comer". O segundo に marca o objetivo.
+
+**Quando usar:** Com verbos de movimento: 行く, 来る, かえる. Com substantivos de ação também vale: こうえんにうんどうに行きました.
+
+* レストランに食べに行きました: o primeiro に é o lugar, o segundo é o objetivo.
+* 行きます (ir) × 来ます (vir, até onde está quem fala).
+* Erro comum: 食べるに行きました: use o radical (食べ).
+* Erro comum: レストランで食べに行きました: o lugar de destino leva に.
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| レストランに食べに行きました。 | レストランにたべにいきました。 | Fui ao restaurante comer. |
+| としょかんにべんきょうしに行きます。 | としょかんにべんきょうしにいきます。 | Vou à biblioteca estudar. |
+| ともだちはいえにえいがを見に来ました。 | ともだちはいえにえいがをみにきました。 | Meu amigo veio em casa assistir a um filme. |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+| 来ます | きます | vir | Irregular. Dicionário: 来る (くる). Forma て: 来て (きて). Negativo: 来ない (こない). |
+| どようび | どようび | sábado | Dias com に: どようびに行きました. |
+| やすみます | やすみます | descansar; faltar (ao trabalho) | Dicionário: やすむ. O kanji é 休. |
+| ぎんこう | ぎんこう | banco |  |
+| カフェ | カフェ | café (o lugar) | Também se diz きっさてん. |
+
+### Kanji
+
+| Kanji | Significado | On | Kun | Palavras |
+|---|---|---|---|---|
+| 来 | vir | ライ | く(る)、き(ます)、こ(ない) | 来ます (きます) |
+
+### Exercícios
+
+#### Guiado: Como se diz "Fui ao restaurante comer"?
+
+`ex-lesson-m3-24-guiado-01` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **レストランに食べに行きました。** · レストランに食べるに行きました。 · レストランで食べに行きました。 · レストランを食べに行きました。
+
+Dicas: (1) Radical (食べ) + に + 行きました.
+
+
+#### Guiado: Qual é a diferença entre 行きます e 来ます?
+
+`ex-lesson-m3-24-guiado-02` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **行きます = ir; 来ます = vir** · São iguais · 行きます = vir; 来ます = ir · 来ます é o passado de 行きます
+
+
+#### Guiado: Escreva o radical de べんきょうします (a parte que vai antes de に行きます).
+
+`ex-lesson-m3-24-guiado-03` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **べんきょうし** (べんきょうし)
+
+Formas que não servem aqui: べんきょうする · べんきょうして
+
+Dicas: (1) Tire o ます.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| べんきょうし | EXACT_MATCH |
+| べんきょうする | CONTEXT_MISMATCH |
+
+#### Sem apoio: Escreva em japonês: "Vou ao parque correr."
+
+`ex-lesson-m3-24-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **こうえんにはしりに行きます。** (こうえんにはしりにいきます。)
+
+Também aceito:
+
+* こうえんにはしりにいきます。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: こうえんにはしるに行きます。 · こうえんにはしるにいきます。
+
+Dicas: (1) はしります → radical はしり.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| こうえんにはしりに行きます。 | EXACT_MATCH |
+| こうえんにはしりにいきます | VALID_VARIANT |
+| こうえんにはしるに行きます。 | CONTEXT_MISMATCH |
+
+#### Sem apoio: Escreva em japonês: "Vim à escola estudar."
+
+`ex-lesson-m3-24-livre-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **がっこうにべんきょうしに来ました。** (がっこうにべんきょうしにきました。)
+
+Também aceito:
+
+* がっこうにべんきょうしにきました。 — Também está certo.
+* 学校にべんきょうしに来ました。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: がっこうにべんきょうするに来ました。
+
+Dicas: (1) べんきょうします → べんきょうし. (2) 来ました = vim.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| がっこうにべんきょうしに来ました。 | EXACT_MATCH |
+| がっこうにべんきょうしにきました | VALID_VARIANT |
+| 学校にべんきょうしに来ました | VALID_VARIANT |
+| がっこうにべんきょうするに来ました。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Fui à biblioteca ler livros."
+
+`ex-lesson-m3-24-producao-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **としょかんに本をよみに行きました。** (としょかんにほんをよみにいきました。)
+
+Também aceito:
+
+* としょかんにほんをよみにいきました。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: としょかんに本をよむに行きました。 · としょかんにほんをよむにいきました。
+
+Dicas: (1) よみます → よみ.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| としょかんに本をよみに行きました。 | EXACT_MATCH |
+| としょかんにほんをよみにいきました | VALID_VARIANT |
+| としょかんに本をよむに行きました。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Vim para casa descansar."
+
+`ex-lesson-m3-24-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **いえにやすみに来ました。** (いえにやすみにきました。)
+
+Também aceito:
+
+* いえにやすみにきました。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: いえにやすむに来ました。 · いえにやすむにきました。
+
+Dicas: (1) やすみます → やすみ.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| いえにやすみに来ました。 | EXACT_MATCH |
+| いえにやすみにきました | VALID_VARIANT |
+| いえにやすむに来ました。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Fui ao café tomar um café." (café, o lugar = カフェ)
+
+`ex-lesson-m3-24-producao-03` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **カフェにコーヒーをのみに行きました。** (カフェにコーヒーをのみにいきました。)
+
+Também aceito:
+
+* カフェにコーヒーをのみにいきました。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: カフェにコーヒーをのむに行きました。 · カフェにコーヒーをのむにいきました。
+
+Dicas: (1) のみます → のみ.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| カフェにコーヒーをのみに行きました。 | EXACT_MATCH |
+| カフェにコーヒーをのみにいきました | VALID_VARIANT |
+| カフェにコーヒーをのむに行きました。 | CONTEXT_MISMATCH |
+
+#### Avaliação: Leia o texto. O que o amigo veio fazer à noite?
+
+`ex-lesson-m3-24-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **assistir a um filme** · jantar · estudar · dormir
+
+Dicas: (1) Procure 来ました.
+
+
+## M3 · lição 25: Opinião (と思う)
+
+* Dar opinião com とおもいます.
+* Contar o que alguém disse com と言いました.
+
+### Situação: o que você acha?
+
+```text
+マリア：あしたもさむいとおもいますか。
+たなか：はい、さむいとおもいます。テレビでもさむくなると言いました。
+マリア：じゃあ、いえで日本ごをべんきょうするとおもいます。
+たなか：いいですね。日本ごはおもしろいとおもいます。
+```
+
+*Maria: Você acha que amanhã também vai fazer frio?<br>Tanaka: Acho que sim. Na TV também disseram que vai esfriar.<br>Maria: Então acho que vou estudar japonês em casa.<br>Tanaka: Boa. Acho o japonês interessante.*
+
+### Gramática: Opinião: [forma curta] とおもいます / と言いました
+
+**Forma:** [frase em forma curta] とおもいます (acho que…) · と言いました (disse que…).
+
+とおもいます dá uma opinião ou um palpite. と言いました repete o que alguém disse.
+
+**Quando usar:** Antes de と, use a forma curta: 行くとおもいます, たのしかったとおもいます. Com adjetivo な ou substantivo, use だ: ゆうめいだとおもいます.
+
+* あしたはさむいとおもいます (acho que amanhã vai fazer frio) × たなかさんはさむいと言いました (o Tanaka disse que está frio).
+* とおもいます também suaviza uma intenção: 行くとおもいます ≈ acho que vou.
+* Erro comum: 行きますとおもいます: antes de と vai a forma curta.
+* Erro comum: Esquecer o と: 行くおもいます.
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| あしたうみに行くとおもいます。 | あしたうみにいくとおもいます。 | Acho que vou à praia amanhã. |
+| テストはむずかしかったとおもいます。 | テストはむずかしかったとおもいます。 | Acho que a prova foi difícil. |
+| 先生はあしたテストがあると言いました。 | せんせいはあしたテストがあるといいました。 | O professor disse que amanhã tem prova. |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+| おもいます | おもいます | achar; pensar | Dicionário: おもう. O kanji é 思. |
+| 言います | いいます | dizer; falar | Dicionário: 言う (いう). Passado: 言いました. |
+| おもしろい | おもしろい | interessante; engraçado; legal |  |
+| むずかしい | むずかしい | difícil |  |
+| テスト | テスト | prova; teste |  |
+| としょかん | としょかん | biblioteca |  |
+
+### Kanji
+
+| Kanji | Significado | On | Kun | Palavras |
+|---|---|---|---|---|
+| 言 | dizer, palavra | ゲン、ゴン | い(う)、こと | 言います (いいます) |
+
+### Exercícios
+
+#### Guiado: Como se diz "Acho que vou à praia"?
+
+`ex-lesson-m3-25-guiado-01` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **うみに行くとおもいます。** · うみに行きますとおもいます。 · うみに行くおもいます。 · うみに行くつもりです。
+
+Dicas: (1) Forma curta + とおもいます.
+
+
+#### Guiado: たなかさんはさむいと言いました quer dizer…
+
+`ex-lesson-m3-25-guiado-02` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **O Tanaka disse que está frio.** · O Tanaka acha que está frio. · O Tanaka ficou com frio. · O Tanaka não gosta de frio.
+
+Dicas: (1) 言いました = disse.
+
+
+#### Sem apoio: Escreva em japonês: "Acho que vou comer no restaurante."
+
+`ex-lesson-m3-25-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **レストランで食べるとおもいます。** (レストランでたべるとおもいます。)
+
+Também aceito:
+
+* レストランでたべるとおもいます。 — Também está certo.
+* レストランで食べると思います。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: レストランで食べますとおもいます。 · レストランでたべますとおもいます。
+
+Dicas: (1) 食べる + とおもいます.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| レストランで食べるとおもいます。 | EXACT_MATCH |
+| レストランでたべるとおもいます | VALID_VARIANT |
+| レストランで食べると思います | VALID_VARIANT |
+| レストランで食べますとおもいます。 | CONTEXT_MISMATCH |
+
+#### Sem apoio: Escreva em japonês: "Acho que a prova de kanji foi difícil."
+
+`ex-lesson-m3-25-livre-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **かんじのテストはむずかしかったとおもいます。** (かんじのテストはむずかしかったとおもいます。)
+
+Também aceito:
+
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: かんじのテストはむずかしいでしたとおもいます。
+
+Dicas: (1) Passado curto: むずかしかった.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| かんじのテストはむずかしかったとおもいます。 | EXACT_MATCH |
+| かんじのテストはむずかしいでしたとおもいます。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Acho que vou estudar com os amigos."
+
+`ex-lesson-m3-25-producao-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **ともだちとべんきょうするとおもいます。** (ともだちとべんきょうするとおもいます。)
+
+Formas que não servem aqui: ともだちとべんきょうしますとおもいます。
+
+Dicas: (1) べんきょうする + とおもいます.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| ともだちとべんきょうするとおもいます。 | EXACT_MATCH |
+| ともだちとべんきょうしますとおもいます。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "A Yamada disse que foi à academia."
+
+`ex-lesson-m3-25-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **やまださんはジムに行ったと言いました。** (やまださんはジムにいったといいました。)
+
+Também aceito:
+
+* やまださんはジムにいったといいました。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: やまださんはジムに行きましたと言いました。 · やまださんはジムにいきましたといいました。
+
+Dicas: (1) 行った + と言いました.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| やまださんはジムに行ったと言いました。 | EXACT_MATCH |
+| やまださんはジムにいったといいました | VALID_VARIANT |
+| やまださんはジムに行きましたと言いました。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "O professor disse que vamos à biblioteca."
+
+`ex-lesson-m3-25-producao-03` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **先生はとしょかんに行くと言いました。** (せんせいはとしょかんにいくといいました。)
+
+Também aceito:
+
+* せんせいはとしょかんにいくといいました。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: 先生はとしょかんに行きますと言いました。
+
+Dicas: (1) 行く + と言いました.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 先生はとしょかんに行くと言いました。 | EXACT_MATCH |
+| せんせいはとしょかんにいくといいました | VALID_VARIANT |
+| 先生はとしょかんに行きますと言いました。 | CONTEXT_MISMATCH |
+
+#### Avaliação: Leia o diálogo. O que disseram na TV?
+
+`ex-lesson-m3-25-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **que vai esfriar** · que vai fazer calor · que amanhã tem prova · nada
+
+Dicas: (1) Procure と言いました.
+
+
+## M3 · lição 26: Intenção (つもり)
+
+* Dizer o que pretende fazer com つもりです.
+* Dizer o que pretendia ou não pretende fazer.
+
+### Situação: planos para o ano
+
+```text
+たなか：らいねん、なにをするつもりですか。
+マリア：日本にりゅうがくするつもりです。大学で日本ごをべんきょうします。
+たなか：いいですね。しごとは？
+マリア：しごとはやすみます。ブラジルにかえるつもりはありません。
+```
+
+*Tanaka: O que você pretende fazer no ano que vem?<br>Maria: Pretendo fazer intercâmbio no Japão. Vou estudar japonês na faculdade.<br>Tanaka: Que legal. E o trabalho?<br>Maria: Vou me afastar do trabalho. Não pretendo voltar ao Brasil.*
+
+### Gramática: Intenção: [dicionário] つもりです
+
+**Forma:** [verbo no dicionário] つもりです (pretendo) · つもりでした (pretendia) · つもりはありません (não pretendo).
+
+Diz um plano já decidido: 日本に行くつもりです = pretendo ir ao Japão.
+
+**Quando usar:** Para falar de si. No negativo, o は entra: 行くつもりはありません. Para soar menos direto, muitos japoneses dizem 行くとおもいます.
+
+* 行きたいです (quero ir) × 行くつもりです (pretendo ir: já decidi).
+* Erro comum: 行きますつもりです: use a forma de dicionário.
+* Erro comum: つもりがありません: no negativo use は.
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| 大学で日本ごをべんきょうするつもりです。 | だいがくでにほんごをべんきょうするつもりです。 | Pretendo estudar japonês na faculdade. |
+| ともだちとカフェに行くつもりでした。 | ともだちとカフェにいくつもりでした。 | Eu pretendia ir a um café com um amigo. |
+| きょうはしごとするつもりはありません。 | きょうはしごとするつもりはありません。 | Hoje não pretendo trabalhar. |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+| りゅうがく | りゅうがく | intercâmbio (estudar no exterior) | りゅうがくします = fazer intercâmbio. |
+| らいねん | らいねん | ano que vem |  |
+
+### Exercícios
+
+#### Guiado: Como se diz "Pretendo ir ao Japão"?
+
+`ex-lesson-m3-26-guiado-01` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **日本に行くつもりです。** · 日本に行きますつもりです。 · 日本に行ったつもりです。 · 日本に行くことがあります。
+
+Dicas: (1) Dicionário + つもりです.
+
+
+#### Guiado: Como se diz "Não pretendo trabalhar"?
+
+`ex-lesson-m3-26-guiado-02` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **しごとするつもりはありません。** · しごとしないつもりがあります。 · しごとするつもりがありません。 · しごとするつもりでした。
+
+Dicas: (1) No negativo: つもりはありません.
+
+
+#### Sem apoio: Escreva em japonês: "Pretendo estudar japonês na faculdade."
+
+`ex-lesson-m3-26-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **大学で日本ごをべんきょうするつもりです。** (だいがくでにほんごをべんきょうするつもりです。)
+
+Também aceito:
+
+* だいがくでにほんごをべんきょうするつもりです。 — Também está certo.
+* 大学で日本語をべんきょうするつもりです。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: 大学で日本ごをべんきょうしますつもりです。 · だいがくでにほんごをべんきょうしますつもりです。
+
+Dicas: (1) べんきょうする + つもりです.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 大学で日本ごをべんきょうするつもりです。 | EXACT_MATCH |
+| だいがくでにほんごをべんきょうするつもりです | VALID_VARIANT |
+| 大学で日本語をべんきょうするつもりです | VALID_VARIANT |
+| 大学で日本ごをべんきょうしますつもりです。 | CONTEXT_MISMATCH |
+
+#### Sem apoio: Escreva em japonês: "Eu pretendia ir ao café com um amigo."
+
+`ex-lesson-m3-26-livre-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **ともだちとカフェに行くつもりでした。** (ともだちとカフェにいくつもりでした。)
+
+Também aceito:
+
+* ともだちとカフェにいくつもりでした。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: ともだちとカフェに行ったつもりでした。 · ともだちとカフェにいったつもりでした。
+
+Dicas: (1) Passado: つもりでした.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| ともだちとカフェに行くつもりでした。 | EXACT_MATCH |
+| ともだちとカフェにいくつもりでした | VALID_VARIANT |
+| ともだちとカフェに行ったつもりでした。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Meu amigo pretende fazer intercâmbio."
+
+`ex-lesson-m3-26-producao-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **ともだちはりゅうがくするつもりです。** (ともだちはりゅうがくするつもりです。)
+
+Também aceito:
+
+* ともだちはりゅうがくをするつもりです。 — Também está certo.
+
+Formas que não servem aqui: ともだちはりゅうがくしますつもりです。
+
+Dicas: (1) りゅうがくする + つもりです.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| ともだちはりゅうがくするつもりです。 | EXACT_MATCH |
+| ともだちはりゅうがくをするつもりです | VALID_VARIANT |
+| ともだちはりゅうがくしますつもりです。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Não pretendo comer karaage." (karaage = からあげ)
+
+`ex-lesson-m3-26-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **からあげを食べるつもりはありません。** (からあげをたべるつもりはありません。)
+
+Também aceito:
+
+* からあげをたべるつもりはありません。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: からあげを食べるつもりがありません。 · からあげをたべるつもりがありません。
+
+Dicas: (1) つもりはありません.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| からあげを食べるつもりはありません。 | EXACT_MATCH |
+| からあげをたべるつもりはありません | VALID_VARIANT |
+| からあげを食べるつもりがありません。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Pretendo voltar para casa cedo."
+
+`ex-lesson-m3-26-producao-03` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **はやくいえにかえるつもりです。** (はやくいえにかえるつもりです。)
+
+Também aceito:
+
+* いえにはやくかえるつもりです。 — Também está certo.
+
+Formas que não servem aqui: はやくいえにかえりますつもりです。
+
+Dicas: (1) かえる + つもりです.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| はやくいえにかえるつもりです。 | EXACT_MATCH |
+| いえにはやくかえるつもりです | VALID_VARIANT |
+| はやくいえにかえりますつもりです。 | CONTEXT_MISMATCH |
+
+#### Avaliação: Leia o diálogo. O que a Maria pretende fazer?
+
+`ex-lesson-m3-26-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **intercâmbio no Japão** · trabalhar no Brasil · voltar ao Brasil · viajar com o Tanaka
+
+Dicas: (1) Procure つもり.
+
+
+## M3 · lição 27: Listagem (たり)
+
+* Listar ações como exemplo com 〜たり〜たりします.
+
+### Leitura: o fim de semana
+
+```text
+どようびはともだちとうみに行きました。うみでおよいだり、ごはんを食べたりしました。にちようびはいえでおんがくをきいたり、本をよんだりしました。
+```
+
+*No sábado fui à praia com amigos. Na praia nadamos, comemos etc. No domingo, em casa, ouvi música, li livros etc.*
+
+### Gramática: Listar ações: 〜たり〜たりします
+
+**Forma:** [forma た] り、[forma た] りします. Ex.: 食べたり、のんだりしました.
+
+Lista algumas ações como exemplo, com a ideia de "e outras coisas". O tempo da frase fica no します do fim.
+
+**Quando usar:** Também com uma ação só: りょうりをしたりしました (cozinhei, entre outras coisas). Com たい: 行ったりしたいです.
+
+* 食べて、のみました (sequência: comi e depois bebi) × 食べたり、のんだりしました (comi, bebi etc., sem ordem).
+* Erro comum: Esquecer o します no fim: 食べたり、のんだり.
+* Erro comum: Pôr o passado no たり: 食べましたり.
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| レストランで食べたり、のんだりしました。 | レストランでたべたり、のんだりしました。 | No restaurante comemos, bebemos etc. |
+| きのうは本をよんだり、べんきょうしたりしました。 | きのうはほんをよんだり、べんきょうしたりしました。 | Ontem li livros, estudei etc. |
+| おんがくをきいたりしました。 | おんがくをきいたりしました。 | Ouvi música, entre outras coisas. |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+| りょうり | りょうり | comida; cozinhar | りょうりします = cozinhar. |
+| おんがく | おんがく | música |  |
+| ききます | ききます | ouvir; escutar; perguntar | Dicionário: きく. Forma て: きいて. Perguntar a alguém: 先生にききます. |
+| にちようび | にちようび | domingo |  |
+
+### Exercícios
+
+#### Guiado: Qual frase lista ações "e outras coisas"?
+
+`ex-lesson-m3-27-guiado-01` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **食べたり、のんだりしました。** · 食べて、のみました。 · 食べたり、のんだり。 · 食べましたり、のみましたりしました。
+
+Dicas: (1) たり、たりします.
+
+
+#### Guiado: Escreva a forma たり de よむ.
+
+`ex-lesson-m3-27-guiado-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **よんだり** (よんだり)
+
+Formas que não servem aqui: よみたり · よむたり
+
+Dicas: (1) Forma た + り: よんだ + り.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| よんだり | EXACT_MATCH |
+| よみたり | CONTEXT_MISMATCH |
+
+#### Sem apoio: Escreva em japonês: "Hoje estudei, tomei café etc."
+
+`ex-lesson-m3-27-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **きょうはべんきょうしたり、コーヒーをのんだりしました。** (きょうはべんきょうしたり、コーヒーをのんだりしました。)
+
+Também aceito:
+
+* きょうはべんきょうしたりコーヒーをのんだりしました。 — Também está certo.
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: きょうはべんきょうしたり、コーヒーをのんだり。
+
+Dicas: (1) Termine com しました.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| きょうはべんきょうしたり、コーヒーをのんだりしました。 | EXACT_MATCH |
+| きょうはべんきょうしたり、コーヒーをのんだり。 | CONTEXT_MISMATCH |
+
+#### Sem apoio: Escreva em japonês: "Limpei o quarto, entre outras coisas."
+
+`ex-lesson-m3-27-livre-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **へやをそうじしたりしました。** (へやをそうじしたりしました。)
+
+Formas que não servem aqui: へやをそうじしましたりしました。
+
+Dicas: (1) Uma ação só também vale.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| へやをそうじしたりしました。 | EXACT_MATCH |
+| へやをそうじしましたりしました。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Ontem encontrei amigos, conversamos etc."
+
+`ex-lesson-m3-27-producao-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **きのうはともだちにあったり、はなしたりしました。** (きのうはともだちにあったり、はなしたりしました。)
+
+Também aceito:
+
+* きのうはともだちにあったりはなしたりしました。 — Também está certo.
+* きのうはともだちに会ったり、話したりしました。 — Também está certo.
+* きのうはともだちに会ったり話したりしました。 — Também está certo.
+
+Formas que não servem aqui: きのうはともだちにあったり、はなしたり。
+
+Dicas: (1) あう → あった, はなす → はなした.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| きのうはともだちにあったり、はなしたりしました。 | EXACT_MATCH |
+| きのうはともだちに会ったり、話したりしました | VALID_VARIANT |
+| きのうはともだちにあったり、はなしたり。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Ouvi música, entre outras coisas."
+
+`ex-lesson-m3-27-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **おんがくをきいたりしました。** (おんがくをきいたりしました。)
+
+Formas que não servem aqui: おんがくをきくたりしました。
+
+Dicas: (1) きく → きいた.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| おんがくをきいたりしました。 | EXACT_MATCH |
+| おんがくをきくたりしました。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Quero ir ao Japão, entre outras coisas."
+
+`ex-lesson-m3-27-producao-03` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **日本に行ったりしたいです。** (にほんにいったりしたいです。)
+
+Também aceito:
+
+* にほんにいったりしたいです。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: 日本に行ったりしました。 · にほんにいったりしました。
+
+Dicas: (1) したい = quero fazer.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 日本に行ったりしたいです。 | EXACT_MATCH |
+| にほんにいったりしたいです | VALID_VARIANT |
+| 日本に行ったりしました。 | CONTEXT_MISMATCH |
+
+#### Avaliação: Leia o texto. O que fizeram na praia?
+
+`ex-lesson-m3-27-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **nadaram e comeram** · leram livros · ouviram música · dormiram
+
+Dicas: (1) Procure たり.
+
+
+## M3 · lição 28: Quando (とき)
+
+* Dizer quando algo acontece com とき.
+* Escolher entre dicionário e forma た antes de とき.
+
+### Leitura: quando…
+
+```text
+わたしはしごとに行くとき、でんしゃでおんがくをききます。さむいとき、カフェでコーヒーをのみます。日本にりょこうしたときは、とてもたのしかったです。
+```
+
+*Quando vou ao trabalho, ouço música no trem. Quando está frio, tomo café num café. Quando viajei para o Japão, foi muito divertido.*
+
+### Gramática: Quando: [forma curta] とき
+
+**Forma:** [forma curta] とき、[frase]. Adjetivo い: さむいとき. Adjetivo な: げんきなとき. Substantivo: 学生のとき.
+
+とき = "quando, na hora em que". Muitas vezes vem com は: うみに行ったときは….
+
+**Quando usar:** Dicionário antes de とき: a ação ainda não terminou (行くとき = na ida). Forma た: já terminou (行ったとき = quando estive lá).
+
+* 日本に行くとき、かばんをかいました (comprei antes de ir) × 日本に行ったとき、かばんをかいました (comprei lá).
+* Erro comum: Usar a forma ます: 行きますとき.
+* Erro comum: Esquecer o の com substantivo: 学生とき.
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| すしを食べるとき、おちゃをのみます。 | すしをたべるとき、おちゃをのみます。 | Quando como sushi, tomo chá. |
+| うみに行ったときは、たのしかったです。 | うみにいったときは、たのしかったです。 | Quando fui à praia, foi divertido. |
+| さむいとき、おちゃをのみます。 | さむいとき、おちゃをのみます。 | Quando está frio, tomo chá. |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+
+### Exercícios
+
+#### Guiado: Como se diz "Quando fui ao Japão, fui a Tóquio"?
+
+`ex-lesson-m3-28-guiado-01` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **日本に行ったとき、とうきょうに行きました。** · 日本に行ったから、とうきょうに行きました。 · 日本に行きますとき、とうきょうに行きました。 · 日本に行くと、とうきょうに行きました。
+
+Dicas: (1) Forma curta + とき.
+
+
+#### Guiado: Com substantivo, como fica "quando eu era estudante"?
+
+`ex-lesson-m3-28-guiado-02` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **学生のとき** · 学生とき · 学生なとき · 学生だとき
+
+Dicas: (1) Substantivo + の + とき.
+
+
+#### Sem apoio: Escreva em japonês: "Quando vou ao trabalho, ouço música."
+
+`ex-lesson-m3-28-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **しごとに行くとき、おんがくをききます。** (しごとにいくとき、おんがくをききます。)
+
+Também aceito:
+
+* しごとに行くときおんがくをききます。 — Também está certo.
+* しごとにいくとき、おんがくをききます。 — Também está certo.
+* しごとにいくときおんがくをききます。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: しごとに行きますとき、おんがくをききます。 · しごとにいきますとき、おんがくをききます。
+
+Dicas: (1) 行く + とき.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| しごとに行くとき、おんがくをききます。 | EXACT_MATCH |
+| しごとにいくとき、おんがくをききます | VALID_VARIANT |
+| しごとに行きますとき、おんがくをききます。 | CONTEXT_MISMATCH |
+
+#### Sem apoio: Escreva em japonês: "Quando está frio, tomo chá."
+
+`ex-lesson-m3-28-livre-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **さむいとき、おちゃをのみます。** (さむいとき、おちゃをのみます。)
+
+Também aceito:
+
+* さむいときおちゃをのみます。 — Também está certo.
+
+Formas que não servem aqui: さむいですとき、おちゃをのみます。
+
+Dicas: (1) Adjetivo い + とき.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| さむいとき、おちゃをのみます。 | EXACT_MATCH |
+| さむいですとき、おちゃをのみます。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Quando viajei para o Japão, fui a Tóquio." (Tóquio = とうきょう)
+
+`ex-lesson-m3-28-producao-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **日本にりょこうしたとき、とうきょうに行きました。** (にほんにりょこうしたとき、とうきょうにいきました。)
+
+Também aceito:
+
+* 日本にりょこうしたときとうきょうに行きました。 — Também está certo.
+* にほんにりょこうしたとき、とうきょうにいきました。 — Também está certo.
+* にほんにりょこうしたときとうきょうにいきました。 — Também está certo.
+* 日本にりょこうしたときは、とうきょうに行きました。 — Também está certo.
+* 日本にりょこうしたときはとうきょうに行きました。 — Também está certo.
+* にほんにりょこうしたときは、とうきょうにいきました。 — Também está certo.
+* にほんにりょこうしたときはとうきょうにいきました。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: 日本にりょこうしますとき、とうきょうに行きました。
+
+Dicas: (1) Já tinha ido: forma た + とき.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 日本にりょこうしたとき、とうきょうに行きました。 | EXACT_MATCH |
+| にほんにりょこうしたとき、とうきょうにいきました | VALID_VARIANT |
+| 日本にりょこうしたときは、とうきょうに行きました | VALID_VARIANT |
+| にほんにりょこうしたときは、とうきょうにいきました | VALID_VARIANT |
+| 日本にりょこうしますとき、とうきょうに行きました。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Quando estou indo para o trabalho, assisto anime."
+
+`ex-lesson-m3-28-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **しごとに行っているとき、アニメを見ます。** (しごとにいっているとき、アニメをみます。)
+
+Também aceito:
+
+* しごとに行っているときアニメを見ます。 — Também está certo.
+* しごとにいっているとき、アニメをみます。 — Também está certo.
+* しごとにいっているときアニメをみます。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: しごとに行っていますとき、アニメを見ます。
+
+Dicas: (1) 行っている + とき.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| しごとに行っているとき、アニメを見ます。 | EXACT_MATCH |
+| しごとにいっているとき、アニメをみます | VALID_VARIANT |
+| しごとに行っていますとき、アニメを見ます。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Quando estou ocupado, não faço exercício."
+
+`ex-lesson-m3-28-producao-03` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **いそがしいとき、うんどうしません。** (いそがしいとき、うんどうしません。)
+
+Também aceito:
+
+* いそがしいときうんどうしません。 — Também está certo.
+* いそがしいとき、うんどうをしません。 — Também está certo.
+* いそがしいときうんどうをしません。 — Também está certo.
+
+Formas que não servem aqui: いそがしいですとき、うんどうしません。
+
+Dicas: (1) いそがしい + とき.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| いそがしいとき、うんどうしません。 | EXACT_MATCH |
+| いそがしいとき、うんどうをしません | VALID_VARIANT |
+| いそがしいですとき、うんどうしません。 | CONTEXT_MISMATCH |
+
+#### Avaliação: Leia o texto. O que a pessoa faz no trem?
+
+`ex-lesson-m3-28-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **ouve música** · lê livros · dorme · toma café
+
+Dicas: (1) Procure でんしゃで.
+
+
+## M3 · lição 29: Precisar (ひつよう)
+
+* Dizer o que precisa fazer com ひつようがあります.
+* Dizer o que não precisa fazer com ひつようはありません.
+
+### Situação: preciso…
+
+```text
+マリア：あした、いっしょにこうえんに行きませんか。
+たなか：すみません。あしたはぎんこうに行くひつようがあります。
+マリア：あさってはどうですか。
+たなか：あさってはだいじょうぶです。しごとに行くひつようはありません。
+```
+
+*Maria: Amanhã, não quer ir comigo ao parque?<br>Tanaka: Desculpe. Amanhã preciso ir ao banco.<br>Maria: E depois de amanhã?<br>Tanaka: Depois de amanhã está tudo bem. Não preciso ir ao trabalho.*
+
+### Gramática: Precisar: [dicionário] ひつようがあります
+
+**Forma:** [verbo no dicionário] ひつようがあります (preciso) · ひつようがありました (precisava) · ひつようはありません (não preciso).
+
+ひつよう = necessidade. "Existe a necessidade de estudar" = preciso estudar.
+
+**Quando usar:** No negativo, は no lugar de が: 行くひつようはありません.
+
+* べんきょうするひつようがあります (preciso estudar) × べんきょうしたほうがいいです (é melhor estudar: conselho).
+* Erro comum: べんきょうしますひつよう: use a forma de dicionário.
+* Erro comum: ひつようがありません: no negativo prefira は.
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| 日本ごをべんきょうするひつようがあります。 | にほんごをべんきょうするひつようがあります。 | Preciso estudar japonês. |
+| きのういえでしごとするひつようがありました。 | きのういえでしごとするひつようがありました。 | Ontem eu precisava trabalhar de casa. |
+| あしたは学校に行くひつようはありません。 | あしたはがっこうにいくひつようはありません。 | Amanhã não preciso ir à escola. |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+| ひつよう | ひつよう | necessidade; necessário |  |
+| ならいます | ならいます | aprender (com alguém) | Dicionário: ならう. Negativo: ならわない. |
+| あさって | あさって | depois de amanhã |  |
+| だいじょうぶ | だいじょうぶ | tudo bem; sem problema |  |
+| すみません | すみません | desculpe; com licença |  |
+
+### Exercícios
+
+#### Guiado: Como se diz "Preciso estudar japonês"?
+
+`ex-lesson-m3-29-guiado-01` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **日本ごをべんきょうするひつようがあります。** · 日本ごをべんきょうすることがあります。 · 日本ごをべんきょうするつもりです。 · 日本ごをべんきょうしたほうがいいです。
+
+Dicas: (1) Dicionário + ひつようがあります.
+
+
+#### Guiado: Como se diz "Não preciso ir"?
+
+`ex-lesson-m3-29-guiado-02` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **行くひつようはありません。** · 行かないひつようがあります。 · 行くひつようがないです。 · 行きますひつようはありません。
+
+Dicas: (1) No negativo: は.
+
+
+#### Sem apoio: Escreva em japonês: "Preciso fazer exercício."
+
+`ex-lesson-m3-29-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **うんどうするひつようがあります。** (うんどうするひつようがあります。)
+
+Também aceito:
+
+* うんどうをするひつようがあります。 — Também está certo.
+
+Formas que não servem aqui: うんどうしますひつようがあります。
+
+Dicas: (1) うんどうする + ひつようがあります.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| うんどうするひつようがあります。 | EXACT_MATCH |
+| うんどうをするひつようがあります | VALID_VARIANT |
+| うんどうしますひつようがあります。 | CONTEXT_MISMATCH |
+
+#### Sem apoio: Escreva em japonês: "Amanhã preciso acordar cedo."
+
+`ex-lesson-m3-29-livre-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **あしたははやくおきるひつようがあります。** (あしたははやくおきるひつようがあります。)
+
+Também aceito:
+
+* あしたはやくおきるひつようがあります。 — Também está certo.
+
+Formas que não servem aqui: あしたははやくおきますひつようがあります。
+
+Dicas: (1) おきる + ひつようがあります.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| あしたははやくおきるひつようがあります。 | EXACT_MATCH |
+| あしたはやくおきるひつようがあります | VALID_VARIANT |
+| あしたははやくおきますひつようがあります。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Não preciso ir de carro à academia."
+
+`ex-lesson-m3-29-producao-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **ジムにくるまで行くひつようはありません。** (ジムにくるまでいくひつようはありません。)
+
+Também aceito:
+
+* ジムにくるまでいくひつようはありません。 — Também está certo.
+* くるまでジムに行くひつようはありません。 — Também está certo.
+* くるまでジムにいくひつようはありません。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: ジムにくるまで行くひつようがあります。 · ジムにくるまでいくひつようがあります。
+
+Dicas: (1) Negativo: ひつようはありません.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| ジムにくるまで行くひつようはありません。 | EXACT_MATCH |
+| ジムにくるまでいくひつようはありません | VALID_VARIANT |
+| くるまでジムに行くひつようはありません | VALID_VARIANT |
+| くるまでジムにいくひつようはありません | VALID_VARIANT |
+| ジムにくるまで行くひつようがあります。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Eu precisava perguntar ao professor."
+
+`ex-lesson-m3-29-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **先生にきくひつようがありました。** (せんせいにきくひつようがありました。)
+
+Também aceito:
+
+* せんせいにきくひつようがありました。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: 先生にききますひつようがありました。
+
+Dicas: (1) Perguntar a alguém: に + きく. (2) Passado: ありました.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 先生にきくひつようがありました。 | EXACT_MATCH |
+| せんせいにきくひつようがありました | VALID_VARIANT |
+| 先生にききますひつようがありました。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Hoje preciso fazer a lição de casa."
+
+`ex-lesson-m3-29-producao-03` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **きょうはしゅくだいをするひつようがあります。** (きょうはしゅくだいをするひつようがあります。)
+
+Formas que não servem aqui: きょうはしゅくだいをしますひつようがあります。
+
+Dicas: (1) しゅくだいをする.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| きょうはしゅくだいをするひつようがあります。 | EXACT_MATCH |
+| きょうはしゅくだいをしますひつようがあります。 | CONTEXT_MISMATCH |
+
+#### Avaliação: Leia o diálogo. Aonde o Tanaka precisa ir amanhã?
+
+`ex-lesson-m3-29-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **ao banco** · ao trabalho · ao parque · à escola
+
+Dicas: (1) Procure ひつよう.
+
+
+## M3 · lição 30: Oração adjetiva
+
+* Descrever um substantivo com uma frase antes dele.
+* Usar が dentro da oração e な com adjetivo な.
+
+### Leitura: as pessoas da foto
+
+```text
+すしを食べている人はたなかさんです。たなかさんはきのう日本から来た人です。となりにいる人はすずきさんです。すずきさんはねこがすきな人です。
+```
+
+*A pessoa que está comendo sushi é o Tanaka. O Tanaka é a pessoa que veio do Japão ontem. A pessoa que está ao lado é a Suzuki. A Suzuki é uma pessoa que gosta de gatos.*
+
+### Gramática: Oração adjetiva: [forma curta] + substantivo
+
+**Forma:** [frase em forma curta] [substantivo]. Ex.: きのう食べた + ケーキ = o bolo que comi ontem.
+
+Em japonês, a descrição vem sempre antes do substantivo. Não existe palavra para "que": a frase curta encosta no substantivo.
+
+**Quando usar:** Na oração, o sujeito leva が (não は): ともだちがよんでいた本. Adjetivo な leva な: ラーメンがすきな人.
+
+* ケーキをきのう食べました (frase) × きのう食べたケーキ (o bolo que comi ontem).
+* いまよんでいる本 = o livro que estou lendo agora.
+* Erro comum: Pôr a descrição depois: ケーキきのう食べた.
+* Erro comum: Usar a forma ます: 食べましたケーキ.
+* Erro comum: Usar は dentro da oração: ともだちはよんでいた本.
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| きのう食べたケーキはおいしかったです。 | きのうたべたケーキはおいしかったです。 | O bolo que comi ontem estava gostoso. |
+| いまよんでいる本はおもしろいです。 | いまよんでいるほんはおもしろいです。 | O livro que estou lendo agora é interessante. |
+| ねこがすきな人はだれですか。 | ねこがすきなひとはだれですか。 | Quem é a pessoa que gosta de gatos? |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+| ケーキ | ケーキ | bolo |  |
+| 人 | ひと | pessoa | Sozinho, 人 se lê ひと. |
+
+### Exercícios
+
+#### Guiado: Como se diz "o bolo que comi ontem"?
+
+`ex-lesson-m3-30-guiado-01` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **きのう食べたケーキ** · ケーキきのう食べた · きのう食べましたケーキ · きのう食べたのケーキ
+
+Dicas: (1) A descrição vem antes do substantivo.
+
+
+#### Guiado: Como se diz "a pessoa que gosta de gatos"?
+
+`ex-lesson-m3-30-guiado-02` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **ねこがすきな人** · ねこがすき人 · ねこはすきな人 · 人ねこがすき
+
+Dicas: (1) すき é adjetivo な.
+
+
+#### Sem apoio: Escreva em japonês: "O bolo que comi ontem estava gostoso."
+
+`ex-lesson-m3-30-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **きのう食べたケーキはおいしかったです。** (きのうたべたケーキはおいしかったです。)
+
+Também aceito:
+
+* きのうたべたケーキはおいしかったです。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: きのう食べましたケーキはおいしかったです。 · きのうたべましたケーキはおいしかったです。
+
+Dicas: (1) きのう食べた + ケーキ.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| きのう食べたケーキはおいしかったです。 | EXACT_MATCH |
+| きのうたべたケーキはおいしかったです | VALID_VARIANT |
+| きのう食べましたケーキはおいしかったです。 | CONTEXT_MISMATCH |
+
+#### Sem apoio: Escreva em japonês: "O livro que estou lendo agora é interessante."
+
+`ex-lesson-m3-30-livre-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **いまよんでいる本はおもしろいです。** (いまよんでいるほんはおもしろいです。)
+
+Também aceito:
+
+* いまよんでいるほんはおもしろいです。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: いまよんでいます本はおもしろいです。 · いまよんでいますほんはおもしろいです。
+
+Dicas: (1) よんでいる + 本.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| いまよんでいる本はおもしろいです。 | EXACT_MATCH |
+| いまよんでいるほんはおもしろいです | VALID_VARIANT |
+| いまよんでいます本はおもしろいです。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "A Suzuki é uma pessoa que gosta de gatos."
+
+`ex-lesson-m3-30-producao-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **すずきさんはねこがすきな人です。** (すずきさんはねこがすきなひとです。)
+
+Também aceito:
+
+* すずきさんはねこがすきなひとです。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: すずきさんはねこがすき人です。 · すずきさんはねこがすきひとです。
+
+Dicas: (1) すき + な + 人.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| すずきさんはねこがすきな人です。 | EXACT_MATCH |
+| すずきさんはねこがすきなひとです | VALID_VARIANT |
+| すずきさんはねこがすき人です。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Comprei o livro que o amigo estava lendo."
+
+`ex-lesson-m3-30-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **ともだちがよんでいた本をかいました。** (ともだちがよんでいたほんをかいました。)
+
+Também aceito:
+
+* ともだちがよんでいたほんをかいました。 — Também está certo.
+* ともだちがよんでいた本を買いました。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: ともだちはよんでいた本をかいました。 · ともだちはよんでいたほんをかいました。
+
+Dicas: (1) Dentro da oração, o sujeito leva が.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| ともだちがよんでいた本をかいました。 | EXACT_MATCH |
+| ともだちがよんでいたほんをかいました | VALID_VARIANT |
+| ともだちがよんでいた本を買いました | VALID_VARIANT |
+| ともだちはよんでいた本をかいました。 | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "A lição de casa que fiz na escola estava difícil."
+
+`ex-lesson-m3-30-producao-03` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **がっこうでしたしゅくだいはむずかしかったです。** (がっこうでしたしゅくだいはむずかしかったです。)
+
+Também aceito:
+
+* 学校でしたしゅくだいはむずかしかったです。 — Também está certo.
+* がっこうでやったしゅくだいはむずかしかったです。 — Também está certo.
+
+Formas que não servem aqui: がっこうでしましたしゅくだいはむずかしかったです。
+
+Dicas: (1) がっこうでした + しゅくだい.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| がっこうでしたしゅくだいはむずかしかったです。 | EXACT_MATCH |
+| 学校でしたしゅくだいはむずかしかったです | VALID_VARIANT |
+| がっこうでやったしゅくだいはむずかしかったです | VALID_VARIANT |
+| がっこうでしましたしゅくだいはむずかしかったです。 | CONTEXT_MISMATCH |
+
+#### Avaliação: Leia o texto. Quem é a pessoa que gosta de gatos?
+
+`ex-lesson-m3-30-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **a Suzuki** · o Tanaka · a Maria · não diz
+
+Dicas: (1) Procure ねこ.
+
+
 ## Miniprova: lições 1, 2 e あります/います
 
 Mínimo interno: 70% por seção. Miniprova interna do Michi. O mínimo de 70% por seção é uma regra do curso, não uma nota do JLPT.
@@ -5601,5 +7435,796 @@ Formas que não servem aqui: バスはちかてつよりはやいです。
 `ex-exam-m2-final-prova-26` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
 
 Opções: **trabalhoso, mas divertido** · fácil · chato · impossível
+
+
+## Prova 3.1: tópicos 21 a 25
+
+Mínimo interno: 70% por seção. Prova interna do Michi, no formato da prova de revisão 3.1 da apostila 3. O mínimo de 70% por parte é uma regra do curso, não uma nota do JLPT.
+
+### Parte 1: múltipla escolha (4 min)
+
+#### Prova: Qual estrutura diz que você já viveu uma experiência?
+
+`ex-exam-m3-1-prova-01` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **たことがあります** · たほうがいいです · とおもいます · になります
+
+
+#### Prova: Como se diz "É melhor ir de trem"?
+
+`ex-exam-m3-1-prova-02` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **でんしゃで行ったほうがいいです。** · でんしゃで行ったことがあります。 · でんしゃに行きに行きます。 · でんしゃで行くとおもいます。
+
+
+#### Prova: Qual frase diz "Ficou famoso"?
+
+`ex-exam-m3-1-prova-03` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **ゆうめいになりました。** · ゆうめいくなりました。 · ゆうめいでした。 · ゆうめいになります。
+
+
+#### Prova: Como se diz "Fui ao banco trabalhar"?
+
+`ex-exam-m3-1-prova-04` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **ぎんこうにしごとしに行きました。** · ぎんこうでしごとしに行きました。 · ぎんこうにしごとするに行きました。 · ぎんこうをしごとしに行きました。
+
+
+#### Prova: Qual frase dá uma opinião?
+
+`ex-exam-m3-1-prova-05` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **日本ごはおもしろいとおもいます。** · 日本ごをべんきょうしたことがあります。 · 日本ごはおもしろくなりました。 · 日本ごをべんきょうしに行きます。
+
+
+### Parte 2: verdadeiro ou falso (3 min)
+
+#### Prova: Verdadeiro ou falso? ことがありません quer dizer "nunca fiz".
+
+`ex-exam-m3-1-prova-06` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **Verdadeiro** · Falso
+
+
+#### Prova: Verdadeiro ou falso? O passado de ほうがいいです é ほうがいいでした.
+
+`ex-exam-m3-1-prova-07` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **Falso** · Verdadeiro
+
+
+#### Prova: Verdadeiro ou falso? Com adjetivo な, なる vem depois de に: きれいになります.
+
+`ex-exam-m3-1-prova-08` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **Verdadeiro** · Falso
+
+
+#### Prova: Verdadeiro ou falso? Em 食べに行きます, o verbo antes de に fica no radical.
+
+`ex-exam-m3-1-prova-09` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **Verdadeiro** · Falso
+
+
+#### Prova: Verdadeiro ou falso? と言いました dá a opinião de quem fala.
+
+`ex-exam-m3-1-prova-10` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **Falso** · Verdadeiro
+
+
+### Parte 3: complete com a forma certa (7 min)
+
+#### Prova: Complete com a forma certa da palavra entre parênteses. (Já assisti a doramas.)
+
+`ex-exam-m3-1-prova-11` · JP_PRODUCTION · habilidade PRODUCTION
+
+Enunciado: ドラマを（見る）。
+
+Resposta de referência: **みたことがあります** (みたことがあります)
+
+Também aceito:
+
+* 見たことがあります — Com kanji também está certo.
+
+Formas que não servem aqui: みることがあります · みました
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| みたことがあります | EXACT_MATCH |
+| 見たことがあります | VALID_VARIANT |
+| みることがあります | CONTEXT_MISMATCH |
+
+#### Prova: Complete com a forma certa da palavra entre parênteses. (Ficou corrido.)
+
+`ex-exam-m3-1-prova-12` · JP_PRODUCTION · habilidade PRODUCTION
+
+Enunciado: （いそがしい）。
+
+Resposta de referência: **いそがしくなりました** (いそがしくなりました)
+
+Formas que não servem aqui: いそがしいになりました · いそがしかったです
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| いそがしくなりました | EXACT_MATCH |
+| いそがしいになりました | CONTEXT_MISMATCH |
+
+#### Prova: Complete com a forma certa da palavra entre parênteses. (É melhor comer legumes.)
+
+`ex-exam-m3-1-prova-13` · JP_PRODUCTION · habilidade PRODUCTION
+
+Enunciado: やさいを（食べる）。
+
+Resposta de referência: **たべたほうがいいです** (たべたほうがいいです)
+
+Também aceito:
+
+* 食べたほうがいいです — Com kanji também está certo.
+
+Formas que não servem aqui: たべるほうがよかったです · たべたことがあります
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| たべたほうがいいです | EXACT_MATCH |
+| 食べたほうがいいです | VALID_VARIANT |
+| たべるほうがよかったです | CONTEXT_MISMATCH |
+
+#### Prova: Complete com a forma certa da palavra entre parênteses. (Fui à biblioteca estudar.)
+
+`ex-exam-m3-1-prova-14` · JP_PRODUCTION · habilidade PRODUCTION
+
+Enunciado: としょかんに（べんきょうする）。
+
+Resposta de referência: **べんきょうしにいきました** (べんきょうしにいきました)
+
+Também aceito:
+
+* べんきょうしに行きました — Com kanji também está certo.
+
+Formas que não servem aqui: べんきょうするにいきました · べんきょうしていきました
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| べんきょうしにいきました | EXACT_MATCH |
+| べんきょうしに行きました | VALID_VARIANT |
+| べんきょうするにいきました | CONTEXT_MISMATCH |
+
+#### Prova: Complete com a forma certa da palavra entre parênteses. (Acho que amanhã vai fazer frio.)
+
+`ex-exam-m3-1-prova-15` · JP_PRODUCTION · habilidade PRODUCTION
+
+Enunciado: あしたは（さむい）。
+
+Resposta de referência: **さむいとおもいます** (さむいとおもいます)
+
+Também aceito:
+
+* さむいと思います — Com kanji também está certo.
+
+Formas que não servem aqui: さむいですとおもいます · さむくなりました
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| さむいとおもいます | EXACT_MATCH |
+| さむいと思います | VALID_VARIANT |
+| さむいですとおもいます | CONTEXT_MISMATCH |
+
+### Parte 4: tradução (16 min)
+
+#### Prova: Traduza: "Já fui à praia com a minha família."
+
+`ex-exam-m3-1-prova-16` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **かぞくとうみに行ったことがあります。** (かぞくとうみにいったことがあります。)
+
+Também aceito:
+
+* かぞくとうみにいったことがあります。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: かぞくとうみに行くことがあります。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| かぞくとうみに行ったことがあります。 | EXACT_MATCH |
+| かぞくとうみにいったことがあります | VALID_VARIANT |
+| かぞくとうみに行くことがあります。 | CONTEXT_MISMATCH |
+
+#### Prova: Traduza: "Era melhor ter estudado ontem."
+
+`ex-exam-m3-1-prova-17` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **きのうべんきょうしたほうがよかったです。** (きのうべんきょうしたほうがよかったです。)
+
+Formas que não servem aqui: きのうべんきょうしたほうがいいです。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| きのうべんきょうしたほうがよかったです。 | EXACT_MATCH |
+| きのうべんきょうしたほうがいいです。 | CONTEXT_MISMATCH |
+
+#### Prova: Traduza: "O meu quarto ficou limpo."
+
+`ex-exam-m3-1-prova-18` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **わたしのへやはきれいになりました。** (わたしのへやはきれいになりました。)
+
+Também aceito:
+
+* へやはきれいになりました。 — Também está certo.
+
+Formas que não servem aqui: わたしのへやはきれくなりました。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| わたしのへやはきれいになりました。 | EXACT_MATCH |
+| へやはきれいになりました | VALID_VARIANT |
+| わたしのへやはきれくなりました。 | CONTEXT_MISMATCH |
+
+#### Prova: Traduza: "Fui ao parque fazer exercício."
+
+`ex-exam-m3-1-prova-19` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **こうえんにうんどうしに行きました。** (こうえんにうんどうしにいきました。)
+
+Também aceito:
+
+* こうえんにうんどうしにいきました。 — Também está certo.
+* こうえんにうんどうに行きました。 — Também está certo.
+* こうえんにうんどうにいきました。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: こうえんにうんどうするに行きました。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| こうえんにうんどうしに行きました。 | EXACT_MATCH |
+| こうえんにうんどうしにいきました | VALID_VARIANT |
+| こうえんにうんどうに行きました | VALID_VARIANT |
+| こうえんにうんどうにいきました | VALID_VARIANT |
+| こうえんにうんどうするに行きました。 | CONTEXT_MISMATCH |
+
+#### Prova: Traduza: "O amigo veio em casa jantar."
+
+`ex-exam-m3-1-prova-20` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **ともだちはいえにばんごはんを食べに来ました。** (ともだちはいえにばんごはんをたべにきました。)
+
+Também aceito:
+
+* ともだちはいえにばんごはんをたべにきました。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: ともだちはいえにばんごはんを食べるに来ました。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| ともだちはいえにばんごはんを食べに来ました。 | EXACT_MATCH |
+| ともだちはいえにばんごはんをたべにきました | VALID_VARIANT |
+| ともだちはいえにばんごはんを食べるに来ました。 | CONTEXT_MISMATCH |
+
+#### Prova: Traduza: "Acho que hoje vou ao banco."
+
+`ex-exam-m3-1-prova-21` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **きょうはぎんこうに行くとおもいます。** (きょうはぎんこうにいくとおもいます。)
+
+Também aceito:
+
+* きょうはぎんこうにいくとおもいます。 — Também está certo.
+* きょうはぎんこうに行くと思います。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: きょうはぎんこうに行きますとおもいます。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| きょうはぎんこうに行くとおもいます。 | EXACT_MATCH |
+| きょうはぎんこうにいくとおもいます | VALID_VARIANT |
+| きょうはぎんこうに行くと思います | VALID_VARIANT |
+| きょうはぎんこうに行きますとおもいます。 | CONTEXT_MISMATCH |
+
+#### Prova: Traduza: "O professor disse que amanhã tem prova."
+
+`ex-exam-m3-1-prova-22` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **先生はあしたテストがあると言いました。** (せんせいはあしたテストがあるといいました。)
+
+Também aceito:
+
+* せんせいはあしたテストがあるといいました。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: 先生はあしたテストがありますと言いました。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 先生はあしたテストがあると言いました。 | EXACT_MATCH |
+| せんせいはあしたテストがあるといいました | VALID_VARIANT |
+| 先生はあしたテストがありますと言いました。 | CONTEXT_MISMATCH |
+
+#### Prova: Traduza: "Nunca comi gyudon." (gyudon = ぎゅうどん)
+
+`ex-exam-m3-1-prova-23` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **ぎゅうどんを食べたことがありません。** (ぎゅうどんをたべたことがありません。)
+
+Também aceito:
+
+* ぎゅうどんをたべたことがありません。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: ぎゅうどんを食べたことがあります。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| ぎゅうどんを食べたことがありません。 | EXACT_MATCH |
+| ぎゅうどんをたべたことがありません | VALID_VARIANT |
+| ぎゅうどんを食べたことがあります。 | CONTEXT_MISMATCH |
+
+#### Prova: Traduza: "O lámen ficou gostoso."
+
+`ex-exam-m3-1-prova-24` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **ラーメンはおいしくなりました。** (ラーメンはおいしくなりました。)
+
+Também aceito:
+
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: ラーメンはおいしいになりました。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| ラーメンはおいしくなりました。 | EXACT_MATCH |
+| ラーメンはおいしいになりました。 | CONTEXT_MISMATCH |
+
+#### Prova: Leia o texto. O que o Tanaka virou?
+
+`ex-exam-m3-1-prova-25` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **professor** · estudante · famoso · médico
+
+
+## Prova 3.2 e final do módulo 3
+
+Mínimo interno: 70% por seção. Prova interna do Michi, no formato da prova de revisão 3.2 da apostila 3. O mínimo de 70% por parte é uma regra do curso, não uma nota do JLPT.
+
+### Parte 1: múltipla escolha (6 min)
+
+#### Prova: Qual frase diz "Nunca fui à montanha"?
+
+`ex-exam-m3-final-prova-01` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **山に行ったことがありません。** · 山に行くことがありません。 · 山に行ったほうがいいです。 · 山に行くつもりはありません。
+
+
+#### Prova: Como se diz "Era melhor ter ido de ônibus"?
+
+`ex-exam-m3-final-prova-02` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **バスで行ったほうがよかったです。** · バスで行ったほうがいいです。 · バスで行くほうがいいでした。 · バスで行ったことがあります。
+
+
+#### Prova: Como se diz "Fiquei bem (de saúde)"?
+
+`ex-exam-m3-final-prova-03` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **げんきになりました。** · げんきくなりました。 · げんきでなりました。 · げんきなりました。
+
+
+#### Prova: Qual estrutura expressa um plano já decidido?
+
+`ex-exam-m3-final-prova-04` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **つもりです** · とおもいます · ほうがいいです · ことがあります
+
+
+#### Prova: Como se diz "Quando está quente, nado no mar"?
+
+`ex-exam-m3-final-prova-05` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **あついとき、うみでおよぎます。** · あついから、うみでおよぎます。 · あついですとき、うみでおよぎます。 · あついのとき、うみでおよぎます。
+
+
+#### Prova: Como se diz "Preciso ir ao banco"?
+
+`ex-exam-m3-final-prova-06` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **ぎんこうに行くひつようがあります。** · ぎんこうに行くことがあります。 · ぎんこうに行ったほうがいいです。 · ぎんこうに行くつもりです。
+
+
+#### Prova: Qual frase diz "O filme que vi ontem foi divertido"?
+
+`ex-exam-m3-final-prova-07` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **きのう見たえいがはたのしかったです。** · きのう見るえいがはたのしかったです。 · えいがきのう見たはたのしかったです。 · きのう見ましたえいがはたのしかったです。
+
+
+#### Prova: Qual frase lista ações sem ordem certa?
+
+`ex-exam-m3-final-prova-08` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **およいだり、はしったりしました。** · およいで、はしりました。 · およいだから、はしりました。 · およぐとき、はしりました。
+
+
+### Parte 2: verdadeiro ou falso (4 min)
+
+#### Prova: Verdadeiro ou falso? つもりはありません quer dizer "não pretendo".
+
+`ex-exam-m3-final-prova-09` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **Verdadeiro** · Falso
+
+
+#### Prova: Verdadeiro ou falso? たり lista ações numa ordem exata, uma depois da outra.
+
+`ex-exam-m3-final-prova-10` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **Falso** · Verdadeiro
+
+
+#### Prova: Verdadeiro ou falso? 学生のとき quer dizer "quando eu era estudante".
+
+`ex-exam-m3-final-prova-11` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **Verdadeiro** · Falso
+
+
+#### Prova: Verdadeiro ou falso? No negativo, ひつよう leva が: 行くひつようがありません é a forma mais natural.
+
+`ex-exam-m3-final-prova-12` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **Falso** · Verdadeiro
+
+
+#### Prova: Verdadeiro ou falso? Em japonês, a oração que descreve vem antes do substantivo.
+
+`ex-exam-m3-final-prova-13` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **Verdadeiro** · Falso
+
+
+#### Prova: Verdadeiro ou falso? とおもいます pode suavizar uma intenção: 行くとおもいます.
+
+`ex-exam-m3-final-prova-14` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **Verdadeiro** · Falso
+
+
+#### Prova: Verdadeiro ou falso? O verbo antes de に行きます fica na forma de dicionário: 食べるに行きます.
+
+`ex-exam-m3-final-prova-15` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **Falso** · Verdadeiro
+
+
+### Parte 3: complete com a forma certa (10 min)
+
+#### Prova: Complete com a forma certa da palavra entre parênteses. (Já comi lámen.)
+
+`ex-exam-m3-final-prova-16` · JP_PRODUCTION · habilidade PRODUCTION
+
+Enunciado: ラーメンを（食べる）。
+
+Resposta de referência: **たべたことがあります** (たべたことがあります)
+
+Também aceito:
+
+* 食べたことがあります — Com kanji também está certo.
+
+Formas que não servem aqui: たべることがあります · たべました
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| たべたことがあります | EXACT_MATCH |
+| 食べたことがあります | VALID_VARIANT |
+| たべることがあります | CONTEXT_MISMATCH |
+
+#### Prova: Complete com a forma certa da palavra entre parênteses. (Preciso fazer a lição de casa.)
+
+`ex-exam-m3-final-prova-17` · JP_PRODUCTION · habilidade PRODUCTION
+
+Enunciado: しゅくだいを（する）。
+
+Resposta de referência: **するひつようがあります** (するひつようがあります)
+
+Formas que não servem aqui: しますひつようがあります · したほうがいいです
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| するひつようがあります | EXACT_MATCH |
+| しますひつようがあります | CONTEXT_MISMATCH |
+
+#### Prova: Complete com a forma certa da palavra entre parênteses. (Fui ao café beber.)
+
+`ex-exam-m3-final-prova-18` · JP_PRODUCTION · habilidade PRODUCTION
+
+Enunciado: カフェに（のむ）。
+
+Resposta de referência: **のみにいきました** (のみにいきました)
+
+Também aceito:
+
+* のみに行きました — Com kanji também está certo.
+
+Formas que não servem aqui: のむにいきました · のんでいきました
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| のみにいきました | EXACT_MATCH |
+| のみに行きました | VALID_VARIANT |
+| のむにいきました | CONTEXT_MISMATCH |
+
+#### Prova: Complete com a forma certa da palavra entre parênteses. (O quarto ficou limpo.)
+
+`ex-exam-m3-final-prova-19` · JP_PRODUCTION · habilidade PRODUCTION
+
+Enunciado: へやは（きれい）。
+
+Resposta de referência: **きれいになりました** (きれいになりました)
+
+Formas que não servem aqui: きれくなりました · きれいでした
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| きれいになりました | EXACT_MATCH |
+| きれくなりました | CONTEXT_MISMATCH |
+
+#### Prova: Complete com a forma certa da palavra entre parênteses. (Amanhã pretendo descansar.)
+
+`ex-exam-m3-final-prova-20` · JP_PRODUCTION · habilidade PRODUCTION
+
+Enunciado: あしたは（やすむ）。
+
+Resposta de referência: **やすむつもりです** (やすむつもりです)
+
+Formas que não servem aqui: やすみますつもりです · やすんだつもりです
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| やすむつもりです | EXACT_MATCH |
+| やすみますつもりです | CONTEXT_MISMATCH |
+
+#### Prova: Complete com a forma certa da palavra entre parênteses. (Quando está frio, tomo café.)
+
+`ex-exam-m3-final-prova-21` · JP_PRODUCTION · habilidade PRODUCTION
+
+Enunciado: （さむい）、コーヒーをのみます。
+
+Resposta de referência: **さむいとき** (さむいとき)
+
+Formas que não servem aqui: さむいですとき · さむいのとき
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| さむいとき | EXACT_MATCH |
+| さむいですとき | CONTEXT_MISMATCH |
+
+#### Prova: Complete com a forma certa da palavra entre parênteses. (É melhor dormir mais.)
+
+`ex-exam-m3-final-prova-22` · JP_PRODUCTION · habilidade PRODUCTION
+
+Enunciado: もっと（ねる）。
+
+Resposta de referência: **ねたほうがいいです** (ねたほうがいいです)
+
+Formas que não servem aqui: ねるほうがよかったです · ねたことがあります
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| ねたほうがいいです | EXACT_MATCH |
+| ねるほうがよかったです | CONTEXT_MISMATCH |
+
+### Parte 4: tradução (25 min)
+
+#### Prova: Traduza: "Já estudei japonês na escola."
+
+`ex-exam-m3-final-prova-23` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **がっこうで日本ごをべんきょうしたことがあります。** (がっこうでにほんごをべんきょうしたことがあります。)
+
+Também aceito:
+
+* がっこうでにほんごをべんきょうしたことがあります。 — Também está certo.
+* 学校で日本ごをべんきょうしたことがあります。 — Também está certo.
+* がっこうで日本語をべんきょうしたことがあります。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: がっこうで日本ごをべんきょうすることがあります。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| がっこうで日本ごをべんきょうしたことがあります。 | EXACT_MATCH |
+| がっこうでにほんごをべんきょうしたことがあります | VALID_VARIANT |
+| 学校で日本ごをべんきょうしたことがあります | VALID_VARIANT |
+| がっこうで日本語をべんきょうしたことがあります | VALID_VARIANT |
+| がっこうで日本ごをべんきょうすることがあります。 | CONTEXT_MISMATCH |
+
+#### Prova: Traduza: "Pretendo ir ao Japão no ano que vem." (ano que vem = らいねん)
+
+`ex-exam-m3-final-prova-24` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **らいねん日本に行くつもりです。** (らいねんにほんにいくつもりです。)
+
+Também aceito:
+
+* らいねんにほんにいくつもりです。 — Também está certo.
+* らいねんは日本に行くつもりです。 — Também está certo.
+* らいねんはにほんにいくつもりです。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: らいねん日本に行きますつもりです。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| らいねん日本に行くつもりです。 | EXACT_MATCH |
+| らいねんにほんにいくつもりです | VALID_VARIANT |
+| らいねんは日本に行くつもりです | VALID_VARIANT |
+| らいねんはにほんにいくつもりです | VALID_VARIANT |
+| らいねん日本に行きますつもりです。 | CONTEXT_MISMATCH |
+
+#### Prova: Traduza: "No domingo cozinhei, limpei a casa etc." (domingo = にちようび)
+
+`ex-exam-m3-final-prova-25` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **にちようびはりょうりしたり、いえをそうじしたりしました。** (にちようびはりょうりしたり、いえをそうじしたりしました。)
+
+Também aceito:
+
+* にちようびはりょうりしたりいえをそうじしたりしました。 — Também está certo.
+* にちようびはりょうりをしたり、いえをそうじしたりしました。 — Também está certo.
+* にちようびはりょうりをしたりいえをそうじしたりしました。 — Também está certo.
+* にちようびにりょうりしたり、いえをそうじしたりしました。 — Também está certo.
+* にちようびにりょうりしたりいえをそうじしたりしました。 — Também está certo.
+
+Formas que não servem aqui: にちようびはりょうりしたり、いえをそうじしたり。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| にちようびはりょうりしたり、いえをそうじしたりしました。 | EXACT_MATCH |
+| にちようびはりょうりをしたり、いえをそうじしたりしました | VALID_VARIANT |
+| にちようびにりょうりしたり、いえをそうじしたりしました | VALID_VARIANT |
+| にちようびはりょうりしたり、いえをそうじしたり。 | CONTEXT_MISMATCH |
+
+#### Prova: Traduza: "Quando eu estudo, ouço música."
+
+`ex-exam-m3-final-prova-26` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **べんきょうするとき、おんがくをききます。** (べんきょうするとき、おんがくをききます。)
+
+Também aceito:
+
+* べんきょうするときおんがくをききます。 — Também está certo.
+* べんきょうするときは、おんがくをききます。 — Também está certo.
+* べんきょうするときはおんがくをききます。 — Também está certo.
+
+Formas que não servem aqui: べんきょうしますとき、おんがくをききます。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| べんきょうするとき、おんがくをききます。 | EXACT_MATCH |
+| べんきょうするときは、おんがくをききます | VALID_VARIANT |
+| べんきょうしますとき、おんがくをききます。 | CONTEXT_MISMATCH |
+
+#### Prova: Traduza: "Não preciso trabalhar amanhã."
+
+`ex-exam-m3-final-prova-27` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **あしたはしごとするひつようはありません。** (あしたはしごとするひつようはありません。)
+
+Também aceito:
+
+* あしたしごとするひつようはありません。 — Também está certo.
+
+Formas que não servem aqui: あしたはしごとするひつようがあります。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| あしたはしごとするひつようはありません。 | EXACT_MATCH |
+| あしたしごとするひつようはありません | VALID_VARIANT |
+| あしたはしごとするひつようがあります。 | CONTEXT_MISMATCH |
+
+#### Prova: Traduza: "A pessoa que está comendo é meu amigo."
+
+`ex-exam-m3-final-prova-28` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **食べている人はわたしのともだちです。** (たべているひとはわたしのともだちです。)
+
+Também aceito:
+
+* たべているひとはわたしのともだちです。 — Também está certo.
+* 食べている人はともだちです。 — Também está certo.
+* たべているひとはともだちです。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: 食べています人はわたしのともだちです。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 食べている人はわたしのともだちです。 | EXACT_MATCH |
+| たべているひとはわたしのともだちです | VALID_VARIANT |
+| 食べている人はともだちです | VALID_VARIANT |
+| たべているひとはともだちです | VALID_VARIANT |
+| 食べています人はわたしのともだちです。 | CONTEXT_MISMATCH |
+
+#### Prova: Traduza: "Acho que o japonês é interessante."
+
+`ex-exam-m3-final-prova-29` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **日本ごはおもしろいとおもいます。** (にほんごはおもしろいとおもいます。)
+
+Também aceito:
+
+* にほんごはおもしろいとおもいます。 — Também está certo.
+* 日本語はおもしろいと思います。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: 日本ごはおもしろいですとおもいます。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 日本ごはおもしろいとおもいます。 | EXACT_MATCH |
+| にほんごはおもしろいとおもいます | VALID_VARIANT |
+| 日本語はおもしろいと思います | VALID_VARIANT |
+| 日本ごはおもしろいですとおもいます。 | CONTEXT_MISMATCH |
+
+#### Prova: Traduza: "Fui à praia nadar."
+
+`ex-exam-m3-final-prova-30` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **うみにおよぎに行きました。** (うみにおよぎにいきました。)
+
+Também aceito:
+
+* うみにおよぎにいきました。 — Também está certo.
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: うみにおよぐに行きました。 · うみにおよぐにいきました。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| うみにおよぎに行きました。 | EXACT_MATCH |
+| うみにおよぎにいきました | VALID_VARIANT |
+| うみにおよぐに行きました。 | CONTEXT_MISMATCH |
+
+#### Prova: Leia o diálogo. Quando o Tanaka pode ir ao parque?
+
+`ex-exam-m3-final-prova-31` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **depois de amanhã** · amanhã · hoje · no sábado
 
 

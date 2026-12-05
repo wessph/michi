@@ -1727,5 +1727,681 @@
         ]
       }
     ]
+  },
+  {
+    "id": "04dc2cc3-f050-5a77-9364-20620c7c4b7e",
+    "canonical_key": "grammar-ta-koto-ga-aru",
+    "title": "Já fiz: [forma た] ことがあります",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[verbo na forma た] ことがあります (já fiz) · ことがありません (nunca fiz).",
+    "meaning_pt": "Conta uma experiência: \"existe a vez em que eu fiz\". すしを食べたことがあります = já comi sushi.",
+    "usage_conditions": "Para experiências de vida, não para o que aconteceu ontem. Pergunta: …たことがありますか.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "きのうすしを食べました (comi ontem) × すしを食べたことがあります (já comi alguma vez).",
+      "ありません = nunca."
+    ],
+    "common_errors": [
+      "Usar o dicionário: 食べることがあります quer dizer \"às vezes como\".",
+      "Esquecer o が: 食べたことあります aparece na fala, mas na lição use が."
+    ],
+    "examples": [
+      {
+        "id": "4e36e16f-bd7a-5116-ba52-e0281dd32786",
+        "ja": "日本に行ったことがあります。",
+        "reading_kana": "にほんにいったことがあります。",
+        "pt": "Já fui ao Japão.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "33eebfec-2255-57e4-b8f3-dbe0f7fbe251",
+        "ja": "ドラマを見たことがありません。",
+        "reading_kana": "ドラマをみたことがありません。",
+        "pt": "Nunca assisti a um dorama.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "bcdaa65f-823e-57e0-9a18-31a54829cf80",
+        "ja": "すしを食べたことがありますか。",
+        "reading_kana": "すしをたべたことがありますか。",
+        "pt": "Você já comeu sushi?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "36e5205e-68fe-5b87-9a97-36d9e0e211cc",
+    "canonical_key": "grammar-ta-hou-ga-ii",
+    "title": "É melhor: [forma た] ほうがいいです",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[verbo na forma た] ほうがいいです (é melhor fazer) · ほうがよかったです (era melhor ter feito).",
+    "meaning_pt": "Conselho: \"é melhor dormir\". Vem da comparação (のほうが): esta opção é a melhor.",
+    "usage_conditions": "No passado, só o いい muda: いい → よかった. Para \"é melhor não fazer\", use a forma ない: 行かないほうがいいです.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "ねたほうがいいです (é melhor dormir) × ねたほうがよかったです (era melhor ter dormido)."
+    ],
+    "common_errors": [
+      "いかったです: o passado de いい é よかった.",
+      "Usar o dicionário: ねるほうがいい existe, mas no conselho use ねたほうがいい."
+    ],
+    "examples": [
+      {
+        "id": "9362599e-1a5a-534f-acb0-2db36395079c",
+        "ja": "やさいを食べたほうがいいです。",
+        "reading_kana": "やさいをたべたほうがいいです。",
+        "pt": "É melhor comer legumes.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "98e32466-02fa-5dff-9dcd-fef462527868",
+        "ja": "でんしゃで行ったほうがいいです。",
+        "reading_kana": "でんしゃでいったほうがいいです。",
+        "pt": "É melhor ir de trem.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "0fe8311a-9210-5f8e-85df-0d77e7e62ec3",
+        "ja": "はやくねたほうがよかったです。",
+        "reading_kana": "はやくねたほうがよかったです。",
+        "pt": "Era melhor ter dormido cedo.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ba3075d7-871d-55b0-a81d-b91ca7e703ed",
+    "canonical_key": "grammar-naru",
+    "title": "Mudança: なる (ficar, virar)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Adjetivo い: tire o い + くなります (さむくなります). Adjetivo な e substantivo: + になります (げんきになります, 先生になります).",
+    "meaning_pt": "なる mostra uma mudança de estado: ficou frio, ficou famoso, virou professor.",
+    "usage_conditions": "Passado: なりました (ficou). いい vira よくなります.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "さむいです (está frio) × さむくなりました (ficou frio).",
+      "きれい é adjetivo な: きれいになりました."
+    ],
+    "common_errors": [
+      "さむいになりました: adjetivo い usa く.",
+      "きれくなりました: きれい é な, use きれいに."
+    ],
+    "examples": [
+      {
+        "id": "09cc5484-4c05-5b7f-9cd3-43ee6237d8fc",
+        "ja": "きょうはさむくなりました。",
+        "reading_kana": "きょうはさむくなりました。",
+        "pt": "Hoje ficou frio.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "126ba324-705e-5509-bd6a-baf228e17cdb",
+        "ja": "へやはきれいになりました。",
+        "reading_kana": "へやはきれいになりました。",
+        "pt": "O quarto ficou limpo.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "77b8bea9-6663-5afb-a259-81f0c9a9b688",
+        "ja": "たなかさんは先生になりました。",
+        "reading_kana": "たなかさんはせんせいになりました。",
+        "pt": "O Tanaka virou professor.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "292ca7fd-c31d-5fd2-a26c-ce361b33f6cf",
+    "canonical_key": "grammar-ni-iku",
+    "title": "Ir fazer algo: [radical] に行きます / 来ます",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[lugar] に [radical] に 行きます / 来ます. Radical = forma ます sem ます (食べ, 見, べんきょうし).",
+    "meaning_pt": "Diz a finalidade do movimento: \"fui ao restaurante comer\". O segundo に marca o objetivo.",
+    "usage_conditions": "Com verbos de movimento: 行く, 来る, かえる. Com substantivos de ação também vale: こうえんにうんどうに行きました.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "レストランに食べに行きました: o primeiro に é o lugar, o segundo é o objetivo.",
+      "行きます (ir) × 来ます (vir, até onde está quem fala)."
+    ],
+    "common_errors": [
+      "食べるに行きました: use o radical (食べ).",
+      "レストランで食べに行きました: o lugar de destino leva に."
+    ],
+    "examples": [
+      {
+        "id": "03d5ac58-6312-510b-9831-85b454093826",
+        "ja": "レストランに食べに行きました。",
+        "reading_kana": "レストランにたべにいきました。",
+        "pt": "Fui ao restaurante comer.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "8aa47be1-5da4-5df4-aa6c-a872393d52ff",
+        "ja": "としょかんにべんきょうしに行きます。",
+        "reading_kana": "としょかんにべんきょうしにいきます。",
+        "pt": "Vou à biblioteca estudar.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "36d27b5c-c53d-5efe-a538-d8ecd7305bee",
+        "ja": "ともだちはいえにえいがを見に来ました。",
+        "reading_kana": "ともだちはいえにえいがをみにきました。",
+        "pt": "Meu amigo veio em casa assistir a um filme.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b100c0b3-def9-5832-acdf-672391e20b92",
+    "canonical_key": "grammar-to-omou",
+    "title": "Opinião: [forma curta] とおもいます / と言いました",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[frase em forma curta] とおもいます (acho que…) · と言いました (disse que…).",
+    "meaning_pt": "とおもいます dá uma opinião ou um palpite. と言いました repete o que alguém disse.",
+    "usage_conditions": "Antes de と, use a forma curta: 行くとおもいます, たのしかったとおもいます. Com adjetivo な ou substantivo, use だ: ゆうめいだとおもいます.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "あしたはさむいとおもいます (acho que amanhã vai fazer frio) × たなかさんはさむいと言いました (o Tanaka disse que está frio).",
+      "とおもいます também suaviza uma intenção: 行くとおもいます ≈ acho que vou."
+    ],
+    "common_errors": [
+      "行きますとおもいます: antes de と vai a forma curta.",
+      "Esquecer o と: 行くおもいます."
+    ],
+    "examples": [
+      {
+        "id": "f321d68f-2da8-5486-a323-a1c97e74fa21",
+        "ja": "あしたうみに行くとおもいます。",
+        "reading_kana": "あしたうみにいくとおもいます。",
+        "pt": "Acho que vou à praia amanhã.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "4b324386-d749-5f47-a9c9-4cfee7f5caa9",
+        "ja": "テストはむずかしかったとおもいます。",
+        "reading_kana": "テストはむずかしかったとおもいます。",
+        "pt": "Acho que a prova foi difícil.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "f79d4ae4-39e2-5b0b-8d4d-6994009a0190",
+        "ja": "先生はあしたテストがあると言いました。",
+        "reading_kana": "せんせいはあしたテストがあるといいました。",
+        "pt": "O professor disse que amanhã tem prova.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3931b514-51be-5cbc-b267-5b250317d3b9",
+    "canonical_key": "grammar-tsumori",
+    "title": "Intenção: [dicionário] つもりです",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[verbo no dicionário] つもりです (pretendo) · つもりでした (pretendia) · つもりはありません (não pretendo).",
+    "meaning_pt": "Diz um plano já decidido: 日本に行くつもりです = pretendo ir ao Japão.",
+    "usage_conditions": "Para falar de si. No negativo, o は entra: 行くつもりはありません. Para soar menos direto, muitos japoneses dizem 行くとおもいます.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "行きたいです (quero ir) × 行くつもりです (pretendo ir: já decidi)."
+    ],
+    "common_errors": [
+      "行きますつもりです: use a forma de dicionário.",
+      "つもりがありません: no negativo use は."
+    ],
+    "examples": [
+      {
+        "id": "8aa52b35-65c6-55bc-b354-371fdc0d1127",
+        "ja": "大学で日本ごをべんきょうするつもりです。",
+        "reading_kana": "だいがくでにほんごをべんきょうするつもりです。",
+        "pt": "Pretendo estudar japonês na faculdade.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "5e481648-d696-5b98-a619-287ac3bfc50c",
+        "ja": "ともだちとカフェに行くつもりでした。",
+        "reading_kana": "ともだちとカフェにいくつもりでした。",
+        "pt": "Eu pretendia ir a um café com um amigo.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "fe079f00-6119-5d2a-b028-0f6fa4e2129b",
+        "ja": "きょうはしごとするつもりはありません。",
+        "reading_kana": "きょうはしごとするつもりはありません。",
+        "pt": "Hoje não pretendo trabalhar.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dc643b36-c370-5aea-86fb-20c8df735890",
+    "canonical_key": "grammar-tari",
+    "title": "Listar ações: 〜たり〜たりします",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[forma た] り、[forma た] りします. Ex.: 食べたり、のんだりしました.",
+    "meaning_pt": "Lista algumas ações como exemplo, com a ideia de \"e outras coisas\". O tempo da frase fica no します do fim.",
+    "usage_conditions": "Também com uma ação só: りょうりをしたりしました (cozinhei, entre outras coisas). Com たい: 行ったりしたいです.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "食べて、のみました (sequência: comi e depois bebi) × 食べたり、のんだりしました (comi, bebi etc., sem ordem)."
+    ],
+    "common_errors": [
+      "Esquecer o します no fim: 食べたり、のんだり.",
+      "Pôr o passado no たり: 食べましたり."
+    ],
+    "examples": [
+      {
+        "id": "8b5ba7e0-2976-5aed-85f0-0a3a70c899da",
+        "ja": "レストランで食べたり、のんだりしました。",
+        "reading_kana": "レストランでたべたり、のんだりしました。",
+        "pt": "No restaurante comemos, bebemos etc.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "39b9c49c-d6a1-5c3c-b774-8ee91484b7e6",
+        "ja": "きのうは本をよんだり、べんきょうしたりしました。",
+        "reading_kana": "きのうはほんをよんだり、べんきょうしたりしました。",
+        "pt": "Ontem li livros, estudei etc.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "f1b444ed-5f90-5deb-b68a-0a88f9be9d22",
+        "ja": "おんがくをきいたりしました。",
+        "reading_kana": "おんがくをきいたりしました。",
+        "pt": "Ouvi música, entre outras coisas.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a7344cfc-47eb-55ea-8b33-eb321ffb196c",
+    "canonical_key": "grammar-toki",
+    "title": "Quando: [forma curta] とき",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[forma curta] とき、[frase]. Adjetivo い: さむいとき. Adjetivo な: げんきなとき. Substantivo: 学生のとき.",
+    "meaning_pt": "とき = \"quando, na hora em que\". Muitas vezes vem com は: うみに行ったときは….",
+    "usage_conditions": "Dicionário antes de とき: a ação ainda não terminou (行くとき = na ida). Forma た: já terminou (行ったとき = quando estive lá).",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "日本に行くとき、かばんをかいました (comprei antes de ir) × 日本に行ったとき、かばんをかいました (comprei lá)."
+    ],
+    "common_errors": [
+      "Usar a forma ます: 行きますとき.",
+      "Esquecer o の com substantivo: 学生とき."
+    ],
+    "examples": [
+      {
+        "id": "a9d355f6-77ad-5eb3-8c2e-1e419ab0431c",
+        "ja": "すしを食べるとき、おちゃをのみます。",
+        "reading_kana": "すしをたべるとき、おちゃをのみます。",
+        "pt": "Quando como sushi, tomo chá.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "dba56182-e5fe-5fca-94b2-c3ea34fd5a9a",
+        "ja": "うみに行ったときは、たのしかったです。",
+        "reading_kana": "うみにいったときは、たのしかったです。",
+        "pt": "Quando fui à praia, foi divertido.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "839dc38b-b58c-55a7-a36a-377181226bbe",
+        "ja": "さむいとき、おちゃをのみます。",
+        "reading_kana": "さむいとき、おちゃをのみます。",
+        "pt": "Quando está frio, tomo chá.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9e5d65ad-8d97-559d-a192-53e7254570d5",
+    "canonical_key": "grammar-hitsuyou",
+    "title": "Precisar: [dicionário] ひつようがあります",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[verbo no dicionário] ひつようがあります (preciso) · ひつようがありました (precisava) · ひつようはありません (não preciso).",
+    "meaning_pt": "ひつよう = necessidade. \"Existe a necessidade de estudar\" = preciso estudar.",
+    "usage_conditions": "No negativo, は no lugar de が: 行くひつようはありません.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "べんきょうするひつようがあります (preciso estudar) × べんきょうしたほうがいいです (é melhor estudar: conselho)."
+    ],
+    "common_errors": [
+      "べんきょうしますひつよう: use a forma de dicionário.",
+      "ひつようがありません: no negativo prefira は."
+    ],
+    "examples": [
+      {
+        "id": "ea2d3941-9a8c-5ce4-9695-34466499d165",
+        "ja": "日本ごをべんきょうするひつようがあります。",
+        "reading_kana": "にほんごをべんきょうするひつようがあります。",
+        "pt": "Preciso estudar japonês.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "174e9e75-8ec4-5dde-a450-43b1c6a6f17d",
+        "ja": "きのういえでしごとするひつようがありました。",
+        "reading_kana": "きのういえでしごとするひつようがありました。",
+        "pt": "Ontem eu precisava trabalhar de casa.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "3aaddfd0-7bbd-55ba-9c1d-5de57b7926a3",
+        "ja": "あしたは学校に行くひつようはありません。",
+        "reading_kana": "あしたはがっこうにいくひつようはありません。",
+        "pt": "Amanhã não preciso ir à escola.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ab67a58f-d8c8-5576-9268-ef72ad75d833",
+    "canonical_key": "grammar-relative-clause",
+    "title": "Oração adjetiva: [forma curta] + substantivo",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[frase em forma curta] [substantivo]. Ex.: きのう食べた + ケーキ = o bolo que comi ontem.",
+    "meaning_pt": "Em japonês, a descrição vem sempre antes do substantivo. Não existe palavra para \"que\": a frase curta encosta no substantivo.",
+    "usage_conditions": "Na oração, o sujeito leva が (não は): ともだちがよんでいた本. Adjetivo な leva な: ラーメンがすきな人.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "ケーキをきのう食べました (frase) × きのう食べたケーキ (o bolo que comi ontem).",
+      "いまよんでいる本 = o livro que estou lendo agora."
+    ],
+    "common_errors": [
+      "Pôr a descrição depois: ケーキきのう食べた.",
+      "Usar a forma ます: 食べましたケーキ.",
+      "Usar は dentro da oração: ともだちはよんでいた本."
+    ],
+    "examples": [
+      {
+        "id": "d5f7a8b7-3ad8-5698-a2b3-6945aff75772",
+        "ja": "きのう食べたケーキはおいしかったです。",
+        "reading_kana": "きのうたべたケーキはおいしかったです。",
+        "pt": "O bolo que comi ontem estava gostoso.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "54623426-e2e8-5235-9c12-bc594bc7097d",
+        "ja": "いまよんでいる本はおもしろいです。",
+        "reading_kana": "いまよんでいるほんはおもしろいです。",
+        "pt": "O livro que estou lendo agora é interessante.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "f9dec1b6-7702-5a2f-aa42-eb86ccd12800",
+        "ja": "ねこがすきな人はだれですか。",
+        "reading_kana": "ねこがすきなひとはだれですか。",
+        "pt": "Quem é a pessoa que gosta de gatos?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
   }
 ]

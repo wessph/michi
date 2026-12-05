@@ -715,6 +715,105 @@
     ]
   },
   {
+    "id": "5feff7f7-d3b4-58f6-89ea-1202438f5171",
+    "canonical_key": "kanji-kuru",
+    "title": "来 (vir)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "来",
+    "meanings_pt": [
+      "vir"
+    ],
+    "on_readings": [
+      "ライ"
+    ],
+    "kun_readings": [
+      "く(る)",
+      "き(ます)",
+      "こ(ない)"
+    ],
+    "stroke_count": 7,
+    "word_examples": [
+      {
+        "vocabulary_id": "fd331bfe-f813-58ef-9d55-d820b9091acc",
+        "written_form": "来ます",
+        "reading_kana": "きます",
+        "meaning_pt": "vir",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
+    "id": "efdd630a-87e8-56c5-8802-00fb87be0e2c",
+    "canonical_key": "kanji-iu",
+    "title": "言 (dizer)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "言",
+    "meanings_pt": [
+      "dizer",
+      "palavra"
+    ],
+    "on_readings": [
+      "ゲン",
+      "ゴン"
+    ],
+    "kun_readings": [
+      "い(う)",
+      "こと"
+    ],
+    "stroke_count": 7,
+    "word_examples": [
+      {
+        "vocabulary_id": "848fa4a7-bbd9-5398-ab6a-ffd59a9affd2",
+        "written_form": "言います",
+        "reading_kana": "いいます",
+        "meaning_pt": "dizer",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
     "id": "3507156b-59b8-57e1-b2d2-39509121ccff",
     "canonical_key": "kanji-dai",
     "title": "大 (grande)",

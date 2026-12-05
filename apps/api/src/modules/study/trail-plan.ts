@@ -152,8 +152,20 @@ export const PLAN: PlanModule[] = [
   {
     code: 'M3', number: '3', title: 'Expressando-se', subtitle: 'Base do N5, tópicos 21 a 30', level: 'N5', color: 'var(--m3)',
     sections: [
-      { title: 'Tópicos 21 a 25', units: [...topics(21, ['Já fiz (たことがある)', 'É melhor (たほうがいい)', 'なる: mudança', 'Ir fazer algo (に行く)', 'Opinião (と思う)']), exam('Prova 3.1')] },
-      { title: 'Tópicos 26 a 30', units: [...topics(26, ['Intenção (つもり)', 'Listagem (たり)', 'Quando (とき)', 'Precisar (ひつよう)', 'Oração adjetiva']), exam('Prova 3.2 e final')] },
+      { title: 'Tópicos 21 a 25', units: [...topics(21, [
+        { title: 'Já fiz (たことがある)', key: 'lesson-m3-21', marker: '' },
+        { title: 'É melhor (たほうがいい)', key: 'lesson-m3-22', marker: '' },
+        { title: 'なる: mudança', key: 'lesson-m3-23', marker: '' },
+        { title: 'Ir fazer algo (に行く)', key: 'lesson-m3-24', marker: '' },
+        { title: 'Opinião (と思う)', key: 'lesson-m3-25', marker: '' },
+      ]), exam('Prova 3.1', '試', 'exam-m3-1')] },
+      { title: 'Tópicos 26 a 30', units: [...topics(26, [
+        { title: 'Intenção (つもり)', key: 'lesson-m3-26', marker: '' },
+        { title: 'Listagem (たり)', key: 'lesson-m3-27', marker: '' },
+        { title: 'Quando (とき)', key: 'lesson-m3-28', marker: '' },
+        { title: 'Precisar (ひつよう)', key: 'lesson-m3-29', marker: '' },
+        { title: 'Oração adjetiva', key: 'lesson-m3-30', marker: '' },
+      ]), exam('Prova 3.2 e final', '試', 'exam-m3-final')] },
     ],
     links: TEACHERS,
   },

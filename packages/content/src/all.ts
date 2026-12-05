@@ -8,6 +8,8 @@ import { buildM1b } from './lessons-m1b.ts';
 import { buildM1c } from './lessons-m1c.ts';
 import { buildM2a } from './lessons-m2a.ts';
 import { buildM2b } from './lessons-m2b.ts';
+import { buildM3a } from './lessons-m3a.ts';
+import { buildM3b } from './lessons-m3b.ts';
 import type { AuthoredExercise } from './lib.ts';
 
 export interface OutFile { path: string; items: (BaseContentProperties & Record<string, any>)[] }
@@ -21,8 +23,9 @@ export function collect() {
   const m1c = buildM1c();
   const m2a = buildM2a();
   const m2b = buildM2b();
+  const m3 = [buildM3a(), buildM3b()];
   const audio = buildAudio();
-  const exercises: AuthoredExercise[] = [...kana.exercises, ...mvp.exercises, ...m1b.exercises, ...m1c.exercises, ...m2a.exercises, ...m2b.exercises];
+  const exercises: AuthoredExercise[] = [...kana.exercises, ...mvp.exercises, ...m1b.exercises, ...m1c.exercises, ...m2a.exercises, ...m2b.exercises, ...m3.flatMap((b) => b.exercises)];
   const files: OutFile[] = [
     { path: 'm0-kana/kana.json', items: kana.items },
     { path: 'm0-kana/exercises.json', items: kana.exercises.map((e) => e.def) },
@@ -44,6 +47,10 @@ export function collect() {
     { path: 'm2/exercises.json', items: [...m2a.exercises, ...m2b.exercises].map((e) => e.def) },
     { path: 'm2/lessons.json', items: [...m2a.lessons, ...m2b.lessons] },
     { path: 'm2/exams.json', items: [m2a.exam, m2b.exam] },
+    { path: 'm3/texts.json', items: m3.flatMap((b) => b.texts) },
+    { path: 'm3/exercises.json', items: m3.flatMap((b) => b.exercises).map((e) => e.def) },
+    { path: 'm3/lessons.json', items: m3.flatMap((b) => b.lessons) },
+    { path: 'm3/exams.json', items: m3.map((b) => b.exam) },
     { path: 'daily/palavras-do-dia.json', items: buildDaily() },
   ];
   return { files, exercises, audioProblems: audio.problems };
