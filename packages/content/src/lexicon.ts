@@ -1,6 +1,7 @@
 // Vocabulary, kanji and grammar points of the MVP lessons (M1 topics 1–2 and the あります/います complement).
 import type { GrammarPoint, KanjiItem, VocabularyItem } from '@michi/contract';
-import { SRC, base, ex, uid } from './lib.ts';
+import { SRC, base, ex, levelOf, uid, type Level } from './lib.ts';
+import { TRACK_CHARS } from './kanji-track.ts';
 import { GRAMMAR_M1B, WORDS_M1B } from './lexicon-m1b.ts';
 import { GRAMMAR_M1C, WORDS_M1C } from './lexicon-m1c.ts';
 import { GRAMMAR_M2A, WORDS_M2A } from './lexicon-m2a.ts';
@@ -8,6 +9,8 @@ import { GRAMMAR_M2B, WORDS_M2B } from './lexicon-m2b.ts';
 import { GRAMMAR_M3, WORDS_M3 } from './lexicon-m3.ts';
 import { GRAMMAR_M4, WORDS_M4 } from './lexicon-m4.ts';
 import { GRAMMAR_N5C, WORDS_N5C } from './lexicon-n5c.ts';
+import { GRAMMAR_M5A, WORDS_M5A } from './lexicon-m5a.ts';
+import { GRAMMAR_M5B, WORDS_M5B } from './lexicon-m5b.ts';
 
 const SOURCES = [SRC.michi, SRC.nihongoEasy];
 
@@ -67,10 +70,13 @@ export const WORDS: W[] = [
   ...WORDS_M3,
   ...WORDS_M4,
   ...WORDS_N5C,
+  ...WORDS_M5A,
+  ...WORDS_M5B,
   { key: 'imasu', w: 'います', r: 'います', pt: ['há, está (pessoas e animais)'], pos: 'VERB', verb: 'ICHIDAN', note: 'Forma de dicionário: いる. Para seres vivos que se mexem.' },
 ];
 
 export const vocabId = (k: string) => uid('vocab-' + k);
+const WORD_LEVEL = new Map<string, Level>([...WORDS_M5A, ...WORDS_M5B].map((w) => [w.key, 'N4'] as const));
 
 // ---------- Kanji ----------
 
@@ -101,16 +107,17 @@ const KANJI_DATA: K[] = [
   { c: '大', pt: ['grande'], on: ['ダイ', 'タイ'], kun: ['おお(きい)'], strokes: 3, words: [['daigaku', 'ON']] },
 ];
 const KANJI_SLUG: Record<string, string> = { 日: 'nichi', 本: 'hon', 人: 'hito', 学: 'gaku', 生: 'sei', 先: 'sen', 上: 'ue', 下: 'shita', 中: 'naka', 山: 'yama', 食: 'shoku', 見: 'miru', 行: 'iku', 花: 'hana', 大: 'dai', 来: 'kuru', 言: 'iu', 出: 'deru', 一: 'ichi', 二: 'ni', 三: 'san', 十: 'juu', 円: 'en' };
-export const kanjiKey = (c: string) => 'kanji-' + KANJI_SLUG[c]!;
+export const HANDWRITTEN_KANJI = new Set(KANJI_DATA.map((k) => k.c));
+export const kanjiKey = (c: string) => 'kanji-' + (KANJI_SLUG[c] ?? 'u' + c.codePointAt(0)!.toString(16));
 export const kanjiId = (c: string) => uid(kanjiKey(c));
 
 export function buildLexicon() {
   const byKey = new Map(WORDS.map((w) => [w.key, w]));
   const vocabulary: VocabularyItem[] = WORDS.map((w) => ({
-    ...base('vocab-' + w.key, `${w.w} (${w.pt[0]})`, SOURCES),
+    ...base('vocab-' + w.key, `${w.w} (${w.pt[0]})`, SOURCES, levelOf(WORD_LEVEL.get(w.key) ?? 'N5')),
     content_type: 'VOCABULARY', written_form: w.w, reading_kana: w.r, meanings_pt: w.pt, part_of_speech: w.pos,
     ...(w.verb ? { verb_class: w.verb } : {}), ...(w.note ? { usage_notes: w.note } : {}),
-    kanji_ids: (w.kanji ?? []).map(kanjiId),
+    kanji_ids: (w.kanji ?? []).filter((c) => HANDWRITTEN_KANJI.has(c) || TRACK_CHARS.has(c)).map(kanjiId),
     examples: w.ex ? [ex('vocab-' + w.key, ...w.ex)] : [],
   }));
   const kanji: KanjiItem[] = KANJI_DATA.map((k) => ({
@@ -126,8 +133,8 @@ export function buildLexicon() {
 
 // ---------- Grammar ----------
 
-const g = (key: string, title: string, p: Omit<GrammarPoint, keyof ReturnType<typeof base> | 'content_type'>): GrammarPoint => ({
-  ...base('grammar-' + key, title, SOURCES), content_type: 'GRAMMAR', ...p,
+const g = (key: string, title: string, p: Omit<GrammarPoint, keyof ReturnType<typeof base> | 'content_type'>, level: Level = 'N5'): GrammarPoint => ({
+  ...base('grammar-' + key, title, SOURCES, levelOf(level)), content_type: 'GRAMMAR', ...p,
 });
 
 export const GRAMMAR: GrammarPoint[] = [
@@ -228,5 +235,7 @@ export const GRAMMAR: GrammarPoint[] = [
   ...GRAMMAR_M3.map(([key, title, p]) => g(key, title, p)),
   ...GRAMMAR_M4.map(([key, title, p]) => g(key, title, p)),
   ...GRAMMAR_N5C.map(([key, title, p]) => g(key, title, p)),
+  ...GRAMMAR_M5A.map(([key, title, p]) => g(key, title, p, 'N4')),
+  ...GRAMMAR_M5B.map(([key, title, p]) => g(key, title, p, 'N4')),
 ];
 export const grammarId = (k: string) => uid('grammar-' + k);

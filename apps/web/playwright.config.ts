@@ -20,7 +20,7 @@ export default defineConfig({
       url: 'http://localhost:3101/v1/health',
       env: { DATABASE_URL: DB, PORT: '3101', APP_ENV: 'PRIVATE_PROTOTYPE', CONTENT_DIR: '../../content', TUTOR_PROVIDERS: '' },
       reuseExistingServer: false,
-      timeout: 60_000,
+      timeout: 240_000,
     },
     { command: 'npx vite', url: 'http://localhost:5174', env: { WEB_PORT: '5174', MICHI_API: 'http://localhost:3101' }, reuseExistingServer: false },
   ],

@@ -4090,5 +4090,858 @@
         ]
       }
     ]
+  },
+  {
+    "id": "6d815553-d91f-55e0-a119-380b4dc41431",
+    "canonical_key": "grammar-jidoushi-tadoushi",
+    "title": "Pares de verbos: transitivo (を) e intransitivo (が)",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Intransitivo: [coisa] が [verbo] (ドアが開く). Transitivo: [pessoa は] [coisa] を [verbo] (ドアを開ける). Pares comuns: 開く/開ける, 閉まる/閉める, つく/つける, 消える/消す, 始まる/始める, 止まる/止める.",
+    "meaning_pt": "O intransitivo conta o que acontece com a coisa, sem dizer quem fez: \"a porta abriu\". O transitivo conta que alguém fez a ação na coisa: \"eu abri a porta\".",
+    "usage_conditions": "Com intransitivo a coisa leva が; com transitivo, を. Em português, o \"se\" ajuda: \"a porta se abriu\" é intransitivo. Muitos pares seguem o padrão: 〜まる/〜める, 〜える/〜す.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "電気がつきました (a luz acendeu) × 電気をつけました (eu acendi a luz).",
+      "じゅぎょうが九時に始まります (a aula começa às nove) × 先生がじゅぎょうを始めます (o professor começa a aula)."
+    ],
+    "common_errors": [
+      "ドアを開きました: 開く é intransitivo; para \"eu abri\", use 開けました.",
+      "ドアが開けました: com 開ける a porta leva を."
+    ],
+    "examples": [
+      {
+        "id": "1f2fea7d-81d4-5a60-8639-a96a5f68081a",
+        "ja": "風でドアが開きました。",
+        "reading_kana": "かぜでドアがあきました。",
+        "pt": "A porta abriu com o vento.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "387ab9cf-b830-594d-8c35-10841a6521cb",
+        "ja": "あついので、窓を開けました。",
+        "reading_kana": "あついので、まどをあけました。",
+        "pt": "Como estava quente, abri a janela.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "74cca1de-5052-51f9-a349-885ff2c5e198",
+        "ja": "九時にじゅぎょうが始まります。",
+        "reading_kana": "くじにじゅぎょうがはじまります。",
+        "pt": "A aula começa às nove.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "7c2d5433-1317-595e-a4fd-cf36cf4946ca",
+        "ja": "ねる前に電気を消します。",
+        "reading_kana": "ねるまえにでんきをけします。",
+        "pt": "Apago a luz antes de dormir.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8658e54b-63a8-5160-8b97-091fb70c58b4",
+    "canonical_key": "grammar-te-aru",
+    "title": "Estado deixado de propósito: 〜てある × 〜ている",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[coisa] が [forma て do transitivo] + あります (窓が開けてあります). [coisa] が [forma て do intransitivo] + います (窓が開いています).",
+    "meaning_pt": "てある: alguém fez a ação de propósito e o resultado continua: \"a janela está aberta (alguém abriu, por um motivo)\". ている com intransitivo: só descreve o estado que se vê: \"a janela está aberta\".",
+    "usage_conditions": "てある só com verbos transitivos (開ける, はる, 置く). Muitas vezes indica preparação: パーティーのために、飲み物が冷やしてあります.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "窓が開いています (está aberta: só o estado) × 窓が開けてあります (está aberta: alguém deixou aberta).",
+      "窓を開けています (alguém está abrindo agora: ação em andamento)."
+    ],
+    "common_errors": [
+      "窓が開いてあります: てある não vai com intransitivo; use 開けてあります.",
+      "Confundir てある (resultado) com ている de ação em andamento."
+    ],
+    "examples": [
+      {
+        "id": "d0cb1f53-c78e-54f3-a8b0-7b8ae13aec0a",
+        "ja": "かべに地図がはってあります。",
+        "reading_kana": "かべにちずがはってあります。",
+        "pt": "Há um mapa colado na parede (alguém colou).",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "2e78df61-0977-5d0b-adb0-ab47d21e54a1",
+        "ja": "つくえの上に本が置いてあります。",
+        "reading_kana": "つくえのうえにほんがおいてあります。",
+        "pt": "Há um livro deixado em cima da mesa.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "a668864a-3b32-521d-89f4-5299d078352c",
+        "ja": "電気がついています。",
+        "reading_kana": "でんきがついています。",
+        "pt": "A luz está acesa.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ea3f4da9-2c56-52bd-93b1-c579f6d6aa5a",
+    "canonical_key": "grammar-te-oku",
+    "title": "Fazer antes, deixar pronto: 〜ておく",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[forma て] + おく. Educado: 〜ておきます. Fala: 〜とく (しておく → しとく, 買っておく → 買っとく).",
+    "meaning_pt": "Fazer algo antes, já pensando no que vem depois (preparação), ou deixar uma coisa como está.",
+    "usage_conditions": "Preparação: しけんの前に復習しておきます. Deixar como está: 窓は開けておいてください (deixe a janela aberta). とく é casual.",
+    "register": "CONTEXTUAL",
+    "contrast_points": [
+      "ホテルを予約しました (reservei) × ホテルを予約しておきました (já deixei reservado, para a viagem).",
+      "てある mostra o resultado; ておく mostra a intenção de quem prepara."
+    ],
+    "common_errors": [
+      "予約しておくました: conjugue おく: おきました.",
+      "Escrever 置く em kanji em ておく: na escrita, prefira おく em hiragana."
+    ],
+    "examples": [
+      {
+        "id": "9803c5a1-e274-553f-841c-f038423f99d0",
+        "ja": "旅行の前にホテルを予約しておきます。",
+        "reading_kana": "りょこうのまえにホテルをよやくしておきます。",
+        "pt": "Antes da viagem, vou deixar o hotel reservado.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "a8ab3fbe-a922-5fb8-9594-cfbc3ed9df0b",
+        "ja": "パーティーの飲み物を冷やしておきました。",
+        "reading_kana": "パーティーののみものをひやしておきました。",
+        "pt": "Deixei as bebidas da festa gelando.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "8909f0bc-e779-51c5-97a3-96759e5d1904",
+        "ja": "あとで使うから、そのままにしておいてください。",
+        "reading_kana": "あとでつかうから、そのままにしておいてください。",
+        "pt": "Vou usar depois, então deixe assim mesmo, por favor.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f9e5bc54-7c7a-5a37-b875-3499671337a3",
+    "canonical_key": "grammar-te-miru",
+    "title": "Experimentar fazer: 〜てみる",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[forma て] + みる. Educado: 〜てみます. Vontade: 〜てみたい.",
+    "meaning_pt": "Fazer algo para ver como é: \"experimentar\", \"tentar para ver\".",
+    "usage_conditions": "Em geral em hiragana (みる), sem o kanji 見る. 〜てみたいです: \"quero experimentar\". 〜てみてください: \"experimente\".",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "なっとうを食べました (comi natto) × なっとうを食べてみました (experimentei natto, para ver como era).",
+      "〜てみる (experimentar) × 〜ようとする (tentar com esforço, nível seguinte)."
+    ],
+    "common_errors": [
+      "食べるみます: use a forma て: 食べてみます.",
+      "きてみる para \"experimentar uma roupa\": a forma て de 着る é 着て: 着てみる."
+    ],
+    "examples": [
+      {
+        "id": "0c87f57a-04ee-5ad3-9704-ed1187971c20",
+        "ja": "はじめてなっとうを食べてみました。",
+        "reading_kana": "はじめてなっとうをたべてみました。",
+        "pt": "Experimentei natto pela primeira vez.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "b38ce581-fd66-5fc0-b617-e42bffe730c7",
+        "ja": "この着物を着てみてもいいですか。",
+        "reading_kana": "このきものをきてみてもいいですか。",
+        "pt": "Posso experimentar este quimono?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "0daea407-095d-555d-b123-b89fdf5a2d25",
+        "ja": "いつか日本の温泉に行ってみたいです。",
+        "reading_kana": "いつかにほんのおんせんにいってみたいです。",
+        "pt": "Um dia quero ir a um onsen no Japão.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d3acb803-daaa-53b4-ab5f-8b9bf8f1cffc",
+    "canonical_key": "grammar-te-kuru-iku",
+    "title": "Ir e vir com a ação: 〜てくる e 〜ていく",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[forma て] + くる / いく. 持ってくる (trazer), 持っていく (levar), 連れていく (levar uma pessoa), 帰ってくる (voltar para cá).",
+    "meaning_pt": "Mostra a direção: くる é em direção a quem fala; いく é para longe de quem fala. Também mostra mudança no tempo: 寒くなってきました (começou a esfriar, até agora); これからも続けていきます (vou continuar daqui em diante).",
+    "usage_conditions": "Com coisas: 持っていく/持ってくる. Com pessoas e animais: 連れていく/連れてくる. Para \"ir comprar e voltar\": 買ってきます.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "お弁当を持っていきます (levo a marmita) × お弁当を持ってきました (trouxe a marmita).",
+      "だんだん寒くなってきました (mudança até agora) × これから寒くなっていきます (mudança daqui para a frente)."
+    ],
+    "common_errors": [
+      "犬を持っていきます: com animais e pessoas use 連れていきます.",
+      "Pôr o \"levar\" no verbo principal: もっていきます é uma palavra só em japonês (持って + いく)."
+    ],
+    "examples": [
+      {
+        "id": "056e5916-3b69-5bdf-8559-22bead51d977",
+        "ja": "あした、お弁当を持っていきます。",
+        "reading_kana": "あした、おべんとうをもっていきます。",
+        "pt": "Amanhã vou levar marmita.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "3f222c49-ca10-5eb4-9ec1-f78577576ab5",
+        "ja": "ちょっと飲み物を買ってきます。",
+        "reading_kana": "ちょっとのみものをかってきます。",
+        "pt": "Vou ali comprar uma bebida e já volto.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "15204cd8-031e-52d9-ac5b-ead2b1622a63",
+        "ja": "だんだん寒くなってきましたね。",
+        "reading_kana": "だんだんさむくなってきましたね。",
+        "pt": "Está esfriando cada vez mais, né.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "8a9d2d7b-d245-5d04-87b8-c82f4f2c7fbc",
+        "ja": "公園に犬を連れていきました。",
+        "reading_kana": "こうえんにいぬをつれていきました。",
+        "pt": "Levei o cachorro ao parque.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "68272ace-1430-57df-b8cc-6137f91f5359",
+    "canonical_key": "grammar-n-desu",
+    "title": "Explicar e pedir explicação: 〜んです",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[forma curta] + んです. Verbo: 行くんです, 行ったんです. Adjetivo い: 痛いんです. Adjetivo な e substantivo: な + んです (ひまなんです, 学生なんです). Casual: 〜んだ, 〜の.",
+    "meaning_pt": "Dá ou pede uma explicação sobre a situação: \"é que…\", \"o que houve?\". どうしたんですか = o que aconteceu? 頭が痛いんです = é que estou com dor de cabeça.",
+    "usage_conditions": "Use quando há um contexto a explicar, não para fatos neutros. Muito comum para justificar um atraso, um pedido ou uma recusa: 実は、来週引っ越すんです.",
+    "register": "CONTEXTUAL",
+    "contrast_points": [
+      "頭が痛いです (fato) × 頭が痛いんです (explicação: é por isso que estou assim).",
+      "どうしましたか (neutro) × どうしたんですか (percebi algo e quero entender)."
+    ],
+    "common_errors": [
+      "学生んです: substantivo leva な: 学生なんです.",
+      "Usar んです em toda frase: soa insistente."
+    ],
+    "examples": [
+      {
+        "id": "15161d21-c56c-5320-b8f5-863bc814904b",
+        "ja": "どうしたんですか。元気がないですね。",
+        "reading_kana": "どうしたんですか。げんきがないですね。",
+        "pt": "O que houve? Você está desanimado.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "da05456f-fc2c-591a-af56-8f56480d52bd",
+        "ja": "すみません、電車が遅れたんです。",
+        "reading_kana": "すみません、でんしゃがおくれたんです。",
+        "pt": "Desculpe, é que o trem atrasou.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "932d6583-b94c-5ce3-984f-748433870ea8",
+        "ja": "実は、来月引っ越すんです。",
+        "reading_kana": "じつは、らいげつひっこすんです。",
+        "pt": "Na verdade, vou me mudar no mês que vem.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "99a7ff11-6ee7-5f29-a7ef-730842a8ec86",
+    "canonical_key": "grammar-sugiru-yasui-nikui",
+    "title": "Demais, fácil e difícil de fazer: すぎる, やすい, にくい",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "すぎる: radical do verbo (食べすぎる), adjetivo い sem い (高すぎる; いい → よすぎる), adjetivo な sem な (静かすぎる). やすい / にくい: radical do verbo + やすい / にくい (読みやすい, わかりにくい).",
+    "meaning_pt": "すぎる = \"demais\", além da conta (conjuga como verbo do grupo 1: 食べすぎました). やすい = fácil de fazer; にくい = difícil de fazer (conjugam como adjetivo い).",
+    "usage_conditions": "すぎる quase sempre indica algo ruim ou exagerado. やすい/にくい falam de como é fazer a ação com aquela coisa: この本は読みやすい (este livro é fácil de ler).",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "やすい (barato) × 〜やすい (fácil de): 読みやすい não tem nada a ver com preço.",
+      "むずかしい (difícil, em geral) × 〜にくい (difícil de fazer, por causa da coisa): 字が小さくて読みにくい."
+    ],
+    "common_errors": [
+      "高いすぎる: tire o い: 高すぎる.",
+      "食べるすぎる: use o radical: 食べすぎる.",
+      "いいすぎる para \"bom demais\": a forma é よすぎる."
+    ],
+    "examples": [
+      {
+        "id": "22c36b4d-5bcb-5c02-ba1f-5d3244c46389",
+        "ja": "きのうは食べすぎました。",
+        "reading_kana": "きのうはたべすぎました。",
+        "pt": "Ontem comi demais.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "bf857053-52f2-53ce-b94a-109ee79b9f52",
+        "ja": "このカレーは辛すぎます。",
+        "reading_kana": "このカレーはからすぎます。",
+        "pt": "Este curry é apimentado demais.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "3466129c-417d-5435-87b5-b76ef3f665f3",
+        "ja": "このペンは書きやすいです。",
+        "reading_kana": "このペンはかきやすいです。",
+        "pt": "Esta caneta é boa de escrever (fácil de escrever).",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "d0174535-f8ae-56f0-8575-60e695b9508f",
+        "ja": "字が小さくて、読みにくいです。",
+        "reading_kana": "じがちいさくて、よみにくいです。",
+        "pt": "A letra é pequena e difícil de ler.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d5d85bc7-cf16-5899-9c79-32e965d655b9",
+    "canonical_key": "grammar-shi-node",
+    "title": "Motivos: ので e 〜し、〜し",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "ので: forma curta + ので (雨がふっているので); substantivo e adjetivo な + なので (休みなので). し: forma curta + し, para listar motivos (安いし、近いし).",
+    "meaning_pt": "ので dá o motivo de forma mais objetiva e educada que から. し junta dois ou mais motivos (\"além de…, também…\") e deixa a conclusão às vezes subentendida.",
+    "usage_conditions": "ので é comum em pedidos e desculpas: 熱があるので、休んでもいいですか. Depois de ので evite ordens diretas fortes. し: 安いし、駅に近いし、このアパートにします.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "から (mais pessoal, opinião) × ので (mais objetivo e educado).",
+      "し também pode listar um motivo só, deixando os outros subentendidos: 雨だし、きょうは家にいます."
+    ],
+    "common_errors": [
+      "休みので: substantivo leva な: 休みなので.",
+      "しずかし: adjetivo な leva だ antes de し: しずかだし."
+    ],
+    "examples": [
+      {
+        "id": "eed3ae94-1b08-5c4d-be74-4d35897160a6",
+        "ja": "雨がふっているので、家にいます。",
+        "reading_kana": "あめがふっているので、いえにいます。",
+        "pt": "Como está chovendo, vou ficar em casa.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "c8ffe826-a6b6-5fbc-9796-397a251349aa",
+        "ja": "あしたは休みなので、映画を見に行きます。",
+        "reading_kana": "あしたはやすみなので、えいがをみにいきます。",
+        "pt": "Amanhã é folga, então vou ao cinema.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "8783175c-f759-5714-9184-baa44f57588a",
+        "ja": "このアパートは家賃も安いし、駅にも近いし、とてもいいです。",
+        "reading_kana": "このアパートはやちんもやすいし、えきにもちかいし、とてもいいです。",
+        "pt": "Este apartamento tem aluguel barato, é perto da estação… é muito bom.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "509a96c1-e99e-54f7-9579-de0178341d9c",
+    "canonical_key": "grammar-ageru-kureru-morau",
+    "title": "Dar e receber coisas: あげる, くれる, もらう",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[quem dá] は [quem recebe] に [coisa] をあげる. [alguém] が わたしに [coisa] をくれる. わたし は [quem dá] に / から [coisa] をもらう.",
+    "meaning_pt": "あげる: dar \"para fora\" (eu dou, ou alguém dá a uma terceira pessoa). くれる: alguém dá \"para dentro\", para mim ou para alguém do meu grupo (família). もらう: receber, do ponto de vista de quem recebe.",
+    "usage_conditions": "Em português tudo é \"dar\", mas em japonês a direção importa. Nunca use あげる quando quem recebe é você. Em situação formal: さしあげる, くださる, いただく (veremos no keigo).",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "友だちがわたしにプレゼントをくれました = わたしは友だちにプレゼントをもらいました (mesma cena, ponto de vista diferente).",
+      "わたしは妹に本をあげました (eu dei à minha irmã)."
+    ],
+    "common_errors": [
+      "友だちがわたしにプレゼントをあげました: quando você recebe, use くれました.",
+      "わたしは母にプレゼントをくれました: quando você dá, use あげました."
+    ],
+    "examples": [
+      {
+        "id": "5b6480e9-48fe-5d7a-ac71-b6ed4ed72620",
+        "ja": "わたしは母に花をあげました。",
+        "reading_kana": "わたしはははにはなをあげました。",
+        "pt": "Dei flores para a minha mãe.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "ed007571-f369-507b-8ec2-3cb43f1b5982",
+        "ja": "友だちがわたしにチョコレートをくれました。",
+        "reading_kana": "ともだちがわたしにチョコレートをくれました。",
+        "pt": "Um amigo me deu chocolate.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "4ec3a8d1-1ce7-5edf-ae9d-c05c1e2e291e",
+        "ja": "たんじょうびに父から時計をもらいました。",
+        "reading_kana": "たんじょうびにちちからとけいをもらいました。",
+        "pt": "No meu aniversário, ganhei um relógio do meu pai.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "96cdc728-620e-5489-be5b-d1391440f613",
+    "canonical_key": "grammar-te-ageru-kureru-morau",
+    "title": "Fazer algo por alguém: てあげる, てくれる, てもらう",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[forma て] + あげる / くれる / もらう. 妹に本を読んであげる. 友だちが宿題を手伝ってくれる. わたしは友だちに宿題を手伝ってもらう.",
+    "meaning_pt": "Mostra que uma ação foi um favor e para quem. てくれる: alguém fez por mim (gratidão). てもらう: eu recebi o favor (às vezes porque pedi). てあげる: eu fiz por alguém.",
+    "usage_conditions": "てあげる para superiores pode soar arrogante (\"fiz o favor\"); com professores e chefes, prefira oferecer: 手伝いましょうか. Pedido: 〜てくれませんか / 〜てもらえませんか.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "先生が説明してくれました (o professor explicou para mim: gratidão) × 先生が説明しました (fato neutro).",
+      "友だちに写真をとってもらいました (pedi e um amigo tirou a foto para mim)."
+    ],
+    "common_errors": [
+      "友だちが手伝ってもらいました: com もらう quem recebe é o sujeito: わたしは友だちに手伝ってもらいました.",
+      "Usar てあげる com o chefe: soa como se você fizesse um favor a ele."
+    ],
+    "examples": [
+      {
+        "id": "d80d496a-abff-547a-97cb-e8ddf9e7bc20",
+        "ja": "友だちが宿題を手伝ってくれました。",
+        "reading_kana": "ともだちがしゅくだいをてつだってくれました。",
+        "pt": "Um amigo me ajudou com a lição de casa.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "d889d48b-d7ce-532d-94e2-18830054bb30",
+        "ja": "駅の人に道を教えてもらいました。",
+        "reading_kana": "えきのひとにみちをおしえてもらいました。",
+        "pt": "Um funcionário da estação me ensinou o caminho.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "611bdafe-e224-508e-9a5b-56e812bc03f4",
+        "ja": "妹に本を読んであげました。",
+        "reading_kana": "いもうとにほんをよんであげました。",
+        "pt": "Li um livro para a minha irmã mais nova.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "a06b505c-0150-566e-a597-89ce5ede0170",
+        "ja": "すみません、写真をとってくれませんか。",
+        "reading_kana": "すみません、しゃしんをとってくれませんか。",
+        "pt": "Com licença, pode tirar uma foto para mim?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6633918d-0b5d-5986-9a6a-3ed42813ff99",
+    "canonical_key": "grammar-meireikei",
+    "title": "Imperativo e proibição: 行け, 食べろ, 行くな",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Imperativo: grupo 5, u → e (行く → 行け, 飲む → 飲め, 止まる → 止まれ); grupo 1, る → ろ (食べろ, 見ろ); する → しろ; 来る → こい. Proibição: forma de dicionário + な (行くな, さわるな).",
+    "meaning_pt": "Ordem direta e forte: \"vá!\", \"pare!\", \"não toque!\". Aparece em placas (止まれ), em gritos de torcida (がんばれ!), em emergências, em mangás e animes, e na fala de homens entre amigos.",
+    "usage_conditions": "No dia a dia, com outras pessoas, é rude. Use 〜てください e 〜ないでください. 〜なさい (食べなさい) é a ordem dos pais e professores. Reconhecer estas formas é mais importante do que usá-las.",
+    "register": "CASUAL",
+    "contrast_points": [
+      "止まれ (placa: pare) × 止まってください (pedido educado).",
+      "さわるな (não toque!) × さわらないでください (por favor, não toque)."
+    ],
+    "common_errors": [
+      "食べれ: grupo 1 usa ろ: 食べろ.",
+      "行かな para proibir: a proibição usa a forma de dicionário: 行くな."
+    ],
+    "examples": [
+      {
+        "id": "c3787bfc-1ddb-5390-8e34-c2075771c1b1",
+        "ja": "信号が赤です。止まれ！",
+        "reading_kana": "しんごうがあかです。とまれ！",
+        "pt": "O sinal está vermelho. Pare!",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "583889b3-1851-596f-9153-8426fa9b5e06",
+        "ja": "がんばれ！もうすこしだ！",
+        "reading_kana": "がんばれ！もうすこしだ！",
+        "pt": "Força! Falta pouco!",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "379cc896-17b7-5ccf-9a28-b68504774afd",
+        "ja": "あぶない！それにさわるな！",
+        "reading_kana": "あぶない！それにさわるな！",
+        "pt": "Perigo! Não toque nisso!",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "50b1a785-762d-5411-8108-4b7474c8dcff",
+    "canonical_key": "grammar-ba-conditional",
+    "title": "Condicional ば",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Verbo grupo 5: u → e + ば (行く → 行けば, ある → あれば). Grupo 1: る → れば (食べれば). する → すれば, 来る → くれば. Adjetivo い: い → ければ (安い → 安ければ; いい → よければ; ない → なければ). Substantivo e adjetivo な: なら (ひまなら).",
+    "meaning_pt": "\"Se…\": a condição necessária para o resultado. 練習すれば、上手になります = se praticar, vai ficar bom. どうすればいいですか = o que eu devo fazer?",
+    "usage_conditions": "ば foca na condição. Se a segunda parte é um pedido, convite ou intenção, prefira たら, a não ser que a condição seja um estado (あれば, 安ければ). 〜ばよかった = \"devia ter…\" (arrependimento).",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "安ければ買います (se for barato, compro) × 安かったら買います (quase igual; たら é mais coloquial e mais flexível).",
+      "行けばよかった (devia ter ido)."
+    ],
+    "common_errors": [
+      "いいければ: いい vira よければ.",
+      "食べば: grupo 1 usa れば: 食べれば."
+    ],
+    "examples": [
+      {
+        "id": "edac9c16-101f-5fc6-ac9b-42d08f1c5c6a",
+        "ja": "毎日練習すれば、上手になりますよ。",
+        "reading_kana": "まいにちれんしゅうすれば、じょうずになりますよ。",
+        "pt": "Se praticar todos os dias, você vai ficar bom.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "e90f2de9-5494-56ed-b9fc-1c8f3d6a29b6",
+        "ja": "時間があれば、京都にも行きたいです。",
+        "reading_kana": "じかんがあれば、きょうとにもいきたいです。",
+        "pt": "Se tiver tempo, quero ir a Quioto também.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "38fe20bf-33a3-511e-b8cd-867d6642a5b3",
+        "ja": "すみません、駅に行きたいんですが、どうすればいいですか。",
+        "reading_kana": "すみません、えきにいきたいんですが、どうすればいいですか。",
+        "pt": "Com licença, quero ir à estação. Como faço?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
   }
 ]

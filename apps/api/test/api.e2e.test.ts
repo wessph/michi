@@ -84,7 +84,11 @@ describe('study API', () => {
     expect(r.body.modules.find((m: any) => m.code === 'M3').sections[0].units[0]).toMatchObject({ kind: 'LESSON', status: 'LOCKED', marker: '21' });
     expect(r.body.modules.find((m: any) => m.code === 'M4').sections[0].units[0]).toMatchObject({ kind: 'LESSON', status: 'LOCKED', marker: '31' });
     expect(r.body.modules.find((m: any) => m.code === 'N5_COMPLEMENT').sections[0].units[0]).toMatchObject({ kind: 'LESSON', status: 'LOCKED', marker: '1' });
-    expect(r.body.modules.find((m: any) => m.code === 'M5').sections[0].units[0]).toMatchObject({ status: 'PLANNED', marker: '1' });
+    const m5 = r.body.modules.find((m: any) => m.code === 'M5');
+    expect(m5.sections[0].units[0]).toMatchObject({ kind: 'LESSON', status: 'LOCKED', marker: '1' });
+    expect(m5.sections[1].units[6]).toMatchObject({ kind: 'EXAM', status: 'LOCKED', title: expect.stringContaining('Prova 5.2') });
+    expect(m5.sections[2].units[0]).toMatchObject({ status: 'PLANNED', marker: '12' });
+    expect(r.body.modules.some((m: any) => m.sections.some((s: any) => s.units.some((u: any) => /Grupo \d/.test(u.title))))).toBe(false);
     expect(r.body.modules.find((m: any) => m.code === 'M2').status).toBe('LOCKED');
     expect(r.body.modules.find((m: any) => m.code === 'M3').status).toBe('LOCKED');
     expect(r.body.modules.find((m: any) => m.code === 'M4').status).toBe('LOCKED');
@@ -204,6 +208,19 @@ describe('study API', () => {
     expect(r.body.skills.find((s: any) => s.skill_type === 'PRODUCTION').status).toBe('INSUFFICIENT_DATA');
     expect(r.body.kana.length).toBe(228);
     expect(r.body.kana.some((k: any) => k.status === 'LEARNING')).toBe(true);
+  });
+
+  it('kanji: 21 groups of the track, each group with kanji, example words and exercises', async () => {
+    const r = await get('/v1/kanji').expect(200);
+    expect(r.body.groups.length).toBe(21);
+    expect(r.body.groups[0]).toMatchObject({ n: 1, total: 50 });
+    const g = await get(`/v1/kanji/groups/${r.body.groups[0].id}`).expect(200);
+    const one = g.body.kanji.find((k: any) => k.character === '一');
+    expect(one.words.length).toBeGreaterThan(0);
+    expect(g.body.exercise_ids.length).toBeGreaterThan(100);
+    const ex = await get(`/v1/exercises/${g.body.exercise_ids[0]}`).expect(200);
+    expect(JSON.stringify(ex.body)).not.toContain('canonical_answer');
+    await get('/v1/kanji/groups/00000000-0000-5000-8000-000000000000').expect(404);
   });
 
   it('serves audio and refuses paths', async () => {

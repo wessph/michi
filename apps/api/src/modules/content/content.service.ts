@@ -17,7 +17,7 @@ import { contentItems } from '../../db/schema';
 import { loadConfig } from '../../config/env';
 
 export type Item = BaseContentProperties & Record<string, any>;
-export const MODULE_ORDER = ['M0', 'M1', 'M2', 'M3', 'M4', 'N5_COMPLEMENT', 'M5'];
+export const MODULE_ORDER = ['M0', 'M1', 'M2', 'M3', 'M4', 'N5_COMPLEMENT', 'M5', 'M6', 'M7', 'KANJI'];
 const STAGES = ['guiado', 'livre', 'producao', 'avaliacao', 'prova'] as const;
 export type Stage = (typeof STAGES)[number];
 export const stageOf = (key: string): Stage | null => (key.match(/-(guiado|livre|producao|avaliacao|prova)-\d+$/)?.[1] as Stage) ?? null;

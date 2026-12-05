@@ -1,5 +1,5 @@
 // Trail, lessons (9 steps), lesson progress, Today, mastery per skill, kana board, human-review queue and export.
-import { BadRequestException, Inject, Injectable } from '@nestjs/common';
+import { BadRequestException, Inject, Injectable, NotFoundException } from '@nestjs/common';
 import { and, desc, eq, gte, isNotNull, sql } from 'drizzle-orm';
 import {
   computeMastery,
@@ -84,7 +84,7 @@ export class StudyService {
       return { ...m, sections };
     });
     // Real content missing from the plan still shows, at the end of its module.
-    const extra = [...this.content.lessons().map((l) => this.lessonUnit(l, s)), ...this.content.exams().map((e) => this.examUnit(e, s))].filter((u) => !placed.has(u.id));
+    const extra = [...this.content.lessons().filter((l) => l.module_code !== 'KANJI').map((l) => this.lessonUnit(l, s)), ...this.content.exams().map((e) => this.examUnit(e, s))].filter((u) => !placed.has(u.id));
     for (const u of extra) {
       const m = modules.find((x) => x.code === u.module_code) ?? modules[0]!;
       let sec = m.sections.find((x) => x.title === 'Outras lições');
@@ -361,6 +361,56 @@ export class StudyService {
       const status = !c ? 'NOT_STARTED' : c.state === 'REVIEW' && c.stability >= 21 ? 'MASTERED' : c.state === 'REVIEW' ? 'REVIEWING' : 'LEARNING';
       return { id: k.id, character: k.character, script: k.script, kind: k.kind, romaji_reference: k.romaji_reference ?? null, status };
     });
+  }
+
+  // ---------- Kanji track (groups of 50, outside the main trail) ----------
+
+  private kanjiStatus(cards: Awaited<ReturnType<SrsService['cards']>>) {
+    const by = new Map<string, string>();
+    const rank = { NOT_STARTED: 0, LEARNING: 1, REVIEWING: 2, MASTERED: 3 } as const;
+    for (const c of cards) {
+      if (c.skill_type !== 'KANJI_RECOGNITION' && c.skill_type !== 'READING') continue;
+      const st = c.state === 'REVIEW' && c.stability >= 21 ? 'MASTERED' : c.state === 'REVIEW' ? 'REVIEWING' : 'LEARNING';
+      const cur = (by.get(c.content_item_id) ?? 'NOT_STARTED') as keyof typeof rank;
+      if (rank[st] > rank[cur]) by.set(c.content_item_id, st);
+    }
+    return (id: string) => by.get(id) ?? 'NOT_STARTED';
+  }
+
+  private kanjiLessons() {
+    return this.content.lessons().filter((l) => l.module_code === 'KANJI');
+  }
+
+  /** Kanji page: the groups with how many kanji are in study or mastered. */
+  async kanjiGroups(userId: string) {
+    const status = this.kanjiStatus(await this.srs.cards(userId));
+    return {
+      groups: this.kanjiLessons().map((l) => {
+        const ks = l.content_item_ids.map((id) => this.content.find(id)).filter((i): i is Item => i?.content_type === 'KANJI');
+        const st = ks.map((k) => status(k.id));
+        return { id: l.id, n: l.sequence, title: l.title, total: ks.length, studying: st.filter((x) => x !== 'NOT_STARTED').length, mastered: st.filter((x) => x === 'MASTERED').length };
+      }),
+    };
+  }
+
+  /** One kanji group: each kanji with readings, example words (and their sentence) and the group's exercises. */
+  async kanjiGroup(userId: string, id: string) {
+    const l = this.kanjiLessons().find((x) => x.id === id);
+    if (!l) throw new NotFoundException({ code: 'NOT_FOUND', message: 'Grupo de kanji não encontrado.' });
+    const status = this.kanjiStatus(await this.srs.cards(userId, l.content_item_ids));
+    const kanji = l.content_item_ids.map((i) => this.content.find(i)).filter((i): i is Item => i?.content_type === 'KANJI') as unknown as KanjiItem[];
+    return {
+      id: l.id, n: l.sequence, title: l.title,
+      kanji: kanji.map((k) => ({
+        id: k.id, character: k.character, meanings_pt: k.meanings_pt, on_readings: k.on_readings, kun_readings: k.kun_readings, stroke_count: k.stroke_count ?? null,
+        status: status(k.id), review_badge: this.content.visible(k as unknown as Item).badge,
+        words: k.word_examples.map((w) => {
+          const v = this.content.find(w.vocabulary_id) as unknown as VocabularyItem | undefined;
+          return { written_form: w.written_form, reading_kana: w.reading_kana, meaning_pt: w.meaning_pt, reading_type: w.reading_type, examples: v?.examples ?? [] };
+        }),
+      })),
+      exercise_ids: l.exercise_ids,
+    };
   }
 
   /** Kanji the learner masters: a reading or recognition card in REVIEW with stability ≥ 21 days. */

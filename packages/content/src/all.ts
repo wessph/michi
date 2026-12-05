@@ -3,7 +3,8 @@ import type { BaseContentProperties, ExamDefinition, LessonItem, TextItem } from
 import { buildDaily } from './daily.ts';
 import { buildKana } from './kana.ts';
 import { buildLessons, buildAudio } from './lessons.ts';
-import { buildLexicon } from './lexicon.ts';
+import { HANDWRITTEN_KANJI, buildLexicon, kanjiId } from './lexicon.ts';
+import { buildKanjiTrack } from './kanji-track.ts';
 import { buildM1b } from './lessons-m1b.ts';
 import { buildM1c } from './lessons-m1c.ts';
 import { buildM2a } from './lessons-m2a.ts';
@@ -15,7 +16,19 @@ import { buildM4b } from './lessons-m4b.ts';
 import { buildN5cA } from './lessons-n5c-a.ts';
 import { buildN5cB } from './lessons-n5c-b.ts';
 import { buildN5cC } from './lessons-n5c-c.ts';
-import type { AuthoredExercise } from './lib.ts';
+import { buildM5a } from './lessons-m5a.ts';
+import { buildM5b } from './lessons-m5b.ts';
+import { levelOf, type AuthoredExercise, type Level } from './lib.ts';
+
+/** Content above N5: the authoring helpers default to N5, so each batch is lifted to its level here. */
+function atLevel<B extends { lessons: LessonItem[]; exercises: AuthoredExercise[]; exam: ExamDefinition; exams?: ExamDefinition[]; texts: TextItem[] }>(b: B, l: Level): B {
+  const lv = levelOf(l);
+  return {
+    ...b, lessons: b.lessons.map((x) => ({ ...x, ...lv })), texts: b.texts.map((x) => ({ ...x, ...lv })), exam: { ...b.exam, ...lv },
+    ...(b.exams ? { exams: b.exams.map((x) => ({ ...x, ...lv })) } : {}),
+    exercises: b.exercises.map((e) => ({ ...e, def: { ...e.def, ...lv } })),
+  };
+}
 
 export interface OutFile { path: string; items: (BaseContentProperties & Record<string, any>)[] }
 
@@ -31,8 +44,10 @@ export function collect() {
   const m3 = [buildM3a(), buildM3b()];
   const m4 = [buildM4a(), buildM4b()];
   const n5c: { lessons: LessonItem[]; exercises: AuthoredExercise[]; exam: ExamDefinition; exams?: ExamDefinition[]; texts: TextItem[] }[] = [buildN5cA(), buildN5cB(), buildN5cC()];
+  const m5 = [atLevel(buildM5a(), 'N4'), atLevel(buildM5b(), 'N4')];
+  const track = buildKanjiTrack(kanjiId, HANDWRITTEN_KANJI, new Map(lex.vocabulary.map((v) => [`${v.written_form}|${v.reading_kana}`, v.id])));
   const audio = buildAudio();
-  const exercises: AuthoredExercise[] = [...kana.exercises, ...mvp.exercises, ...m1b.exercises, ...m1c.exercises, ...m2a.exercises, ...m2b.exercises, ...m3.flatMap((b) => b.exercises), ...m4.flatMap((b) => b.exercises), ...n5c.flatMap((b) => b.exercises)];
+  const exercises: AuthoredExercise[] = [...kana.exercises, ...mvp.exercises, ...m1b.exercises, ...m1c.exercises, ...m2a.exercises, ...m2b.exercises, ...m3.flatMap((b) => b.exercises), ...m4.flatMap((b) => b.exercises), ...n5c.flatMap((b) => b.exercises), ...m5.flatMap((b) => b.exercises), ...track.exercises];
   const files: OutFile[] = [
     { path: 'm0-kana/kana.json', items: kana.items },
     { path: 'm0-kana/exercises.json', items: kana.exercises.map((e) => e.def) },
@@ -66,6 +81,14 @@ export function collect() {
     { path: 'n5c/exercises.json', items: n5c.flatMap((b) => b.exercises).map((e) => e.def) },
     { path: 'n5c/lessons.json', items: n5c.flatMap((b) => b.lessons) },
     { path: 'n5c/exams.json', items: n5c.flatMap((b) => b.exams ?? [b.exam]) },
+    { path: 'm5/texts.json', items: m5.flatMap((b) => b.texts) },
+    { path: 'm5/exercises.json', items: m5.flatMap((b) => b.exercises).map((e) => e.def) },
+    { path: 'm5/lessons.json', items: m5.flatMap((b) => b.lessons) },
+    { path: 'm5/exams.json', items: m5.map((b) => b.exam) },
+    { path: 'kanji/kanji.json', items: track.kanji },
+    { path: 'kanji/vocabulary.json', items: track.vocabulary },
+    { path: 'kanji/exercises.json', items: track.exercises.map((e) => e.def) },
+    { path: 'kanji/lessons.json', items: track.lessons },
     { path: 'daily/palavras-do-dia.json', items: buildDaily() },
   ];
   return { files, exercises, audioProblems: audio.problems };

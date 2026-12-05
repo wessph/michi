@@ -7,6 +7,7 @@ const NAV: [string, string, string][] = [
   ['/trilha', 'Trilha', 'M6 20c0-5 12-4 12-9S6 9 6 4M6 4h.01M6 20h.01'],
   ['/exercicios', 'Exercícios', 'M4 20h4L19 9l-4-4L4 16zM13 7l4 4'],
   ['/kana', 'Kana', 'M5 5h14v14H5zM12 5v14M5 12h14'],
+  ['/kanji', 'Kanji', 'M6 4h12M12 4v16M7 9h10M8 14h8M5 20h14'],
   ['/revisao', 'Revisão', 'M20 11a8 8 0 0 0-15-3M5 4v4h4M4 13a8 8 0 0 0 15 3M19 20v-4h-4'],
   ['/provas', 'Provas', 'M7 3h10v18H7zM10 8h4M10 12h4M10 16h2'],
   ['/treino-jlpt', 'Treino JLPT', 'M4 4h16v16H4zM8 9l2 2 4-4M8 15h8'],

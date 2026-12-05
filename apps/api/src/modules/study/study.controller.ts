@@ -45,6 +45,8 @@ export class StudyController {
 
   @Get('practice') practice(@Req() r: AuthedRequest) { return this.study.practice(r.user.id); }
   @Get('jlpt-practice') jlpt(@Req() r: AuthedRequest) { return this.study.jlptPractice(r.user.id); }
+  @Get('kanji') kanji(@Req() r: AuthedRequest) { return this.study.kanjiGroups(r.user.id); }
+  @Get('kanji/groups/:id') kanjiGroup(@Req() r: AuthedRequest, @Id('id') id: string) { return this.study.kanjiGroup(r.user.id, id); }
   @Get('library') library(@Req() r: AuthedRequest) { return this.study.library(r.user.id); }
 
   @Put('settings/goal') goal(@Req() r: AuthedRequest, @Body() b: { daily_goal_minutes?: unknown }) { return this.study.setGoal(r.user.id, b); }

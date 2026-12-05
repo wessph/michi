@@ -60,3 +60,18 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
 * Topics from a Groq × Gemini discussion merged by Claude: `context/pesquisas/2026-12-05-roteiro-m5-m7.md`.
 * Trail shows them as PLANNED units ("Em preparação"); lessons will be written after refining the material.
 * Anime listening plan recorded there (official embedded clips or timestamped links only).
+
+## Module 5 lessons 1–11 and the kanji track (2026-12-05)
+* Contract 1.3.0: levels N4–N2, N4/N3/N2 mocks, module code `KANJI` (kanji groups are lessons outside the trail).
+* M5 (N4) lessons 1–11 with Provas 5.1 and 5.2 (`lessons-m5a.ts`, `lessons-m5b.ts`). Lessons 12–22, Prova 5.3/5.4 and
+  the N4 mock stay PLANNED in the trail. Every batch is reviewed by Gemini and Groq acting as teachers and adjudicated by
+  Claude (`context/pesquisas/revisao-m5.md`); new words are checked against JMdict and every reading against kuromoji
+  (`src/check-readings.ts`).
+* Kanji track: 1030 kanji (the 1000 most used plus old JLPT 3/4 and the lesson kanji) in 21 groups of 50, 2701 example
+  words from JMdict, 674 Tatoeba sentences with attribution, about 4 deterministic exercises per kanji
+  (`src/kanji-track.ts`, data in `packages/content/data/kanji-track.json`, log in `context/pesquisas/revisao-kanji.md`).
+  New sources: EDRDG (KANJIDIC2/JMdict, CC BY-SA 4.0). Marugoto used only as a theme reference, nothing copied.
+* API: `GET /v1/kanji`, `GET /v1/kanji/groups/:id`. Web: new "Kanji" menu item and screen (design v8 in michi-design,
+  awaiting the learner's approval).
+* The content build now refuses dangling references (an id that points to no item).
+* Playwright API server timeout raised to 240 s: the e2e database now imports about 10 000 items.

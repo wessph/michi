@@ -1,0 +1,816 @@
+[
+  {
+    "id": "bea9d5e6-f9f6-5e9b-9017-3e2c75916c54",
+    "canonical_key": "text-m5-01-sala",
+    "title": "Situação: antes da aula",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "先生：あれ、窓が開いていますね。\nマリア：はい、あつかったので、わたしが開けました。\n先生：そうですか。じゃあ、エアコンをつけましょう。窓を閉めてください。\nマリア：はい。あ、かべに地図がはってありますね。\n先生：ええ、きょうのじゅぎょうで使います。",
+    "reading_kana": "せんせい：あれ、まどがあいていますね。\nマリア：はい、あつかったので、わたしがあけました。\nせんせい：そうですか。じゃあ、エアコンをつけましょう。まどをしめてください。\nマリア：はい。あ、かべにちずがはってありますね。\nせんせい：ええ、きょうのじゅぎょうでつかいます。",
+    "translation_pt": "Professor: Ué, a janela está aberta.\nMaria: Sim, estava quente, então eu abri.\nProfessor: Ah, é? Então vamos ligar o ar-condicionado. Feche a janela, por favor.\nMaria: Sim. Ah, tem um mapa colado na parede.\nProfessor: Sim, vamos usar na aula de hoje.",
+    "character_count": 121,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Quem abriu a janela?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "a Maria"
+          },
+          {
+            "id": "q1-o2",
+            "text": "o professor"
+          },
+          {
+            "id": "q1-o3",
+            "text": "ninguém: abriu com o vento"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "わたしが開けました。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Por que o mapa está na parede?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "vão usá-lo na aula de hoje"
+          },
+          {
+            "id": "q2-o2",
+            "text": "é decoração"
+          },
+          {
+            "id": "q2-o3",
+            "text": "a Maria colou"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "きょうのじゅぎょうで使います。"
+      }
+    ]
+  },
+  {
+    "id": "2c39c0f4-91b4-55b2-adb4-339703c1805c",
+    "canonical_key": "text-m5-02-viagem",
+    "title": "Leitura: preparando a viagem",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "来週、京都に行きます。ホテルはもう予約しておきました。電車のきっぷも買っておきました。あしたは天気を調べておきます。",
+    "reading_kana": "らいしゅう、きょうとにいきます。ホテルはもうよやくしておきました。でんしゃのきっぷもかっておきました。あしたはてんきをしらべておきます。",
+    "translation_pt": "Semana que vem vou a Quioto. Já deixei o hotel reservado. Também já comprei a passagem de trem. Amanhã vou pesquisar a previsão do tempo.",
+    "character_count": 58,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a pessoa ainda vai fazer?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "pesquisar o tempo"
+          },
+          {
+            "id": "q1-o2",
+            "text": "reservar o hotel"
+          },
+          {
+            "id": "q1-o3",
+            "text": "comprar a passagem"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "あしたは天気を調べておきます。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Para onde ela vai?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "Quioto"
+          },
+          {
+            "id": "q2-o2",
+            "text": "Tóquio"
+          },
+          {
+            "id": "q2-o3",
+            "text": "Osaka"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "京都に行きます。"
+      }
+    ]
+  },
+  {
+    "id": "e7486546-e7e6-5176-b452-461a6bea4103",
+    "canonical_key": "text-m5-03-novidades",
+    "title": "Leitura: coisas novas",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "きのう、はじめてなっとうを食べてみました。においはつよかったですが、味はわるくなかったです。こんどは温泉にも行ってみたいです。",
+    "reading_kana": "きのう、はじめてなっとうをたべてみました。においはつよかったですが、あじはわるくなかったです。こんどはおんせんにもいってみたいです。",
+    "translation_pt": "Ontem experimentei natto pela primeira vez. O cheiro era forte, mas o sabor não era ruim. Da próxima vez, quero ir a um onsen também.",
+    "character_count": 63,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a pessoa achou do sabor do natto?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "não era ruim"
+          },
+          {
+            "id": "q1-o2",
+            "text": "era horrível"
+          },
+          {
+            "id": "q1-o3",
+            "text": "era doce"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "味はわるくなかったです。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que ela quer experimentar depois?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "ir a um onsen"
+          },
+          {
+            "id": "q2-o2",
+            "text": "comer natto de novo"
+          },
+          {
+            "id": "q2-o3",
+            "text": "vestir um quimono"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "温泉にも行ってみたいです。"
+      }
+    ]
+  },
+  {
+    "id": "701f2fa3-990c-5bba-8973-e7ac6b0f3ea3",
+    "canonical_key": "text-m5-04-piquenique",
+    "title": "Situação: o piquenique",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "たなか：あしたのピクニック、何を持っていけばいい？\nマリア：お弁当はわたしが作っていくよ。たなかさんは飲み物を買ってきて。\nたなか：わかった。犬も連れていっていい？\nマリア：もちろん！",
+    "reading_kana": "たなか：あしたのピクニック、なにをもっていけばいい？\nマリア：おべんとうはわたしがつくっていくよ。たなかさんはのみものをかってきて。\nたなか：わかった。いぬもつれていっていい？\nマリア：もちろん！",
+    "translation_pt": "Tanaka: Para o piquenique de amanhã, o que eu levo?\nMaria: A marmita eu faço e levo. Você compra as bebidas e traz.\nTanaka: Combinado. Posso levar o cachorro também?\nMaria: Claro!",
+    "character_count": 89,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que o Tanaka vai trazer?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "as bebidas"
+          },
+          {
+            "id": "q1-o2",
+            "text": "a marmita"
+          },
+          {
+            "id": "q1-o3",
+            "text": "nada"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "飲み物を買ってきて。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Quem o Tanaka quer levar?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "o cachorro"
+          },
+          {
+            "id": "q2-o2",
+            "text": "um amigo"
+          },
+          {
+            "id": "q2-o3",
+            "text": "a irmã"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "犬も連れていっていい？"
+      }
+    ]
+  },
+  {
+    "id": "b84fdf26-df5a-54bf-ad87-d586950474d5",
+    "canonical_key": "text-m5-05-atraso",
+    "title": "Situação: o atraso",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "先生：マリアさん、どうしたんですか。もう九時半ですよ。\nマリア：すみません。電車がとまったんです。\n先生：そうですか。たいへんでしたね。\nマリア：それから、実は、あしたは休みたいんです。びょういんに行くんです。",
+    "reading_kana": "せんせい：マリアさん、どうしたんですか。もうくじはんですよ。\nマリア：すみません。でんしゃがとまったんです。\nせんせい：そうですか。たいへんでしたね。\nマリア：それから、じつは、あしたはやすみたいんです。びょういんにいくんです。",
+    "translation_pt": "Professor: Maria, o que aconteceu? Já são nove e meia.\nMaria: Desculpe. É que o trem parou.\nProfessor: Ah, é? Que sufoco, hein.\nMaria: E também, na verdade, eu queria faltar amanhã. É que vou ao hospital.",
+    "character_count": 102,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Por que a Maria se atrasou?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "o trem parou"
+          },
+          {
+            "id": "q1-o2",
+            "text": "acordou tarde"
+          },
+          {
+            "id": "q1-o3",
+            "text": "estava doente"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "電車がとまったんです。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Por que ela quer faltar amanhã?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "vai ao hospital"
+          },
+          {
+            "id": "q2-o2",
+            "text": "vai viajar"
+          },
+          {
+            "id": "q2-o3",
+            "text": "vai se mudar"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "びょういんに行くんです。"
+      }
+    ]
+  },
+  {
+    "id": "3027edbc-bc10-5f2d-951c-011c4e5bcac5",
+    "canonical_key": "text-m5-06-celular",
+    "title": "Leitura: o celular novo",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "新しいスマホを買いました。画面が大きいので、字が読みやすいです。でも、少し重すぎます。使い方はわかりにくいです。",
+    "reading_kana": "あたらしいスマホをかいました。がめんがおおきいので、じがよみやすいです。でも、すこしおもすぎます。つかいかたはわかりにくいです。",
+    "translation_pt": "Comprei um celular novo. Como a tela é grande, as letras são fáceis de ler. Mas ele é um pouco pesado demais. O modo de usar é difícil de entender.",
+    "character_count": 56,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que é fácil no celular novo?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "ler as letras"
+          },
+          {
+            "id": "q1-o2",
+            "text": "carregar no bolso"
+          },
+          {
+            "id": "q1-o3",
+            "text": "aprender a usar"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "字が読みやすいです。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Qual é o problema dele?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "é pesado demais"
+          },
+          {
+            "id": "q2-o2",
+            "text": "a tela é pequena"
+          },
+          {
+            "id": "q2-o3",
+            "text": "é caro demais"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "少し重すぎます。"
+      }
+    ]
+  },
+  {
+    "id": "853362f9-26db-5e75-8490-5cd5c92af58c",
+    "canonical_key": "text-m5-07-apartamento",
+    "title": "Situação: escolhendo o apartamento",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "マリア：このアパートはどうですか。\nたなか：駅に近いし、家賃も安いし、いいですね。\nマリア：でも、部屋がせまいので、ちょっと…。\nたなか：じゃあ、もう一つの方を見ましょう。",
+    "reading_kana": "マリア：このアパートはどうですか。\nたなか：えきにちかいし、やちんもやすいし、いいですね。\nマリア：でも、へやがせまいので、ちょっと…。\nたなか：じゃあ、もうひとつのほうをみましょう。",
+    "translation_pt": "Maria: Que tal este apartamento?\nTanaka: É perto da estação, o aluguel é barato… é bom, né.\nMaria: Mas o quarto é apertado, então…\nTanaka: Então vamos ver o outro.",
+    "character_count": 83,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que o Tanaka gosta no apartamento?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "é perto da estação e barato"
+          },
+          {
+            "id": "q1-o2",
+            "text": "é espaçoso"
+          },
+          {
+            "id": "q1-o3",
+            "text": "é novo"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "駅に近いし、家賃も安いし"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Por que a Maria hesita?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "o quarto é apertado"
+          },
+          {
+            "id": "q2-o2",
+            "text": "é longe da estação"
+          },
+          {
+            "id": "q2-o3",
+            "text": "é caro"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "部屋がせまいので"
+      }
+    ]
+  },
+  {
+    "id": "edd69613-b599-5644-b14a-ed6adf30bae1",
+    "canonical_key": "text-m5-08-aniversario",
+    "title": "Leitura: o meu aniversário",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "きのうはわたしのたんじょうびでした。母は花をくれました。妹にはチョコレートをもらいました。わたしは二人にケーキをあげました。",
+    "reading_kana": "きのうはわたしのたんじょうびでした。ははははなをくれました。いもうとにはチョコレートをもらいました。わたしはふたりにケーキをあげました。",
+    "translation_pt": "Ontem foi o meu aniversário. Minha mãe me deu flores. Da minha irmã mais nova, ganhei chocolate. Eu dei bolo para as duas.",
+    "character_count": 62,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a irmã deu?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "chocolate"
+          },
+          {
+            "id": "q1-o2",
+            "text": "flores"
+          },
+          {
+            "id": "q1-o3",
+            "text": "bolo"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "妹にはチョコレートをもらいました。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que a pessoa deu às duas?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "bolo"
+          },
+          {
+            "id": "q2-o2",
+            "text": "chocolate"
+          },
+          {
+            "id": "q2-o3",
+            "text": "flores"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "わたしは二人にケーキをあげました。"
+      }
+    ]
+  },
+  {
+    "id": "4c6784e3-0bc4-586d-9e1b-6f4a210f07e5",
+    "canonical_key": "text-m5-09-mudanca",
+    "title": "Leitura: o dia da mudança",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "先週、引っ越しました。友だちが二人来て、手伝ってくれました。父には車を貸してもらいました。わたしは友だちに晩ごはんを作ってあげました。",
+    "reading_kana": "せんしゅう、ひっこしました。ともだちがふたりきて、てつだってくれました。ちちにはくるまをかしてもらいました。わたしはともだちにばんごはんをつくってあげました。",
+    "translation_pt": "Na semana passada, eu me mudei. Dois amigos vieram e me ajudaram. Meu pai me emprestou o carro. Eu fiz o jantar para os amigos.",
+    "character_count": 67,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que o pai fez?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "emprestou o carro"
+          },
+          {
+            "id": "q1-o2",
+            "text": "ajudou a carregar"
+          },
+          {
+            "id": "q1-o3",
+            "text": "fez o jantar"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "父には車を貸してもらいました。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que a pessoa fez pelos amigos?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "fez o jantar"
+          },
+          {
+            "id": "q2-o2",
+            "text": "emprestou o carro"
+          },
+          {
+            "id": "q2-o3",
+            "text": "deu presentes"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "晩ごはんを作ってあげました。"
+      }
+    ]
+  },
+  {
+    "id": "bc5c593f-4886-59cc-a386-131467f03fd2",
+    "canonical_key": "text-m5-10-placas",
+    "title": "Leitura: placas e avisos",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "【止まれ】\n【ここに車を止めるな】\n【さわるな　あぶない】\n公園のルール：花を取らないでください。",
+    "reading_kana": "【とまれ】\n【ここにくるまをとめるな】\n【さわるな　あぶない】\nこうえんのルール：はなをとらないでください。",
+    "translation_pt": "[Pare]\n[Não estacione aqui]\n[Não toque: perigo]\nRegra do parque: por favor, não arranque as flores.",
+    "character_count": 45,
+    "difficulty_band": "NOTICE_250",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a segunda placa proíbe?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "estacionar aqui"
+          },
+          {
+            "id": "q1-o2",
+            "text": "entrar aqui"
+          },
+          {
+            "id": "q1-o3",
+            "text": "correr aqui"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "ここに車を止めるな"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Qual aviso é educado (não é ordem direta)?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "o das flores"
+          },
+          {
+            "id": "q2-o2",
+            "text": "o 止まれ"
+          },
+          {
+            "id": "q2-o3",
+            "text": "o さわるな"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "〜ないでください é pedido educado."
+      }
+    ]
+  },
+  {
+    "id": "c379fd0d-64fc-58dc-b84a-717c57281c1b",
+    "canonical_key": "text-m5-11-conselho",
+    "title": "Situação: um conselho",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "マリア：日本語が上手になりたいんですが、どうすればいいですか。\n先生：毎日すこしずつ練習すれば、だいじょうぶですよ。\nマリア：時間がなければ？\n先生：電車の中でアニメを見れば、いい練習になりますよ。",
+    "reading_kana": "マリア：にほんごがじょうずになりたいんですが、どうすればいいですか。\nせんせい：まいにちすこしずつれんしゅうすれば、だいじょうぶですよ。\nマリア：じかんがなければ？\nせんせい：でんしゃのなかでアニメをみれば、いいれんしゅうになりますよ。",
+    "translation_pt": "Maria: Quero ficar boa em japonês. O que eu devo fazer?\nProfessor: Se praticar um pouco todos os dias, vai dar tudo certo.\nMaria: E se eu não tiver tempo?\nProfessor: Se assistir anime no trem, já é um bom treino.",
+    "character_count": 96,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Qual é o primeiro conselho do professor?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "praticar um pouco todo dia"
+          },
+          {
+            "id": "q1-o2",
+            "text": "estudar muitas horas"
+          },
+          {
+            "id": "q1-o3",
+            "text": "ir ao Japão"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "毎日すこしずつ練習すれば"
+      },
+      {
+        "id": "q2",
+        "question_pt": "E se ela não tiver tempo?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "assistir anime no trem"
+          },
+          {
+            "id": "q2-o2",
+            "text": "desistir"
+          },
+          {
+            "id": "q2-o3",
+            "text": "estudar de madrugada"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "電車の中でアニメを見れば"
+      }
+    ]
+  }
+]

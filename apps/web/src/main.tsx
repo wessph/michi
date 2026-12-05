@@ -10,6 +10,7 @@ import { Trail } from './pages/Trail';
 import { Module } from './pages/Module';
 import { Lesson } from './pages/Lesson';
 import { Kana } from './pages/Kana';
+import { Kanji } from './pages/Kanji';
 import { Review } from './pages/Review';
 import { Progress } from './pages/Progress';
 import { Exam } from './pages/Exam';
@@ -29,6 +30,7 @@ function Routes() {
   switch (path) {
     case '/trilha': return <Trail />;
     case '/kana': return <Kana />;
+    case '/kanji': return <Kanji />;
     case '/revisao': return <Review />;
     case '/progresso': return <Progress />;
     case '/tutor': return <Tutor />;

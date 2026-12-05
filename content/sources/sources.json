@@ -102,5 +102,18 @@
       "PRIVATE_PROTOTYPE"
     ],
     "checked_at": "2026-12-04T12:00:00.000Z"
+  },
+  {
+    "id": "666290cd-2841-59cf-855f-c716ad8b6dc1",
+    "name": "KANJIDIC2 e JMdict (arquivos do EDRDG): kanji, leituras, frequência e palavras",
+    "source_type": "WEBSITE",
+    "creator_or_owner": "Electronic Dictionary Research and Development Group",
+    "url_or_reference": "https://www.edrdg.org/edrdg/licence.html",
+    "license_name": "CC BY-SA 4.0",
+    "usage_scope": "ATTRIBUTION_REQUIRED",
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "checked_at": "2026-12-04T12:00:00.000Z"
   }
 ]

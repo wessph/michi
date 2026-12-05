@@ -81,3 +81,11 @@ export function examItem(key: string, title: string, module: string, prereq: str
     official_score_disclaimer_pt: disclaimer,
   };
 }
+
+const HAN = /[一-鿿々]/g;
+/** Kanji characters of a sentence (from module 5 on, every kanji of the answer may be typed in kana until mastered). */
+export const kanjiIn = (s: string) => [...new Set(s.match(HAN) ?? [])].filter((c) => c !== '々');
+
+/** sent() for module 5 on: kana is accepted for every kanji of the answer and of its alternatives. */
+export const sentN = (lesson: string, stage: Stage, n: number, prompt_pt: string, answer: string, reading: string, o: Omit<SentOpts, 'kanji'>) =>
+  sent(lesson, stage, n, prompt_pt, answer, reading, { ...o, kanji: kanjiIn([answer, ...(o.alts ?? [])].join('')) });

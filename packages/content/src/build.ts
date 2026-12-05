@@ -34,6 +34,13 @@ export function checkAll() {
     if (ids.has(it.id)) problems.push(`${it.canonical_key}: id repetido`);
     ids.add(it.id);
   }
+  // Every id an item points to must exist in the content (the importer refuses dangling references).
+  const refs = (it: any): string[] => [
+    ...(it.prerequisite_ids ?? []), ...(it.kanji_ids ?? []), ...(it.content_item_ids ?? []), ...(it.exercise_ids ?? []),
+    ...(it.target_content_ids ?? []), ...(it.word_examples ?? []).map((w: any) => w.vocabulary_id),
+    ...(it.sections ?? []).flatMap((x: any) => x.exercise_ids), it.lesson_id, it.text_id, it.audio_asset_id,
+  ].filter((x) => typeof x === 'string' && /^[0-9a-f-]{36}$/.test(x));
+  for (const it of all) for (const r of refs(it)) if (!ids.has(r)) problems.push(`${it.canonical_key}: referência inexistente ${r}`);
   return { ...c, problems };
 }
 

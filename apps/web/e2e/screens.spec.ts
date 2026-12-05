@@ -26,7 +26,7 @@ test('screens', async ({ page, isMobile }) => {
   const routes: [string, string][] = (process.env.SCREENS_ROUTES?.split(',').map((r) => [r.replaceAll('/', '_').replace(/^_$/, 'hoje'), r] as [string, string])) ?? [
     ['hoje', '/'], ['trilha', '/trilha'], ['m0', '/trilha/m0'], ['m1', '/trilha/m1'], ['m3', '/trilha/m3'], ['n5c', '/trilha/n5-complement'],
     ['licao-m1', `/licao/${lessonM1.id}`], ['licao-m0', `/licao/${lessonM0.id}`],
-    ['exercicios', '/exercicios'], ['kana', '/kana'], ['revisao', '/revisao'], ['provas', '/provas'], ['treino', '/treino-jlpt'],
+    ['exercicios', '/exercicios'], ['kana', '/kana'], ['kanji', '/kanji'], ['revisao', '/revisao'], ['provas', '/provas'], ['treino', '/treino-jlpt'],
     ['pratica', '/pratica'], ['tutor', '/tutor'], ['biblioteca', '/biblioteca'], ['progresso', '/progresso'],
   ];
   for (const pal of pals) {

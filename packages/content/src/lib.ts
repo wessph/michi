@@ -24,6 +24,7 @@ export function uid(key: string): string {
 export const SRC = {
   michi: uid('source:michi-original'),
   nihongoEasy: uid('source:nihongo-easy'),
+  edrdg: uid('source:edrdg-kanjidic2-jmdict'),
   nhkKana: uid('source:nhk-kana'),
   tts: uid('source:gemini-tts'),
   jisho: uid('source:jisho-jmdict'),
@@ -46,6 +47,7 @@ export const SOURCES: SourceItem[] = [
   src(SRC.jpod101, 'JapanesePod101 (palavra do dia e listas; só referência)', 'WEBSITE', 'Innovative Language Learning', 'https://www.japanesepod101.com', 'Comercial; nada copiado', 'PRIVATE_ONLY'),
   src(SRC.marugoto, 'Marugoto / Japan Foundation (temas e vocabulário; só referência)', 'WEBSITE', 'The Japan Foundation', 'https://www.marugoto.org', 'Uso pessoal; nada copiado', 'PRIVATE_ONLY'),
   src(SRC.tatoeba, 'Tatoeba (frases com atribuição)', 'WEBSITE', 'Tatoeba', 'https://tatoeba.org', 'CC BY 2.0 FR', 'ATTRIBUTION_REQUIRED'),
+  src(SRC.edrdg, 'KANJIDIC2 e JMdict (arquivos do EDRDG): kanji, leituras, frequência e palavras', 'WEBSITE', 'Electronic Dictionary Research and Development Group', 'https://www.edrdg.org/edrdg/licence.html', 'CC BY-SA 4.0', 'ATTRIBUTION_REQUIRED'),
 ];
 
 // ---------- Base ----------
@@ -61,6 +63,10 @@ export function base(key: string, title: string, sources: string[] = [SRC.michi]
     created_by: 'claude', ...extra,
   };
 }
+
+export type Level = 'N5' | 'N4' | 'N3' | 'N2';
+/** level_scope and jlpt_alignment for content above N5 (base() defaults to N5). */
+export const levelOf = (l: Level) => ({ level_scope: [l] as KanaItem['level_scope'], jlpt_alignment: `${l}_REFERENCE` as const });
 
 export const ex = (key: string, ja: string, reading_kana: string, pt: string, notes_pt?: string): ExampleSentence => ({
   id: uid('example:' + key), ja, reading_kana, pt, ...(notes_pt ? { notes_pt } : {}), source_ids: [SRC.michi],

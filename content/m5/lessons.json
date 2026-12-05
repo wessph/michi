@@ -1,0 +1,675 @@
+[
+  {
+    "id": "a7ae4923-1242-52a9-a0c5-4aa63c469e1d",
+    "canonical_key": "lesson-m5-01",
+    "title": "Transitivos e intransitivos; てある × ている",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "ba3b0cb3-8d8c-592d-a010-a8e7c9833c97"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M5",
+    "sequence": 1,
+    "learning_objectives_pt": [
+      "Usar pares como 開く/開ける e 始まる/始める com が e を.",
+      "Descrever estados com ている e resultados deixados de propósito com てある."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "bea9d5e6-f9f6-5e9b-9017-3e2c75916c54",
+      "6d815553-d91f-55e0-a119-380b4dc41431",
+      "8658e54b-63a8-5160-8b97-091fb70c58b4",
+      "8680e351-cd17-5cd3-97b4-b668134276aa",
+      "6a00c04d-0abc-5aa3-b5c6-00703c5cb2a7",
+      "9350730b-3a97-5c82-8a45-d8c6562f82d6",
+      "ae4b401a-be51-570c-b7cc-0eb914520b93",
+      "f87d1924-811f-5879-a5b0-d8f9df9a1f25",
+      "aac7311e-320c-5685-97dd-9c7e1d9ca1cd",
+      "8717b34a-fef0-5c4c-bca2-831e74e7eb35",
+      "f3988a07-7e55-5043-98dd-66c888b6f4ed",
+      "108160f6-1134-547c-a748-49ca93e5526c",
+      "15f0efff-9827-58df-b683-d2691228a25e",
+      "d68b1826-bcc2-5de0-ac34-2e8530f073c9",
+      "de22058b-6604-5905-a0d7-3e8a5f0e9bf1",
+      "f54eb47c-17db-59b6-b699-f02d30c96a61",
+      "cf72d4f0-e347-5d32-94d6-bebb15d8c70b",
+      "9a63a948-6661-5d01-9cf6-65007d5dc58a",
+      "5d0393d0-7d5c-5582-84e2-a080638ab0b1",
+      "e1b290c0-2ec9-5e72-af90-9d5cc6f5124c",
+      "c1b39f55-9ba5-5d4e-8118-ea78a89f83d4",
+      "dd98b1de-baef-5a48-a1e8-612d36518237",
+      "4b069e6d-e21b-5853-8017-cc71d480004f",
+      "0c4db0e7-a724-5e12-8a46-4f90fc5c8d02"
+    ],
+    "exercise_ids": [
+      "118811b5-e389-5b72-a8af-6e4b5067e0ab",
+      "9534753f-b1ad-566a-8c4f-8f51f5ab8c0c",
+      "4f5b6c85-4e27-57b2-b260-f4733b5ae84a",
+      "3f5508a9-81e2-5124-be23-67a01f0c5cff",
+      "6e4d64e2-f805-5164-becf-58b27bcd38ad",
+      "67e2eaae-d829-5bc8-ae66-dcf2f715d0de",
+      "fa804bfa-dfe0-58d2-8aa2-d5ac473cf090",
+      "c4eab4c7-673f-5064-9c3f-b39d70ef5648",
+      "e590e4d2-af06-5aeb-bf9e-c5691ece040e",
+      "139f34b7-dad9-56dc-99cb-e65efdfb3b6c"
+    ]
+  },
+  {
+    "id": "4c6b6055-46f6-5b18-a603-7c45f32ef860",
+    "canonical_key": "lesson-m5-02",
+    "title": "ておく: fazer antes, deixar pronto",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "a7ae4923-1242-52a9-a0c5-4aa63c469e1d"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M5",
+    "sequence": 2,
+    "learning_objectives_pt": [
+      "Falar de preparativos com ておく.",
+      "Usar a forma falada とく."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "2c39c0f4-91b4-55b2-adb4-339703c1805c",
+      "ea3f4da9-2c56-52bd-93b1-c579f6d6aa5a",
+      "d75f7b5e-9a8a-5233-8823-11abeb5421d5",
+      "ae4b76ed-fbd4-5a6f-af88-148efdd509ed",
+      "88508ece-d591-5315-8c9a-85822000aa41",
+      "0e70ee4e-76ef-5267-bd66-3a22936a3058",
+      "343ba4ea-9a15-5978-b993-4bb09b9d9ef8",
+      "d06506e6-3b9d-5ad0-8c98-e15116dd180c",
+      "1bbca1dd-03d7-5013-a92c-8c3927d7ee9a",
+      "dffec33c-04bc-5b47-af1e-6e271e358731",
+      "a26d7d2c-59a9-5b10-989a-8cfd3a27de64",
+      "e1dcfd33-cb9b-52b7-a40e-4ec7a22ac52b",
+      "39ab1f31-d630-5617-985f-6171ec0edf96",
+      "e370d396-3177-5a75-9d8e-1a6c2e2013a4"
+    ],
+    "exercise_ids": [
+      "afa55333-3ebc-5bfe-adb7-1db6012ecb90",
+      "9b46fe42-61e3-57a3-8b8f-644e79508af5",
+      "e988d57a-5f37-5a15-8051-942d65ca7c51",
+      "d27b038d-449a-5e3a-94de-18a2fe0aca52",
+      "38b8c2b6-e8e1-5f26-8d42-cd2f894ab8ec",
+      "f45283e2-53d3-50b1-a38d-4dd1747a284c",
+      "4d5f48d1-e174-5d59-b4dc-98b1d7b5d719",
+      "5e63622b-6e94-5112-9153-7ec73ed177ff",
+      "ba40e72d-9f4c-5e77-8435-57dae3461a6b"
+    ]
+  },
+  {
+    "id": "75c8d8d3-080d-5b87-9fdd-b796f2c95731",
+    "canonical_key": "lesson-m5-03",
+    "title": "てみる: experimentar fazer",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "4c6b6055-46f6-5b18-a603-7c45f32ef860"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M5",
+    "sequence": 3,
+    "learning_objectives_pt": [
+      "Dizer que experimentou algo novo com てみる.",
+      "Pedir para experimentar (てみてもいいですか) e falar desejos (てみたい)."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "e7486546-e7e6-5176-b452-461a6bea4103",
+      "f9e5bc54-7c7a-5a37-b875-3499671337a3",
+      "4cc8f7c3-a10f-571b-b608-984f1f23bfbb",
+      "633e7b04-d18e-5fcc-b361-628ebbfac4af",
+      "dc090911-b824-559b-b3e7-3b508d360707",
+      "3b700a33-ad0b-513b-9207-385d861d718c",
+      "c003f894-6a71-5520-9c3c-5686ef90aa75",
+      "7c06df24-e761-5bcc-85db-534d715810eb",
+      "c1ef335d-ecc3-5bae-9f6b-610457b0a714",
+      "22366e8c-c1fa-59a3-bba5-53da8895de43",
+      "b00c76a3-63b6-57e5-b097-d6943c2ec500",
+      "c1ad0a5b-4995-537e-94df-ea9168c34f5f"
+    ],
+    "exercise_ids": [
+      "98c747ca-b2db-53e7-bd57-ec4142812adf",
+      "e6269937-bf81-5c2b-a287-c0eeb3011de3",
+      "128376b5-2965-5c3d-9bfa-20a770178235",
+      "fb1d0a21-53f1-5f53-8e78-25a618d1c636",
+      "2aea1846-fea7-5645-b2b5-439de4dd1f96",
+      "aa990c57-2677-5a3d-b0ce-4ac045eb7476",
+      "2ed818f0-75ff-5564-90d5-3c2b57fa6c7e",
+      "5ab05f65-2533-5eec-8a85-bcd4b11c1c9d",
+      "255d9311-e732-5da6-b47b-7ef12df7c527"
+    ]
+  },
+  {
+    "id": "3c0cc4a7-1390-5578-929d-cd8898203e3a",
+    "canonical_key": "lesson-m5-04",
+    "title": "てくる e ていく",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "75c8d8d3-080d-5b87-9fdd-b796f2c95731"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M5",
+    "sequence": 4,
+    "learning_objectives_pt": [
+      "Dizer levar e trazer coisas, pessoas e animais.",
+      "Falar de mudanças com てきました e ていきます."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "701f2fa3-990c-5bba-8973-e7ac6b0f3ea3",
+      "d3acb803-daaa-53b4-ab5f-8b9bf8f1cffc",
+      "826a8e10-8399-5e0b-969e-56b632eab34c",
+      "f8445ce7-d6cf-5e47-9891-499aee2096be",
+      "924f9374-55d9-5a66-b62e-48da5391b15d",
+      "cef75b41-705f-51d2-a499-f47c60edf388",
+      "82835cc1-b41d-51f6-99b3-ecb029155b63",
+      "36224f13-ad1b-5491-95ec-b44e77e0a17d",
+      "db5d6f86-ffba-5ef7-84bd-62740ba96b4c",
+      "ec447ef8-f830-55be-8e2e-0be6b05ab228",
+      "928ed467-5c07-5bd2-84d2-b69c70922efc"
+    ],
+    "exercise_ids": [
+      "db9febc2-4d23-5531-bac9-3922f3850fba",
+      "ce54dcb7-62a6-5b3c-990d-e47b1093596c",
+      "2e661979-50ef-5882-bd57-5f65f8ea4a25",
+      "1d55e129-bab9-529c-a8d2-25a50cff8664",
+      "5fa82e95-d937-521c-99f9-148927c39021",
+      "702e7a70-acc6-5624-bc80-7ac9419a1be1",
+      "1a8c6f9f-98da-5ce3-88c8-39d62aa9613e",
+      "74042b85-5e35-5a8e-a09a-bb3d8e427a57",
+      "6d22724b-be2b-54ce-820f-1204fec113ff"
+    ]
+  },
+  {
+    "id": "9f1bede7-69e5-5b54-b5bb-6e108364ca27",
+    "canonical_key": "lesson-m5-05",
+    "title": "んです: explicar e pedir explicação",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "3c0cc4a7-1390-5578-929d-cd8898203e3a"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M5",
+    "sequence": 5,
+    "learning_objectives_pt": [
+      "Justificar atrasos, pedidos e recusas com んです.",
+      "Perguntar o que houve com どうしたんですか."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "b84fdf26-df5a-54bf-ad87-d586950474d5",
+      "68272ace-1430-57df-b8cc-6137f91f5359",
+      "b1f5e59b-a67c-58d6-b62b-6120854e629a",
+      "8086286b-7c65-59c1-80d4-7c929215dd73",
+      "e0de44a8-fd2f-5e76-8f1b-7a21a4758304",
+      "765ff192-cadf-5a6a-b1da-f40b7320f4b6",
+      "bdf8921a-e444-5523-af76-e9ec15ee5104",
+      "477ba0ab-52a1-5ec3-adee-6dcc6ffce956",
+      "49a0f3dd-b428-5660-ad6b-96b860069281",
+      "1e171787-d9b6-5d01-a3ce-d634327510d1",
+      "8ba15393-af3b-546d-bf6c-1c7bbdc01b06"
+    ],
+    "exercise_ids": [
+      "77b291fd-889b-5a96-8de1-a29c304fdf1a",
+      "aa5f27fa-517b-5972-a043-c9e48c9b9413",
+      "c5f6b99b-dcd2-50e9-aaff-2a7c7d03c6b9",
+      "53a24ccb-53d0-5688-94ee-2170ba3f385e",
+      "f7cd7aed-7f54-54ee-87de-e474b96eb90f",
+      "45497837-7036-5503-a02f-a512f772977b",
+      "19efc0fa-e197-571c-b60c-067196e80e69",
+      "b791c100-138d-51bd-a902-c89210b07d00",
+      "513b8db9-ed78-5c8c-9acf-e50c8257cb11"
+    ]
+  },
+  {
+    "id": "3f14003e-027b-5cfd-8045-843c02bd5ad5",
+    "canonical_key": "lesson-m5-06",
+    "title": "すぎる, やすい e にくい",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "0bad191f-075e-5d95-b512-9117df34a6ca"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M5",
+    "sequence": 6,
+    "learning_objectives_pt": [
+      "Dizer que algo é demais com すぎる.",
+      "Dizer que algo é fácil ou difícil de fazer com やすい e にくい."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "3027edbc-bc10-5f2d-951c-011c4e5bcac5",
+      "99a7ff11-6ee7-5f29-a7ef-730842a8ec86",
+      "87053f17-35e6-5f94-98d4-81d10fee9da1",
+      "3ac02d6d-5875-50f8-908b-6c94d43edb72",
+      "45289637-3fc2-565a-ab57-ec97c7b54ce0",
+      "928abe2b-1433-5f21-9faa-5892b0e6af06",
+      "c213955f-f9ef-5d88-be6e-465d5f19b57e",
+      "22315b0a-b874-5dcd-ba58-42f6da25a3fd",
+      "fc852c83-00fb-541b-845b-1b53aa6b06ab",
+      "df70b0c8-4fe5-5a36-9b0a-28e2fbd80879",
+      "1ebeab87-a25b-5d56-8476-0ecc75af5226"
+    ],
+    "exercise_ids": [
+      "254f50e8-c4e2-511e-8661-65be704f2cb9",
+      "e2d7ba3a-b874-54cd-93e9-540df7469ae7",
+      "ea50c6bc-3d15-59b2-b260-233bc92b09b2",
+      "a3097dba-3459-58c3-a63e-6ed6f871bba1",
+      "47ecf166-d39e-5377-8eac-883a15c92b46",
+      "1f6d4188-76e3-5b55-810b-a0114398ddfb",
+      "0b3f0325-b5df-574e-9491-768ee60b9569",
+      "e6714749-5a6c-5cc5-b1c4-df69623e28b1",
+      "a7947072-b65c-5387-b2ff-c36e757399aa"
+    ]
+  },
+  {
+    "id": "51691219-ea2a-5f4e-a7de-af6443eef19d",
+    "canonical_key": "lesson-m5-07",
+    "title": "し e ので",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "3f14003e-027b-5cfd-8045-843c02bd5ad5"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M5",
+    "sequence": 7,
+    "learning_objectives_pt": [
+      "Dar motivos de forma educada com ので.",
+      "Listar motivos com 〜し、〜し."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "853362f9-26db-5e75-8490-5cd5c92af58c",
+      "d5d85bc7-cf16-5899-9c79-32e965d655b9",
+      "ce16a66e-f9cf-509e-b94d-fdca6308a1a2",
+      "02b82346-cf31-5e2c-ae80-629848e9176e",
+      "5f6fab0f-1d3d-536a-bfd3-4aaaf0e2a93e",
+      "c46458b3-3a6e-560e-a0be-c4608aa345f2",
+      "07aae0a4-cfcb-593c-b121-576ef4334b8b",
+      "4eb36488-7160-535d-b712-15175b653bdb",
+      "f1a5ba4e-1356-580e-a73d-e046717a98db"
+    ],
+    "exercise_ids": [
+      "d0d5806f-3e27-5422-ad14-be3cacc3e246",
+      "c95dcdf0-dad6-5a94-b55b-cbfe65c0c227",
+      "fb5db27f-23a5-5edc-bf30-b086c10e8bd0",
+      "06f18f6c-1666-5349-a8dd-d78b763e963f",
+      "1de702d9-b740-5a52-bf77-a6e90102165e",
+      "247128c0-d631-52d1-9b5d-4c08ce466f8a",
+      "80598170-1b73-5eea-b326-c551b665bb9e",
+      "e0e7a572-e5b1-5752-b006-f5d857dbea49"
+    ]
+  },
+  {
+    "id": "e23aad9e-bd1f-54fa-bd48-0ca19efb14f3",
+    "canonical_key": "lesson-m5-08",
+    "title": "Dar e receber coisas: あげる, くれる, もらう",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "51691219-ea2a-5f4e-a7de-af6443eef19d"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M5",
+    "sequence": 8,
+    "learning_objectives_pt": [
+      "Escolher あげる, くれる ou もらう pela direção do presente.",
+      "Falar da família própria (母, 父, 姉, 兄…)."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "edd69613-b599-5644-b14a-ed6adf30bae1",
+      "509a96c1-e99e-54f7-9579-de0178341d9c",
+      "fddcaea8-b013-523f-ac69-a3c278d74fdc",
+      "db2d0c2d-df8c-5f03-b3ad-abb31b211ef8",
+      "e53efa63-a7ec-51bc-9bb2-19044c11b995",
+      "b919f145-583f-5415-b57b-93306ed23ac6",
+      "2bfa9bbf-6f7b-5d78-b78e-cd51beb48603",
+      "a04df56f-0558-5e1a-8b9b-86f319fb2720",
+      "2214bc6a-ef16-50dc-a447-1752ca28c3f7",
+      "15523570-e3d9-506e-8191-55b8b127ad3b",
+      "3c4ebf7f-abf6-5003-8a01-499e626087bd",
+      "7a1d530b-fff4-5fd8-9e7b-74e23aca9998",
+      "07e01977-8afd-59e2-9bb1-b14bad00e214",
+      "b0ea94fa-036f-58e8-aa7f-019285822d22",
+      "41b5f3ed-d4a6-5f52-bed1-51cc97aa542f"
+    ],
+    "exercise_ids": [
+      "eff4a882-aefb-531a-8fdd-99aeaf50abc5",
+      "590e9c70-2f71-5f7d-ad53-64440c806ce1",
+      "133a9ca4-ea77-5106-9b67-99950dec3f0a",
+      "7f50c2ec-cfee-5616-bcbb-6bba18ece7d3",
+      "0f5bdc52-2a59-5f89-8879-3f9cdfc8f279",
+      "764593ef-ebc4-5507-aadc-238123356629",
+      "78f7b6ac-ba12-5b5e-a5ea-f68b2364e33f",
+      "d035b0b6-735a-5865-b751-b087afd24ab8"
+    ]
+  },
+  {
+    "id": "3636214d-e3b3-5a09-9e5d-b27207b64103",
+    "canonical_key": "lesson-m5-09",
+    "title": "Dar e receber ações: てあげる, てくれる, てもらう",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "e23aad9e-bd1f-54fa-bd48-0ca19efb14f3"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M5",
+    "sequence": 9,
+    "learning_objectives_pt": [
+      "Contar favores feitos e recebidos.",
+      "Pedir favores com てくれませんか e てもらえませんか."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "4c6784e3-0bc4-586d-9e1b-6f4a210f07e5",
+      "96cdc728-620e-5489-be5b-d1391440f613",
+      "7b8ba3ab-bbca-5ff1-a8b4-ea32cfb06003",
+      "895610d7-1981-594f-baf3-b1ffc36bc8f6",
+      "7a64b8d4-e447-524f-87fc-0a9d19b8c471",
+      "d52e231d-535c-5326-88d5-1f9b30146c45",
+      "4dd2b2ef-24f5-5060-be59-83d8d280ac2e",
+      "8c3578d5-bfe8-5922-bb1a-484ed741ff43",
+      "596ac5d9-1092-53c0-8040-25af1545f133",
+      "6fe3c01d-bd5b-59f4-8e4a-f99c2890c94c"
+    ],
+    "exercise_ids": [
+      "cf02ed09-b63c-5d78-88ce-b92103166630",
+      "f55ae413-8b02-52b2-ab1a-b92ac4114b87",
+      "4598f225-6768-5b45-97f7-a28e2596ee84",
+      "1874de98-94a9-51a4-9bc8-fa6b7bea51e0",
+      "f090ec61-5654-55ab-9b6b-31d1f1be2000",
+      "d3388f7b-bcae-5555-8700-40e373d57f14",
+      "70708419-5f05-5490-9c5b-ec23c3965883",
+      "b3ec92ed-dcca-5c1d-a617-1e673807ab92",
+      "feea36eb-7186-5c53-8310-b3d5b16d546e"
+    ]
+  },
+  {
+    "id": "0a59306e-ef4d-5d9a-803f-140346822145",
+    "canonical_key": "lesson-m5-10",
+    "title": "Imperativo e proibição",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "3636214d-e3b3-5a09-9e5d-b27207b64103"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M5",
+    "sequence": 10,
+    "learning_objectives_pt": [
+      "Reconhecer o imperativo (行け, 食べろ) e a proibição (行くな) em placas, esportes e animes.",
+      "Trocar por pedidos educados no dia a dia."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "bc5c593f-4886-59cc-a386-131467f03fd2",
+      "6633918d-0b5d-5986-9a6a-3ed42813ff99",
+      "153bb0b9-bae7-5f2d-9a84-63abb8503872",
+      "15edc870-2bd4-5139-b06d-c67e1e7f82f3",
+      "fb3b92b7-5a88-5186-a539-57cd9ed1c455",
+      "68208802-ee95-5dfa-a814-e732bbe75bc8",
+      "50327255-dcc2-59f2-aee8-6e48083b669a",
+      "008429dd-4731-519f-a642-94a36a6b2991",
+      "faca455d-ef91-577b-bd9c-cc429d3aeea1",
+      "c8630d37-5dfe-5fd4-b2ef-65a670526044",
+      "759165c7-438f-541e-9442-5ff27ed8d345"
+    ],
+    "exercise_ids": [
+      "d92ca1ff-8495-5f38-bafc-0adb1fcc7373",
+      "788154ef-f44a-5f5d-95ff-4e58405a9c41",
+      "80e82866-0d9b-5e75-9f17-e37d423e8231",
+      "b7580a35-7951-51a6-9176-a323b5301ba4",
+      "8cd96aa8-2282-5430-8eca-4e9840088a5b",
+      "09bbbb13-ab25-5890-a4e5-b52d31067e3f",
+      "813cae1e-2377-5aa1-8c39-f12720078cd6",
+      "b683bc74-1aa0-5a0a-93d3-36ba5669ce3e",
+      "b52af3d6-c3df-5a59-9b7b-727f13db14e6"
+    ]
+  },
+  {
+    "id": "717fb58e-e649-5844-b634-9db2b32d4511",
+    "canonical_key": "lesson-m5-11",
+    "title": "Condicional ば",
+    "level_scope": [
+      "N4"
+    ],
+    "jlpt_alignment": "N4_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "0a59306e-ef4d-5d9a-803f-140346822145"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M5",
+    "sequence": 11,
+    "learning_objectives_pt": [
+      "Formar o condicional ば com verbos e adjetivos.",
+      "Pedir conselho com どうすればいいですか e lamentar com 〜ばよかった."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "c379fd0d-64fc-58dc-b84a-717c57281c1b",
+      "50b1a785-762d-5411-8108-4b7474c8dcff",
+      "1b66817b-59f7-5dee-9163-eee902426ab2",
+      "cf00676a-d2ac-54d0-9d9f-cb4eff6e1322",
+      "5cae296f-02ad-5617-85f0-828219a6fc73",
+      "a416eae8-d382-511e-a98f-4ab0ac7b1e08",
+      "dc2ce07b-d97c-5a48-bf37-9e52a94ed5ec"
+    ],
+    "exercise_ids": [
+      "39483b63-fe18-542b-8f3f-a96ba40c53c7",
+      "4b475375-3978-59ed-b83f-b8bebf19e495",
+      "80ca3b72-b608-5fa8-9f12-38b2e5f2c58a",
+      "78177a65-7eea-5dd1-a5e2-8708a3f2452c",
+      "120ccc55-b640-5b1a-8030-d05b057af735",
+      "989c29b4-975b-5b08-a9a6-ceb976415810",
+      "dd83a25b-f72c-5533-ad92-f52546b08996",
+      "b0db948a-7e6e-56cf-87ed-8311c3218b41",
+      "f38b9ced-be44-5983-acbc-9bc2eed224d9"
+    ]
+  }
+]
