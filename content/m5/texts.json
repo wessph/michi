@@ -3846,5 +3846,449 @@
         "explanation_pt": "もう二度と作ってあげるまい"
       }
     ]
+  },
+  {
+    "id": "c4b8d5fe-73c6-549b-99c5-f77c265864e9",
+    "canonical_key": "text-m7-12-telefone",
+    "title": "Situação: ligação para uma empresa",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "受付：お電話ありがとうございます。ミチ商事でございます。\nマリア：わたくし、サクラ出版のマリアと申します。営業部の田中様はいらっしゃいますか。\n受付：申し訳ございません。田中はただいま席を外しております。\nマリア：そうですか。では、伝言をお願いできますか。\n受付：はい。戻りましたら、折り返しお電話いたします。",
+    "reading_kana": "うけつけ：おでんわありがとうございます。ミチしょうじでございます。\nマリア：わたくし、サクラしゅっぱんのマリアともうします。えいぎょうぶのたなかさまはいらっしゃいますか。\nうけつけ：もうしわけございません。たなかはただいませきをはずしております。\nマリア：そうですか。では、でんごんをおねがいできますか。\nうけつけ：はい。もどりましたら、おりかえしおでんわいたします。",
+    "translation_pt": "Recepção: Obrigada por ligar. Michi Comércio.\nMaria: Meu nome é Maria, da Editora Sakura. O senhor Tanaka, do departamento comercial, está?\nRecepção: Sinto muito. O Tanaka não está na mesa no momento.\nMaria: Entendo. Então, posso deixar um recado?\nRecepção: Sim. Quando ele voltar, retornaremos a ligação.",
+    "character_count": 151,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Por que a Maria não fala com o Tanaka?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "ele não está na mesa"
+          },
+          {
+            "id": "q1-o2",
+            "text": "ele está de férias"
+          },
+          {
+            "id": "q1-o3",
+            "text": "ele saiu da empresa"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "田中はただいま席を外しております。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que a recepção promete?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "retornar a ligação"
+          },
+          {
+            "id": "q2-o2",
+            "text": "mandar um e-mail"
+          },
+          {
+            "id": "q2-o3",
+            "text": "ligar no dia seguinte"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "折り返しお電話いたします。"
+      }
+    ]
+  },
+  {
+    "id": "57a0cb8d-c183-5b65-814b-d7bf8bb5ccc0",
+    "canonical_key": "text-m7-13-reuniao",
+    "title": "Situação: a reunião",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "部長：来月から、会議を毎朝八時にしようと思うんだけど、どうかな。\n山田：そうですね…。おっしゃることはわかりますが、八時はちょっと早いんじゃないかと思います。子どもを送ってから来る人もいますし。\n部長：なるほど。じゃあ、九時はどう？\n山田：九時なら、みんな参加しやすい気がします。",
+    "reading_kana": "ぶちょう：らいげつから、かいぎをまいあさはちじにしようとおもうんだけど、どうかな。\nやまだ：そうですね…。おっしゃることはわかりますが、はちじはちょっとはやいんじゃないかとおもいます。こどもをおくってからくるひともいますし。\nぶちょう：なるほど。じゃあ、くじはどう？\nやまだ：くじなら、みんなさんかしやすいきがします。",
+    "translation_pt": "Chefe: A partir do mês que vem, penso em fazer a reunião todo dia às oito. Que tal?\nYamada: Bem… Entendo o que o senhor diz, mas acho que oito talvez seja um pouco cedo. Tem gente que vem depois de levar os filhos.\nChefe: Faz sentido. Então, que tal nove?\nYamada: Às nove, tenho a impressão de que fica mais fácil para todos participarem.",
+    "character_count": 137,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Por que o Yamada acha oito horas cedo?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "tem gente que leva os filhos antes"
+          },
+          {
+            "id": "q1-o2",
+            "text": "ele mora longe"
+          },
+          {
+            "id": "q1-o3",
+            "text": "o trem atrasa"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "子どもを送ってから来る人もいますし。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Como o Yamada discorda?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "concorda em parte e suaviza"
+          },
+          {
+            "id": "q2-o2",
+            "text": "diz \"não\" direto"
+          },
+          {
+            "id": "q2-o3",
+            "text": "não responde"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "おっしゃることはわかりますが"
+      }
+    ]
+  },
+  {
+    "id": "e997ca34-e67d-5e3d-8edc-65fe548817da",
+    "canonical_key": "text-m7-14-conversa",
+    "title": "Situação: conversa com uma colega",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "ゆき：週末、京都に行ってきたんです。\nマリア：へえ、いいですね。紅葉はどうでしたか。\nゆき：ちょうどきれいでした。でも、人がすごく多くて…。\nマリア：ああ、そうなんですか。\nゆき：ええ。朝早く行くと、すいているらしいですよ。\nマリア：なるほど。今度そうしてみます。",
+    "reading_kana": "ゆき：しゅうまつ、きょうとにいってきたんです。\nマリア：へえ、いいですね。こうようはどうでしたか。\nゆき：ちょうどきれいでした。でも、ひとがすごくおおくて…。\nマリア：ああ、そうなんですか。\nゆき：ええ。あさはやくいくと、すいているらしいですよ。\nマリア：なるほど。こんどそうしてみます。",
+    "translation_pt": "Yuki: No fim de semana fui a Kyoto.\nMaria: Nossa, que bom. E as folhas de outono?\nYuki: Estavam lindas, no ponto certo. Mas tinha muita gente…\nMaria: Ah, é mesmo?\nYuki: É. Dizem que, indo cedo, fica mais vazio.\nMaria: Faz sentido. Da próxima vez vou fazer isso.",
+    "character_count": 127,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Qual era o problema em Kyoto?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "muita gente"
+          },
+          {
+            "id": "q1-o2",
+            "text": "chuva"
+          },
+          {
+            "id": "q1-o3",
+            "text": "as folhas já tinham caído"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "人がすごく多くて"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Que dica a Yuki dá?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "ir cedo de manhã"
+          },
+          {
+            "id": "q2-o2",
+            "text": "ir à noite"
+          },
+          {
+            "id": "q2-o3",
+            "text": "ir no inverno"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "朝早く行くと、すいているらしいですよ。"
+      }
+    ]
+  },
+  {
+    "id": "86b4c23e-fd2c-5629-a490-09960df3f532",
+    "canonical_key": "text-m7-15-editorial",
+    "title": "Leitura: um editorial",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "最近、「若者は本を読まなくなった」とよく言われる。しかし、本当にそうだろうか。調査によると、紙の本を読む人は減っているが、スマホで小説を読む若者は増えている。つまり、読む量が減ったとは限らないのである。読書の形が変わったと考えられる。大人は、若者の新しい読み方をもっと認めるべきではないだろうか。",
+    "reading_kana": "さいきん、「わかものはほんをよまなくなった」とよくいわれる。しかし、ほんとうにそうだろうか。ちょうさによると、かみのほんをよむひとはへっているが、スマホでしょうせつをよむわかものはふえている。つまり、よむりょうがへったとはかぎらないのである。どくしょのかたちがかわったとかんがえられる。おとなは、わかもののあたらしいよみかたをもっとみとめるべきではないだろうか。",
+    "translation_pt": "Ultimamente se diz muito que \"os jovens deixaram de ler livros\". Mas será mesmo? Segundo uma pesquisa, as pessoas que leem livros de papel diminuem, mas aumentam os jovens que leem romances no celular. Ou seja, não necessariamente a quantidade de leitura caiu. Pode-se considerar que a forma de ler mudou. Os adultos não deveriam reconhecer mais o novo jeito de ler dos jovens?",
+    "character_count": 148,
+    "difficulty_band": "NOTICE_250",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Qual é a opinião do autor?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "os adultos deveriam aceitar o novo jeito de ler"
+          },
+          {
+            "id": "q1-o2",
+            "text": "os jovens não leem mais"
+          },
+          {
+            "id": "q1-o3",
+            "text": "os livros de papel são melhores"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "もっと認めるべきではないだろうか。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Em que o autor se baseia?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "numa pesquisa"
+          },
+          {
+            "id": "q2-o2",
+            "text": "na própria experiência"
+          },
+          {
+            "id": "q2-o3",
+            "text": "na opinião de um professor"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "調査によると"
+      }
+    ]
+  },
+  {
+    "id": "55dfeea8-d2a6-5c79-91d5-10455a9b2691",
+    "canonical_key": "text-n2-simulado-aviso",
+    "title": "Aviso: mudança no horário da biblioteca",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "【利用者の皆様へ】\n市立図書館は、利用者の意見に基づいて、来月から開館時間を変更いたします。平日は午後九時まで延長いたします。ただし、日曜日は午後五時で閉館となります。なお、変更に際してご不明な点がございましたら、カウンターまでお問い合わせください。",
+    "reading_kana": "【りようしゃのみなさまへ】\nしりつとしょかんは、りようしゃのいけんにもとづいて、らいげつからかいかんじかんをへんこういたします。へいじつはごごくじまでえんちょういたします。ただし、にちようびはごごごじでへいかんとなります。なお、へんこうにさいしてごふめいなてんがございましたら、カウンターまでおといあわせください。",
+    "translation_pt": "[Aos usuários]\nCom base na opinião dos usuários, a biblioteca municipal muda o horário a partir do mês que vem. Nos dias úteis, o horário se estende até as nove da noite. Porém, aos domingos, fecha às cinco da tarde. Em caso de dúvida sobre a mudança, informe-se no balcão.",
+    "character_count": 124,
+    "difficulty_band": "NOTICE_250",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Por que o horário mudou?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "com base na opinião dos usuários"
+          },
+          {
+            "id": "q1-o2",
+            "text": "por falta de funcionários"
+          },
+          {
+            "id": "q1-o3",
+            "text": "por obras"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "利用者の意見に基づいて"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Até que horas abre no domingo?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "até as cinco da tarde"
+          },
+          {
+            "id": "q2-o2",
+            "text": "até as nove da noite"
+          },
+          {
+            "id": "q2-o3",
+            "text": "não abre"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "日曜日は午後五時で閉館となります。"
+      }
+    ]
+  },
+  {
+    "id": "c0257910-c0fb-55f5-baf2-a36e5338efc8",
+    "canonical_key": "text-n2-simulado-ensaio",
+    "title": "Leitura: o valor de errar",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "失敗を恐れて、何も挑戦しない人が増えていると言われる。確かに、失敗すれば恥ずかしい思いをするかもしれない。しかし、失敗は成功のための経験にすぎないのではないだろうか。何度も間違えるにつれて、人は少しずつ上手になっていく。失敗しない人が、成功する人だとは限らないのである。",
+    "reading_kana": "しっぱいをおそれて、なにもちょうせんしないひとがふえているといわれる。たしかに、しっぱいすればはずかしいおもいをするかもしれない。しかし、しっぱいはせいこうのためのけいけんにすぎないのではないだろうか。なんどもまちがえるにつれて、ひとはすこしずつじょうずになっていく。しっぱいしないひとが、せいこうするひとだとはかぎらないのである。",
+    "translation_pt": "Diz-se que aumentam as pessoas que, com medo de errar, não tentam nada. É verdade que, errando, talvez a gente passe vergonha. Mas o erro não seria apenas uma experiência a caminho do sucesso? À medida que erramos várias vezes, vamos melhorando aos poucos. Quem não erra não é necessariamente quem tem sucesso.",
+    "character_count": 135,
+    "difficulty_band": "NOTICE_250",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Qual é a opinião do autor sobre o erro?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "é só uma experiência a caminho do sucesso"
+          },
+          {
+            "id": "q1-o2",
+            "text": "deve ser evitado"
+          },
+          {
+            "id": "q1-o3",
+            "text": "é sempre vergonhoso"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "失敗は成功のための経験にすぎないのではないだろうか。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que o autor diz de quem não erra?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "não necessariamente tem sucesso"
+          },
+          {
+            "id": "q2-o2",
+            "text": "sempre tem sucesso"
+          },
+          {
+            "id": "q2-o3",
+            "text": "é mais feliz"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "成功する人だとは限らないのである。"
+      }
+    ]
   }
 ]

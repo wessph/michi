@@ -99,7 +99,9 @@ describe('study API', () => {
     const m7 = r.body.modules.find((m: any) => m.code === 'M7');
     expect(m7.sections[0].units[0]).toMatchObject({ kind: 'LESSON', status: 'LOCKED', marker: '1' });
     expect(m7.sections[1].units[0]).toMatchObject({ kind: 'LESSON', status: 'LOCKED', marker: '6' });
-    expect(m7.sections[2].units[0]).toMatchObject({ status: 'PLANNED', marker: '12' });
+    expect(m7.sections[2].units[0]).toMatchObject({ kind: 'LESSON', status: 'LOCKED', marker: '12' });
+    expect(m7.sections.flatMap((s: any) => s.units).some((u: any) => u.status === 'PLANNED')).toBe(false);
+    expect(m7.sections.at(-1).units.at(-1)).toMatchObject({ kind: 'EXAM', title: 'Simulado JLPT N2' });
     expect(r.body.modules.some((m: any) => m.sections.some((s: any) => s.units.some((u: any) => /Grupo \d/.test(u.title))))).toBe(false);
     expect(r.body.modules.find((m: any) => m.code === 'M2').status).toBe('LOCKED');
     expect(r.body.modules.find((m: any) => m.code === 'M3').status).toBe('LOCKED');
@@ -222,9 +224,9 @@ describe('study API', () => {
     expect(r.body.kana.some((k: any) => k.status === 'LEARNING')).toBe(true);
   });
 
-  it('kanji: 21 groups of the track, each group with kanji, example words and exercises', async () => {
+  it('kanji: groups of up to 50 kanji, each group with kanji, example words and exercises', async () => {
     const r = await get('/v1/kanji').expect(200);
-    expect(r.body.groups.length).toBe(22);
+    expect(r.body.groups.length).toBe(Math.ceil(r.body.groups.reduce((n: number, g: any) => n + g.total, 0) / 50));
     expect(r.body.groups[0]).toMatchObject({ n: 1, total: 50 });
     const g = await get(`/v1/kanji/groups/${r.body.groups[0].id}`).expect(200);
     const one = g.body.kanji.find((k: any) => k.character === '一');

@@ -5919,7 +5919,9 @@
 "reading_type": "KUN",
 "pos": "NOUN",
 "verb_class": null,
-"fakes": [],
+"fakes": [
+"添"
+],
 "alt_readings": []
 },
 {
@@ -6218,7 +6220,9 @@
 "reading_type": "ON",
 "pos": "NOUN",
 "verb_class": null,
-"fakes": [],
+"fakes": [
+"添"
+],
 "alt_readings": []
 }
 ]
@@ -23395,7 +23399,9 @@
 "reading_type": "ON",
 "pos": "NOUN",
 "verb_class": null,
-"fakes": [],
+"fakes": [
+"添"
+],
 "alt_readings": [],
 "sentence": {
 "tatoeba_jpn": 74074,
@@ -68477,8 +68483,58 @@
 ]
 },
 {
-"c": "皆",
+"c": "捨",
 "index": 1062,
+"group": 22,
+"level": "N3",
+"jlpt_old": 2,
+"freq": 1266,
+"strokes": 11,
+"on": [
+"シャ"
+],
+"kun": [
+"す.てる"
+],
+"meanings_pt": [
+"descartar",
+"abandonar",
+"rejeitar"
+],
+"words": [
+{
+"written": "捨てる",
+"reading": "すてる",
+"meaning_pt": "jogar fora",
+"reading_type": "KUN",
+"pos": "VERB",
+"verb_class": "ICHIDAN",
+"fakes": [
+"社てる",
+"車てる",
+"左てる"
+],
+"alt_readings": []
+},
+{
+"written": "使い捨て",
+"reading": "つかいすて",
+"meaning_pt": "descartável",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"使い社て",
+"使い車て",
+"使い左て"
+],
+"alt_readings": []
+}
+]
+},
+{
+"c": "皆",
+"index": 1063,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68545,8 +68601,83 @@
 ]
 },
 {
+"c": "紅",
+"index": 1064,
+"group": 22,
+"level": "N3",
+"jlpt_old": 2,
+"freq": 1299,
+"strokes": 9,
+"on": [
+"コウ",
+"ク"
+],
+"kun": [
+"べに",
+"くれない",
+"あか.い"
+],
+"meanings_pt": [
+"carmesim",
+"vermelho"
+],
+"words": [
+{
+"written": "紅茶",
+"reading": "こうちゃ",
+"meaning_pt": "chá preto",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"九茶",
+"区茶",
+"工茶"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 224938,
+"tatoeba_por": 697397,
+"ja": "コーヒーか紅茶、どちらになさいますか。",
+"reading": "コーヒーかこうちゃ、どちらになさいますか。",
+"pt": "Você gostaria de café ou chá?",
+"jpn_author": "\\N",
+"por_author": "Zaleph"
+}
+},
+{
+"written": "口紅",
+"reading": "くちべに",
+"meaning_pt": "batom",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"口九",
+"口区",
+"口工"
+],
+"alt_readings": []
+},
+{
+"written": "紅葉",
+"reading": "こうよう",
+"meaning_pt": "folhas vermelhas de outono",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"九葉",
+"口葉",
+"区葉"
+],
+"alt_readings": []
+}
+]
+},
+{
 "c": "眠",
-"index": 1063,
+"index": 1065,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68614,7 +68745,7 @@
 },
 {
 "c": "憶",
-"index": 1064,
+"index": 1066,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68668,7 +68799,7 @@
 },
 {
 "c": "箱",
-"index": 1065,
+"index": 1067,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68739,7 +68870,7 @@
 },
 {
 "c": "輩",
-"index": 1066,
+"index": 1068,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68800,7 +68931,7 @@
 },
 {
 "c": "慢",
-"index": 1067,
+"index": 1069,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68871,7 +69002,7 @@
 },
 {
 "c": "丈",
-"index": 1068,
+"index": 1070,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68962,7 +69093,7 @@
 },
 {
 "c": "泣",
-"index": 1069,
+"index": 1071,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -69020,7 +69151,7 @@
 },
 {
 "c": "暇",
-"index": 1070,
+"index": 1072,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69084,7 +69215,7 @@
 },
 {
 "c": "飼",
-"index": 1071,
+"index": 1073,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69147,7 +69278,7 @@
 },
 {
 "c": "漫",
-"index": 1072,
+"index": 1074,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69207,7 +69338,7 @@
 },
 {
 "c": "悟",
-"index": 1073,
+"index": 1075,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69280,7 +69411,7 @@
 },
 {
 "c": "晩",
-"index": 1074,
+"index": 1076,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -69350,7 +69481,7 @@
 },
 {
 "c": "拝",
-"index": 1075,
+"index": 1077,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -69424,7 +69555,7 @@
 },
 {
 "c": "忙",
-"index": 1076,
+"index": 1078,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -69485,8 +69616,73 @@
 ]
 },
 {
+"c": "添",
+"index": 1079,
+"group": 22,
+"level": "N2",
+"jlpt_old": 1,
+"freq": 1501,
+"strokes": 11,
+"on": [
+"テン"
+],
+"kun": [
+"そ.える",
+"そ.う"
+],
+"meanings_pt": [
+"adicionar",
+"acompanhar",
+"anexar"
+],
+"words": [
+{
+"written": "添付",
+"reading": "てんぷ",
+"meaning_pt": "anexo",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"店付",
+"天付",
+"転付"
+],
+"alt_readings": []
+},
+{
+"written": "添える",
+"reading": "そえる",
+"meaning_pt": "acompanhar",
+"reading_type": "KUN",
+"pos": "VERB",
+"verb_class": "ICHIDAN",
+"fakes": [
+"店える",
+"天える",
+"転える"
+],
+"alt_readings": []
+},
+{
+"written": "添加",
+"reading": "てんか",
+"meaning_pt": "adição",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"店加",
+"天加",
+"転加"
+],
+"alt_readings": []
+}
+]
+},
+{
 "c": "覧",
-"index": 1077,
+"index": 1080,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69544,7 +69740,7 @@
 },
 {
 "c": "召",
-"index": 1078,
+"index": 1081,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -69592,8 +69788,78 @@
 ]
 },
 {
+"c": "恥",
+"index": 1082,
+"group": 22,
+"level": "N3",
+"jlpt_old": 2,
+"freq": 1575,
+"strokes": 10,
+"on": [
+"チ"
+],
+"kun": [
+"は.じる",
+"はじ",
+"は.じらう",
+"は.ずかしい"
+],
+"meanings_pt": [
+"vergonha",
+"desonra"
+],
+"words": [
+{
+"written": "恥",
+"reading": "はじ",
+"meaning_pt": "vergonha",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"置",
+"遅",
+"致"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 2060707,
+"tatoeba_por": 5977878,
+"ja": "とても恥ずかしいです。",
+"reading": "とてもはずかしいです。",
+"pt": "Estou tão constrangida.",
+"jpn_author": "bunbuku",
+"por_author": "bill"
+}
+},
+{
+"written": "恥ずかしい",
+"reading": "はずかしい",
+"meaning_pt": "com vergonha, envergonhado",
+"reading_type": "KUN",
+"pos": "I_ADJECTIVE",
+"verb_class": null,
+"fakes": [
+"地ずかしい",
+"知ずかしい",
+"質ずかしい"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 156287,
+"tatoeba_por": 1298557,
+"ja": "私は自分のした事がとても恥ずかしい。",
+"reading": "わたしはじぶんのしたことがとてもはずかしい。",
+"pt": "Estou com muita vergonha de mim mesmo pelo que eu fiz.",
+"jpn_author": "\\N",
+"por_author": "miky"
+}
+}
+]
+},
+{
 "c": "謙",
-"index": 1079,
+"index": 1083,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69642,7 +69908,7 @@
 },
 {
 "c": "寂",
-"index": 1080,
+"index": 1084,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69697,7 +69963,7 @@
 },
 {
 "c": "辛",
-"index": 1081,
+"index": 1085,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -69773,7 +70039,7 @@
 },
 {
 "c": "邪",
-"index": 1082,
+"index": 1086,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69839,7 +70105,7 @@
 },
 {
 "c": "履",
-"index": 1083,
+"index": 1087,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69903,7 +70169,7 @@
 },
 {
 "c": "傘",
-"index": 1084,
+"index": 1088,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69957,7 +70223,7 @@
 },
 {
 "c": "冗",
-"index": 1085,
+"index": 1089,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69999,7 +70265,7 @@
 },
 {
 "c": "符",
-"index": 1086,
+"index": 1090,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -70070,7 +70336,7 @@
 },
 {
 "c": "皿",
-"index": 1087,
+"index": 1091,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -70131,7 +70397,7 @@
 },
 {
 "c": "坊",
-"index": 1088,
+"index": 1092,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -70202,7 +70468,7 @@
 },
 {
 "c": "曇",
-"index": 1089,
+"index": 1093,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -70253,7 +70519,7 @@
 },
 {
 "c": "誰",
-"index": 1090,
+"index": 1094,
 "group": 22,
 "level": "N2",
 "jlpt_old": null,
@@ -70342,7 +70608,7 @@
 },
 {
 "c": "渇",
-"index": 1091,
+"index": 1095,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -70385,7 +70651,7 @@
 },
 {
 "c": "叔",
-"index": 1092,
+"index": 1096,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -70450,7 +70716,7 @@
 },
 {
 "c": "鍵",
-"index": 1093,
+"index": 1097,
 "group": 22,
 "level": "N2",
 "jlpt_old": null,
@@ -70507,7 +70773,7 @@
 },
 {
 "c": "褒",
-"index": 1094,
+"index": 1098,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -70556,7 +70822,7 @@
 },
 {
 "c": "伺",
-"index": 1095,
+"index": 1099,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -70605,8 +70871,8 @@
 },
 {
 "c": "叱",
-"index": 1096,
-"group": 22,
+"index": 1100,
+"group": 23,
 "level": "N2",
 "jlpt_old": null,
 "freq": 2255,
@@ -70642,8 +70908,8 @@
 },
 {
 "c": "噂",
-"index": 1097,
-"group": 22,
+"index": 1101,
+"group": 23,
 "level": "N2",
 "jlpt_old": null,
 "freq": 2298,
@@ -70685,8 +70951,8 @@
 },
 {
 "c": "諦",
-"index": 1098,
-"group": 22,
+"index": 1102,
+"group": 23,
 "level": "N2",
 "jlpt_old": null,
 "freq": 2457,

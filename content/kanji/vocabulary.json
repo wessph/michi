@@ -30339,44 +30339,6 @@
     ]
   },
   {
-    "id": "31a502f9-f7dc-5553-ab04-1615cc77f8ab",
-    "canonical_key": "vocab-kj-1ad96c245c01",
-    "title": "制度 (sistema)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "制度",
-    "reading_kana": "せいど",
-    "meanings_pt": [
-      "sistema"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "76e52e95-36b3-5659-9b2b-3bfc07c9be2e",
-      "16b1c0e6-c403-5d93-8c48-3ff543a17f58"
-    ],
-    "examples": []
-  },
-  {
     "id": "b6aac060-1984-5002-882a-832cd2013097",
     "canonical_key": "vocab-kj-eb05a7e5a978",
     "title": "強制 (coerção)",
@@ -35291,44 +35253,6 @@
     "examples": []
   },
   {
-    "id": "efde6198-3faf-5e9e-9a5b-6f648b1e8a38",
-    "canonical_key": "vocab-kj-0fe4f5fae26b",
-    "title": "反対 (oposição, contrário)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "反対",
-    "reading_kana": "はんたい",
-    "meanings_pt": [
-      "oposição, contrário"
-    ],
-    "part_of_speech": "NA_ADJECTIVE",
-    "kanji_ids": [
-      "256a790d-3fa7-5ea4-a753-921fcc23968c",
-      "8ae4c1f2-60de-5681-845e-61c1ad17c179"
-    ],
-    "examples": []
-  },
-  {
     "id": "45b82a04-8e32-505d-b224-3be2052d33f6",
     "canonical_key": "vocab-kj-2d46b427cc34",
     "title": "反戦 (antiguerra)",
@@ -35515,44 +35439,6 @@
     "kanji_ids": [
       "a7261b36-04ac-57a4-b7f9-e0ac4f31b16d",
       "07d673f9-34d1-5c03-9aee-773199b9c698"
-    ],
-    "examples": []
-  },
-  {
-    "id": "f0e8f417-b8df-59a3-8959-8287a0597766",
-    "canonical_key": "vocab-kj-6ba991ea27d8",
-    "title": "確認 (confirmação, verificação)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "確認",
-    "reading_kana": "かくにん",
-    "meanings_pt": [
-      "confirmação, verificação"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "77cfd585-84d3-5326-acee-0c2591b8264b",
-      "dc9e6b71-0ae5-5b7b-b952-264b7ca70dd1"
     ],
     "examples": []
   },
@@ -35920,56 +35806,6 @@
       "eb55d3b1-34a2-5f2b-ae36-88c968ba5782"
     ],
     "examples": []
-  },
-  {
-    "id": "a58a1764-1bea-53b3-8c88-28b120498e93",
-    "canonical_key": "vocab-kj-eaaec0516246",
-    "title": "提案 (proposta, sugestão)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "提案",
-    "reading_kana": "ていあん",
-    "meanings_pt": [
-      "proposta, sugestão"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "c7213e94-1f46-5caf-a2b4-3fd6a0403e70",
-      "1fc44f44-0ef6-5310-a609-4ebb41ce344e"
-    ],
-    "examples": [
-      {
-        "id": "19d2ab56-54ba-5536-ab8a-70abc4662a2d",
-        "ja": "あなたにはもっとよい案を提案してほしい。",
-        "reading_kana": "あなたにはもっとよいあんをていあんしてほしい。",
-        "pt": "Eu gostaria que você sugerisse uma ideia melhor.",
-        "notes_pt": "Frase do Tatoeba nº 232357 (KK_kaku_); tradução nº 785061 (alvren). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
   },
   {
     "id": "51a8b3a6-7b1d-55d9-a6e8-305a2c1e9df9",
@@ -48293,44 +48129,6 @@
     "part_of_speech": "VERB",
     "verb_class": "GODAN",
     "kanji_ids": [
-      "5cb2f20c-3a27-5305-8e16-eb487c378c1d"
-    ],
-    "examples": []
-  },
-  {
-    "id": "7f73497e-bd89-526d-b9df-92976fddcd41",
-    "canonical_key": "vocab-kj-0f0632df570f",
-    "title": "主張 (afirmação)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "主張",
-    "reading_kana": "しゅちょう",
-    "meanings_pt": [
-      "afirmação"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "16729b4b-19a1-54bd-8528-09b0c296abb3",
       "5cb2f20c-3a27-5305-8e16-eb487c378c1d"
     ],
     "examples": []
@@ -86183,44 +85981,6 @@
     ]
   },
   {
-    "id": "d319f0e0-03b5-53f5-bbfa-55e462ac7ae7",
-    "canonical_key": "vocab-kj-f2ae71e78cb0",
-    "title": "根拠 (base ou fundamento)",
-    "level_scope": [
-      "N2"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "根拠",
-    "reading_kana": "こんきょ",
-    "meanings_pt": [
-      "base ou fundamento"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "b5d6d998-ce04-5106-a7b6-3b0f63d1dfda",
-      "97cef8f1-4951-587a-8497-9fcf68a6398d"
-    ],
-    "examples": []
-  },
-  {
     "id": "39e058e9-d01b-5b0e-89e9-76c539ee6661",
     "canonical_key": "vocab-kj-efa503a4a4a7",
     "title": "拠点 (base de operações)",
@@ -87301,56 +87061,6 @@
       "f49232da-6e5c-5761-9cfd-22d838312790"
     ],
     "examples": []
-  },
-  {
-    "id": "a502916b-f739-540b-a740-7ebcd25b4d84",
-    "canonical_key": "vocab-kj-d3f225bb296f",
-    "title": "賛成 (concordância ou aprovação)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "賛成",
-    "reading_kana": "さんせい",
-    "meanings_pt": [
-      "concordância ou aprovação"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "28159d2a-c95d-5ca6-9d73-e28a529efd6f",
-      "ec4b035a-effd-5743-bfa3-5fab6696a592"
-    ],
-    "examples": [
-      {
-        "id": "3046cbff-9f3d-5e53-a358-1e8b17b081fd",
-        "ja": "彼らの政策に賛成か。",
-        "reading_kana": "かれらのせいさくにさんせいか。",
-        "pt": "Você é a favor da política deles?",
-        "notes_pt": "Frase do Tatoeba nº 98464 (\\N); tradução nº 7858921 (JGGG). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
   },
   {
     "id": "359fe774-6c00-565e-a060-b62a53ad031e",
@@ -93341,56 +93051,6 @@
         "reading_kana": "あそびにいってもいい？",
         "pt": "Posso sair para brincar?",
         "notes_pt": "Frase do Tatoeba nº 79201 (bunbuku); tradução nº 10608955 (bill). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "529fffd1-ed61-5b82-a8eb-40e0ab487fd9",
-    "canonical_key": "vocab-kj-8b9bf29837b8",
-    "title": "迷惑 (transtorno)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "迷惑",
-    "reading_kana": "めいわく",
-    "meanings_pt": [
-      "transtorno"
-    ],
-    "part_of_speech": "NA_ADJECTIVE",
-    "kanji_ids": [
-      "6443e835-a459-518f-9702-a5b9ea59694d",
-      "b69a408e-0db2-5fb6-83e1-a9f22d3160d8"
-    ],
-    "examples": [
-      {
-        "id": "fb8242ba-4492-5a53-967c-a4f759901260",
-        "ja": "子供は彼女が質問で迷惑した。",
-        "reading_kana": "こどもはかのじょがしつもんでめいわくした。",
-        "pt": "Ela ficou irritada com as perguntas da criança.",
-        "notes_pt": "Frase do Tatoeba nº 619515 (szaby78); tradução nº 794294 (helmfer). CC BY 2.0 FR.",
         "source_ids": [
           "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
         ]
@@ -102590,6 +102250,82 @@
     "examples": []
   },
   {
+    "id": "8e8ff1c8-35fc-50da-a2d7-be16747a9ec3",
+    "canonical_key": "vocab-kj-d9d1b5afd330",
+    "title": "捨てる (jogar fora)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "捨てる",
+    "reading_kana": "すてる",
+    "meanings_pt": [
+      "jogar fora"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "ICHIDAN",
+    "kanji_ids": [
+      "c5b1f345-e8dd-50a1-83a6-95d9405ea1f7"
+    ],
+    "examples": []
+  },
+  {
+    "id": "f5034d90-574b-55c3-9f91-3cd3c0773599",
+    "canonical_key": "vocab-kj-8accf1d04fe6",
+    "title": "使い捨て (descartável)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "使い捨て",
+    "reading_kana": "つかいすて",
+    "meanings_pt": [
+      "descartável"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "06a62f4e-4c1c-5639-af85-c10628841d8b",
+      "c5b1f345-e8dd-50a1-83a6-95d9405ea1f7"
+    ],
+    "examples": []
+  },
+  {
     "id": "3a105b66-17e7-551d-b19d-63cfda88332c",
     "canonical_key": "vocab-kj-c1fd1d2b6c4a",
     "title": "皆 (todos)",
@@ -102686,6 +102422,132 @@
         ]
       }
     ]
+  },
+  {
+    "id": "761ca227-93f6-5930-b68f-5ed58080da9a",
+    "canonical_key": "vocab-kj-07a64f1953e5",
+    "title": "紅茶 (chá preto)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "紅茶",
+    "reading_kana": "こうちゃ",
+    "meanings_pt": [
+      "chá preto"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "a9850ba9-db23-548f-8d7f-c667c62be6dc",
+      "2ec43299-4818-5f30-bee4-c687442ae7bc"
+    ],
+    "examples": [
+      {
+        "id": "089ee3b6-50e6-578c-a77c-32f37409bb5a",
+        "ja": "コーヒーか紅茶、どちらになさいますか。",
+        "reading_kana": "コーヒーかこうちゃ、どちらになさいますか。",
+        "pt": "Você gostaria de café ou chá?",
+        "notes_pt": "Frase do Tatoeba nº 224938 (\\N); tradução nº 697397 (Zaleph). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7b8be780-30b8-5bdd-88ba-5586f2880963",
+    "canonical_key": "vocab-kj-854829d69a59",
+    "title": "口紅 (batom)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "口紅",
+    "reading_kana": "くちべに",
+    "meanings_pt": [
+      "batom"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "6c20ffdc-ac48-5446-96b3-6317e65a1d16",
+      "a9850ba9-db23-548f-8d7f-c667c62be6dc"
+    ],
+    "examples": []
+  },
+  {
+    "id": "80573289-1c3b-538c-b61f-e03be0e95c35",
+    "canonical_key": "vocab-kj-f1b7234c83f2",
+    "title": "紅葉 (folhas vermelhas de outono)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "紅葉",
+    "reading_kana": "こうよう",
+    "meanings_pt": [
+      "folhas vermelhas de outono"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "a9850ba9-db23-548f-8d7f-c667c62be6dc",
+      "9a8f4613-a0f5-52f0-aec0-95132fcfe47b"
+    ],
+    "examples": []
   },
   {
     "id": "0f4ba362-8f81-5d41-9682-414674fdd1ca",
@@ -103955,6 +103817,82 @@
     "examples": []
   },
   {
+    "id": "16cb69ee-1758-54b1-bc02-f18755b16c24",
+    "canonical_key": "vocab-kj-1e6219dc5442",
+    "title": "添える (acompanhar)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "添える",
+    "reading_kana": "そえる",
+    "meanings_pt": [
+      "acompanhar"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "ICHIDAN",
+    "kanji_ids": [
+      "bc3a216a-5fde-5b06-b361-f7ea5c046422"
+    ],
+    "examples": []
+  },
+  {
+    "id": "b7419af4-eda9-58a7-954e-4747cf58a577",
+    "canonical_key": "vocab-kj-9f278b2e4c50",
+    "title": "添加 (adição)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "添加",
+    "reading_kana": "てんか",
+    "meanings_pt": [
+      "adição"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "bc3a216a-5fde-5b06-b361-f7ea5c046422",
+      "91cdd75c-66b6-5bd4-b920-8cc32a1f76b5"
+    ],
+    "examples": []
+  },
+  {
     "id": "4ad96627-a01c-5834-8ded-50801ff6376f",
     "canonical_key": "vocab-kj-30f4eb68b8ba",
     "title": "展覧会 (exposição)",
@@ -104069,6 +104007,104 @@
       "b56e66ae-aea6-59e1-bdc8-c38182ad7f1f"
     ],
     "examples": []
+  },
+  {
+    "id": "6c03fc91-f7b8-506f-a7c9-2993202c3863",
+    "canonical_key": "vocab-kj-90c52d0bbd64",
+    "title": "恥 (vergonha)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "恥",
+    "reading_kana": "はじ",
+    "meanings_pt": [
+      "vergonha"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "bddd4f67-17d2-5241-a404-21a90246864e"
+    ],
+    "examples": [
+      {
+        "id": "3cd4aad8-be6b-507c-902a-210c284943cb",
+        "ja": "とても恥ずかしいです。",
+        "reading_kana": "とてもはずかしいです。",
+        "pt": "Estou tão constrangida.",
+        "notes_pt": "Frase do Tatoeba nº 2060707 (bunbuku); tradução nº 5977878 (bill). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5a32adf7-7457-5f22-ad85-11a26f53c436",
+    "canonical_key": "vocab-kj-6e99f3166c92",
+    "title": "恥ずかしい (com vergonha, envergonhado)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "恥ずかしい",
+    "reading_kana": "はずかしい",
+    "meanings_pt": [
+      "com vergonha, envergonhado"
+    ],
+    "part_of_speech": "I_ADJECTIVE",
+    "kanji_ids": [
+      "bddd4f67-17d2-5241-a404-21a90246864e"
+    ],
+    "examples": [
+      {
+        "id": "68a1bbad-8f22-514a-bdf2-05b11d407c41",
+        "ja": "私は自分のした事がとても恥ずかしい。",
+        "reading_kana": "わたしはじぶんのしたことがとてもはずかしい。",
+        "pt": "Estou com muita vergonha de mim mesmo pelo que eu fiz.",
+        "notes_pt": "Frase do Tatoeba nº 156287 (\\N); tradução nº 1298557 (miky). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
   },
   {
     "id": "c420b835-e250-5cdf-b58a-868c032c65e6",

@@ -62569,5 +62569,6102 @@
     ],
     "hints_pt": [],
     "text_id": "1e804835-1d12-5ee7-a7f4-e594a5c2227d"
+  },
+  {
+    "id": "85f9edc3-2b59-5847-8b90-83cd98e42eee",
+    "canonical_key": "ex-lesson-m7-12-guiado-01",
+    "title": "Você atende o telefone na empresa e um cliente pede para falar com seu colega Tanaka, que saiu da mesa. O que você diz?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "54506739-93fe-554d-880c-db98502d7d70",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Você atende o telefone na empresa e um cliente pede para falar com seu colega Tanaka, que saiu da mesa. O que você diz?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "0f6d28fa-22e8-5331-a1d8-ab70e5dc0e42"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "田中はただいま席を外しております。",
+    "options": [
+      {
+        "id": "o1",
+        "text": "田中はただいま席を外しております。",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "田中さんはただいま席を外していらっしゃいます。",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "田中さんはいないよ。",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "田中様は今いません。",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Colega da sua empresa, para um cliente: sem さん e com linguagem humilde."
+    ]
+  },
+  {
+    "id": "20393f92-8d04-5a33-8ecc-abbe548021ee",
+    "canonical_key": "ex-lesson-m7-12-guiado-02",
+    "title": "Como começa normalmente um e-mail de trabalho para um cliente?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "54506739-93fe-554d-880c-db98502d7d70",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Como começa normalmente um e-mail de trabalho para um cliente?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "0f6d28fa-22e8-5331-a1d8-ab70e5dc0e42"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "お世話になっております。",
+    "options": [
+      {
+        "id": "o1",
+        "text": "お世話になっております。",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "こんにちは！",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "お疲れさま。",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "はじめまして、元気？",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Fórmula fixa: お世話になっております."
+    ]
+  },
+  {
+    "id": "f4c27866-e51c-5928-91d8-8dd546f240de",
+    "canonical_key": "ex-lesson-m7-12-guiado-03",
+    "title": "Qual é a desculpa mais adequada a um cliente que teve um problema?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "54506739-93fe-554d-880c-db98502d7d70",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Qual é a desculpa mais adequada a um cliente que teve um problema?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "0f6d28fa-22e8-5331-a1d8-ab70e5dc0e42"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "このたびはご迷惑をおかけし、大変申し訳ございませんでした。",
+    "options": [
+      {
+        "id": "o1",
+        "text": "このたびはご迷惑をおかけし、大変申し訳ございませんでした。",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "ごめんね、迷惑かけて。",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "すみません、ちょっと。",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "迷惑でしたか？",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Desculpa formal: 大変申し訳ございません."
+    ]
+  },
+  {
+    "id": "efcc38ec-1e9a-5372-a20d-b319f8160b99",
+    "canonical_key": "ex-lesson-m7-12-guiado-04",
+    "title": "O que significa 折り返しお電話いたします?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "54506739-93fe-554d-880c-db98502d7d70",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "O que significa 折り返しお電話いたします?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "0f6d28fa-22e8-5331-a1d8-ab70e5dc0e42"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "vamos retornar a ligação",
+    "options": [
+      {
+        "id": "o1",
+        "text": "vamos retornar a ligação",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "vamos desligar agora",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "ligue mais tarde",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "o telefone está quebrado",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "3bce5de0-91fd-5e26-b1df-edced098ad38",
+    "canonical_key": "ex-lesson-m7-12-livre-01",
+    "title": "Ao telefone, peça ao cliente para esperar um momento. Use 少々 e a forma educada com ください.",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "54506739-93fe-554d-880c-db98502d7d70",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Ao telefone, peça ao cliente para esperar um momento. Use 少々 e a forma educada com ください.",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "0f6d28fa-22e8-5331-a1d8-ab70e5dc0e42"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "少々お待ちください。",
+    "canonical_reading_kana": "しょうしょうおまちください。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [
+        {
+          "variant_id": "v-1",
+          "text": "しょうしょうおまちください。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-2",
+          "text": "少々お待ちくださいませ。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-3",
+          "text": "しょうしょうおまちくださいませ。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-4",
+          "text": "少々お待ちいただけますか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-5",
+          "text": "しょうしょうおまちいただけますか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "少",
+              "待"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "ちょっと待って。",
+        "ちょっとまって。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "少々 + お待ちください."
+    ]
+  },
+  {
+    "id": "56d6292c-750e-59a4-bc5a-89ce19b7b865",
+    "canonical_key": "ex-lesson-m7-12-producao-01",
+    "title": "Escreva a frase de um e-mail: \"Segue o material em anexo; pedimos que confira.\" Use 資料, 添付いたしました, ご確認 e よろしくお願いいたします.",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "54506739-93fe-554d-880c-db98502d7d70",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva a frase de um e-mail: \"Segue o material em anexo; pedimos que confira.\" Use 資料, 添付いたしました, ご確認 e よろしくお願いいたします.",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "0f6d28fa-22e8-5331-a1d8-ab70e5dc0e42"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "資料を添付いたしましたので、ご確認をよろしくお願いいたします。",
+    "canonical_reading_kana": "しりょうをてんぷいたしましたので、ごかくにんをよろしくおねがいいたします。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [
+        {
+          "variant_id": "v-1",
+          "text": "資料を添付いたしましたのでご確認をよろしくお願いいたします。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-2",
+          "text": "しりょうをてんぷいたしましたので、ごかくにんをよろしくおねがいいたします。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-3",
+          "text": "しりょうをてんぷいたしましたのでごかくにんをよろしくおねがいいたします。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-4",
+          "text": "資料を添付いたしましたので、ご確認のほどよろしくお願いいたします。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-5",
+          "text": "資料を添付いたしましたのでご確認のほどよろしくお願いいたします。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-6",
+          "text": "しりょうをてんぷいたしましたので、ごかくにんのほどよろしくおねがいいたします。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-7",
+          "text": "しりょうをてんぷいたしましたのでごかくにんのほどよろしくおねがいいたします。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-8",
+          "text": "資料を添付いたしました。ご確認をよろしくお願いいたします。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-9",
+          "text": "しりょうをてんぷいたしました。ごかくにんをよろしくおねがいいたします。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-10",
+          "text": "資料を添付いたしましたので、ご確認よろしくお願いいたします。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-11",
+          "text": "資料を添付いたしましたのでご確認よろしくお願いいたします。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "資",
+              "料",
+              "添",
+              "付",
+              "確",
+              "認",
+              "願"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "資料を添付したから、確認して。",
+        "しりょうをてんぷしたから、かくにんして。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "〜いたしましたので、ご確認(のほど)よろしくお願いいたします."
+    ]
+  },
+  {
+    "id": "b36afa9c-a3b5-5086-92bd-7817c96f024d",
+    "canonical_key": "ex-lesson-m7-12-producao-02",
+    "title": "Peça desculpas formais a um cliente pelo atraso na entrega. Use 納品が遅れて, ご迷惑をおかけし e 大変申し訳ございません (entrega = 納品).",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "54506739-93fe-554d-880c-db98502d7d70",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Peça desculpas formais a um cliente pelo atraso na entrega. Use 納品が遅れて, ご迷惑をおかけし e 大変申し訳ございません (entrega = 納品).",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "0f6d28fa-22e8-5331-a1d8-ab70e5dc0e42"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "納品が遅れて、ご迷惑をおかけし、大変申し訳ございません。",
+    "canonical_reading_kana": "のうひんがおくれて、ごめいわくをおかけし、たいへんもうしわけございません。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [
+        {
+          "variant_id": "v-1",
+          "text": "納品が遅れてご迷惑をおかけし大変申し訳ございません。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-2",
+          "text": "のうひんがおくれて、ごめいわくをおかけし、たいへんもうしわけございません。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-3",
+          "text": "のうひんがおくれてごめいわくをおかけしたいへんもうしわけございません。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-4",
+          "text": "納品が遅れてご迷惑をおかけし、大変申し訳ございません。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-5",
+          "text": "のうひんがおくれてごめいわくをおかけし、たいへんもうしわけございません。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-6",
+          "text": "納品が遅れて、ご迷惑をおかけし、大変申し訳ございませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-7",
+          "text": "納品が遅れてご迷惑をおかけし大変申し訳ございませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-8",
+          "text": "のうひんがおくれて、ごめいわくをおかけし、たいへんもうしわけございませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-9",
+          "text": "のうひんがおくれてごめいわくをおかけしたいへんもうしわけございませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-10",
+          "text": "納品が遅れまして、ご迷惑をおかけし、大変申し訳ございません。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-11",
+          "text": "納品が遅れましてご迷惑をおかけし大変申し訳ございません。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "納",
+              "品",
+              "遅",
+              "迷",
+              "惑",
+              "大",
+              "変",
+              "申",
+              "訳"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "納品が遅れて、ごめんなさい。",
+        "のうひんがおくれて、ごめんなさい。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "ご迷惑をおかけし + 大変申し訳ございません."
+    ]
+  },
+  {
+    "id": "e59c5fcb-9491-56c6-a7e1-f0f5bdd52a1a",
+    "canonical_key": "ex-lesson-m7-12-avaliacao-01",
+    "title": "Leia o diálogo. Por que a recepção diz 田中 sem さん?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "54506739-93fe-554d-880c-db98502d7d70",
+    "exercise_type": "TEXT_INFORMATION_RETRIEVAL",
+    "prompt_direction": "JP_TO_PT",
+    "prompt_pt": "Leia o diálogo. Por que a recepção diz 田中 sem さん?",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "c4b8d5fe-73c6-549b-99c5-f77c265864e9"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "ele é da própria empresa e ela fala com alguém de fora",
+    "options": [
+      {
+        "id": "o1",
+        "text": "ele é da própria empresa e ela fala com alguém de fora",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "ela não gosta dele",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "ele é mais novo que ela",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "é um erro de educação",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Para quem é de fora, o colega é tratado com humildade."
+    ],
+    "text_id": "c4b8d5fe-73c6-549b-99c5-f77c265864e9"
+  },
+  {
+    "id": "69c3fa16-4b73-5bc7-9ea8-d22d49fda41d",
+    "canonical_key": "ex-lesson-m7-13-guiado-01",
+    "title": "Numa reunião, qual é a forma mais suave de dizer que o plano parece difícil?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "c7038c24-2a0d-56fe-a6e9-d67030d9fed1",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Numa reunião, qual é a forma mais suave de dizer que o plano parece difícil?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "4d455bc9-2f76-5c9f-b0d7-7f7d681ea9e2"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "その計画は、ちょっと難しいんじゃないかと思います。",
+    "options": [
+      {
+        "id": "o1",
+        "text": "その計画は、ちょっと難しいんじゃないかと思います。",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "その計画は難しいです。",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "その計画は無理だ。",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "その計画はだめですよ。",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "〜んじゃないかと思います suaviza."
+    ]
+  },
+  {
+    "id": "085208d6-ae99-56ba-a09f-66e762c05c65",
+    "canonical_key": "ex-lesson-m7-13-guiado-02",
+    "title": "Como discordar do chefe com educação?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "c7038c24-2a0d-56fe-a6e9-d67030d9fed1",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Como discordar do chefe com educação?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "4d455bc9-2f76-5c9f-b0d7-7f7d681ea9e2"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "おっしゃることはわかりますが、個人的には少し反対です。",
+    "options": [
+      {
+        "id": "o1",
+        "text": "おっしゃることはわかりますが、個人的には少し反対です。",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "部長は間違っています。",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "いや、違うでしょう。",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "反対！",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Concorde em parte primeiro."
+    ]
+  },
+  {
+    "id": "054369b5-98ff-5b3f-a62d-0b6a9808b8cf",
+    "canonical_key": "ex-lesson-m7-13-guiado-03",
+    "title": "O que expressa 気がします em 安くなった気がします?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "c7038c24-2a0d-56fe-a6e9-d67030d9fed1",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "O que expressa 気がします em 安くなった気がします?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "4d455bc9-2f76-5c9f-b0d7-7f7d681ea9e2"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "uma impressão (mais suave que と思います)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "uma impressão (mais suave que と思います)",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "uma certeza",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "uma ordem",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "uma pergunta",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "04bea026-d480-5ba2-bd0b-524b44345950",
+    "canonical_key": "ex-lesson-m7-13-guiado-04",
+    "title": "Complete (substantivo): 原因は寝不足（　）んじゃないかと思います。",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "c7038c24-2a0d-56fe-a6e9-d67030d9fed1",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete (substantivo): 原因は寝不足（　）んじゃないかと思います。",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "4d455bc9-2f76-5c9f-b0d7-7f7d681ea9e2"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "な",
+    "options": [
+      {
+        "id": "o1",
+        "text": "な",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "だ",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "の",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "で",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Substantivo + な + んじゃないか."
+    ]
+  },
+  {
+    "id": "b17cd352-ba81-55a5-8f2d-db2ca684317b",
+    "canonical_key": "ex-lesson-m7-13-livre-01",
+    "title": "Diga com suavidade que o restaurante parece um pouco caro. Use ちょっと, 高い e んじゃないかと思います (restaurante = あのレストラン).",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "c7038c24-2a0d-56fe-a6e9-d67030d9fed1",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Diga com suavidade que o restaurante parece um pouco caro. Use ちょっと, 高い e んじゃないかと思います (restaurante = あのレストラン).",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "4d455bc9-2f76-5c9f-b0d7-7f7d681ea9e2"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "あのレストランはちょっと高いんじゃないかと思います。",
+    "canonical_reading_kana": "あのレストランはちょっとたかいんじゃないかとおもいます。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [
+        {
+          "variant_id": "v-1",
+          "text": "あのレストランはちょっとたかいんじゃないかとおもいます。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-2",
+          "text": "あのレストランは、ちょっと高いんじゃないかと思います。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-3",
+          "text": "あのレストランは、ちょっとたかいんじゃないかとおもいます。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-4",
+          "text": "あのレストランはちょっと高いのではないかと思います。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-5",
+          "text": "あのレストランはちょっとたかいのではないかとおもいます。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "高",
+              "思"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-katakana",
+          "condition_pt": "Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.",
+          "acceptance_condition": {
+            "rule_type": "KATAKANA_AS_HIRAGANA",
+            "allowed_for_skills": [
+              "PRODUCTION",
+              "GRAMMAR",
+              "MEANING",
+              "READING"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "あのレストランは高いです。",
+        "あのレストランはたかいです。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "〜んじゃないかと思います."
+    ]
+  },
+  {
+    "id": "a67da9b7-793e-5981-b35c-7ff18a10b9de",
+    "canonical_key": "ex-lesson-m7-13-producao-01",
+    "title": "Discorde do chefe: \"Entendo o que o senhor diz, mas pessoalmente sou contra.\" Use おっしゃること, わかりますが, 個人的には, 反対.",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "c7038c24-2a0d-56fe-a6e9-d67030d9fed1",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Discorde do chefe: \"Entendo o que o senhor diz, mas pessoalmente sou contra.\" Use おっしゃること, わかりますが, 個人的には, 反対.",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "4d455bc9-2f76-5c9f-b0d7-7f7d681ea9e2"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "おっしゃることはわかりますが、個人的には反対です。",
+    "canonical_reading_kana": "おっしゃることはわかりますが、こじんてきにははんたいです。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [
+        {
+          "variant_id": "v-1",
+          "text": "おっしゃることはわかりますが個人的には反対です。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-2",
+          "text": "おっしゃることはわかりますが、こじんてきにははんたいです。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-3",
+          "text": "おっしゃることはわかりますがこじんてきにははんたいです。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-4",
+          "text": "おっしゃることはよくわかりますが、個人的には反対です。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-5",
+          "text": "おっしゃることはよくわかりますが個人的には反対です。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-6",
+          "text": "おっしゃることはよくわかりますが、こじんてきにははんたいです。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-7",
+          "text": "おっしゃることはよくわかりますがこじんてきにははんたいです。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-8",
+          "text": "おっしゃることはわかりますが、わたしは個人的には反対です。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-9",
+          "text": "おっしゃることはわかりますがわたしは個人的には反対です。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-10",
+          "text": "おっしゃることは分かりますが、個人的には反対です。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-11",
+          "text": "おっしゃることは分かりますが個人的には反対です。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "個",
+              "人",
+              "的",
+              "反",
+              "対",
+              "分"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "部長の意見は間違っています。",
+        "ぶちょうのいけんはまちがっています。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Concordância parcial + 個人的には."
+    ]
+  },
+  {
+    "id": "fe1a0f17-c879-5735-a50b-34dd767d4c07",
+    "canonical_key": "ex-lesson-m7-13-producao-02",
+    "title": "Dê sua impressão: \"Tenho a impressão de que o Japão ficou mais caro.\" Use 日本, 高くなった e 気がします.",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "c7038c24-2a0d-56fe-a6e9-d67030d9fed1",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Dê sua impressão: \"Tenho a impressão de que o Japão ficou mais caro.\" Use 日本, 高くなった e 気がします.",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "4d455bc9-2f76-5c9f-b0d7-7f7d681ea9e2"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "日本は高くなった気がします。",
+    "canonical_reading_kana": "にほんはたかくなったきがします。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [
+        {
+          "variant_id": "v-1",
+          "text": "にほんはたかくなったきがします。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-2",
+          "text": "日本は前より高くなった気がします。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-3",
+          "text": "にほんはまえよりたかくなったきがします。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-4",
+          "text": "日本は物価が高くなった気がします。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-5",
+          "text": "にほんはぶっかがたかくなったきがします。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-6",
+          "text": "日本が高くなった気がします。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "日",
+              "本",
+              "高",
+              "気",
+              "前",
+              "物",
+              "価"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "日本は高くなった気です。",
+        "にほんはたかくなったきです。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Forma curta + 気がします."
+    ]
+  },
+  {
+    "id": "6c4f9aa8-39b5-5f7b-902f-695c51132447",
+    "canonical_key": "ex-lesson-m7-13-avaliacao-01",
+    "title": "Leia o diálogo. Que horário fica no fim?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "c7038c24-2a0d-56fe-a6e9-d67030d9fed1",
+    "exercise_type": "TEXT_INFORMATION_RETRIEVAL",
+    "prompt_direction": "JP_TO_PT",
+    "prompt_pt": "Leia o diálogo. Que horário fica no fim?",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "57a0cb8d-c183-5b65-814b-d7bf8bb5ccc0"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "nove horas (sugestão do chefe, aceita pelo Yamada)",
+    "options": [
+      {
+        "id": "o1",
+        "text": "nove horas (sugestão do chefe, aceita pelo Yamada)",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "oito horas",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "dez horas",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "ninguém decidiu",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "九時なら…気がします."
+    ],
+    "text_id": "57a0cb8d-c183-5b65-814b-d7bf8bb5ccc0"
+  },
+  {
+    "id": "71f92d8a-5faa-5dee-bc54-b164672198b1",
+    "canonical_key": "ex-lesson-m7-14-guiado-01",
+    "title": "Um colega conta algo que você não sabia. Qual あいづち combina?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2d2a387f-e5bf-5446-8dd7-932dc3f552d9",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Um colega conta algo que você não sabia. Qual あいづち combina?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "8fd22bc1-23a9-5c77-af00-1b7f141533d3"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "へえ、そうなんですか。",
+    "options": [
+      {
+        "id": "o1",
+        "text": "へえ、そうなんですか。",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "そうですね。",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "えっと。",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "お話し中すみません。",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Informação nova: そうなんですか."
+    ]
+  },
+  {
+    "id": "742eaf25-af79-5385-a0f6-4f09a6320a2e",
+    "canonical_key": "ex-lesson-m7-14-guiado-02",
+    "title": "Você precisa pensar antes de responder. O que diz?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2d2a387f-e5bf-5446-8dd7-932dc3f552d9",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Você precisa pensar antes de responder. O que diz?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "8fd22bc1-23a9-5c77-af00-1b7f141533d3"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "えっと、そうですね…。",
+    "options": [
+      {
+        "id": "o1",
+        "text": "えっと、そうですね…。",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "なるほど。",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "へえ。",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "お世話になっております。",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Preencher o silêncio: えっと / そうですね…."
+    ]
+  },
+  {
+    "id": "cec4b5ad-31d1-5b9f-afc2-01de674d2802",
+    "canonical_key": "ex-lesson-m7-14-guiado-03",
+    "title": "O chefe está falando e você precisa fazer uma pergunta. Como interromper?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2d2a387f-e5bf-5446-8dd7-932dc3f552d9",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "O chefe está falando e você precisa fazer uma pergunta. Como interromper?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "8fd22bc1-23a9-5c77-af00-1b7f141533d3"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "お話し中すみません。一つ伺ってもよろしいでしょうか。",
+    "options": [
+      {
+        "id": "o1",
+        "text": "お話し中すみません。一つ伺ってもよろしいでしょうか。",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "ねえ、ちょっと。",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "あの、質問！",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "なるほど、でも。",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Peça licença: お話し中すみません."
+    ]
+  },
+  {
+    "id": "e75d6626-1c27-5298-8b6c-ab93a295de19",
+    "canonical_key": "ex-lesson-m7-14-guiado-04",
+    "title": "Com um superior, qual resposta é mais adequada do que repetir なるほど?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2d2a387f-e5bf-5446-8dd7-932dc3f552d9",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Com um superior, qual resposta é mais adequada do que repetir なるほど?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "8fd22bc1-23a9-5c77-af00-1b7f141533d3"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "おっしゃるとおりです。",
+    "options": [
+      {
+        "id": "o1",
+        "text": "おっしゃるとおりです。",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "うん、うん。",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "なんか、そうだね。",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "へえ。",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Com superiores: おっしゃるとおりです / そうなんですね."
+    ]
+  },
+  {
+    "id": "426699f8-6210-580f-8e8a-9d70718e9fee",
+    "canonical_key": "ex-lesson-m7-14-livre-01",
+    "title": "Reaja a uma notícia que você não sabia: \"Nossa, é mesmo? Eu não sabia.\" Use へえ, そうなんですか e 知りませんでした.",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2d2a387f-e5bf-5446-8dd7-932dc3f552d9",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Reaja a uma notícia que você não sabia: \"Nossa, é mesmo? Eu não sabia.\" Use へえ, そうなんですか e 知りませんでした.",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "8fd22bc1-23a9-5c77-af00-1b7f141533d3"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "へえ、そうなんですか。知りませんでした。",
+    "canonical_reading_kana": "へえ、そうなんですか。しりませんでした。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [
+        {
+          "variant_id": "v-1",
+          "text": "へえそうなんですか。知りませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-2",
+          "text": "へえ、そうなんですか。しりませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-3",
+          "text": "へえそうなんですか。しりませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-4",
+          "text": "へえ、そうなんですか。全然知りませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-5",
+          "text": "へえそうなんですか。全然知りませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-6",
+          "text": "へえ、そうなんですか。ぜんぜんしりませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-7",
+          "text": "へえそうなんですか。ぜんぜんしりませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-8",
+          "text": "へえ、そうなんですね。知りませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-9",
+          "text": "へえそうなんですね。知りませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-10",
+          "text": "へえ、そうなんですか、知りませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-11",
+          "text": "へえそうなんですか知りませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "知",
+              "全",
+              "然"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "へえ、そうですね。知りました。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Informação nova: そうなんですか."
+    ]
+  },
+  {
+    "id": "db9b6f95-0ed4-5bee-879b-91a0f8863d79",
+    "canonical_key": "ex-lesson-m7-14-producao-01",
+    "title": "Interrompa uma reunião com educação para fazer uma pergunta. Use お話し中すみません e 一つ伺ってもよろしいでしょうか.",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2d2a387f-e5bf-5446-8dd7-932dc3f552d9",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Interrompa uma reunião com educação para fazer uma pergunta. Use お話し中すみません e 一つ伺ってもよろしいでしょうか.",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "8fd22bc1-23a9-5c77-af00-1b7f141533d3"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "お話し中すみません。一つ伺ってもよろしいでしょうか。",
+    "canonical_reading_kana": "おはなしちゅうすみません。ひとつうかがってもよろしいでしょうか。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [
+        {
+          "variant_id": "v-1",
+          "text": "おはなしちゅうすみません。ひとつうかがってもよろしいでしょうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-2",
+          "text": "お話し中すみません、一つ伺ってもよろしいでしょうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-3",
+          "text": "お話し中すみません一つ伺ってもよろしいでしょうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-4",
+          "text": "おはなしちゅうすみません、ひとつうかがってもよろしいでしょうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-5",
+          "text": "おはなしちゅうすみませんひとつうかがってもよろしいでしょうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-6",
+          "text": "お話し中すみません。ひとつ伺ってもよろしいでしょうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-7",
+          "text": "お話し中すみません。一つお伺いしてもよろしいでしょうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-8",
+          "text": "お話し中すみません。一つ伺ってもよろしいですか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "話",
+              "中",
+              "一",
+              "伺"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "ちょっと待って、質問がある。",
+        "ちょっとまって、しつもんがある。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Licença + pedido humilde (伺う)."
+    ]
+  },
+  {
+    "id": "221d66b0-67d6-59f3-912d-3af9b60091fa",
+    "canonical_key": "ex-lesson-m7-14-producao-02",
+    "title": "Ganhe tempo antes de propor uma data: \"Hum, deixa eu ver… Que tal terça da semana que vem?\" Use えっと, そうですね e どうでしょうか.",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2d2a387f-e5bf-5446-8dd7-932dc3f552d9",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Ganhe tempo antes de propor uma data: \"Hum, deixa eu ver… Que tal terça da semana que vem?\" Use えっと, そうですね e どうでしょうか.",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "8fd22bc1-23a9-5c77-af00-1b7f141533d3"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "えっと、そうですね。来週の火曜日はどうでしょうか。",
+    "canonical_reading_kana": "えっと、そうですね。らいしゅうのかようびはどうでしょうか。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [
+        {
+          "variant_id": "v-1",
+          "text": "えっとそうですね。来週の火曜日はどうでしょうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-2",
+          "text": "えっと、そうですね。らいしゅうのかようびはどうでしょうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-3",
+          "text": "えっとそうですね。らいしゅうのかようびはどうでしょうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-4",
+          "text": "えっと、そうですね…。来週の火曜日はどうでしょうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-5",
+          "text": "えっとそうですね…。来週の火曜日はどうでしょうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-6",
+          "text": "えっと、そうですね、来週の火曜日はどうでしょうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-7",
+          "text": "えっとそうですね来週の火曜日はどうでしょうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-8",
+          "text": "えっと、そうですね、らいしゅうのかようびはどうでしょうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-9",
+          "text": "えっとそうですねらいしゅうのかようびはどうでしょうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-10",
+          "text": "えっと、そうですね。来週の火曜日はいかがでしょうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-11",
+          "text": "えっとそうですね。来週の火曜日はいかがでしょうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "来",
+              "週",
+              "火",
+              "曜",
+              "日"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "来週の火曜日だ。",
+        "らいしゅうのかようびだ。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Preenchimento + sugestão educada."
+    ]
+  },
+  {
+    "id": "e38a7603-15ce-5b4c-9a6a-014c0329e2cd",
+    "canonical_key": "ex-lesson-m7-14-avaliacao-01",
+    "title": "Leia o diálogo. Quais あいづち a Maria usa?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2d2a387f-e5bf-5446-8dd7-932dc3f552d9",
+    "exercise_type": "TEXT_INFORMATION_RETRIEVAL",
+    "prompt_direction": "JP_TO_PT",
+    "prompt_pt": "Leia o diálogo. Quais あいづち a Maria usa?",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "e997ca34-e67d-5e3d-8edc-65fe548817da"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "へえ, そうなんですか, なるほど",
+    "options": [
+      {
+        "id": "o1",
+        "text": "へえ, そうなんですか, なるほど",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "えっと, あの",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "お話し中すみません",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "おっしゃるとおりです",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Sinais de escuta."
+    ],
+    "text_id": "e997ca34-e67d-5e3d-8edc-65fe548817da"
+  },
+  {
+    "id": "8983b78a-5161-50d2-8dbe-645e4dd45bb3",
+    "canonical_key": "ex-lesson-m7-15-guiado-01",
+    "title": "Num editorial, o que expressa 〜べきではないだろうか?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "15c86453-c573-57fa-ad2f-96c749f5c5eb",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Num editorial, o que expressa 〜べきではないだろうか?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "88d38956-5773-5dd6-b92f-3c4d148eb77d"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "a proposta do autor, de forma suave",
+    "options": [
+      {
+        "id": "o1",
+        "text": "a proposta do autor, de forma suave",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "uma dúvida real do autor",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "uma proibição",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "um fato comprovado",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "É opinião, não dúvida."
+    ]
+  },
+  {
+    "id": "a6b0af5e-2ced-582c-b888-d9aeadaf00f9",
+    "canonical_key": "ex-lesson-m7-15-guiado-02",
+    "title": "Complete: 高い物がいい物だ（　）。 (nem sempre)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "15c86453-c573-57fa-ad2f-96c749f5c5eb",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete: 高い物がいい物だ（　）。 (nem sempre)",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "88d38956-5773-5dd6-b92f-3c4d148eb77d"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "とは限らない",
+    "options": [
+      {
+        "id": "o1",
+        "text": "とは限らない",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "と考えられる",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "と言える",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "のではないだろうか",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Não necessariamente: とは限らない."
+    ]
+  },
+  {
+    "id": "b2deff0c-4a11-518e-9308-b8d9d0aeaf9d",
+    "canonical_key": "ex-lesson-m7-15-guiado-03",
+    "title": "Complete (conclusão cautelosa): 原因は収入の減少だ（　）。",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "15c86453-c573-57fa-ad2f-96c749f5c5eb",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete (conclusão cautelosa): 原因は収入の減少だ（　）。",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "88d38956-5773-5dd6-b92f-3c4d148eb77d"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "と考えられる",
+    "options": [
+      {
+        "id": "o1",
+        "text": "と考えられる",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "とは限らない",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "べきではない",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "くせに",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Pode-se considerar: と考えられる."
+    ]
+  },
+  {
+    "id": "6002c974-ef18-50a5-85c6-00b12196198f",
+    "canonical_key": "ex-lesson-m7-15-livre-01",
+    "title": "Escreva em estilo de texto: \"Nem sempre o que é caro é bom.\" Use 高い物, いい物 e とは限らない.",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "15c86453-c573-57fa-ad2f-96c749f5c5eb",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em estilo de texto: \"Nem sempre o que é caro é bom.\" Use 高い物, いい物 e とは限らない.",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "88d38956-5773-5dd6-b92f-3c4d148eb77d"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "高い物がいい物だとは限らない。",
+    "canonical_reading_kana": "たかいものがいいものだとはかぎらない。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [
+        {
+          "variant_id": "v-1",
+          "text": "たかいものがいいものだとはかぎらない。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-2",
+          "text": "高い物がいい物とは限らない。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-3",
+          "text": "たかいものがいいものとはかぎらない。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-4",
+          "text": "高い物が、いい物だとは限らない。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-5",
+          "text": "高いものがいいものだとは限らない。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-6",
+          "text": "高い物がいい物だとは限りません。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "高",
+              "物",
+              "限"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "高い物はいい物ではない。",
+        "たかいものはいいものではない。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "〜とは限らない = não necessariamente."
+    ]
+  },
+  {
+    "id": "34e3dd60-8360-5bb6-b917-3f0a5eb23776",
+    "canonical_key": "ex-lesson-m7-15-producao-01",
+    "title": "Proponha, como num editorial: \"Não seria o caso de rever o sistema atual?\" Use 今の制度, 見直す e べきではないだろうか.",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "15c86453-c573-57fa-ad2f-96c749f5c5eb",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Proponha, como num editorial: \"Não seria o caso de rever o sistema atual?\" Use 今の制度, 見直す e べきではないだろうか.",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "88d38956-5773-5dd6-b92f-3c4d148eb77d"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "今の制度を見直すべきではないだろうか。",
+    "canonical_reading_kana": "いまのせいどをみなおすべきではないだろうか。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [
+        {
+          "variant_id": "v-1",
+          "text": "いまのせいどをみなおすべきではないだろうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-2",
+          "text": "今の制度を見直すべきではないでしょうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-3",
+          "text": "いまのせいどをみなおすべきではないでしょうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-4",
+          "text": "今の制度は見直すべきではないだろうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-5",
+          "text": "いまのせいどはみなおすべきではないだろうか。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "今",
+              "制",
+              "度",
+              "見",
+              "直"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "今の制度を見直すべきだろうか。",
+        "いまのせいどをみなおすべきだろうか。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Proposta suave: べきではないだろうか."
+    ]
+  },
+  {
+    "id": "b1adacd7-f50b-55bf-a718-6f28798328bb",
+    "canonical_key": "ex-lesson-m7-15-producao-02",
+    "title": "Escreva uma conclusão cautelosa: \"Pode-se considerar que a forma de ler mudou.\" Use 読書の形, 変わった e と考えられる.",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "15c86453-c573-57fa-ad2f-96c749f5c5eb",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva uma conclusão cautelosa: \"Pode-se considerar que a forma de ler mudou.\" Use 読書の形, 変わった e と考えられる.",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "88d38956-5773-5dd6-b92f-3c4d148eb77d"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "読書の形が変わったと考えられる。",
+    "canonical_reading_kana": "どくしょのかたちがかわったとかんがえられる。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [
+        {
+          "variant_id": "v-1",
+          "text": "どくしょのかたちがかわったとかんがえられる。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-2",
+          "text": "読書の形が変わったと考えられます。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-3",
+          "text": "どくしょのかたちがかわったとかんがえられます。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-4",
+          "text": "読書の形は変わったと考えられる。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-5",
+          "text": "どくしょのかたちはかわったとかんがえられる。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "読",
+              "書",
+              "形",
+              "変",
+              "考"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "読書の形が変わったとは限らない。",
+        "どくしょのかたちがかわったとはかぎらない。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Conclusão cautelosa: と考えられる."
+    ]
+  },
+  {
+    "id": "51026738-dc7f-58dd-af1e-6f2d6da3beb9",
+    "canonical_key": "ex-lesson-m7-15-avaliacao-01",
+    "title": "Leia o editorial. Qual frase traz a opinião principal do autor?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "15c86453-c573-57fa-ad2f-96c749f5c5eb",
+    "exercise_type": "TEXT_INFORMATION_RETRIEVAL",
+    "prompt_direction": "JP_TO_PT",
+    "prompt_pt": "Leia o editorial. Qual frase traz a opinião principal do autor?",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "86b4c23e-fd2c-5629-a490-09960df3f532"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "もっと認めるべきではないだろうか",
+    "options": [
+      {
+        "id": "o1",
+        "text": "もっと認めるべきではないだろうか",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "本を読まなくなったとよく言われる",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "紙の本を読む人は減っている",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "調査によると",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [],
+    "text_id": "86b4c23e-fd2c-5629-a490-09960df3f532"
+  },
+  {
+    "id": "335eda41-1b1a-5eba-ab02-0044d2d7170a",
+    "canonical_key": "ex-exam-m7-3-prova-01",
+    "title": "Ao telefone, um cliente pergunta pela sua chefe Suzuki, que está em reunião. O que você diz?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "735a8f2d-984d-5465-8dd0-67f480e03f4a",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Ao telefone, um cliente pergunta pela sua chefe Suzuki, que está em reunião. O que você diz?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "0f6d28fa-22e8-5331-a1d8-ab70e5dc0e42"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "鈴木はただいま会議中でございます。",
+    "options": [
+      {
+        "id": "o1",
+        "text": "鈴木はただいま会議中でございます。",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "鈴木さんは会議中でいらっしゃいます。",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "鈴木部長様は会議です。",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "鈴木さん、今会議だよ。",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "6712eeac-c7bf-5353-8c27-86f74cfdf2c2",
+    "canonical_key": "ex-exam-m7-3-prova-02",
+    "title": "Como fechar um e-mail de trabalho?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "735a8f2d-984d-5465-8dd0-67f480e03f4a",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Como fechar um e-mail de trabalho?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "0f6d28fa-22e8-5331-a1d8-ab70e5dc0e42"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "よろしくお願いいたします。",
+    "options": [
+      {
+        "id": "o1",
+        "text": "よろしくお願いいたします。",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "じゃあね。",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "お世話になっております。",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "お疲れさまでした！",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "013b595b-3e26-5952-b9e9-db2644f42be9",
+    "canonical_key": "ex-exam-m7-3-prova-03",
+    "title": "Qual frase suaviza uma crítica?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "735a8f2d-984d-5465-8dd0-67f480e03f4a",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Qual frase suaviza uma crítica?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "4d455bc9-2f76-5c9f-b0d7-7f7d681ea9e2"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "この説明は少しわかりにくいんじゃないかと思います。",
+    "options": [
+      {
+        "id": "o1",
+        "text": "この説明は少しわかりにくいんじゃないかと思います。",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "この説明はわかりにくいです。",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "この説明はだめだ。",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "この説明は全然わからない。",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "3b614893-d1be-588d-84aa-1d19cbca6a2d",
+    "canonical_key": "ex-exam-m7-3-prova-04",
+    "title": "A amiga conta que vai se casar e você não sabia. Qual reação combina?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "735a8f2d-984d-5465-8dd0-67f480e03f4a",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "A amiga conta que vai se casar e você não sabia. Qual reação combina?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "8fd22bc1-23a9-5c77-af00-1b7f141533d3"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "えっ、そうなんですか！",
+    "options": [
+      {
+        "id": "o1",
+        "text": "えっ、そうなんですか！",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "そうですね。",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "えっと…。",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "おっしゃるとおりです。",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "d147a321-d995-53b7-9b3d-29a7b86687f7",
+    "canonical_key": "ex-exam-m7-3-prova-05",
+    "title": "Num editorial, qual expressão marca a opinião do autor?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "735a8f2d-984d-5465-8dd0-67f480e03f4a",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Num editorial, qual expressão marca a opinião do autor?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "88d38956-5773-5dd6-b92f-3c4d148eb77d"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "〜のではないだろうか",
+    "options": [
+      {
+        "id": "o1",
+        "text": "〜のではないだろうか",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "〜によると",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "〜と言われる",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "〜が増えている",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "250a7e5d-39a0-5c3e-95d4-a5c33058e66c",
+    "canonical_key": "ex-exam-m7-3-prova-06",
+    "title": "Complete: 有名な大学を出た人が、仕事ができる（　）。",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "735a8f2d-984d-5465-8dd0-67f480e03f4a",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete: 有名な大学を出た人が、仕事ができる（　）。",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "88d38956-5773-5dd6-b92f-3c4d148eb77d"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "とは限らない",
+    "options": [
+      {
+        "id": "o1",
+        "text": "とは限らない",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "と考えられる",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "べきではないだろうか",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "気がする",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "c8ea3e82-413e-555f-93ef-9ce0636e57c2",
+    "canonical_key": "ex-exam-m7-3-prova-07",
+    "title": "Qual é a forma correta de suavizar com substantivo?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "735a8f2d-984d-5465-8dd0-67f480e03f4a",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Qual é a forma correta de suavizar com substantivo?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "4d455bc9-2f76-5c9f-b0d7-7f7d681ea9e2"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "原因はストレスなんじゃないかと思います。",
+    "options": [
+      {
+        "id": "o1",
+        "text": "原因はストレスなんじゃないかと思います。",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "原因はストレスだんじゃないかと思います。",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "原因はストレスのんじゃないかと思います。",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "原因はストレスでんじゃないかと思います。",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "a38eb307-9805-5929-ae37-8574e0003c6c",
+    "canonical_key": "ex-exam-m7-3-prova-08",
+    "title": "Verdadeiro ou falso? Ao falar com um cliente, chama-se o colega da própria empresa de 田中さん.",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "735a8f2d-984d-5465-8dd0-67f480e03f4a",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Verdadeiro ou falso? Ao falar com um cliente, chama-se o colega da própria empresa de 田中さん.",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "0f6d28fa-22e8-5331-a1d8-ab70e5dc0e42"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "Falso",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Falso",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "Verdadeiro",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "bc0fda4e-880b-56ab-b9c8-9a2f60d7597e",
+    "canonical_key": "ex-exam-m7-3-prova-09",
+    "title": "Verdadeiro ou falso? お世話になっております pode abrir um e-mail de trabalho mesmo sem intimidade.",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "735a8f2d-984d-5465-8dd0-67f480e03f4a",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Verdadeiro ou falso? お世話になっております pode abrir um e-mail de trabalho mesmo sem intimidade.",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "0f6d28fa-22e8-5331-a1d8-ab70e5dc0e42"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "Verdadeiro",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadeiro",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "Falso",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "6775ba01-b43c-5ab9-84a3-19045c0e4d9e",
+    "canonical_key": "ex-exam-m7-3-prova-10",
+    "title": "Verdadeiro ou falso? 気がします expressa uma impressão, mais suave do que と思います.",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "735a8f2d-984d-5465-8dd0-67f480e03f4a",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Verdadeiro ou falso? 気がします expressa uma impressão, mais suave do que と思います.",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "4d455bc9-2f76-5c9f-b0d7-7f7d681ea9e2"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "Verdadeiro",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadeiro",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "Falso",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "8e45a45f-38ce-594a-958a-4b57765ea5fb",
+    "canonical_key": "ex-exam-m7-3-prova-11",
+    "title": "Verdadeiro ou falso? Com amigos e com o chefe, うん e なんか são igualmente adequados.",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "735a8f2d-984d-5465-8dd0-67f480e03f4a",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Verdadeiro ou falso? Com amigos e com o chefe, うん e なんか são igualmente adequados.",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "8fd22bc1-23a9-5c77-af00-1b7f141533d3"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "Falso",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Falso",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "Verdadeiro",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "ed287240-0032-5662-a067-6cee6f4de703",
+    "canonical_key": "ex-exam-m7-3-prova-12",
+    "title": "Verdadeiro ou falso? Em editoriais, のではないだろうか costuma ser uma dúvida real do autor.",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "735a8f2d-984d-5465-8dd0-67f480e03f4a",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Verdadeiro ou falso? Em editoriais, のではないだろうか costuma ser uma dúvida real do autor.",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "88d38956-5773-5dd6-b92f-3c4d148eb77d"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "Falso",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Falso",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "Verdadeiro",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "c0604e80-0355-53d3-88d3-6d8525f01c87",
+    "canonical_key": "ex-exam-m7-3-prova-13",
+    "title": "Ao telefone, diga que vai retornar a ligação. Use 折り返し e お電話いたします.",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "735a8f2d-984d-5465-8dd0-67f480e03f4a",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Ao telefone, diga que vai retornar a ligação. Use 折り返し e お電話いたします.",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "0f6d28fa-22e8-5331-a1d8-ab70e5dc0e42"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "折り返しお電話いたします。",
+    "canonical_reading_kana": "おりかえしおでんわいたします。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [
+        {
+          "variant_id": "v-1",
+          "text": "おりかえしおでんわいたします。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-2",
+          "text": "のちほど折り返しお電話いたします。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-3",
+          "text": "のちほどおりかえしおでんわいたします。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-4",
+          "text": "こちらから折り返しお電話いたします。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-5",
+          "text": "折り返しお電話いたしますので、少々お待ちください。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-6",
+          "text": "折り返しお電話いたしますので少々お待ちください。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "折",
+              "返",
+              "電",
+              "話",
+              "少",
+              "待"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "あとで電話するね。",
+        "あとででんわするね。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": []
+  },
+  {
+    "id": "89a60bb1-8551-521b-9e6c-47189a59f278",
+    "canonical_key": "ex-exam-m7-3-prova-14",
+    "title": "Peça desculpas a um cliente pelo transtorno. Use ご迷惑をおかけし e 大変申し訳ございませんでした.",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "735a8f2d-984d-5465-8dd0-67f480e03f4a",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Peça desculpas a um cliente pelo transtorno. Use ご迷惑をおかけし e 大変申し訳ございませんでした.",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "0f6d28fa-22e8-5331-a1d8-ab70e5dc0e42"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "ご迷惑をおかけし、大変申し訳ございませんでした。",
+    "canonical_reading_kana": "ごめいわくをおかけし、たいへんもうしわけございませんでした。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [
+        {
+          "variant_id": "v-1",
+          "text": "ご迷惑をおかけし大変申し訳ございませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-2",
+          "text": "ごめいわくをおかけし、たいへんもうしわけございませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-3",
+          "text": "ごめいわくをおかけしたいへんもうしわけございませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-4",
+          "text": "このたびはご迷惑をおかけし、大変申し訳ございませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-5",
+          "text": "このたびはご迷惑をおかけし大変申し訳ございませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-6",
+          "text": "このたびはごめいわくをおかけし、たいへんもうしわけございませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-7",
+          "text": "このたびはごめいわくをおかけしたいへんもうしわけございませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-8",
+          "text": "ご迷惑をおかけして、大変申し訳ございませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-9",
+          "text": "ご迷惑をおかけして大変申し訳ございませんでした。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-10",
+          "text": "ご迷惑をおかけし、大変申し訳ございません。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-11",
+          "text": "ご迷惑をおかけし大変申し訳ございません。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "迷",
+              "惑",
+              "大",
+              "変",
+              "申",
+              "訳"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "迷惑かけて、ごめん。",
+        "めいわくかけて、ごめん。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": []
+  },
+  {
+    "id": "6598da70-6101-5766-8acd-370aa8e005ae",
+    "canonical_key": "ex-exam-m7-3-prova-15",
+    "title": "Suavize: \"Acho que talvez seja um pouco cedo.\" Use ちょっと, 早い e んじゃないかと思います.",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "735a8f2d-984d-5465-8dd0-67f480e03f4a",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Suavize: \"Acho que talvez seja um pouco cedo.\" Use ちょっと, 早い e んじゃないかと思います.",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "4d455bc9-2f76-5c9f-b0d7-7f7d681ea9e2"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "ちょっと早いんじゃないかと思います。",
+    "canonical_reading_kana": "ちょっとはやいんじゃないかとおもいます。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [
+        {
+          "variant_id": "v-1",
+          "text": "ちょっとはやいんじゃないかとおもいます。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-2",
+          "text": "ちょっと早いのではないかと思います。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-3",
+          "text": "ちょっとはやいのではないかとおもいます。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-4",
+          "text": "それはちょっと早いんじゃないかと思います。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-5",
+          "text": "少し早いんじゃないかと思います。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-6",
+          "text": "すこしはやいんじゃないかとおもいます。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "早",
+              "思",
+              "少"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "早すぎます。",
+        "はやすぎます。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": []
+  },
+  {
+    "id": "a243fa02-220a-5b99-b7cd-cd2c14610f87",
+    "canonical_key": "ex-exam-m7-3-prova-16",
+    "title": "Escreva em estilo de texto: \"Nem sempre quem estuda muito tira notas boas.\" Use 勉強する人, 成績がいい e とは限らない.",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "735a8f2d-984d-5465-8dd0-67f480e03f4a",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em estilo de texto: \"Nem sempre quem estuda muito tira notas boas.\" Use 勉強する人, 成績がいい e とは限らない.",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "88d38956-5773-5dd6-b92f-3c4d148eb77d"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "たくさん勉強する人が成績がいいとは限らない。",
+    "canonical_reading_kana": "たくさんべんきょうするひとがせいせきがいいとはかぎらない。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [
+        {
+          "variant_id": "v-1",
+          "text": "たくさんべんきょうするひとがせいせきがいいとはかぎらない。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-2",
+          "text": "よく勉強する人が成績がいいとは限らない。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-3",
+          "text": "よくべんきょうするひとがせいせきがいいとはかぎらない。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-4",
+          "text": "たくさん勉強する人の成績がいいとは限らない。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-5",
+          "text": "たくさん勉強する人が、成績がいいとは限らない。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-6",
+          "text": "たくさん勉強する人が成績がいいとは限りません。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "勉",
+              "強",
+              "人",
+              "成",
+              "績",
+              "限"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "たくさん勉強する人は成績がよくない。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": []
+  },
+  {
+    "id": "beb7666b-eaeb-5c91-ad1f-754635f40fa2",
+    "canonical_key": "ex-exam-m7-3-prova-17",
+    "title": "Leia o editorial. O que o autor diz sobre a quantidade de leitura?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "735a8f2d-984d-5465-8dd0-67f480e03f4a",
+    "exercise_type": "TEXT_INFORMATION_RETRIEVAL",
+    "prompt_direction": "JP_TO_PT",
+    "prompt_pt": "Leia o editorial. O que o autor diz sobre a quantidade de leitura?",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "86b4c23e-fd2c-5629-a490-09960df3f532"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "não necessariamente diminuiu",
+    "options": [
+      {
+        "id": "o1",
+        "text": "não necessariamente diminuiu",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "diminuiu muito",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "aumentou muito",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "não há dados",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [],
+    "text_id": "86b4c23e-fd2c-5629-a490-09960df3f532"
+  },
+  {
+    "id": "713963c9-dba2-51d2-894a-fa47734d054f",
+    "canonical_key": "ex-exam-m7-3-prova-18",
+    "title": "Leia o diálogo. Que expressão o Yamada usa para concordar em parte antes de discordar?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "735a8f2d-984d-5465-8dd0-67f480e03f4a",
+    "exercise_type": "TEXT_INFORMATION_RETRIEVAL",
+    "prompt_direction": "JP_TO_PT",
+    "prompt_pt": "Leia o diálogo. Que expressão o Yamada usa para concordar em parte antes de discordar?",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "57a0cb8d-c183-5b65-814b-d7bf8bb5ccc0"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "おっしゃることはわかりますが",
+    "options": [
+      {
+        "id": "o1",
+        "text": "おっしゃることはわかりますが",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "そうですね",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "なるほど",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "どうかな",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [],
+    "text_id": "57a0cb8d-c183-5b65-814b-d7bf8bb5ccc0"
+  },
+  {
+    "id": "550c4cf4-c668-50cf-8795-68cb3f80cc36",
+    "canonical_key": "ex-exam-n2-simulado-prova-01",
+    "title": "Como se lê a palavra destacada? 【契約】の内容をよく確認してください。",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "70b3bdd8-f8d8-53c2-9275-958ba5200523",
+    "exercise_type": "VOCABULARY_CONTEXT",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Como se lê a palavra destacada? 【契約】の内容をよく確認してください。",
+    "target_skill": "MEANING",
+    "target_content_ids": [
+      "b4126732-df04-58bf-b551-26a741a38f3c"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "けいやく",
+    "options": [
+      {
+        "id": "o1",
+        "text": "けいやく",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "けいよく",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "きやく",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "けやく",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "48614224-eef5-5822-bccd-6d04d8184c06",
+    "canonical_key": "ex-exam-n2-simulado-prova-02",
+    "title": "Como se lê a palavra destacada? この映画は【事実】に基づいている。",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "70b3bdd8-f8d8-53c2-9275-958ba5200523",
+    "exercise_type": "VOCABULARY_CONTEXT",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Como se lê a palavra destacada? この映画は【事実】に基づいている。",
+    "target_skill": "MEANING",
+    "target_content_ids": [
+      "7ecfeeee-c882-5691-8583-2ea961f7042a"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "じじつ",
+    "options": [
+      {
+        "id": "o1",
+        "text": "じじつ",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "じしつ",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "ことじつ",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "じじっ",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "95631847-73af-515b-8871-7c19ebc445c9",
+    "canonical_key": "ex-exam-n2-simulado-prova-03",
+    "title": "Como se escreve a palavra destacada? 資料を【てんぷ】しました。",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "70b3bdd8-f8d8-53c2-9275-958ba5200523",
+    "exercise_type": "VOCABULARY_CONTEXT",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Como se escreve a palavra destacada? 資料を【てんぷ】しました。",
+    "target_skill": "MEANING",
+    "target_content_ids": [
+      "bc3a216a-5fde-5b06-b361-f7ea5c046422"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "添付",
+    "options": [
+      {
+        "id": "o1",
+        "text": "添付",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "点付",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "天付",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "添布",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "5fd57e77-9807-5c6d-939f-6152801fe190",
+    "canonical_key": "ex-exam-n2-simulado-prova-04",
+    "title": "Como se escreve a palavra destacada? それは単なる【ごかい】です。",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "70b3bdd8-f8d8-53c2-9275-958ba5200523",
+    "exercise_type": "VOCABULARY_CONTEXT",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Como se escreve a palavra destacada? それは単なる【ごかい】です。",
+    "target_skill": "MEANING",
+    "target_content_ids": [
+      "bab93d3c-15c2-5c1f-88f5-822a7e37191c"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "誤解",
+    "options": [
+      {
+        "id": "o1",
+        "text": "誤解",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "語解",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "誤会",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "五解",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "96439dbf-1902-59f5-89df-15ec2fd097d7",
+    "canonical_key": "ex-exam-n2-simulado-prova-05",
+    "title": "Complete: 彼の意見の（　）は何ですか。",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "70b3bdd8-f8d8-53c2-9275-958ba5200523",
+    "exercise_type": "VOCABULARY_CONTEXT",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete: 彼の意見の（　）は何ですか。",
+    "target_skill": "MEANING",
+    "target_content_ids": [
+      "72011c09-8781-56de-8d20-897e8cb437bf"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "根拠",
+    "options": [
+      {
+        "id": "o1",
+        "text": "根拠",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "原因",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "迷惑",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "希望",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "7aaba810-97ad-5365-acf1-d64f3c3ba24f",
+    "canonical_key": "ex-exam-n2-simulado-prova-06",
+    "title": "Qual frase tem o mesmo sentido? 「部長はただいま席を外しております。」",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "70b3bdd8-f8d8-53c2-9275-958ba5200523",
+    "exercise_type": "VOCABULARY_CONTEXT",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Qual frase tem o mesmo sentido? 「部長はただいま席を外しております。」",
+    "target_skill": "MEANING",
+    "target_content_ids": [
+      "0f6d28fa-22e8-5331-a1d8-ab70e5dc0e42"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "部長は今、自分の席にいません。",
+    "options": [
+      {
+        "id": "o1",
+        "text": "部長は今、自分の席にいません。",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "部長は今、会議室を予約しています。",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "部長は今、会社を辞めました。",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "部長は今、席を探しています。",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "2ef5988a-cd3a-5c31-bfc9-8b6a0590104b",
+    "canonical_key": "ex-exam-n2-simulado-prova-07",
+    "title": "Complete: 引っ越し（　）、古い家具を全部捨てた。",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "70b3bdd8-f8d8-53c2-9275-958ba5200523",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete: 引っ越し（　）、古い家具を全部捨てた。",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "277a49d4-836d-5d8b-a22d-cb45c1e9be00"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "をきっかけに",
+    "options": [
+      {
+        "id": "o1",
+        "text": "をきっかけに",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "に限って",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "にすぎず",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "くせに",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "77429dda-6008-5e3f-b4f8-0e879fb2f805",
+    "canonical_key": "ex-exam-n2-simulado-prova-08",
+    "title": "Complete: この仕事は、経験（　）応募できます。",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "70b3bdd8-f8d8-53c2-9275-958ba5200523",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete: この仕事は、経験（　）応募できます。",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "521c024e-0581-58ae-906a-9d27398059e4"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "を問わず",
+    "options": [
+      {
+        "id": "o1",
+        "text": "を問わず",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "に際して",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "に限って",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "につれて",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "32407ca6-142d-5736-aed3-8bf3e14dadb1",
+    "canonical_key": "ex-exam-n2-simulado-prova-09",
+    "title": "Complete: 会社の決定だから、従わ（　）。",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "70b3bdd8-f8d8-53c2-9275-958ba5200523",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete: 会社の決定だから、従わ（　）。",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "4dfbf52c-cc75-52df-a011-514bd66fd94d"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "ざるを得ない",
+    "options": [
+      {
+        "id": "o1",
+        "text": "ざるを得ない",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "ずにはいられない",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "っこない",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "かねる",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "6f53d98e-6319-5686-9947-f23ca4ccd0c2",
+    "canonical_key": "ex-exam-n2-simulado-prova-10",
+    "title": "Complete: 一生懸命練習した（　）、試合に負けてしまった。",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "70b3bdd8-f8d8-53c2-9275-958ba5200523",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete: 一生懸命練習した（　）、試合に負けてしまった。",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "4c8a6903-f28a-5f54-ab6d-9a39e1b5d1e7"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "にもかかわらず",
+    "options": [
+      {
+        "id": "o1",
+        "text": "にもかかわらず",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "をきっかけに",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "に応じて",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "に基づいて",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "7638d43a-02d9-56ec-a731-ac7a6e46e2d9",
+    "canonical_key": "ex-exam-n2-simulado-prova-11",
+    "title": "Ordene: ★ é a terceira palavra. やって ___ ___ ★ ___ 。 (わからない / 見ない / 結果は / ことには)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "70b3bdd8-f8d8-53c2-9275-958ba5200523",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Ordene: ★ é a terceira palavra. やって ___ ___ ★ ___ 。 (わからない / 見ない / 結果は / ことには)",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "753caaa0-ba68-58bb-99ca-266794ac3702"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "結果は",
+    "options": [
+      {
+        "id": "o1",
+        "text": "結果は",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "見ない",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "ことには",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "わからない",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "1b0a29ad-2b46-5adc-8b5f-3dc65adebebd",
+    "canonical_key": "ex-exam-n2-simulado-prova-12",
+    "title": "Complete: 彼は自分ではやらない（　）、人のやり方に文句ばかり言う。",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "70b3bdd8-f8d8-53c2-9275-958ba5200523",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete: 彼は自分ではやらない（　）、人のやり方に文句ばかり言う。",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "7447b3c1-3ff1-5345-84d6-22e8ee730eed"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "くせに",
+    "options": [
+      {
+        "id": "o1",
+        "text": "くせに",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "にせよ",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "ものの",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "につれて",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "05b9fd33-c9bf-58ea-aab5-d38077b82d4f",
+    "canonical_key": "ex-exam-n2-simulado-prova-13",
+    "title": "Complete (e-mail a um cliente): 資料をお送りしますので、ご確認の（　）よろしくお願いいたします。",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "70b3bdd8-f8d8-53c2-9275-958ba5200523",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete (e-mail a um cliente): 資料をお送りしますので、ご確認の（　）よろしくお願いいたします。",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "0f6d28fa-22e8-5331-a1d8-ab70e5dc0e42"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "ほど",
+    "options": [
+      {
+        "id": "o1",
+        "text": "ほど",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "ため",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "こと",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "もの",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "67439a3c-13c5-5bbd-97f3-947db744a950",
+    "canonical_key": "ex-exam-n2-simulado-prova-14",
+    "title": "Leia o aviso. O que muda nos dias úteis?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "70b3bdd8-f8d8-53c2-9275-958ba5200523",
+    "exercise_type": "TEXT_INFORMATION_RETRIEVAL",
+    "prompt_direction": "JP_TO_PT",
+    "prompt_pt": "Leia o aviso. O que muda nos dias úteis?",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "55dfeea8-d2a6-5c79-91d5-10455a9b2691"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "a biblioteca abre até as nove da noite",
+    "options": [
+      {
+        "id": "o1",
+        "text": "a biblioteca abre até as nove da noite",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "a biblioteca fecha às cinco",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "a biblioteca fecha",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "nada muda",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [],
+    "text_id": "55dfeea8-d2a6-5c79-91d5-10455a9b2691"
+  },
+  {
+    "id": "9c658219-189f-5eef-9d0d-e5c46d4e7973",
+    "canonical_key": "ex-exam-n2-simulado-prova-15",
+    "title": "Leia o texto. Qual é a ideia principal do autor?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "70b3bdd8-f8d8-53c2-9275-958ba5200523",
+    "exercise_type": "TEXT_INFORMATION_RETRIEVAL",
+    "prompt_direction": "JP_TO_PT",
+    "prompt_pt": "Leia o texto. Qual é a ideia principal do autor?",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "c0257910-c0fb-55f5-baf2-a36e5338efc8"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "errar faz parte do caminho para o sucesso",
+    "options": [
+      {
+        "id": "o1",
+        "text": "errar faz parte do caminho para o sucesso",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "é melhor não tentar nada",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "quem erra nunca tem sucesso",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "os jovens erram mais que os adultos",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [],
+    "text_id": "c0257910-c0fb-55f5-baf2-a36e5338efc8"
+  },
+  {
+    "id": "9422002e-3f7c-56ef-9eaf-8ab084c633f0",
+    "canonical_key": "ex-exam-n2-simulado-prova-16",
+    "title": "Leia o texto. Que frase traz a opinião do autor em forma de pergunta?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "70b3bdd8-f8d8-53c2-9275-958ba5200523",
+    "exercise_type": "TEXT_INFORMATION_RETRIEVAL",
+    "prompt_direction": "JP_TO_PT",
+    "prompt_pt": "Leia o texto. Que frase traz a opinião do autor em forma de pergunta?",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "c0257910-c0fb-55f5-baf2-a36e5338efc8"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "失敗は成功のための経験にすぎないのではないだろうか",
+    "options": [
+      {
+        "id": "o1",
+        "text": "失敗は成功のための経験にすぎないのではないだろうか",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "何も挑戦しない人が増えていると言われる",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "恥ずかしい思いをするかもしれない",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "人は少しずつ上手になっていく",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [],
+    "text_id": "c0257910-c0fb-55f5-baf2-a36e5338efc8"
+  },
+  {
+    "id": "b9c05256-0914-569e-9b44-7ff3830d22fa",
+    "canonical_key": "ex-exam-n2-simulado-prova-17",
+    "title": "Ouça. A que horas a Suzuki deve voltar?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "70b3bdd8-f8d8-53c2-9275-958ba5200523",
+    "exercise_type": "LISTENING_CHOICE",
+    "prompt_direction": "AUDIO_TO_MEANING",
+    "prompt_pt": "Ouça. A que horas a Suzuki deve voltar?",
+    "target_skill": "LISTENING",
+    "target_content_ids": [
+      "fb3f0e78-4047-5195-ab48-e0c0763b7685"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "às três",
+    "options": [
+      {
+        "id": "o1",
+        "text": "às três",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "às duas",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "amanhã",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "não vai voltar hoje",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [],
+    "audio_asset_id": "fb3f0e78-4047-5195-ab48-e0c0763b7685",
+    "max_audio_replays": 3
+  },
+  {
+    "id": "9e91131c-1582-55d4-9f2b-55069b8938de",
+    "canonical_key": "ex-exam-n2-simulado-prova-18",
+    "title": "Ouça. O que a pessoa propõe?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "70b3bdd8-f8d8-53c2-9275-958ba5200523",
+    "exercise_type": "LISTENING_CHOICE",
+    "prompt_direction": "AUDIO_TO_MEANING",
+    "prompt_pt": "Ouça. O que a pessoa propõe?",
+    "target_skill": "LISTENING",
+    "target_content_ids": [
+      "e2146c3d-6339-55af-acc1-64d769bff92d"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "baixar o preço para uns 2.500 ienes",
+    "options": [
+      {
+        "id": "o1",
+        "text": "baixar o preço para uns 2.500 ienes",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "subir o preço",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "melhorar a qualidade",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "vender só para jovens",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [],
+    "audio_asset_id": "e2146c3d-6339-55af-acc1-64d769bff92d",
+    "max_audio_replays": 3
+  },
+  {
+    "id": "99e804bb-0057-52ee-a131-f702ba105595",
+    "canonical_key": "ex-exam-n2-simulado-prova-19",
+    "title": "Ouça. O que vai acontecer com os ônibus?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "70b3bdd8-f8d8-53c2-9275-958ba5200523",
+    "exercise_type": "LISTENING_CHOICE",
+    "prompt_direction": "AUDIO_TO_MEANING",
+    "prompt_pt": "Ouça. O que vai acontecer com os ônibus?",
+    "target_skill": "LISTENING",
+    "target_content_ids": [
+      "feb54bf1-b42f-5955-ab02-19c641431886"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "algumas linhas terão menos ônibus",
+    "options": [
+      {
+        "id": "o1",
+        "text": "algumas linhas terão menos ônibus",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "as passagens vão subir",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "vão contratar mais motoristas",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "todas as linhas vão fechar",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [],
+    "audio_asset_id": "feb54bf1-b42f-5955-ab02-19c641431886",
+    "max_audio_replays": 3
+  },
+  {
+    "id": "a14c970d-865c-582b-b0b1-701f59c6424c",
+    "canonical_key": "ex-exam-n2-simulado-prova-20",
+    "title": "Ouça. O que a pessoa achou do filme?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "70b3bdd8-f8d8-53c2-9275-958ba5200523",
+    "exercise_type": "LISTENING_CHOICE",
+    "prompt_direction": "AUDIO_TO_MEANING",
+    "prompt_pt": "Ouça. O que a pessoa achou do filme?",
+    "target_skill": "LISTENING",
+    "target_content_ids": [
+      "dccb7a8a-7240-5b53-a1dd-4f7fd9b25502"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "não foi tão bom quanto esperava, mas a música era ótima",
+    "options": [
+      {
+        "id": "o1",
+        "text": "não foi tão bom quanto esperava, mas a música era ótima",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "foi o melhor filme do ano",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "não viu o filme",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "a música era ruim",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [],
+    "audio_asset_id": "dccb7a8a-7240-5b53-a1dd-4f7fd9b25502",
+    "max_audio_replays": 3
+  },
+  {
+    "id": "7325389e-38d1-57a1-8a9d-ea8db3e80689",
+    "canonical_key": "ex-exam-n2-simulado-prova-21",
+    "title": "Ouça. O que não tem desconto?",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "70b3bdd8-f8d8-53c2-9275-958ba5200523",
+    "exercise_type": "LISTENING_CHOICE",
+    "prompt_direction": "AUDIO_TO_MEANING",
+    "prompt_pt": "Ouça. O que não tem desconto?",
+    "target_skill": "LISTENING",
+    "target_content_ids": [
+      "14ca31df-b2aa-5352-96ed-863fde8d2601"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "os produtos em promoção",
+    "options": [
+      {
+        "id": "o1",
+        "text": "os produtos em promoção",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "os produtos para idosos",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "nada",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "as compras acima de dez mil ienes",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [],
+    "audio_asset_id": "14ca31df-b2aa-5352-96ed-863fde8d2601",
+    "max_audio_replays": 3
   }
 ]

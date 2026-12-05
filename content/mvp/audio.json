@@ -790,5 +790,185 @@
     "script_ja": "ねえ、けんくん、今日のパーティー来ないって。え、どうして？かぜ気味なんだって。そっか。じゃあ、ケーキ、少し残しといてあげようか。",
     "script_kana": "ねえ、けんくん、きょうのパーティーこないって。え、どうして？かぜぎみなんだって。そっか。じゃあ、ケーキ、すこしのこしといてあげようか。",
     "translation_pt": "Ei, o Ken disse que não vem à festa hoje. Ué, por quê? Disse que está meio resfriado. Entendi. Então, vamos guardar um pedaço de bolo para ele?"
+  },
+  {
+    "id": "fb3f0e78-4047-5195-ab48-e0c0763b7685",
+    "canonical_key": "audio-n2-s-1",
+    "title": "Áudio: o recado ao telefone",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n2-s-1.wav",
+    "duration_ms": 12432,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "お電話ありがとうございます。ミチ商事でございます。申し訳ございません、鈴木はただいま会議中でございまして、三時には戻る予定です。戻りましたら、折り返しお電話いたしましょうか。",
+    "script_kana": "おでんわありがとうございます。ミチしょうじでございます。もうしわけございません、すずきはただいまかいぎちゅうでございまして、さんじにはもどるよていです。もどりましたら、おりかえしおでんわいたしましょうか。",
+    "translation_pt": "Obrigado por ligar. Michi Comércio. Sinto muito, a Suzuki está em reunião no momento e deve voltar às três. Quando ela voltar, retornamos a ligação?"
+  },
+  {
+    "id": "e2146c3d-6339-55af-acc1-64d769bff92d",
+    "canonical_key": "audio-n2-s-2",
+    "title": "Áudio: a proposta na reunião",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n2-s-2.wav",
+    "duration_ms": 15372,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "新しい商品の値段なんですが、三千円というのは、若い人にはちょっと高いんじゃないかと思います。品質がいいのはわかりますが、二千五百円ぐらいにすれば、もっと売れる気がします。",
+    "script_kana": "あたらしいしょうひんのねだんなんですが、さんぜんえんというのは、わかいひとにはちょっとたかいんじゃないかとおもいます。ひんしつがいいのはわかりますが、にせんごひゃくえんぐらいにすれば、もっとうれるきがします。",
+    "translation_pt": "Sobre o preço do produto novo: acho que três mil ienes talvez seja um pouco caro para os jovens. Entendo que a qualidade é boa, mas, se ficar por uns dois mil e quinhentos, tenho a impressão de que venderia mais."
+  },
+  {
+    "id": "feb54bf1-b42f-5955-ab02-19c641431886",
+    "canonical_key": "audio-n2-s-3",
+    "title": "Áudio: a notícia",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n2-s-3.wav",
+    "duration_ms": 13862,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "次のニュースです。高齢化が進むにつれて、地方のバスの運転手が不足しつつあります。それに伴って、一部の路線では、来月からバスの本数を減らさざるを得なくなりました。",
+    "script_kana": "つぎのニュースです。こうれいかがすすむにつれて、ちほうのバスのうんてんしゅがふそくしつつあります。それにともなって、いちぶのろせんでは、らいげつからバスのほんすうをへらさざるをえなくなりました。",
+    "translation_pt": "Próxima notícia. À medida que a população envelhece, está faltando cada vez mais motorista de ônibus no interior. Com isso, em algumas linhas, não houve escolha senão reduzir o número de ônibus a partir do mês que vem."
+  },
+  {
+    "id": "dccb7a8a-7240-5b53-a1dd-4f7fd9b25502",
+    "canonical_key": "audio-n2-s-4",
+    "title": "Áudio: a conversa sobre o filme",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n2-s-4.wav",
+    "duration_ms": 12392,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "あの映画、見た？うん、見た見た。話題になってたから期待してたんだけど、思ったほどじゃなかったな。へえ、そうなんだ。でも、音楽はすごくよかったよ。",
+    "script_kana": "あのえいが、みた？うん、みたみた。わだいになってたからきたいしてたんだけど、おもったほどじゃなかったな。へえ、そうなんだ。でも、おんがくはすごくよかったよ。",
+    "translation_pt": "Viu aquele filme? Vi, vi. Estava todo mundo falando, então eu tinha expectativa, mas não foi tudo isso. Ah, é? Mas a música era muito boa."
+  },
+  {
+    "id": "14ca31df-b2aa-5352-96ed-863fde8d2601",
+    "canonical_key": "audio-n2-s-5",
+    "title": "Áudio: o aviso da loja",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n2-s-5.wav",
+    "duration_ms": 14822,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "ご来店のお客様にお知らせいたします。本日は年齢を問わず、すべてのお客様に、お買い上げ金額の一割を割引いたします。ただし、セール品は対象外となりますので、ご注意ください。",
+    "script_kana": "ごらいてんのおきゃくさまにおしらせいたします。ほんじつはねんれいをとわず、すべてのおきゃくさまに、おかいあげきんがくのいちわりをわりびきいたします。ただし、セールひんはたいしょうがいとなりますので、ごちゅういください。",
+    "translation_pt": "Aviso aos clientes na loja: hoje, independentemente da idade, todos os clientes têm dez por cento de desconto no valor da compra. Porém, produtos em promoção não entram; atenção."
   }
 ]

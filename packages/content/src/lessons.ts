@@ -7,6 +7,7 @@ import { countVisibleCharacters, type AudioAsset, type ExamDefinition, type Less
 import { GRAMMAR, grammarId, kanjiId, vocabId } from './lexicon.ts';
 import { SRC, V, base, clozeSlot, exercise, mc, particleSlot, policy, uid, type AcceptedVariantT, type AuthoredExercise, type Case, type Stage } from './lib.ts';
 import { AUDIO_N5 } from './audio-n5.ts';
+import { AUDIO_N2 } from './audio-n2.ts';
 import { AUDIO_N3 } from './audio-n3.ts';
 import { AUDIO_N4 } from './audio-n4.ts';
 
@@ -59,6 +60,7 @@ export const AUDIO_SPECS: AudioSpec[] = [
   ...AUDIO_N5,
   ...AUDIO_N4,
   ...AUDIO_N3,
+  ...AUDIO_N2,
 ];
 const AUDIO_MANIFEST = join(dirname(fileURLToPath(import.meta.url)), '..', 'data', 'audio.json');
 

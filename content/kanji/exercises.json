@@ -23223,17 +23223,17 @@
       },
       {
         "id": "o2",
-        "text": "北",
+        "text": "添",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "百",
+        "text": "北",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "川",
+        "text": "百",
         "is_correct": false
       }
     ],
@@ -87762,7 +87762,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "76e52e95-36b3-5659-9b2b-3bfc07c9be2e",
-      "31a502f9-f7dc-5553-ab04-1615cc77f8ab"
+      "f42fd53e-8393-5f4c-9981-618c0644cca8"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -87901,7 +87901,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "76e52e95-36b3-5659-9b2b-3bfc07c9be2e",
-      "31a502f9-f7dc-5553-ab04-1615cc77f8ab"
+      "f42fd53e-8393-5f4c-9981-618c0644cca8"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -96035,11 +96035,16 @@
       },
       {
         "id": "o2",
-        "text": "数",
+        "text": "添",
         "is_correct": false
       },
       {
         "id": "o3",
+        "text": "数",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
         "text": "指",
         "is_correct": false
       }
@@ -101477,7 +101482,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "256a790d-3fa7-5ea4-a753-921fcc23968c",
-      "efde6198-3faf-5e9e-9a5b-6f648b1e8a38"
+      "733dcc69-bcbf-5347-824a-33393ff49fb6"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -101616,7 +101621,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "256a790d-3fa7-5ea4-a753-921fcc23968c",
-      "efde6198-3faf-5e9e-9a5b-6f648b1e8a38"
+      "733dcc69-bcbf-5347-824a-33393ff49fb6"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -102037,7 +102042,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "dc9e6b71-0ae5-5b7b-b952-264b7ca70dd1",
-      "f0e8f417-b8df-59a3-8959-8287a0597766"
+      "807ae508-2c42-5e78-9430-3c140e554101"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -102176,7 +102181,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "dc9e6b71-0ae5-5b7b-b952-264b7ca70dd1",
-      "f0e8f417-b8df-59a3-8959-8287a0597766"
+      "807ae508-2c42-5e78-9430-3c140e554101"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -103362,7 +103367,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "1fc44f44-0ef6-5310-a609-4ebb41ce344e",
-      "a58a1764-1bea-53b3-8c88-28b120498e93"
+      "b626af73-edf7-5fdc-8071-38d7457147f7"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -111493,7 +111498,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "77cfd585-84d3-5326-acee-0c2591b8264b",
-      "f0e8f417-b8df-59a3-8959-8287a0597766"
+      "807ae508-2c42-5e78-9430-3c140e554101"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -111568,7 +111573,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "c7213e94-1f46-5caf-a2b4-3fd6a0403e70",
-      "a58a1764-1bea-53b3-8c88-28b120498e93"
+      "b626af73-edf7-5fdc-8071-38d7457147f7"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -111707,7 +111712,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "c7213e94-1f46-5caf-a2b4-3fd6a0403e70",
-      "a58a1764-1bea-53b3-8c88-28b120498e93"
+      "b626af73-edf7-5fdc-8071-38d7457147f7"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -139914,7 +139919,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "5cb2f20c-3a27-5305-8e16-eb487c378c1d",
-      "7f73497e-bd89-526d-b9df-92976fddcd41"
+      "ebe76f7b-3099-5196-9290-5b986ef3fdac"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -248009,7 +248014,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "97cef8f1-4951-587a-8497-9fcf68a6398d",
-      "d319f0e0-03b5-53f5-bbfa-55e462ac7ae7"
+      "72011c09-8781-56de-8d20-897e8cb437bf"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -250604,7 +250609,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "28159d2a-c95d-5ca6-9d73-e28a529efd6f",
-      "a502916b-f739-540b-a740-7ebcd25b4d84"
+      "617cdbaf-89a6-5d39-a333-b4c15856c547"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -250743,7 +250748,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "28159d2a-c95d-5ca6-9d73-e28a529efd6f",
-      "a502916b-f739-540b-a740-7ebcd25b4d84"
+      "617cdbaf-89a6-5d39-a333-b4c15856c547"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -269849,7 +269854,7 @@
     "target_skill": "READING",
     "target_content_ids": [
       "6443e835-a459-518f-9702-a5b9ea59694d",
-      "529fffd1-ed61-5b82-a8eb-40e0ab487fd9"
+      "88f320f4-e0b5-5e19-b6c8-744b3d3f8c96"
     ],
     "input_modes": [
       "IME_JAPANESE"
@@ -269988,7 +269993,7 @@
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "6443e835-a459-518f-9702-a5b9ea59694d",
-      "529fffd1-ed61-5b82-a8eb-40e0ab487fd9"
+      "88f320f4-e0b5-5e19-b6c8-744b3d3f8c96"
     ],
     "input_modes": [
       "MULTIPLE_CHOICE"
@@ -292952,17 +292957,17 @@
       },
       {
         "id": "o2",
-        "text": "bagagem, carga",
+        "text": "janela, guichê",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "tempo livre, folga",
+        "text": "carmesim, vermelho",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "calçar, calçado",
+        "text": "venerar, rezar",
         "is_correct": false
       }
     ],
@@ -293232,17 +293237,17 @@
       },
       {
         "id": "o2",
-        "text": "memória, lembrança",
+        "text": "frase, verso",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "olhar, ver",
+        "text": "chorar, choro",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "quem",
+        "text": "solitário, silencioso",
         "is_correct": false
       }
     ],
@@ -293512,17 +293517,17 @@
       },
       {
         "id": "o2",
-        "text": "criar animais, alimentar",
+        "text": "dormir, sono",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "guarda-chuva, sombrinha",
+        "text": "ocupado, atarefado",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "boato, fofoca",
+        "text": "prato",
         "is_correct": false
       }
     ],
@@ -293792,17 +293797,17 @@
       },
       {
         "id": "o2",
-        "text": "chamar, convocar",
+        "text": "tempo livre, folga",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "sede, secar",
+        "text": "picante, doloroso",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "antepassado, ancestral",
+        "text": "elogiar, premiar",
         "is_correct": false
       }
     ],
@@ -294072,17 +294077,17 @@
       },
       {
         "id": "o2",
-        "text": "superfíluo, inútil",
+        "text": "adicionar, acompanhar",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "desistir",
+        "text": "garoto, monge",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "dormir, sono",
+        "text": "antepassado, ancestral",
         "is_correct": false
       }
     ],
@@ -294352,17 +294357,17 @@
       },
       {
         "id": "o2",
-        "text": "tio, tia",
+        "text": "mau, maléfico",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "bagagem, carga",
+        "text": "visitar, perguntar",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "tempo livre, folga",
+        "text": "todos, tudo",
         "is_correct": false
       }
     ],
@@ -294632,17 +294637,17 @@
       },
       {
         "id": "o2",
-        "text": "gratidão, cortesia",
+        "text": "nublado, nublar",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "memória, lembrança",
+        "text": "bagagem, carga",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "olhar, ver",
+        "text": "altura, comprimento",
         "is_correct": false
       }
     ],
@@ -294912,17 +294917,17 @@
       },
       {
         "id": "o2",
-        "text": "frase, verso",
+        "text": "gratidão, cortesia",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "criar animais, alimentar",
+        "text": "carmesim, vermelho",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "guarda-chuva, sombrinha",
+        "text": "venerar, rezar",
         "is_correct": false
       }
     ],
@@ -295192,17 +295197,17 @@
       },
       {
         "id": "o2",
-        "text": "caixa",
+        "text": "bagagem, carga",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "chamar, convocar",
+        "text": "chorar, choro",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "sede, secar",
+        "text": "solitário, silencioso",
         "is_correct": false
       }
     ],
@@ -295472,17 +295477,17 @@
       },
       {
         "id": "o2",
-        "text": "quadrinhos, desatento",
+        "text": "dormir, sono",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "superfíluo, inútil",
+        "text": "ocupado, atarefado",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "desistir",
+        "text": "prato",
         "is_correct": false
       }
     ],
@@ -295752,17 +295757,17 @@
       },
       {
         "id": "o2",
-        "text": "humilde, modesto",
+        "text": "tempo livre, folga",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "tio, tia",
+        "text": "picante, doloroso",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "antepassado, ancestral",
+        "text": "elogiar, premiar",
         "is_correct": false
       }
     ],
@@ -296032,17 +296037,17 @@
       },
       {
         "id": "o2",
-        "text": "bilhete, símbolo",
+        "text": "adicionar, acompanhar",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "gratidão, cortesia",
+        "text": "garoto, monge",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "memória, lembrança",
+        "text": "nadar",
         "is_correct": false
       }
     ],
@@ -296191,6 +296196,286 @@
     ]
   },
   {
+    "id": "fc880a8f-086b-5317-a92d-5b8ba78bd381",
+    "canonical_key": "ex-kanji-u6368-livre-01",
+    "title": "Como se lê? (jogar fora)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "exercise_type": "KANJI_READING",
+    "prompt_direction": "KANJI_TO_READING",
+    "prompt_pt": "Como se lê? (jogar fora)",
+    "prompt_ja": "捨てる",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "c5b1f345-e8dd-50a1-83a6-95d9405ea1f7",
+      "8e8ff1c8-35fc-50da-a2d7-be16747a9ec3"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "すてる",
+    "canonical_reading_kana": "すてる",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [],
+      "forbidden_variants": [],
+      "orthography_mode": "READING_ONLY",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Leituras de 捨: シャ、す.てる"
+    ]
+  },
+  {
+    "id": "174cf5f7-e66d-5bb2-bfa6-f7a835c1dffe",
+    "canonical_key": "ex-kanji-u6368-livre-02",
+    "title": "O que significa este kanji?",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "exercise_type": "VOCABULARY_CONTEXT",
+    "prompt_direction": "KANJI_TO_MEANING",
+    "prompt_pt": "O que significa este kanji?",
+    "prompt_ja": "捨",
+    "target_skill": "KANJI_RECOGNITION",
+    "target_content_ids": [
+      "c5b1f345-e8dd-50a1-83a6-95d9405ea1f7"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "descartar, abandonar",
+    "options": [
+      {
+        "id": "o1",
+        "text": "descartar, abandonar",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "mau, maléfico",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "visitar, perguntar",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "todos, tudo",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Palavra com ele: 捨てる (jogar fora)."
+    ]
+  },
+  {
+    "id": "60168099-a8f0-53be-95bb-9a468cc1fff1",
+    "canonical_key": "ex-kanji-u6368-livre-03",
+    "title": "Qual é a escrita de 「すてる」 (jogar fora)?",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "exercise_type": "VOCABULARY_CONTEXT",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Qual é a escrita de 「すてる」 (jogar fora)?",
+    "target_skill": "KANJI_RECOGNITION",
+    "target_content_ids": [
+      "c5b1f345-e8dd-50a1-83a6-95d9405ea1f7",
+      "8e8ff1c8-35fc-50da-a2d7-be16747a9ec3"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "捨てる",
+    "options": [
+      {
+        "id": "o1",
+        "text": "捨てる",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "社てる",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "車てる",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "左てる",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Significados de 捨: descartar, abandonar, rejeitar."
+    ]
+  },
+  {
+    "id": "d5dbe3cd-0753-58d7-8271-b17bf0505fa6",
+    "canonical_key": "ex-kanji-u6368-livre-04",
+    "title": "Como se lê? (descartável)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "exercise_type": "KANJI_READING",
+    "prompt_direction": "KANJI_TO_READING",
+    "prompt_pt": "Como se lê? (descartável)",
+    "prompt_ja": "使い捨て",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "c5b1f345-e8dd-50a1-83a6-95d9405ea1f7",
+      "f5034d90-574b-55c3-9f91-3cd3c0773599"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "つかいすて",
+    "canonical_reading_kana": "つかいすて",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [],
+      "forbidden_variants": [],
+      "orthography_mode": "READING_ONLY",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Leituras de 捨: シャ、す.てる"
+    ]
+  },
+  {
     "id": "8c336699-0aff-5ef3-9223-bfecaba28cf6",
     "canonical_key": "ex-kanji-u7686-livre-01",
     "title": "Como se lê? (todos)",
@@ -296323,17 +296608,17 @@
       },
       {
         "id": "o2",
-        "text": "chave",
+        "text": "nublado, nublar",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "bagagem, carga",
+        "text": "antepassado, ancestral",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "criar animais, alimentar",
+        "text": "altura, comprimento",
         "is_correct": false
       }
     ],
@@ -296482,6 +296767,286 @@
     ]
   },
   {
+    "id": "25e8b951-c214-55d1-9807-d937f70856c1",
+    "canonical_key": "ex-kanji-u7d05-livre-01",
+    "title": "Como se lê? (chá preto)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "exercise_type": "KANJI_READING",
+    "prompt_direction": "KANJI_TO_READING",
+    "prompt_pt": "Como se lê? (chá preto)",
+    "prompt_ja": "紅茶",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "a9850ba9-db23-548f-8d7f-c667c62be6dc",
+      "761ca227-93f6-5930-b68f-5ed58080da9a"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "こうちゃ",
+    "canonical_reading_kana": "こうちゃ",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [],
+      "forbidden_variants": [],
+      "orthography_mode": "READING_ONLY",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Leituras de 紅: コウ、ク、べに、くれない、あか.い"
+    ]
+  },
+  {
+    "id": "820b97aa-52fc-5933-bdbd-6d9563c39f5d",
+    "canonical_key": "ex-kanji-u7d05-livre-02",
+    "title": "O que significa este kanji?",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "exercise_type": "VOCABULARY_CONTEXT",
+    "prompt_direction": "KANJI_TO_MEANING",
+    "prompt_pt": "O que significa este kanji?",
+    "prompt_ja": "紅",
+    "target_skill": "KANJI_RECOGNITION",
+    "target_content_ids": [
+      "a9850ba9-db23-548f-8d7f-c667c62be6dc"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "carmesim, vermelho",
+    "options": [
+      {
+        "id": "o1",
+        "text": "carmesim, vermelho",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "gratidão, cortesia",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "todos, tudo",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "venerar, rezar",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Palavra com ele: 紅茶 (chá preto)."
+    ]
+  },
+  {
+    "id": "fff3418e-a0d4-527d-9129-7c082356ea93",
+    "canonical_key": "ex-kanji-u7d05-livre-03",
+    "title": "Qual é a escrita de 「こうちゃ」 (chá preto)?",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "exercise_type": "VOCABULARY_CONTEXT",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Qual é a escrita de 「こうちゃ」 (chá preto)?",
+    "target_skill": "KANJI_RECOGNITION",
+    "target_content_ids": [
+      "a9850ba9-db23-548f-8d7f-c667c62be6dc",
+      "761ca227-93f6-5930-b68f-5ed58080da9a"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "紅茶",
+    "options": [
+      {
+        "id": "o1",
+        "text": "紅茶",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "九茶",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "区茶",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "工茶",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Significados de 紅: carmesim, vermelho."
+    ]
+  },
+  {
+    "id": "73c3db77-f324-5ee5-ac2a-31140aaa4f7a",
+    "canonical_key": "ex-kanji-u7d05-livre-04",
+    "title": "Como se lê? (batom)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "exercise_type": "KANJI_READING",
+    "prompt_direction": "KANJI_TO_READING",
+    "prompt_pt": "Como se lê? (batom)",
+    "prompt_ja": "口紅",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "a9850ba9-db23-548f-8d7f-c667c62be6dc",
+      "7b8be780-30b8-5bdd-88ba-5586f2880963"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "くちべに",
+    "canonical_reading_kana": "くちべに",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [],
+      "forbidden_variants": [],
+      "orthography_mode": "READING_ONLY",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Leituras de 紅: コウ、ク、べに、くれない、あか.い"
+    ]
+  },
+  {
     "id": "1f24c501-2c25-508e-9907-4f04e3a8f231",
     "canonical_key": "ex-kanji-u7720-livre-01",
     "title": "Como se lê? (dormir)",
@@ -296603,17 +297168,17 @@
       },
       {
         "id": "o2",
-        "text": "janela, guichê",
+        "text": "bagagem, carga",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "caixa",
+        "text": "chorar, choro",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "chamar, convocar",
+        "text": "solitário, silencioso",
         "is_correct": false
       }
     ],
@@ -296883,17 +297448,17 @@
       },
       {
         "id": "o2",
-        "text": "frase, verso",
+        "text": "carmesim, vermelho",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "quadrinhos, desatento",
+        "text": "ocupado, atarefado",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "superfíluo, inútil",
+        "text": "prato",
         "is_correct": false
       }
     ],
@@ -297163,17 +297728,17 @@
       },
       {
         "id": "o2",
-        "text": "colega, companheiro",
+        "text": "tempo livre, folga",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "humilde, modesto",
+        "text": "picante, doloroso",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "tio, tia",
+        "text": "elogiar, premiar",
         "is_correct": false
       }
     ],
@@ -297443,17 +298008,17 @@
       },
       {
         "id": "o2",
-        "text": "perceber, compreender",
+        "text": "adicionar, acompanhar",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "bilhete, símbolo",
+        "text": "garoto, monge",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "gratidão, cortesia",
+        "text": "nadar",
         "is_correct": false
       }
     ],
@@ -297723,17 +298288,17 @@
       },
       {
         "id": "o2",
-        "text": "solitário, silencioso",
+        "text": "mau, maléfico",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "chave",
+        "text": "visitar, perguntar",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "bagagem, carga",
+        "text": "descartar, abandonar",
         "is_correct": false
       }
     ],
@@ -298003,17 +298568,17 @@
       },
       {
         "id": "o2",
-        "text": "prato",
+        "text": "nublado, nublar",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "janela, guichê",
+        "text": "antepassado, ancestral",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "memória, lembrança",
+        "text": "orgulho, arrogância",
         "is_correct": false
       }
     ],
@@ -298283,17 +298848,17 @@
       },
       {
         "id": "o2",
-        "text": "elogiar, premiar",
+        "text": "gratidão, cortesia",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "frase, verso",
+        "text": "todos, tudo",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "quadrinhos, desatento",
+        "text": "venerar, rezar",
         "is_correct": false
       }
     ],
@@ -298563,17 +299128,17 @@
       },
       {
         "id": "o2",
-        "text": "passado, tempos antigos",
+        "text": "bagagem, carga",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "caixa",
+        "text": "altura, comprimento",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "humilde, modesto",
+        "text": "solitário, silencioso",
         "is_correct": false
       }
     ],
@@ -298843,17 +299408,17 @@
       },
       {
         "id": "o2",
-        "text": "doce, mimar",
+        "text": "carmesim, vermelho",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "perceber, compreender",
+        "text": "ocupado, atarefado",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "bilhete, símbolo",
+        "text": "prato",
         "is_correct": false
       }
     ],
@@ -299123,17 +299688,17 @@
       },
       {
         "id": "o2",
-        "text": "colega, companheiro",
+        "text": "chorar, choro",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "solitário, silencioso",
+        "text": "picante, doloroso",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "chave",
+        "text": "elogiar, premiar",
         "is_correct": false
       }
     ],
@@ -299403,17 +299968,17 @@
       },
       {
         "id": "o2",
-        "text": "noite, anoitecer",
+        "text": "adicionar, acompanhar",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "prato",
+        "text": "garoto, monge",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "janela, guichê",
+        "text": "nadar",
         "is_correct": false
       }
     ],
@@ -299683,17 +300248,17 @@
       },
       {
         "id": "o2",
-        "text": "picante, doloroso",
+        "text": "mau, maléfico",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "elogiar, premiar",
+        "text": "visitar, perguntar",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "frase, verso",
+        "text": "descartar, abandonar",
         "is_correct": false
       }
     ],
@@ -299963,17 +300528,17 @@
       },
       {
         "id": "o2",
-        "text": "garoto, monge",
+        "text": "nublado, nublar",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "passado, tempos antigos",
+        "text": "antepassado, ancestral",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "caixa",
+        "text": "orgulho, arrogância",
         "is_correct": false
       }
     ],
@@ -300243,17 +300808,17 @@
       },
       {
         "id": "o2",
-        "text": "visitar, perguntar",
+        "text": "gratidão, cortesia",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "doce, mimar",
+        "text": "todos, tudo",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "quadrinhos, desatento",
+        "text": "noite, anoitecer",
         "is_correct": false
       }
     ],
@@ -300402,6 +300967,286 @@
     ]
   },
   {
+    "id": "7f1ca876-4f62-50b6-9240-25a909d2e2f2",
+    "canonical_key": "ex-kanji-u6dfb-livre-01",
+    "title": "Como se lê? (anexo)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "exercise_type": "KANJI_READING",
+    "prompt_direction": "KANJI_TO_READING",
+    "prompt_pt": "Como se lê? (anexo)",
+    "prompt_ja": "添付",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "bc3a216a-5fde-5b06-b361-f7ea5c046422",
+      "4dd35ff2-1f5d-5a1e-84b4-d14b357bd096"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "てんぷ",
+    "canonical_reading_kana": "てんぷ",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [],
+      "forbidden_variants": [],
+      "orthography_mode": "READING_ONLY",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Leituras de 添: テン、そ.える、そ.う"
+    ]
+  },
+  {
+    "id": "4c85c795-451d-5ad9-a055-92f762ea72f0",
+    "canonical_key": "ex-kanji-u6dfb-livre-02",
+    "title": "O que significa este kanji?",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "exercise_type": "VOCABULARY_CONTEXT",
+    "prompt_direction": "KANJI_TO_MEANING",
+    "prompt_pt": "O que significa este kanji?",
+    "prompt_ja": "添",
+    "target_skill": "KANJI_RECOGNITION",
+    "target_content_ids": [
+      "bc3a216a-5fde-5b06-b361-f7ea5c046422"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "adicionar, acompanhar",
+    "options": [
+      {
+        "id": "o1",
+        "text": "adicionar, acompanhar",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "bagagem, carga",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "altura, comprimento",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "solitário, silencioso",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Palavra com ele: 添付 (anexo)."
+    ]
+  },
+  {
+    "id": "ae9a3978-afae-573f-923c-271e10f6a051",
+    "canonical_key": "ex-kanji-u6dfb-livre-03",
+    "title": "Qual é a escrita de 「てんぷ」 (anexo)?",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "exercise_type": "VOCABULARY_CONTEXT",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Qual é a escrita de 「てんぷ」 (anexo)?",
+    "target_skill": "KANJI_RECOGNITION",
+    "target_content_ids": [
+      "bc3a216a-5fde-5b06-b361-f7ea5c046422",
+      "4dd35ff2-1f5d-5a1e-84b4-d14b357bd096"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "添付",
+    "options": [
+      {
+        "id": "o1",
+        "text": "添付",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "店付",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "天付",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "転付",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Significados de 添: adicionar, acompanhar, anexar."
+    ]
+  },
+  {
+    "id": "78f775bf-db09-5cad-a95a-d9a262261baa",
+    "canonical_key": "ex-kanji-u6dfb-livre-04",
+    "title": "Como se lê? (acompanhar)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "exercise_type": "KANJI_READING",
+    "prompt_direction": "KANJI_TO_READING",
+    "prompt_pt": "Como se lê? (acompanhar)",
+    "prompt_ja": "添える",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "bc3a216a-5fde-5b06-b361-f7ea5c046422",
+      "16cb69ee-1758-54b1-bc02-f18755b16c24"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "そえる",
+    "canonical_reading_kana": "そえる",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [],
+      "forbidden_variants": [],
+      "orthography_mode": "READING_ONLY",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Leituras de 添: テン、そ.える、そ.う"
+    ]
+  },
+  {
     "id": "f0d42cd4-c095-51a8-9722-7989f0445b79",
     "canonical_key": "ex-kanji-u89a7-livre-01",
     "title": "Como se lê? (ver (respeito))",
@@ -300523,17 +301368,17 @@
       },
       {
         "id": "o2",
-        "text": "detestar, desgostar",
+        "text": "carmesim, vermelho",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "colega, companheiro",
+        "text": "venerar, rezar",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "solitário, silencioso",
+        "text": "prato",
         "is_correct": false
       }
     ],
@@ -300798,17 +301643,17 @@
       },
       {
         "id": "o2",
-        "text": "nuvem",
+        "text": "chorar, choro",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "perceber, compreender",
+        "text": "picante, doloroso",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "prato",
+        "text": "elogiar, premiar",
         "is_correct": false
       }
     ],
@@ -300957,6 +301802,286 @@
     ]
   },
   {
+    "id": "f4008ad8-15e9-545d-91e5-f81e3d11cbd2",
+    "canonical_key": "ex-kanji-u6065-livre-01",
+    "title": "Como se lê? (vergonha)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "exercise_type": "KANJI_READING",
+    "prompt_direction": "KANJI_TO_READING",
+    "prompt_pt": "Como se lê? (vergonha)",
+    "prompt_ja": "恥",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "bddd4f67-17d2-5241-a404-21a90246864e",
+      "6c03fc91-f7b8-506f-a7c9-2993202c3863"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "はじ",
+    "canonical_reading_kana": "はじ",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [],
+      "forbidden_variants": [],
+      "orthography_mode": "READING_ONLY",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Leituras de 恥: チ、は.じる、はじ、は.じらう、は.ずかしい"
+    ]
+  },
+  {
+    "id": "c593d3b5-abc4-576b-9284-6936f57a674d",
+    "canonical_key": "ex-kanji-u6065-livre-02",
+    "title": "O que significa este kanji?",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "exercise_type": "VOCABULARY_CONTEXT",
+    "prompt_direction": "KANJI_TO_MEANING",
+    "prompt_pt": "O que significa este kanji?",
+    "prompt_ja": "恥",
+    "target_skill": "KANJI_RECOGNITION",
+    "target_content_ids": [
+      "bddd4f67-17d2-5241-a404-21a90246864e"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "vergonha, desonra",
+    "options": [
+      {
+        "id": "o1",
+        "text": "vergonha, desonra",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "ocupado, atarefado",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "garoto, monge",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "nadar",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Palavra com ele: 恥 (vergonha)."
+    ]
+  },
+  {
+    "id": "e2744775-7220-5e08-b4e9-ad6facf25a51",
+    "canonical_key": "ex-kanji-u6065-livre-03",
+    "title": "Qual é a escrita de 「はじ」 (vergonha)?",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "exercise_type": "VOCABULARY_CONTEXT",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Qual é a escrita de 「はじ」 (vergonha)?",
+    "target_skill": "KANJI_RECOGNITION",
+    "target_content_ids": [
+      "bddd4f67-17d2-5241-a404-21a90246864e",
+      "6c03fc91-f7b8-506f-a7c9-2993202c3863"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "恥",
+    "options": [
+      {
+        "id": "o1",
+        "text": "恥",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "置",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "遅",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "致",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Significados de 恥: vergonha, desonra."
+    ]
+  },
+  {
+    "id": "1538a5ff-b247-564c-8610-8263f40bcf70",
+    "canonical_key": "ex-kanji-u6065-livre-04",
+    "title": "Como se lê? (com vergonha, envergonhado)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "exercise_type": "KANJI_READING",
+    "prompt_direction": "KANJI_TO_READING",
+    "prompt_pt": "Como se lê? (com vergonha, envergonhado)",
+    "prompt_ja": "恥ずかしい",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "bddd4f67-17d2-5241-a404-21a90246864e",
+      "5a32adf7-7457-5f22-ad85-11a26f53c436"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "はずかしい",
+    "canonical_reading_kana": "はずかしい",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [],
+      "forbidden_variants": [],
+      "orthography_mode": "READING_ONLY",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Leituras de 恥: チ、は.じる、はじ、は.じらう、は.ずかしい"
+    ]
+  },
+  {
     "id": "ad0ae9eb-998c-56fa-86cd-48da3162b4b5",
     "canonical_key": "ex-kanji-u8b19-livre-01",
     "title": "Como se lê? (modesto, humilde)",
@@ -301078,17 +302203,17 @@
       },
       {
         "id": "o2",
-        "text": "orgulho, arrogância",
+        "text": "mau, maléfico",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "picante, doloroso",
+        "text": "visitar, perguntar",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "elogiar, premiar",
+        "text": "descartar, abandonar",
         "is_correct": false
       }
     ],
@@ -301369,17 +302494,17 @@
       },
       {
         "id": "o2",
-        "text": "noite, anoitecer",
+        "text": "nublado, nublar",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "garoto, monge",
+        "text": "antepassado, ancestral",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "passado, tempos antigos",
+        "text": "orgulho, arrogância",
         "is_correct": false
       }
     ],
@@ -301649,17 +302774,17 @@
       },
       {
         "id": "o2",
-        "text": "mau, maléfico",
+        "text": "gratidão, cortesia",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "visitar, perguntar",
+        "text": "todos, tudo",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "doce, mimar",
+        "text": "noite, anoitecer",
         "is_correct": false
       }
     ],
@@ -301929,17 +303054,17 @@
       },
       {
         "id": "o2",
-        "text": "nublado, nublar",
+        "text": "bagagem, carga",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "detestar, desgostar",
+        "text": "altura, comprimento",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "colega, companheiro",
+        "text": "humilde, modesto",
         "is_correct": false
       }
     ],
@@ -302209,17 +303334,17 @@
       },
       {
         "id": "o2",
-        "text": "repreender, dar bronca",
+        "text": "carmesim, vermelho",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "nuvem",
+        "text": "venerar, rezar",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "perceber, compreender",
+        "text": "prato",
         "is_correct": false
       }
     ],
@@ -302489,17 +303614,17 @@
       },
       {
         "id": "o2",
-        "text": "raiva, zangar-se",
+        "text": "chorar, choro",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "orgulho, arrogância",
+        "text": "solitário, silencioso",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "solitário, silencioso",
+        "text": "elogiar, premiar",
         "is_correct": false
       }
     ],
@@ -302769,17 +303894,17 @@
       },
       {
         "id": "o2",
-        "text": "cansar, cansaço",
+        "text": "ocupado, atarefado",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "noite, anoitecer",
+        "text": "garoto, monge",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "garoto, monge",
+        "text": "nadar",
         "is_correct": false
       }
     ],
@@ -302974,17 +304099,17 @@
       },
       {
         "id": "o2",
-        "text": "altura, comprimento",
-        "is_correct": false
-      },
-      {
-        "id": "o3",
         "text": "picante, doloroso",
         "is_correct": false
       },
       {
-        "id": "o4",
+        "id": "o3",
         "text": "visitar, perguntar",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "descartar, abandonar",
         "is_correct": false
       }
     ],
@@ -303254,17 +304379,17 @@
       },
       {
         "id": "o2",
-        "text": "venerar, rezar",
-        "is_correct": false
-      },
-      {
-        "id": "o3",
         "text": "nublado, nublar",
         "is_correct": false
       },
       {
+        "id": "o3",
+        "text": "antepassado, ancestral",
+        "is_correct": false
+      },
+      {
         "id": "o4",
-        "text": "detestar, desgostar",
+        "text": "orgulho, arrogância",
         "is_correct": false
       }
     ],
@@ -303534,17 +304659,17 @@
       },
       {
         "id": "o2",
-        "text": "mau, maléfico",
+        "text": "gratidão, cortesia",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "repreender, dar bronca",
+        "text": "todos, tudo",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "nuvem",
+        "text": "noite, anoitecer",
         "is_correct": false
       }
     ],
@@ -303814,17 +304939,17 @@
       },
       {
         "id": "o2",
-        "text": "quem",
+        "text": "bagagem, carga",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "raiva, zangar-se",
+        "text": "altura, comprimento",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "orgulho, arrogância",
+        "text": "humilde, modesto",
         "is_correct": false
       }
     ],
@@ -304094,17 +305219,17 @@
       },
       {
         "id": "o2",
-        "text": "boato, fofoca",
+        "text": "carmesim, vermelho",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "cansar, cansaço",
+        "text": "venerar, rezar",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "noite, anoitecer",
+        "text": "bilhete, símbolo",
         "is_correct": false
       }
     ],
@@ -304374,17 +305499,17 @@
       },
       {
         "id": "o2",
-        "text": "nadar",
+        "text": "chorar, choro",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "altura, comprimento",
+        "text": "solitário, silencioso",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "picante, doloroso",
+        "text": "elogiar, premiar",
         "is_correct": false
       }
     ],
@@ -304654,17 +305779,17 @@
       },
       {
         "id": "o2",
-        "text": "todos, tudo",
+        "text": "ocupado, atarefado",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "venerar, rezar",
+        "text": "prato",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "garoto, monge",
+        "text": "nadar",
         "is_correct": false
       }
     ],
@@ -304934,17 +306059,17 @@
       },
       {
         "id": "o2",
-        "text": "chorar, choro",
+        "text": "picante, doloroso",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "mau, maléfico",
+        "text": "visitar, perguntar",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "repreender, dar bronca",
+        "text": "descartar, abandonar",
         "is_correct": false
       }
     ],
@@ -305214,17 +306339,17 @@
       },
       {
         "id": "o2",
-        "text": "ocupado, atarefado",
+        "text": "garoto, monge",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "nublado, nublar",
+        "text": "antepassado, ancestral",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "raiva, zangar-se",
+        "text": "orgulho, arrogância",
         "is_correct": false
       }
     ],
@@ -305494,17 +306619,17 @@
       },
       {
         "id": "o2",
-        "text": "calçar, calçado",
+        "text": "gratidão, cortesia",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "boato, fofoca",
+        "text": "todos, tudo",
         "is_correct": false
       },
       {
         "id": "o4",
-        "text": "cansar, cansaço",
+        "text": "noite, anoitecer",
         "is_correct": false
       }
     ],
@@ -305657,7 +306782,7 @@
     "canonical_key": "ex-kanji-u53f1-livre-01",
     "title": "Como se lê? (repreender, dar bronca)",
     "level_scope": [
-      "N3"
+      "N2"
     ],
     "jlpt_alignment": "UNCONFIRMED",
     "workflow_status": "AI_GENERATED",
@@ -305678,7 +306803,7 @@
     "updated_at": "2026-12-04T12:00:00.000Z",
     "created_by": "claude",
     "content_type": "EXERCISE",
-    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "lesson_id": "d12b1477-c6f3-5873-b1ca-b9db4d13f06f",
     "exercise_type": "KANJI_READING",
     "prompt_direction": "KANJI_TO_READING",
     "prompt_pt": "Como se lê? (repreender, dar bronca)",
@@ -305732,7 +306857,7 @@
     "canonical_key": "ex-kanji-u53f1-livre-02",
     "title": "O que significa este kanji?",
     "level_scope": [
-      "N3"
+      "N2"
     ],
     "jlpt_alignment": "UNCONFIRMED",
     "workflow_status": "AI_GENERATED",
@@ -305753,7 +306878,7 @@
     "updated_at": "2026-12-04T12:00:00.000Z",
     "created_by": "claude",
     "content_type": "EXERCISE",
-    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "lesson_id": "d12b1477-c6f3-5873-b1ca-b9db4d13f06f",
     "exercise_type": "VOCABULARY_CONTEXT",
     "prompt_direction": "KANJI_TO_MEANING",
     "prompt_pt": "O que significa este kanji?",
@@ -305774,17 +306899,12 @@
       },
       {
         "id": "o2",
-        "text": "quem",
+        "text": "boato, fofoca",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "nadar",
-        "is_correct": false
-      },
-      {
-        "id": "o4",
-        "text": "altura, comprimento",
+        "text": "desistir",
         "is_correct": false
       }
     ],
@@ -305797,7 +306917,7 @@
     "canonical_key": "ex-kanji-u53f1-livre-03",
     "title": "Qual é a escrita de 「しかる」 (repreender, dar bronca)?",
     "level_scope": [
-      "N3"
+      "N2"
     ],
     "jlpt_alignment": "UNCONFIRMED",
     "workflow_status": "AI_GENERATED",
@@ -305818,7 +306938,7 @@
     "updated_at": "2026-12-04T12:00:00.000Z",
     "created_by": "claude",
     "content_type": "EXERCISE",
-    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "lesson_id": "d12b1477-c6f3-5873-b1ca-b9db4d13f06f",
     "exercise_type": "VOCABULARY_CONTEXT",
     "prompt_direction": "MEANING_TO_JP",
     "prompt_pt": "Qual é a escrita de 「しかる」 (repreender, dar bronca)?",
@@ -305862,7 +306982,7 @@
     "canonical_key": "ex-kanji-u5642-livre-01",
     "title": "Como se lê? (boato, fofoca)",
     "level_scope": [
-      "N3"
+      "N2"
     ],
     "jlpt_alignment": "UNCONFIRMED",
     "workflow_status": "AI_GENERATED",
@@ -305883,7 +307003,7 @@
     "updated_at": "2026-12-04T12:00:00.000Z",
     "created_by": "claude",
     "content_type": "EXERCISE",
-    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "lesson_id": "d12b1477-c6f3-5873-b1ca-b9db4d13f06f",
     "exercise_type": "KANJI_READING",
     "prompt_direction": "KANJI_TO_READING",
     "prompt_pt": "Como se lê? (boato, fofoca)",
@@ -305937,7 +307057,7 @@
     "canonical_key": "ex-kanji-u5642-livre-02",
     "title": "O que significa este kanji?",
     "level_scope": [
-      "N3"
+      "N2"
     ],
     "jlpt_alignment": "UNCONFIRMED",
     "workflow_status": "AI_GENERATED",
@@ -305958,7 +307078,7 @@
     "updated_at": "2026-12-04T12:00:00.000Z",
     "created_by": "claude",
     "content_type": "EXERCISE",
-    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "lesson_id": "d12b1477-c6f3-5873-b1ca-b9db4d13f06f",
     "exercise_type": "VOCABULARY_CONTEXT",
     "prompt_direction": "KANJI_TO_MEANING",
     "prompt_pt": "O que significa este kanji?",
@@ -305984,12 +307104,7 @@
       },
       {
         "id": "o3",
-        "text": "todos, tudo",
-        "is_correct": false
-      },
-      {
-        "id": "o4",
-        "text": "venerar, rezar",
+        "text": "repreender, dar bronca",
         "is_correct": false
       }
     ],
@@ -305998,76 +307113,11 @@
     ]
   },
   {
-    "id": "e6cd371b-a36b-5d73-b772-a24e26c64445",
-    "canonical_key": "ex-kanji-u5642-livre-03",
-    "title": "Qual é a escrita de 「うわさ」 (boato, fofoca)?",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "EXERCISE",
-    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
-    "exercise_type": "VOCABULARY_CONTEXT",
-    "prompt_direction": "MEANING_TO_JP",
-    "prompt_pt": "Qual é a escrita de 「うわさ」 (boato, fofoca)?",
-    "target_skill": "KANJI_RECOGNITION",
-    "target_content_ids": [
-      "005d5cad-1b3b-54a8-9f1d-82ecc8636fb9",
-      "2ed4d3b6-66f3-584b-a07a-089f07f8b02d"
-    ],
-    "input_modes": [
-      "MULTIPLE_CHOICE"
-    ],
-    "canonical_answer": "噂",
-    "options": [
-      {
-        "id": "o1",
-        "text": "噂",
-        "is_correct": true
-      },
-      {
-        "id": "o2",
-        "text": "存",
-        "is_correct": false
-      },
-      {
-        "id": "o3",
-        "text": "窓",
-        "is_correct": false
-      },
-      {
-        "id": "o4",
-        "text": "昔",
-        "is_correct": false
-      }
-    ],
-    "hints_pt": [
-      "Significados de 噂: boato, fofoca, rumor."
-    ]
-  },
-  {
     "id": "722b3c38-2b17-5a00-b7ed-b056a8555474",
     "canonical_key": "ex-kanji-u8ae6-livre-01",
     "title": "Como se lê? (desistir)",
     "level_scope": [
-      "N3"
+      "N2"
     ],
     "jlpt_alignment": "UNCONFIRMED",
     "workflow_status": "AI_GENERATED",
@@ -306088,7 +307138,7 @@
     "updated_at": "2026-12-04T12:00:00.000Z",
     "created_by": "claude",
     "content_type": "EXERCISE",
-    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "lesson_id": "d12b1477-c6f3-5873-b1ca-b9db4d13f06f",
     "exercise_type": "KANJI_READING",
     "prompt_direction": "KANJI_TO_READING",
     "prompt_pt": "Como se lê? (desistir)",
@@ -306142,7 +307192,7 @@
     "canonical_key": "ex-kanji-u8ae6-livre-02",
     "title": "O que significa este kanji?",
     "level_scope": [
-      "N3"
+      "N2"
     ],
     "jlpt_alignment": "UNCONFIRMED",
     "workflow_status": "AI_GENERATED",
@@ -306163,7 +307213,7 @@
     "updated_at": "2026-12-04T12:00:00.000Z",
     "created_by": "claude",
     "content_type": "EXERCISE",
-    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "lesson_id": "d12b1477-c6f3-5873-b1ca-b9db4d13f06f",
     "exercise_type": "VOCABULARY_CONTEXT",
     "prompt_direction": "KANJI_TO_MEANING",
     "prompt_pt": "O que significa este kanji?",
@@ -306184,17 +307234,12 @@
       },
       {
         "id": "o2",
-        "text": "antepassado, ancestral",
+        "text": "repreender, dar bronca",
         "is_correct": false
       },
       {
         "id": "o3",
-        "text": "chorar, choro",
-        "is_correct": false
-      },
-      {
-        "id": "o4",
-        "text": "mau, maléfico",
+        "text": "boato, fofoca",
         "is_correct": false
       }
     ],
@@ -306207,7 +307252,7 @@
     "canonical_key": "ex-kanji-u8ae6-livre-03",
     "title": "Qual é a escrita de 「あきらめる」 (desistir)?",
     "level_scope": [
-      "N3"
+      "N2"
     ],
     "jlpt_alignment": "UNCONFIRMED",
     "workflow_status": "AI_GENERATED",
@@ -306228,7 +307273,7 @@
     "updated_at": "2026-12-04T12:00:00.000Z",
     "created_by": "claude",
     "content_type": "EXERCISE",
-    "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
+    "lesson_id": "d12b1477-c6f3-5873-b1ca-b9db4d13f06f",
     "exercise_type": "VOCABULARY_CONTEXT",
     "prompt_direction": "MEANING_TO_JP",
     "prompt_pt": "Qual é a escrita de 「あきらめる」 (desistir)?",

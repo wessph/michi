@@ -86,5 +86,25 @@
   "audio-n3-s-5": {
     "file": "audio/audio-n3-s-5.wav",
     "duration_ms": 9622
+  },
+  "audio-n2-s-1": {
+    "file": "audio/audio-n2-s-1.wav",
+    "duration_ms": 12432
+  },
+  "audio-n2-s-2": {
+    "file": "audio/audio-n2-s-2.wav",
+    "duration_ms": 15372
+  },
+  "audio-n2-s-3": {
+    "file": "audio/audio-n2-s-3.wav",
+    "duration_ms": 13862
+  },
+  "audio-n2-s-4": {
+    "file": "audio/audio-n2-s-4.wav",
+    "duration_ms": 12392
+  },
+  "audio-n2-s-5": {
+    "file": "audio/audio-n2-s-5.wav",
+    "duration_ms": 14822
   }
 }

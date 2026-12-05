@@ -7661,5 +7661,293 @@
         ]
       }
     ]
+  },
+  {
+    "id": "0f6d28fa-22e8-5331-a1d8-ab70e5dc0e42",
+    "canonical_key": "grammar-business",
+    "title": "Japonês de trabalho: telefone, e-mail e desculpas",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Telefone: [empresa] の [nome] でございます / 少々お待ちください / ただいま席を外しております / 折り返しお電話いたします. E-mail: abre com お世話になっております, fecha com よろしくお願いいたします; pedidos com ご確認のほど / ご〜いただけますでしょうか. Desculpa: このたびはご迷惑をおかけし、大変申し訳ございませんでした.",
+    "meaning_pt": "São fórmulas fixas do mundo de trabalho. お世話になっております (\"agradecemos a parceria\") abre quase todo e-mail de trabalho, mesmo sem intimidade. 席を外しております = \"não está na mesa agora\". ご迷惑をおかけしました = \"pedimos desculpas pelo transtorno\".",
+    "usage_conditions": "Com clientes, fale da própria empresa e dos colegas com humildade, sem さん: 田中は席を外しております. Para pedidos, prefira formas indiretas: 〜ていただけますでしょうか.",
+    "register": "CONTEXTUAL",
+    "contrast_points": [
+      "田中さんはいません (casual, errado com clientes) × 田中はただいま席を外しております (certo).",
+      "すみません (desculpa leve) × 大変申し訳ございません (desculpa formal)."
+    ],
+    "common_errors": [
+      "Chamar o colega de 田中さん ao falar com um cliente: use só 田中.",
+      "Começar e-mail de trabalho com こんにちは: use お世話になっております."
+    ],
+    "examples": [
+      {
+        "id": "48f265e4-36aa-5904-882a-d4a7870d3704",
+        "ja": "お電話ありがとうございます。ミチ商事の山田でございます。",
+        "reading_kana": "おでんわありがとうございます。ミチしょうじのやまだでございます。",
+        "pt": "Obrigado por ligar. Aqui é Yamada, da Michi Comércio.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "754d8bc8-21e1-59a5-94fa-aaef24ff0aec",
+        "ja": "申し訳ございません。田中はただいま席を外しております。",
+        "reading_kana": "もうしわけございません。たなかはただいませきをはずしております。",
+        "pt": "Desculpe, o Tanaka não está na mesa no momento.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "b37eff6c-ec05-5b95-ac17-26e4dd05f122",
+        "ja": "お世話になっております。資料を添付いたしましたので、ご確認のほどよろしくお願いいたします。",
+        "reading_kana": "おせわになっております。しりょうをてんぷいたしましたので、ごかくにんのほどよろしくおねがいいたします。",
+        "pt": "Agradecemos a parceria. Segue o material em anexo; pedimos a gentileza de conferir.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "b4418ceb-04b5-52e5-b6c8-59d0930d54d2",
+        "ja": "このたびはご迷惑をおかけし、大変申し訳ございませんでした。",
+        "reading_kana": "このたびはごめいわくをおかけし、たいへんもうしわけございませんでした。",
+        "pt": "Pedimos sinceras desculpas pelo transtorno causado.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4d455bc9-2f76-5c9f-b0d7-7f7d681ea9e2",
+    "canonical_key": "grammar-yawarageru",
+    "title": "Suavizar opiniões: んじゃないかと思う, というか, 気がする",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Forma curta (substantivo e adjetivo な + な) + んじゃないかと思います / のではないかと思います. Forma curta + 気がします. Começo: 個人的には / もしかしたら / ちょっと…. Corrigir a si mesmo: 〜というか.",
+    "meaning_pt": "Em japonês, opiniões diretas (〜です, 〜は間違いです) podem soar duras. Estas formas deixam espaço para o outro: 高いんじゃないかと思います = \"acho que talvez seja caro\". 気がする = \"tenho a impressão de que\". というか = \"ou melhor, quer dizer\".",
+    "usage_conditions": "Em reuniões e com pessoas de fora, discordar costuma começar concordando em parte: おっしゃることはわかりますが…. No escrito formal, のではないかと思われる.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "それは高いです (direto) × それはちょっと高いんじゃないかと思います (suave).",
+      "と思います (opinião) × 気がします (impressão, ainda mais suave)."
+    ],
+    "common_errors": [
+      "静かじゃないかと思う quando se quer \"acho que é tranquilo\": use 静かなんじゃないかと思う."
+    ],
+    "examples": [
+      {
+        "id": "fc45a154-c5a1-589d-9d5e-6d82bc050ad1",
+        "ja": "その計画は、ちょっと難しいんじゃないかと思います。",
+        "reading_kana": "そのけいかくは、ちょっとむずかしいんじゃないかとおもいます。",
+        "pt": "Acho que esse plano talvez seja um pouco difícil.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "d417cf83-a5e9-5def-89c9-324fad3f8db7",
+        "ja": "おっしゃることはわかりますが、個人的には反対です。",
+        "reading_kana": "おっしゃることはわかりますが、こじんてきにははんたいです。",
+        "pt": "Entendo o que o senhor diz, mas pessoalmente sou contra.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "bceaf947-3b97-5a4c-a69a-93b61882333f",
+        "ja": "前より少し安くなった気がします。",
+        "reading_kana": "まえよりすこしやすくなったきがします。",
+        "pt": "Tenho a impressão de que ficou um pouco mais barato do que antes.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "57065b0b-4e70-557e-8b57-c624d8562dad",
+        "ja": "疲れたというか、ちょっと眠いだけです。",
+        "reading_kana": "つかれたというか、ちょっとねむいだけです。",
+        "pt": "Cansado… quer dizer, só estou com um pouco de sono.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8fd22bc1-23a9-5c77-af00-1b7f141533d3",
+    "canonical_key": "grammar-aizuchi",
+    "title": "あいづち, preenchimentos e interrupções educadas",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "あいづち: はい / ええ / うん (casual) / そうですね / なるほど / へえ / そうなんですか. Preenchimentos: えっと / あの / そうですね… / なんか (casual). Interromper: お話し中すみません / ちょっとよろしいですか / 一つ伺ってもよろしいでしょうか.",
+    "meaning_pt": "Quem ouve em japonês dá sinais curtos o tempo todo; ficar calado pode parecer desinteresse. なるほど = \"faz sentido\". そうなんですか = \"ah, é mesmo?\" (informação nova). Para interromper, peça licença antes.",
+    "usage_conditions": "なるほど sozinho para um superior pode soar como avaliação; prefira そうなんですね ou おっしゃるとおりです. うん e なんか só com amigos.",
+    "register": "CONTEXTUAL",
+    "contrast_points": [
+      "そうですね (concordo / estou pensando) × そうなんですか (não sabia).",
+      "えっと (pensando, casual-neutro) × あのう (chamar atenção, hesitar)."
+    ],
+    "common_errors": [
+      "Repetir なるほど com o chefe: varie com そうなんですね, おっしゃるとおりです.",
+      "Interromper sem pedir licença: comece com お話し中すみません."
+    ],
+    "examples": [
+      {
+        "id": "8316ff91-063a-57d2-8b61-7eb0db2b4ef3",
+        "ja": "へえ、そうなんですか。知りませんでした。",
+        "reading_kana": "へえ、そうなんですか。しりませんでした。",
+        "pt": "Nossa, é mesmo? Eu não sabia.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "0f85eb07-8595-5abf-aa97-1771117c078c",
+        "ja": "えっと、そうですね…。来週の火曜日はどうでしょうか。",
+        "reading_kana": "えっと、そうですね…。らいしゅうのかようびはどうでしょうか。",
+        "pt": "Hum, deixa eu ver… Que tal terça da semana que vem?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "1b040677-9ab2-5bbb-a445-5c97658e6f42",
+        "ja": "お話し中すみません。一つ伺ってもよろしいでしょうか。",
+        "reading_kana": "おはなしちゅうすみません。ひとつうかがってもよろしいでしょうか。",
+        "pt": "Desculpe interromper. Posso fazer uma pergunta?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "88d38956-5773-5dd6-b92f-3c4d148eb77d",
+    "canonical_key": "grammar-ronsetsu",
+    "title": "Ler editoriais: と考えられる, と言える, のではないだろうか, とは限らない",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Forma curta + と考えられる / と言える / とは限らない. Forma curta (substantivo e adjetivo な + な) + のではないだろうか. Forma de dicionário + べきではないだろうか.",
+    "meaning_pt": "Marcas de texto de opinião. と考えられる: \"pode-se considerar que\" (conclusão com cautela). と言える: \"pode-se dizer que\". のではないだろうか: \"não seria o caso de…?\" — é a opinião do autor, em forma de pergunta. とは限らない: \"não necessariamente\". べきではないだろうか: proposta do autor.",
+    "usage_conditions": "Num editorial, a opinião do autor quase sempre está em のではないだろうか ou べきだ no fim de um parágrafo. 一方, しかし, つまり marcam a estrutura (ver M6, lição 16).",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "〜のではないだろうか (opinião do autor, suave) × 〜だろうか (dúvida real).",
+      "高いものがいいとは限らない (não necessariamente) × 高いものはよくない (nunca)."
+    ],
+    "common_errors": [
+      "Ler のではないだろうか como dúvida: na verdade é uma afirmação suavizada."
+    ],
+    "examples": [
+      {
+        "id": "7e9d3323-1919-5f45-87eb-21de91735c3c",
+        "ja": "値段が高いものが、いいものだとは限らない。",
+        "reading_kana": "ねだんがたかいものが、いいものだとはかぎらない。",
+        "pt": "Nem sempre o que é caro é bom.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "c6d62cea-f9d2-5564-ba41-ac651728513f",
+        "ja": "若者の車離れは、収入の減少が原因だと考えられる。",
+        "reading_kana": "わかもののくるまばなれは、しゅうにゅうのげんしょうがげんいんだとかんがえられる。",
+        "pt": "Pode-se considerar que o desinteresse dos jovens por carros se deve à queda da renda.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "a7465461-8486-5f6f-9538-2c3936ee60cf",
+        "ja": "今の制度を見直すべきではないだろうか。",
+        "reading_kana": "いまのせいどをみなおすべきではないだろうか。",
+        "pt": "Não seria o caso de rever o sistema atual?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
   }
 ]

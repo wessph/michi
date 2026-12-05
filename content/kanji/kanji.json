@@ -18136,7 +18136,7 @@
     "stroke_count": 8,
     "word_examples": [
       {
-        "vocabulary_id": "31a502f9-f7dc-5553-ab04-1615cc77f8ab",
+        "vocabulary_id": "f42fd53e-8393-5f4c-9981-618c0644cca8",
         "written_form": "制度",
         "reading_kana": "せいど",
         "meaning_pt": "sistema",
@@ -21226,7 +21226,7 @@
     "stroke_count": 4,
     "word_examples": [
       {
-        "vocabulary_id": "efde6198-3faf-5e9e-9a5b-6f648b1e8a38",
+        "vocabulary_id": "733dcc69-bcbf-5347-824a-33393ff49fb6",
         "written_form": "反対",
         "reading_kana": "はんたい",
         "meaning_pt": "oposição, contrário",
@@ -21354,7 +21354,7 @@
     "stroke_count": 14,
     "word_examples": [
       {
-        "vocabulary_id": "f0e8f417-b8df-59a3-8959-8287a0597766",
+        "vocabulary_id": "807ae508-2c42-5e78-9430-3c140e554101",
         "written_form": "確認",
         "reading_kana": "かくにん",
         "meaning_pt": "confirmação, verificação",
@@ -21619,7 +21619,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "a58a1764-1bea-53b3-8c88-28b120498e93",
+        "vocabulary_id": "b626af73-edf7-5fdc-8071-38d7457147f7",
         "written_form": "提案",
         "reading_kana": "ていあん",
         "meaning_pt": "proposta, sugestão",
@@ -23387,7 +23387,7 @@
         "reading_type": "KUN"
       },
       {
-        "vocabulary_id": "f0e8f417-b8df-59a3-8959-8287a0597766",
+        "vocabulary_id": "807ae508-2c42-5e78-9430-3c140e554101",
         "written_form": "確認",
         "reading_kana": "かくにん",
         "meaning_pt": "confirmação",
@@ -23445,7 +23445,7 @@
     "stroke_count": 12,
     "word_examples": [
       {
-        "vocabulary_id": "a58a1764-1bea-53b3-8c88-28b120498e93",
+        "vocabulary_id": "b626af73-edf7-5fdc-8071-38d7457147f7",
         "written_form": "提案",
         "reading_kana": "ていあん",
         "meaning_pt": "proposta",
@@ -29584,7 +29584,7 @@
         "reading_type": "KUN"
       },
       {
-        "vocabulary_id": "7f73497e-bd89-526d-b9df-92976fddcd41",
+        "vocabulary_id": "ebe76f7b-3099-5196-9290-5b986ef3fdac",
         "written_form": "主張",
         "reading_kana": "しゅちょう",
         "meaning_pt": "afirmação",
@@ -52939,7 +52939,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "d319f0e0-03b5-53f5-bbfa-55e462ac7ae7",
+        "vocabulary_id": "72011c09-8781-56de-8d20-897e8cb437bf",
         "written_form": "根拠",
         "reading_kana": "こんきょ",
         "meaning_pt": "base ou fundamento",
@@ -53563,7 +53563,7 @@
     "stroke_count": 15,
     "word_examples": [
       {
-        "vocabulary_id": "a502916b-f739-540b-a740-7ebcd25b4d84",
+        "vocabulary_id": "617cdbaf-89a6-5d39-a333-b4c15856c547",
         "written_form": "賛成",
         "reading_kana": "さんせい",
         "meaning_pt": "concordância ou aprovação",
@@ -57594,7 +57594,7 @@
     "stroke_count": 9,
     "word_examples": [
       {
-        "vocabulary_id": "529fffd1-ed61-5b82-a8eb-40e0ab487fd9",
+        "vocabulary_id": "88f320f4-e0b5-5e19-b6c8-744b3d3f8c96",
         "written_form": "迷惑",
         "reading_kana": "めいわく",
         "meaning_pt": "transtorno",
@@ -63305,6 +63305,62 @@
     ]
   },
   {
+    "id": "c5b1f345-e8dd-50a1-83a6-95d9405ea1f7",
+    "canonical_key": "kanji-u6368",
+    "title": "捨 (descartar)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "捨",
+    "meanings_pt": [
+      "descartar",
+      "abandonar",
+      "rejeitar"
+    ],
+    "on_readings": [
+      "シャ"
+    ],
+    "kun_readings": [
+      "す.てる"
+    ],
+    "stroke_count": 11,
+    "word_examples": [
+      {
+        "vocabulary_id": "8e8ff1c8-35fc-50da-a2d7-be16747a9ec3",
+        "written_form": "捨てる",
+        "reading_kana": "すてる",
+        "meaning_pt": "jogar fora",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "f5034d90-574b-55c3-9f91-3cd3c0773599",
+        "written_form": "使い捨て",
+        "reading_kana": "つかいすて",
+        "meaning_pt": "descartável",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
     "id": "89820cb6-ce5d-5b75-91bb-10cf357e583c",
     "canonical_key": "kanji-u7686",
     "title": "皆 (todos)",
@@ -63357,6 +63413,71 @@
         "reading_kana": "みなさん",
         "meaning_pt": "pessoal, todos",
         "reading_type": "KUN"
+      }
+    ]
+  },
+  {
+    "id": "a9850ba9-db23-548f-8d7f-c667c62be6dc",
+    "canonical_key": "kanji-u7d05",
+    "title": "紅 (carmesim)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "紅",
+    "meanings_pt": [
+      "carmesim",
+      "vermelho"
+    ],
+    "on_readings": [
+      "コウ",
+      "ク"
+    ],
+    "kun_readings": [
+      "べに",
+      "くれない",
+      "あか.い"
+    ],
+    "stroke_count": 9,
+    "word_examples": [
+      {
+        "vocabulary_id": "761ca227-93f6-5930-b68f-5ed58080da9a",
+        "written_form": "紅茶",
+        "reading_kana": "こうちゃ",
+        "meaning_pt": "chá preto",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "7b8be780-30b8-5bdd-88ba-5586f2880963",
+        "written_form": "口紅",
+        "reading_kana": "くちべに",
+        "meaning_pt": "batom",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "80573289-1c3b-538c-b61f-e03be0e95c35",
+        "written_form": "紅葉",
+        "reading_kana": "こうよう",
+        "meaning_pt": "folhas vermelhas de outono",
+        "reading_type": "ON"
       }
     ]
   },
@@ -64197,6 +64318,70 @@
     ]
   },
   {
+    "id": "bc3a216a-5fde-5b06-b361-f7ea5c046422",
+    "canonical_key": "kanji-u6dfb",
+    "title": "添 (adicionar)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "添",
+    "meanings_pt": [
+      "adicionar",
+      "acompanhar",
+      "anexar"
+    ],
+    "on_readings": [
+      "テン"
+    ],
+    "kun_readings": [
+      "そ.える",
+      "そ.う"
+    ],
+    "stroke_count": 11,
+    "word_examples": [
+      {
+        "vocabulary_id": "4dd35ff2-1f5d-5a1e-84b4-d14b357bd096",
+        "written_form": "添付",
+        "reading_kana": "てんぷ",
+        "meaning_pt": "anexo",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "16cb69ee-1758-54b1-bc02-f18755b16c24",
+        "written_form": "添える",
+        "reading_kana": "そえる",
+        "meaning_pt": "acompanhar",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "b7419af4-eda9-58a7-954e-4747cf58a577",
+        "written_form": "添加",
+        "reading_kana": "てんか",
+        "meaning_pt": "adição",
+        "reading_type": "ON"
+      }
+    ]
+  },
+  {
     "id": "6bd44e49-f191-53e8-8d07-ad545db6518c",
     "canonical_key": "kanji-u89a7",
     "title": "覧 (olhar)",
@@ -64311,6 +64496,64 @@
         "reading_kana": "しょうしゅう",
         "meaning_pt": "convocação",
         "reading_type": "ON"
+      }
+    ]
+  },
+  {
+    "id": "bddd4f67-17d2-5241-a404-21a90246864e",
+    "canonical_key": "kanji-u6065",
+    "title": "恥 (vergonha)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "恥",
+    "meanings_pt": [
+      "vergonha",
+      "desonra"
+    ],
+    "on_readings": [
+      "チ"
+    ],
+    "kun_readings": [
+      "は.じる",
+      "はじ",
+      "は.じらう",
+      "は.ずかしい"
+    ],
+    "stroke_count": 10,
+    "word_examples": [
+      {
+        "vocabulary_id": "6c03fc91-f7b8-506f-a7c9-2993202c3863",
+        "written_form": "恥",
+        "reading_kana": "はじ",
+        "meaning_pt": "vergonha",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "5a32adf7-7457-5f22-ad85-11a26f53c436",
+        "written_form": "恥ずかしい",
+        "reading_kana": "はずかしい",
+        "meaning_pt": "com vergonha, envergonhado",
+        "reading_type": "KUN"
       }
     ]
   },

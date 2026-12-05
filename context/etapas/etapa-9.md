@@ -117,3 +117,8 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
 ## M7 lessons 6–11 and Prova 7.2 (2026-12-05)
 * `lexicon-m7b.ts`, `lessons-m7b.ts`. Kanji track: 1099. Next: lessons 12–15, Prova 7.3 and the N2 mock.
 * Groq M5 lessons 6–11 review adjudicated (1 fix accepted, 6 rejected): `context/pesquisas/revisao-m5.md`.
+
+## M7 complete: lessons 12–15, Prova 7.3, N2 mock (2026-12-05)
+* `lexicon-m7c.ts`, `lessons-m7c.ts`, `mock-n2.ts`, `audio-n2.ts`. M5, M6 and M7 have no PLANNED units left.
+* Kanji track: 1103 kanji in 23 groups (the last group has 3). The API test now derives the group count from the data;
+  the design copy (`michi-design/v8.py`) says 23.

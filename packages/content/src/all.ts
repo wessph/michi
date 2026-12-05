@@ -27,6 +27,8 @@ import { buildM6c } from './lessons-m6c.ts';
 import { buildN3Mock } from './mock-n3.ts';
 import { buildM7a } from './lessons-m7a.ts';
 import { buildM7b } from './lessons-m7b.ts';
+import { buildM7c } from './lessons-m7c.ts';
+import { buildN2Mock } from './mock-n2.ts';
 import { levelOf, type AuthoredExercise, type Level } from './lib.ts';
 
 /** Content above N5: the authoring helpers default to N5, so each batch is lifted to its level here. */
@@ -53,7 +55,7 @@ export function collect() {
   const m3 = [buildM3a(), buildM3b()];
   const m4 = [buildM4a(), buildM4b()];
   const n5c: { lessons: LessonItem[]; exercises: AuthoredExercise[]; exam: ExamDefinition; exams?: ExamDefinition[]; texts: TextItem[] }[] = [buildN5cA(), buildN5cB(), buildN5cC()];
-  const m5 = [atLevel(buildM5a(), 'N4'), atLevel(buildM5b(), 'N4'), atLevel(buildM5c(), 'N4'), atLevel(buildM5d(), 'N4'), atLevel(buildN4Mock(), 'N4'), atLevel(buildM6a(), 'N3'), atLevel(buildM6b(), 'N3'), atLevel(buildM6c(), 'N3'), atLevel(buildN3Mock(), 'N3'), atLevel(buildM7a(), 'N2'), atLevel(buildM7b(), 'N2')];
+  const m5 = [atLevel(buildM5a(), 'N4'), atLevel(buildM5b(), 'N4'), atLevel(buildM5c(), 'N4'), atLevel(buildM5d(), 'N4'), atLevel(buildN4Mock(), 'N4'), atLevel(buildM6a(), 'N3'), atLevel(buildM6b(), 'N3'), atLevel(buildM6c(), 'N3'), atLevel(buildN3Mock(), 'N3'), atLevel(buildM7a(), 'N2'), atLevel(buildM7b(), 'N2'), atLevel(buildM7c(), 'N2'), atLevel(buildN2Mock(), 'N2')];
   const track = buildKanjiTrack(kanjiId, HANDWRITTEN_KANJI, new Map(lex.vocabulary.map((v) => [`${v.written_form}|${v.reading_kana}`, v.id])));
   const audio = buildAudio();
   const exercises: AuthoredExercise[] = [...kana.exercises, ...mvp.exercises, ...m1b.exercises, ...m1c.exercises, ...m2a.exercises, ...m2b.exercises, ...m3.flatMap((b) => b.exercises), ...m4.flatMap((b) => b.exercises), ...n5c.flatMap((b) => b.exercises), ...m5.flatMap((b) => b.exercises), ...track.exercises];

@@ -1000,5 +1000,159 @@
       }
     ],
     "official_score_disclaimer_pt": "Prova interna do Michi, no formato das provas de revisão das apostilas. O mínimo de 70% por parte é uma regra do curso, não uma nota do JLPT."
+  },
+  {
+    "id": "735a8f2d-984d-5465-8dd0-67f480e03f4a",
+    "canonical_key": "exam-m7-3",
+    "title": "Prova 7.3: lições 12 a 15",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "15c86453-c573-57fa-ad2f-96c749f5c5eb"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXAM",
+    "exam_kind": "MODULE_TEST",
+    "module_code": "M7",
+    "internal_pass_threshold": 0.7,
+    "sections": [
+      {
+        "section_id": "escolha",
+        "section_kind": "GRAMMAR_READING",
+        "title_pt": "Parte 1: múltipla escolha",
+        "time_limit_minutes": 6,
+        "exercise_ids": [
+          "335eda41-1b1a-5eba-ab02-0044d2d7170a",
+          "6712eeac-c7bf-5353-8c27-86f74cfdf2c2",
+          "013b595b-3e26-5952-b9e9-db2644f42be9",
+          "3b614893-d1be-588d-84aa-1d19cbca6a2d",
+          "d147a321-d995-53b7-9b3d-29a7b86687f7",
+          "250a7e5d-39a0-5c3e-95d4-a5c33058e66c",
+          "c8ea3e82-413e-555f-93ef-9ce0636e57c2"
+        ],
+        "reported_separately": false
+      },
+      {
+        "section_id": "vf",
+        "section_kind": "GRAMMAR_READING",
+        "title_pt": "Parte 2: verdadeiro ou falso",
+        "time_limit_minutes": 4,
+        "exercise_ids": [
+          "a38eb307-9805-5929-ae37-8574e0003c6c",
+          "bc0fda4e-880b-56ab-b9c8-9a2f60d7597e",
+          "6775ba01-b43c-5ab9-84a3-19045c0e4d9e",
+          "8e45a45f-38ce-594a-958a-4b57765ea5fb",
+          "ed287240-0032-5662-a067-6cee6f4de703"
+        ],
+        "reported_separately": false
+      },
+      {
+        "section_id": "producao",
+        "section_kind": "PRODUCTION",
+        "title_pt": "Parte 3: produção guiada e leitura",
+        "time_limit_minutes": 20,
+        "exercise_ids": [
+          "c0604e80-0355-53d3-88d3-6d8525f01c87",
+          "89a60bb1-8551-521b-9e6c-47189a59f278",
+          "6598da70-6101-5766-8acd-370aa8e005ae",
+          "a243fa02-220a-5b99-b7cd-cd2c14610f87",
+          "beb7666b-eaeb-5c91-ad1f-754635f40fa2",
+          "713963c9-dba2-51d2-894a-fa47734d054f"
+        ],
+        "reported_separately": false
+      }
+    ],
+    "official_score_disclaimer_pt": "Prova interna do Michi, no formato das provas de revisão das apostilas. O mínimo de 70% por parte é uma regra do curso, não uma nota do JLPT."
+  },
+  {
+    "id": "70b3bdd8-f8d8-53c2-9275-958ba5200523",
+    "canonical_key": "exam-n2-simulado",
+    "title": "Simulado JLPT N2",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "735a8f2d-984d-5465-8dd0-67f480e03f4a"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXAM",
+    "exam_kind": "N2_MOCK",
+    "module_code": "M7",
+    "internal_pass_threshold": 0.7,
+    "sections": [
+      {
+        "section_id": "gengo-dokkai",
+        "section_kind": "GRAMMAR_READING",
+        "title_pt": "Conhecimento da língua (vocabulário e gramática) e leitura (105 min)",
+        "time_limit_minutes": 105,
+        "exercise_ids": [
+          "550c4cf4-c668-50cf-8795-68cb3f80cc36",
+          "48614224-eef5-5822-bccd-6d04d8184c06",
+          "95631847-73af-515b-8871-7c19ebc445c9",
+          "5fd57e77-9807-5c6d-939f-6152801fe190",
+          "96439dbf-1902-59f5-89df-15ec2fd097d7",
+          "7aaba810-97ad-5365-acf1-d64f3c3ba24f",
+          "2ef5988a-cd3a-5c31-bfc9-8b6a0590104b",
+          "77429dda-6008-5e3f-b4f8-0e879fb2f805",
+          "32407ca6-142d-5736-aed3-8bf3e14dadb1",
+          "6f53d98e-6319-5686-9947-f23ca4ccd0c2",
+          "7638d43a-02d9-56ec-a731-ac7a6e46e2d9",
+          "1b0a29ad-2b46-5adc-8b5f-3dc65adebebd",
+          "05b9fd33-c9bf-58ea-aab5-d38077b82d4f",
+          "67439a3c-13c5-5bbd-97f3-947db744a950",
+          "9c658219-189f-5eef-9d0d-e5c46d4e7973",
+          "9422002e-3f7c-56ef-9eaf-8ab084c633f0"
+        ],
+        "reported_separately": false
+      },
+      {
+        "section_id": "choukai",
+        "section_kind": "LISTENING",
+        "title_pt": "Escuta (50 min)",
+        "time_limit_minutes": 50,
+        "exercise_ids": [
+          "b9c05256-0914-569e-9b44-7ff3830d22fa",
+          "9e91131c-1582-55d4-9f2b-55069b8938de",
+          "99e804bb-0057-52ee-a131-f702ba105595",
+          "a14c970d-865c-582b-b0b1-701f59c6424c",
+          "7325389e-38d1-57a1-8a9d-ea8db3e80689"
+        ],
+        "reported_separately": true
+      }
+    ],
+    "official_score_disclaimer_pt": "Simulado interno do Michi, com as 2 seções e os tempos do JLPT N2, mas com menos questões. A nota não equivale à nota oficial do JLPT; o mínimo de 70% por seção é uma regra do curso."
   }
 ]

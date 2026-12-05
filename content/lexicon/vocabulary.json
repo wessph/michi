@@ -21637,6 +21637,614 @@
     "examples": []
   },
   {
+    "id": "7fbbedf5-b3c2-59d9-9478-6a047efff398",
+    "canonical_key": "vocab-orikaeshi",
+    "title": "折り返し (retorno (de ligação))",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "折り返し",
+    "reading_kana": "おりかえし",
+    "meanings_pt": [
+      "retorno (de ligação)"
+    ],
+    "part_of_speech": "NOUN",
+    "usage_notes": "折り返しお電話します = retorno a ligação.",
+    "kanji_ids": [
+      "ab941378-b49b-559b-9de9-70f4b1d32b83",
+      "e5025411-03b4-53cb-b60e-a02d51a39db4"
+    ],
+    "examples": []
+  },
+  {
+    "id": "2d710d66-15a6-5cff-acc9-5b43de1b141b",
+    "canonical_key": "vocab-dengon",
+    "title": "伝言 (recado)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "伝言",
+    "reading_kana": "でんごん",
+    "meanings_pt": [
+      "recado"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "21e25fd5-8114-5892-8754-026a3b768242",
+      "efdd630a-87e8-56c5-8802-00fb87be0e2c"
+    ],
+    "examples": []
+  },
+  {
+    "id": "5308a50b-5167-50bd-bfdd-d2946b60d396",
+    "canonical_key": "vocab-tantousha",
+    "title": "担当者 (responsável (pelo assunto))",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "担当者",
+    "reading_kana": "たんとうしゃ",
+    "meanings_pt": [
+      "responsável (pelo assunto)"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "596a82b8-7317-57be-9a96-aceb7df039f7",
+      "0ef75417-cc08-5e1d-bf9e-36a4fc41bc8e",
+      "b9f1cd7a-3276-5c23-a7c6-8857947a33d1"
+    ],
+    "examples": []
+  },
+  {
+    "id": "88f320f4-e0b5-5e19-b6c8-744b3d3f8c96",
+    "canonical_key": "vocab-meiwaku",
+    "title": "迷惑 (incômodo, transtorno)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "迷惑",
+    "reading_kana": "めいわく",
+    "meanings_pt": [
+      "incômodo, transtorno"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "6443e835-a459-518f-9702-a5b9ea59694d",
+      "b69a408e-0db2-5fb6-83e1-a9f22d3160d8"
+    ],
+    "examples": []
+  },
+  {
+    "id": "807ae508-2c42-5e78-9430-3c140e554101",
+    "canonical_key": "vocab-kakunin",
+    "title": "確認 (confirmação, verificação)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "確認",
+    "reading_kana": "かくにん",
+    "meanings_pt": [
+      "confirmação, verificação"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "77cfd585-84d3-5326-acee-0c2591b8264b",
+      "dc9e6b71-0ae5-5b7b-b952-264b7ca70dd1"
+    ],
+    "examples": []
+  },
+  {
+    "id": "4dd35ff2-1f5d-5a1e-84b4-d14b357bd096",
+    "canonical_key": "vocab-tenpu",
+    "title": "添付 (anexo (de e-mail))",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "添付",
+    "reading_kana": "てんぷ",
+    "meanings_pt": [
+      "anexo (de e-mail)"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "bc3a216a-5fde-5b06-b361-f7ea5c046422",
+      "d1e4097a-1399-52a1-8e36-f039f2bc027e"
+    ],
+    "examples": []
+  },
+  {
+    "id": "55ccf135-b68d-5470-830a-dfa5d1f2efc8",
+    "canonical_key": "vocab-kojinteki",
+    "title": "個人的 (pessoal)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "個人的",
+    "reading_kana": "こじんてき",
+    "meanings_pt": [
+      "pessoal"
+    ],
+    "part_of_speech": "NA_ADJECTIVE",
+    "usage_notes": "個人的には = na minha opinião pessoal.",
+    "kanji_ids": [
+      "b57e727f-1792-5804-bef4-e34683438eef",
+      "49a385d9-c0be-52f3-b10a-d8690c0c8524",
+      "32b7ba78-3f09-595e-9f83-dbbc00fb0142"
+    ],
+    "examples": []
+  },
+  {
+    "id": "b626af73-edf7-5fdc-8071-38d7457147f7",
+    "canonical_key": "vocab-teian",
+    "title": "提案 (proposta, sugestão)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "提案",
+    "reading_kana": "ていあん",
+    "meanings_pt": [
+      "proposta, sugestão"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "c7213e94-1f46-5caf-a2b4-3fd6a0403e70",
+      "1fc44f44-0ef6-5310-a609-4ebb41ce344e"
+    ],
+    "examples": []
+  },
+  {
+    "id": "617cdbaf-89a6-5d39-a333-b4c15856c547",
+    "canonical_key": "vocab-sansei",
+    "title": "賛成 (concordância, ser a favor)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "賛成",
+    "reading_kana": "さんせい",
+    "meanings_pt": [
+      "concordância, ser a favor"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "28159d2a-c95d-5ca6-9d73-e28a529efd6f",
+      "ec4b035a-effd-5743-bfa3-5fab6696a592"
+    ],
+    "examples": []
+  },
+  {
+    "id": "733dcc69-bcbf-5347-824a-33393ff49fb6",
+    "canonical_key": "vocab-hantai",
+    "title": "反対 (oposição, ser contra)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "反対",
+    "reading_kana": "はんたい",
+    "meanings_pt": [
+      "oposição, ser contra"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "256a790d-3fa7-5ea4-a753-921fcc23968c",
+      "8ae4c1f2-60de-5681-845e-61c1ad17c179"
+    ],
+    "examples": []
+  },
+  {
+    "id": "7cbc0270-1ec4-54aa-967a-d45593be0048",
+    "canonical_key": "vocab-naruhodo",
+    "title": "なるほど (entendi, faz sentido)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "なるほど",
+    "reading_kana": "なるほど",
+    "meanings_pt": [
+      "entendi, faz sentido"
+    ],
+    "part_of_speech": "EXPRESSION",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "8b018c9d-993c-562a-b0dc-f074d87404f4",
+    "canonical_key": "vocab-aizuchi",
+    "title": "相づち (sinais de escuta (はい, ええ, なるほど))",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "相づち",
+    "reading_kana": "あいづち",
+    "meanings_pt": [
+      "sinais de escuta (はい, ええ, なるほど)"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "d13104b9-9517-5bdb-9498-713c2da2a421"
+    ],
+    "examples": []
+  },
+  {
+    "id": "3cc21227-9070-527a-b950-b1912073fd08",
+    "canonical_key": "vocab-shasetsu",
+    "title": "社説 (editorial (de jornal))",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "社説",
+    "reading_kana": "しゃせつ",
+    "meanings_pt": [
+      "editorial (de jornal)"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "9c094da7-e2c0-5458-9263-f398a28b668b",
+      "19100b55-3ba2-59a8-b13d-eacad3783bd7"
+    ],
+    "examples": []
+  },
+  {
+    "id": "ebe76f7b-3099-5196-9290-5b986ef3fdac",
+    "canonical_key": "vocab-shuchou",
+    "title": "主張 (argumento, posição defendida)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "主張",
+    "reading_kana": "しゅちょう",
+    "meanings_pt": [
+      "argumento, posição defendida"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "16729b4b-19a1-54bd-8528-09b0c296abb3",
+      "5cb2f20c-3a27-5305-8e16-eb487c378c1d"
+    ],
+    "examples": []
+  },
+  {
+    "id": "72011c09-8781-56de-8d20-897e8cb437bf",
+    "canonical_key": "vocab-konkyo",
+    "title": "根拠 (fundamento, base (de um argumento))",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "根拠",
+    "reading_kana": "こんきょ",
+    "meanings_pt": [
+      "fundamento, base (de um argumento)"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "b5d6d998-ce04-5106-a7b6-3b0f63d1dfda",
+      "97cef8f1-4951-587a-8497-9fcf68a6398d"
+    ],
+    "examples": []
+  },
+  {
+    "id": "f42fd53e-8393-5f4c-9981-618c0644cca8",
+    "canonical_key": "vocab-seido",
+    "title": "制度 (sistema, regime (instituição))",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "制度",
+    "reading_kana": "せいど",
+    "meanings_pt": [
+      "sistema, regime (instituição)"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "76e52e95-36b3-5659-9b2b-3bfc07c9be2e",
+      "16b1c0e6-c403-5d93-8c48-3ff543a17f58"
+    ],
+    "examples": []
+  },
+  {
     "id": "b0546429-869a-5280-89b5-8a893487a798",
     "canonical_key": "vocab-imasu",
     "title": "います (há, está (pessoas e animais))",

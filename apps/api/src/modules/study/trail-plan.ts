@@ -327,11 +327,11 @@ export const PLAN: PlanModule[] = [
         { title: 'くせに, げ, まい', key: 'lesson-m7-11', marker: '' },
       ]), exam('Prova 7.2', '試', 'exam-m7-2')] },
       { title: 'Lições 12 a 15', units: [...topics(12, [
-        'Japonês de trabalho: telefone, e-mail, desculpas',
-        'Suavizar opiniões e palavras de amortecimento',
-        'あいづち, preenchimentos e interrupções educadas',
-        'Leitura de editoriais e textos de opinião',
-      ]), exam('Prova 7.3'), exam('Simulado JLPT N2')] },
+        { title: 'Japonês de trabalho: telefone, e-mail, desculpas', key: 'lesson-m7-12', marker: '' },
+        { title: 'Suavizar opiniões e palavras de amortecimento', key: 'lesson-m7-13', marker: '' },
+        { title: 'あいづち, preenchimentos e interrupções educadas', key: 'lesson-m7-14', marker: '' },
+        { title: 'Leitura de editoriais e textos de opinião', key: 'lesson-m7-15', marker: '' },
+      ]), exam('Prova 7.3', '試', 'exam-m7-3'), exam('Simulado JLPT N2', '試', 'exam-n2-simulado')] },
     ],
   },
 ];

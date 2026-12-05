@@ -24,3 +24,16 @@ and the N2 mock. The N2 mock follows the official structure confirmed on the JEE
 * Claude: two items had としたら as a second grammatical option (lesson 7 #1, Prova 7.2 #3); distractors replaced. Removed
   a garbled Portuguese phrase in the lesson 7 text.
 * Groq: not reviewed yet.
+
+## Batch 3: lessons 12–15, Prova 7.3 and the N2 mock (2026-12-05)
+
+* Skill lessons (work phone/e-mail/apologies, softening opinions, aizuchi and interruptions, editorials): every
+  production prompt names the register and the key words, so the accepted variants can cover the realistic answers.
+  16 new words (all in JMdict); +4 kanji (添 紅 恥 捨; track: 1103 in 23 groups).
+* N2 mock: 2 sections with the official times (105 + 50 min), 5 TTS clips (`gemini-3.8-flash-tts`). The contract has no
+  combined vocabulary-grammar-reading kind, so section 1 is GRAMMAR_READING with an explicit title.
+* Gemini: `gemini-3.5-flash` and `gemini-3.6-flash` hit the daily limit, so `gemini-flash-lite-latest` reviewed this
+  batch — 0 issues in the lessons, 1 in the mock (rejected: it quoted a Portuguese phrase that is not in the text). The
+  lite model is a weaker reviewer; the Groq review matters more for this batch.
+* Claude: fixed a duplicated accepted answer, a blank option (—) in lesson 13, and the meanings of 紅葉 and 恥ずかしい.
+* Groq: not reviewed yet.
