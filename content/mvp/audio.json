@@ -106,5 +106,329 @@
     "script_ja": "わたしのへやです。へやにつくえがあります。つくえの上に本があります。いすの下にねこがいます。",
     "script_kana": "わたしのへやです。へやにつくえがあります。つくえのうえにほんがあります。いすのしたにねこがいます。",
     "translation_pt": "É o meu quarto. No quarto tem uma mesa. Em cima da mesa tem um livro. Embaixo da cadeira tem um gato."
+  },
+  {
+    "id": "bae9c1ee-72d2-510c-bf1e-0ade5fa707c0",
+    "canonical_key": "audio-n5-c-1",
+    "title": "Áudio: onde fica a estação",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n5-c-1.wav",
+    "duration_ms": 5131,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "すみません、えきはどこですか。えきはあのスーパーのとなりです。",
+    "script_kana": "すみません、えきはどこですか。えきはあのスーパーのとなりです。",
+    "translation_pt": "Com licença, onde fica a estação? A estação fica ao lado daquele supermercado."
+  },
+  {
+    "id": "42b9d921-48e8-556a-acc4-e0c5c18dff00",
+    "canonical_key": "audio-n5-c-2",
+    "title": "Áudio: o encontro",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n5-c-2.wav",
+    "duration_ms": 2731,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "あしたは9じにえきのまえでまちましょう。",
+    "script_kana": "あしたはくじにえきのまえでまちましょう。",
+    "translation_pt": "Amanhã vamos nos encontrar às 9 na frente da estação."
+  },
+  {
+    "id": "27d5b8c9-7f9f-55d0-8171-0ee34816bdff",
+    "canonical_key": "audio-n5-c-3",
+    "title": "Áudio: o preço das maçãs",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n5-c-3.wav",
+    "duration_ms": 2491,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "このりんごはみっつで300えんです。",
+    "script_kana": "このりんごはみっつでさんびゃくえんです。",
+    "translation_pt": "Estas maçãs custam 300 ienes as três."
+  },
+  {
+    "id": "a5f647e4-f4a1-5dc1-84b4-88b2f1264165",
+    "canonical_key": "audio-n5-c-4",
+    "title": "Áudio: um dia de chuva",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n5-c-4.wav",
+    "duration_ms": 3531,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "きのうはあめでしたから、いえで本をよみました。",
+    "script_kana": "きのうはあめでしたから、いえでほんをよみました。",
+    "translation_pt": "Ontem choveu, então li um livro em casa."
+  },
+  {
+    "id": "737b2820-2ea6-54af-9b90-a4f127472c73",
+    "canonical_key": "audio-n5-c-5",
+    "title": "Áudio: um pedido",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n5-c-5.wav",
+    "duration_ms": 3291,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "さむいですね。まどをしめてもいいですか。",
+    "script_kana": "さむいですね。まどをしめてもいいですか。",
+    "translation_pt": "Está frio, né. Posso fechar a janela?"
+  },
+  {
+    "id": "de0efcb4-cff2-51d1-852f-28f965b7a55b",
+    "canonical_key": "audio-n5-c-6",
+    "title": "Áudio: a manhã",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n5-c-6.wav",
+    "duration_ms": 5531,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "わたしはまいあさ7じにおきて、コーヒーをのんでから、しごとに行きます。",
+    "script_kana": "わたしはまいあさしちじにおきて、コーヒーをのんでから、しごとにいきます。",
+    "translation_pt": "Todas as manhãs acordo às 7, tomo café e então vou ao trabalho."
+  },
+  {
+    "id": "a12ecdee-3f35-57df-b5b2-6cadc70cbed6",
+    "canonical_key": "audio-n5-s-1",
+    "title": "Áudio: o fim de semana do Tanaka",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n5-s-1.wav",
+    "duration_ms": 5371,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "たなかさんはどようびにともだちと山に行きます。にちようびはいえでやすみます。",
+    "script_kana": "たなかさんはどようびにともだちとやまにいきます。にちようびはいえでやすみます。",
+    "translation_pt": "O Tanaka vai à montanha com amigos no sábado. No domingo, descansa em casa."
+  },
+  {
+    "id": "ae815cf3-db99-51ec-b4f6-f6d0302cd1e2",
+    "canonical_key": "audio-n5-s-2",
+    "title": "Áudio: na livraria",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n5-s-2.wav",
+    "duration_ms": 3131,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "この本はいくらですか。1200えんです。",
+    "script_kana": "このほんはいくらですか。せんにひゃくえんです。",
+    "translation_pt": "Quanto custa este livro? Custa 1200 ienes."
+  },
+  {
+    "id": "321f0eb2-2de6-5ac3-b6ff-3dbbafe00e60",
+    "canonical_key": "audio-n5-s-3",
+    "title": "Áudio: o convite",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "7d0267f0-bd07-5984-9956-366aa53fc267"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "AUDIO",
+    "storage_uri": "audio/audio-n5-s-3.wav",
+    "duration_ms": 4571,
+    "language": "ja-JP",
+    "speaker_description": "Voz sintética (Gemini TTS, voz Kore); provisória",
+    "recording_type": "TTS",
+    "speed_label": "NATURAL",
+    "script_ja": "こんばん、いっしょにばんごはんを食べませんか。いいですね。食べましょう。",
+    "script_kana": "こんばん、いっしょにばんごはんをたべませんか。いいですね。たべましょう。",
+    "translation_pt": "Não quer jantar comigo hoje à noite? Boa! Vamos jantar."
   }
 ]

@@ -10,5 +10,41 @@
   "audio-n5c-06-quarto": {
     "file": "audio/audio-n5c-06-quarto.wav",
     "duration_ms": 11811
+  },
+  "audio-n5-c-1": {
+    "file": "audio/audio-n5-c-1.wav",
+    "duration_ms": 5131
+  },
+  "audio-n5-c-2": {
+    "file": "audio/audio-n5-c-2.wav",
+    "duration_ms": 2731
+  },
+  "audio-n5-c-3": {
+    "file": "audio/audio-n5-c-3.wav",
+    "duration_ms": 2491
+  },
+  "audio-n5-c-4": {
+    "file": "audio/audio-n5-c-4.wav",
+    "duration_ms": 3531
+  },
+  "audio-n5-c-5": {
+    "file": "audio/audio-n5-c-5.wav",
+    "duration_ms": 3291
+  },
+  "audio-n5-c-6": {
+    "file": "audio/audio-n5-c-6.wav",
+    "duration_ms": 5531
+  },
+  "audio-n5-s-1": {
+    "file": "audio/audio-n5-s-1.wav",
+    "duration_ms": 5371
+  },
+  "audio-n5-s-2": {
+    "file": "audio/audio-n5-s-2.wav",
+    "duration_ms": 3131
+  },
+  "audio-n5-s-3": {
+    "file": "audio/audio-n5-s-3.wav",
+    "duration_ms": 4571
   }
 }

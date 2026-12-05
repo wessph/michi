@@ -19,7 +19,7 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
 | 4 | M2 topics 16–20 and the M2 final (format of Prova de Revisão 2) | Done (2026-12-05) |
 | 5–6 | M3 topics 21–30, Provas 3.1/3.2 (Provas de Revisão 3.1/3.2) | Done (2026-12-05) |
 | 7–8 | M4 topics 31–40 and final (no review exam in the books: original) | Done (2026-12-05) |
-| 9+ | Completar o N5: remaining lessons, Provas A/B/C, Simulado | Next |
+| 9+ | Completar o N5: remaining lessons, Provas A/B/C, Simulado | Done (2026-12-05) |
 
 ## Batch 1 notes
 * Corrector limits found: an omitted particle without a following anchor goes to NEEDS_REVIEW; kuromoji reads 日本 as
@@ -47,3 +47,11 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
 * New kanji: 出, 一, 二, 三. Book 4 typos fixed in the lessons: 先生みたいでう → です; "てします → ちゃう" → てしまう; すむむ → すむ; 行いきません → 行きません.
 * Book 4 has no review exam: Prova 4.1 (30 min) and the M4 final (45 min) are original, in the same four-part format.
 * The corrector rejects "！" when the model sentence ends in "。", so volitional answers use "。".
+
+## Batch 9+ notes (N5 complement)
+* Lessons 1–5 and 7–16 (lesson 6 already existed), block reviews 1–3 (`BLOCK_REVIEW`), Prova A (`N5_PART_A`: kanji reading,
+  vocabulary, kana/kanji writing), Prova B (`N5_PART_B`: grammar, composition), Prova C (`N5_PART_C`: reading and listening,
+  reported separately) and the N5 mock (`N5_MOCK`: 20/40/30 min sections in the JLPT order, fewer questions than the real test).
+* JLPT-style multiple choice and ordering appear only in these exams, as decided. Lesson 1 starts after the M4 final.
+* 9 new listening clips (`src/audio-n5.ts`) generated with the existing Gemini TTS script (Japanese sentences only).
+* New kanji: 十, 円. The whole trail of the N5 level now has real content; only M5–M7 (N4 and beyond) stay planned.

@@ -1,5 +1,5 @@
 // Every content file written to /content, in import order. Add new units here.
-import type { BaseContentProperties } from '@michi/contract';
+import type { BaseContentProperties, ExamDefinition, LessonItem, TextItem } from '@michi/contract';
 import { buildDaily } from './daily.ts';
 import { buildKana } from './kana.ts';
 import { buildLessons, buildAudio } from './lessons.ts';
@@ -12,6 +12,9 @@ import { buildM3a } from './lessons-m3a.ts';
 import { buildM3b } from './lessons-m3b.ts';
 import { buildM4a } from './lessons-m4a.ts';
 import { buildM4b } from './lessons-m4b.ts';
+import { buildN5cA } from './lessons-n5c-a.ts';
+import { buildN5cB } from './lessons-n5c-b.ts';
+import { buildN5cC } from './lessons-n5c-c.ts';
 import type { AuthoredExercise } from './lib.ts';
 
 export interface OutFile { path: string; items: (BaseContentProperties & Record<string, any>)[] }
@@ -27,8 +30,9 @@ export function collect() {
   const m2b = buildM2b();
   const m3 = [buildM3a(), buildM3b()];
   const m4 = [buildM4a(), buildM4b()];
+  const n5c: { lessons: LessonItem[]; exercises: AuthoredExercise[]; exam: ExamDefinition; exams?: ExamDefinition[]; texts: TextItem[] }[] = [buildN5cA(), buildN5cB(), buildN5cC()];
   const audio = buildAudio();
-  const exercises: AuthoredExercise[] = [...kana.exercises, ...mvp.exercises, ...m1b.exercises, ...m1c.exercises, ...m2a.exercises, ...m2b.exercises, ...m3.flatMap((b) => b.exercises), ...m4.flatMap((b) => b.exercises)];
+  const exercises: AuthoredExercise[] = [...kana.exercises, ...mvp.exercises, ...m1b.exercises, ...m1c.exercises, ...m2a.exercises, ...m2b.exercises, ...m3.flatMap((b) => b.exercises), ...m4.flatMap((b) => b.exercises), ...n5c.flatMap((b) => b.exercises)];
   const files: OutFile[] = [
     { path: 'm0-kana/kana.json', items: kana.items },
     { path: 'm0-kana/exercises.json', items: kana.exercises.map((e) => e.def) },
@@ -58,6 +62,10 @@ export function collect() {
     { path: 'm4/exercises.json', items: m4.flatMap((b) => b.exercises).map((e) => e.def) },
     { path: 'm4/lessons.json', items: m4.flatMap((b) => b.lessons) },
     { path: 'm4/exams.json', items: m4.map((b) => b.exam) },
+    { path: 'n5c/texts.json', items: n5c.flatMap((b) => b.texts) },
+    { path: 'n5c/exercises.json', items: n5c.flatMap((b) => b.exercises).map((e) => e.def) },
+    { path: 'n5c/lessons.json', items: n5c.flatMap((b) => b.lessons) },
+    { path: 'n5c/exams.json', items: n5c.flatMap((b) => b.exams ?? [b.exam]) },
     { path: 'daily/palavras-do-dia.json', items: buildDaily() },
   ];
   return { files, exercises, audioProblems: audio.problems };

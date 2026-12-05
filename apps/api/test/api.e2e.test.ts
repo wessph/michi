@@ -83,7 +83,8 @@ describe('study API', () => {
     expect(r.body.modules.find((m: any) => m.code === 'M2').sections[1].units[0]).toMatchObject({ kind: 'LESSON', status: 'LOCKED', marker: '16' });
     expect(r.body.modules.find((m: any) => m.code === 'M3').sections[0].units[0]).toMatchObject({ kind: 'LESSON', status: 'LOCKED', marker: '21' });
     expect(r.body.modules.find((m: any) => m.code === 'M4').sections[0].units[0]).toMatchObject({ kind: 'LESSON', status: 'LOCKED', marker: '31' });
-    expect(r.body.modules.find((m: any) => m.code === 'N5_COMPLEMENT').sections[0].units[0]).toMatchObject({ status: 'PLANNED', marker: '1' });
+    expect(r.body.modules.find((m: any) => m.code === 'N5_COMPLEMENT').sections[0].units[0]).toMatchObject({ kind: 'LESSON', status: 'LOCKED', marker: '1' });
+    expect(r.body.modules.find((m: any) => m.code === 'M5').sections[0].units[0]).toMatchObject({ status: 'PLANNED', marker: '1' });
     expect(r.body.modules.find((m: any) => m.code === 'M2').status).toBe('LOCKED');
     expect(r.body.modules.find((m: any) => m.code === 'M3').status).toBe('LOCKED');
     expect(r.body.modules.find((m: any) => m.code === 'M4').status).toBe('LOCKED');

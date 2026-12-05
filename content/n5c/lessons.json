@@ -1,0 +1,845 @@
+[
+  {
+    "id": "a330be31-efe7-5998-8e3d-c53fd41983ac",
+    "canonical_key": "lesson-n5c-01",
+    "title": "Isto, isso, aqui e ali",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "517ea6ef-980f-5263-aed9-c92012e811fe"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "N5_COMPLEMENT",
+    "sequence": 1,
+    "learning_objectives_pt": [
+      "Apontar coisas com これ, それ, あれ, どれ.",
+      "Usar この, その, あの antes de substantivos.",
+      "Perguntar e dizer lugares com ここ, そこ, あそこ, どこ."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "ca409fd9-b816-592c-a5a2-507cab6f29ed",
+      "eb310467-dbc8-5b34-9c72-00b8ba29a2f7",
+      "2d96508e-ec1d-55d0-b232-e012843848cd",
+      "5d7b98fb-65f3-5664-9639-eca49c4a77d0",
+      "e1f42a25-4017-57c2-b584-b12b2c6a0570",
+      "5e20f3bd-13d2-5e3f-9efe-321da9014ccb",
+      "ab38ed57-ca88-5b2e-9147-6c3d2cb1ff14",
+      "2367c259-333b-5071-8c35-2482a9823c42",
+      "b6a2b0f4-896f-5764-a309-1a0796736bc5",
+      "7c83d213-3d72-502f-b9cf-b7dbfdbef17d",
+      "3b63335f-1c8b-59e0-b261-1573aab4f753",
+      "4ca08d7e-8aa9-583e-83eb-8091b593eac9",
+      "4798cba3-4e94-5b47-b48c-fffed736332d"
+    ],
+    "exercise_ids": [
+      "3a0f6d82-d28b-5adb-82ec-5915b05bba39",
+      "3defaf22-7b15-56c0-861e-1cef1f62bec8",
+      "686bc529-4f36-5bf4-9c70-0b8e0a00f581",
+      "5ec5f2df-c423-5763-b506-a444d169d7ef",
+      "b2f45f67-7388-5c35-804a-152e79e8f885",
+      "16712f6b-62ec-5b70-8c55-beea67effd06",
+      "e7bbf431-7f65-54c1-b29e-85288164a77f",
+      "5a6c3cce-1e0f-57d4-8e3e-ca907940a65b",
+      "7a940dbe-752c-5109-8a08-a8f0698b0ef5"
+    ]
+  },
+  {
+    "id": "1b59031a-d141-51a2-a6c0-10639530767e",
+    "canonical_key": "lesson-n5c-02",
+    "title": "Perguntas: o quê, quem, onde, como, por quê",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "a330be31-efe7-5998-8e3d-c53fd41983ac"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "N5_COMPLEMENT",
+    "sequence": 2,
+    "learning_objectives_pt": [
+      "Fazer perguntas com なに, いつ, どう, どんな, いくら e どうして.",
+      "Usar が depois de palavras de pergunta."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "21fd07e0-ebba-51f4-b916-8b5f0867ca21",
+      "1534c86e-1b65-5650-b71c-0c60961dba99",
+      "bfd96097-b685-53a4-b7b7-ca37e041aa15",
+      "601b7665-f592-552b-b7e8-a49988b65eb2",
+      "f60feeb8-5bae-5def-9205-0dfe0b9da05d",
+      "1d41db85-9e1c-5b0a-9fc5-1309cf81c944",
+      "1a4ab7b7-fb32-5937-b9b4-e9d697554c29",
+      "1e171787-d9b6-5d01-a3ce-d634327510d1",
+      "1cdabcca-dbf4-51b4-8a1f-bc821595a22e",
+      "3f5b3944-dfd2-51c5-9d6f-1c406349649a"
+    ],
+    "exercise_ids": [
+      "449fc692-2812-59c0-aeb6-f8f9fd28335f",
+      "06f4a26d-bfd2-5376-b689-001b6c285f78",
+      "bc7cdf0a-283d-5004-b530-f6ab348872c2",
+      "7224c8ca-5bfa-50c0-8a68-b9eb6d7f4bf3",
+      "bdd72c3b-3e28-584e-a4fe-b60f45d470e9",
+      "c69f7a09-7651-5f5f-a335-3f1ebf145036",
+      "3ff7e55c-8ff4-5d1f-85d3-9769e5474c2b",
+      "673ff295-4200-5f80-b3e5-1473015e2c26",
+      "536231bf-1494-547f-874a-634ba44c1bf9"
+    ]
+  },
+  {
+    "id": "d118fea6-5c2b-5eda-82a1-c55756e9603a",
+    "canonical_key": "lesson-n5c-03",
+    "title": "Substantivos no passado e negativo",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "1b59031a-d141-51a2-a6c0-10639530767e"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "N5_COMPLEMENT",
+    "sequence": 3,
+    "learning_objectives_pt": [
+      "Dizer \"não é\", \"era\" e \"não era\" com substantivos."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "380727b3-f9ef-5d4e-8444-d89ce46ee7c1",
+      "d61b61aa-be49-5c77-b0c7-e1406cf9ec62",
+      "a5d9e23a-9641-5831-9d96-6e196d6a9cb6",
+      "a416eae8-d382-511e-a98f-4ab0ac7b1e08",
+      "1fb39b80-0d16-503d-8cf8-ce7b00b6c637"
+    ],
+    "exercise_ids": [
+      "13f1405a-b6d5-53be-b5ea-9deed8c0703b",
+      "8361bed2-cfb7-5bae-8373-804069f4cbc7",
+      "152c101b-6257-5ee4-a7ee-db0cce668439",
+      "c773e561-aebd-5998-bef0-e3214f9958f2",
+      "821ae9b0-3ae6-5433-a03d-a8d42a060fd3",
+      "aef0d702-4aeb-523b-a4aa-dcbfc28597a0",
+      "13d6e5fd-33de-548a-86c3-7bbbef75c666",
+      "a57c52cb-a8c9-5ea3-9a42-ed7d61618d71"
+    ]
+  },
+  {
+    "id": "4f2b0d53-736d-5934-adb3-bc2616f6ce66",
+    "canonical_key": "lesson-n5c-04",
+    "title": "Adjetivos な",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "d118fea6-5c2b-5eda-82a1-c55756e9603a"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "N5_COMPLEMENT",
+    "sequence": 4,
+    "learning_objectives_pt": [
+      "Descrever com adjetivos な (しずか, にぎやか, しんせつ).",
+      "Conjugar adjetivos な e usá-los antes de substantivos."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "1545b8ec-b744-5866-972f-2ff4197b2969",
+      "a00e4c61-1f31-5963-92fb-2b9a40a0a49c",
+      "149ef896-b562-5d59-a6cb-1987a1f54ffe",
+      "f3a879e2-ede5-5793-8679-7593c8b695ca",
+      "58790342-b583-539d-884a-9e84059291c0",
+      "b8aaa31b-35a1-5f4f-b5d0-b314ce5ecaad",
+      "cf5bfee0-e288-5960-b3b7-cf9255dd3cbc",
+      "fc6bb500-4ba4-5348-937f-9e867ecd8b8f",
+      "28c8b40e-440c-51c6-8112-a6f97eb20645"
+    ],
+    "exercise_ids": [
+      "4c978d8b-383e-5d1a-b518-f0b291fa23ba",
+      "2014e318-c092-5712-a82c-22b0e70576ff",
+      "f7052c3c-3614-5aa4-85a5-b6682d92e6e5",
+      "fc2a6a5d-ed74-5bcc-8c48-3b4b69413e99",
+      "5ef36313-aca9-54c4-aa0f-22a2501bdb45",
+      "1cdcb267-e574-50ae-b87a-d6a0e353a6e2",
+      "c651f99c-d22c-578a-b45a-21003a0b854a",
+      "3a551878-7e6f-50e0-84d4-9336606f043c",
+      "f4497aee-1906-50c9-ae5a-024608664007"
+    ]
+  },
+  {
+    "id": "b5ce81e8-7794-5c48-b46d-231e43ae124f",
+    "canonical_key": "lesson-n5c-05",
+    "title": "Números, preços, horas e datas",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "4f2b0d53-736d-5934-adb3-bc2616f6ce66"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "N5_COMPLEMENT",
+    "sequence": 5,
+    "learning_objectives_pt": [
+      "Dizer preços, horas e datas.",
+      "Lembrar as leituras especiais (よじ, くじ, さんびゃく).",
+      "Ler os kanji 十 e 円."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "94afa38d-47fe-5a98-b424-d73ae2fe28ab",
+      "1a2be8d2-e9d8-554d-a5de-cf3bbed2b197",
+      "a5c7ab08-7175-5714-9e19-6353af65474d",
+      "c80199ae-b857-58a0-8dbc-99c4da9a5d1a",
+      "b2717ee7-74fb-550d-9d37-167a6a8b58f8",
+      "6ff4ceca-f723-536e-a0f6-74eb31b27259",
+      "dd242d6e-1fcc-5de5-bb44-fbde5b720ecf",
+      "a9daef22-d96c-5cc0-be6f-34b4866b5c35",
+      "687d78c4-4ed6-5f3e-a1c9-adac6f702f33",
+      "f3d7990c-9a2b-5927-8d9d-0bc58d76fffe",
+      "1175fac5-2840-5680-a01d-8ee09e1baa48",
+      "2347e5d9-5072-5e6a-9d96-ec4ff801eaee",
+      "8dd136ca-d55b-5259-bb15-e8617c0c0d43"
+    ],
+    "exercise_ids": [
+      "65bccb53-d514-5fd1-8c75-a4257050633a",
+      "5b404f24-692f-5e22-9924-ddee6a5402c5",
+      "07053500-3269-5b07-ac5a-f0a4e9150596",
+      "d3a74d77-237d-5da2-b466-c26571218fb4",
+      "4eb33067-8db8-577a-af56-29abf2dd454b",
+      "6ef17db6-9f91-51ff-bab6-561a893c7cb0",
+      "a0b8a27a-08a5-5a1e-b740-2a3650f7580c",
+      "b2c33201-0306-50c4-8e36-d93bd2b2237a",
+      "202a54ba-90cb-59c3-8fe7-8570d7d2583b"
+    ]
+  },
+  {
+    "id": "6511ccfc-5e83-5f4f-ad65-e95ae3d7cd0c",
+    "canonical_key": "lesson-n5c-07",
+    "title": "が, も, へ e や",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "b3ad6a6f-9a44-59f1-bcc8-d31da006aee8"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "N5_COMPLEMENT",
+    "sequence": 7,
+    "learning_objectives_pt": [
+      "Usar も para \"também\".",
+      "Indicar direção com へ.",
+      "Listar exemplos com や…など."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "34793240-f5c2-5288-86bf-0e09074c3e17",
+      "ceb3ec8b-faeb-5c08-b33e-22f9a0b9ad3c",
+      "125dd83b-d195-5e19-8414-6c2e06e97c21",
+      "05a2d66f-b706-5ea7-b494-86a6d58c0503",
+      "268f871f-f17d-54e4-9dd5-0e09486f62c2"
+    ],
+    "exercise_ids": [
+      "f8755d01-bc9a-5138-bf18-cf8e8d2c5fe5",
+      "a1fefcc6-b657-54e0-bf62-694646c5b214",
+      "f73dfd41-cd93-5270-8d27-748487ce75ff",
+      "39dba794-7b1e-5f60-9afa-7c760830d336",
+      "546707e2-0bf4-591a-9ae6-04d0ccf99927",
+      "293cd430-6a2d-5bf8-adca-4b25690686db",
+      "59b959d1-00e1-55a8-965f-a8bbba4a72d8",
+      "2c3d6d3c-caee-5808-b861-aa811376c3d2",
+      "85d8cff1-6cd9-5ae9-a70c-38aad1350335"
+    ]
+  },
+  {
+    "id": "c4769480-a762-537f-af1b-2efdfa2f0aa1",
+    "canonical_key": "lesson-n5c-08",
+    "title": "から〜まで, ね e よ",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "6511ccfc-5e83-5f4f-ad65-e95ae3d7cd0c"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "N5_COMPLEMENT",
+    "sequence": 8,
+    "learning_objectives_pt": [
+      "Dizer intervalos com から〜まで.",
+      "Usar ね para concordar e よ para informar."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "faa1eb94-35cb-5d1e-a055-59cb7eb6a3fd",
+      "6bbf2400-76cd-5b64-b18a-319027d80eed",
+      "23e094da-b6d8-5758-b7fe-ed8d0528621a",
+      "afb1517d-e608-5178-b850-061434d0e45a",
+      "1fa056d4-fead-50c0-adf0-d688876732c7",
+      "05bb297c-e289-52cd-a669-42bd47a5b7a9"
+    ],
+    "exercise_ids": [
+      "01901198-beb9-5492-bba3-bb5727330e84",
+      "726dcbf1-6f98-5e4c-a649-fdd78dbf6303",
+      "927ffe37-07fd-57b5-af5a-d609dd6c372c",
+      "c6b10b4f-8b8d-5241-8433-6828183d2c23",
+      "e232f7cd-cc89-51e7-aade-1f1c6612c7fd",
+      "366d9be9-e89d-5708-9752-639d080a0050",
+      "a704b3f9-9ec9-595c-b23f-e635c7fd14db",
+      "40526fb6-02b3-553b-a998-9bfb584d5cbe"
+    ]
+  },
+  {
+    "id": "46e80ced-c0cd-57ee-b13f-ee11edb75caa",
+    "canonical_key": "lesson-n5c-09",
+    "title": "てください e ないでください",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "c4769480-a762-537f-af1b-2efdfa2f0aa1"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "N5_COMPLEMENT",
+    "sequence": 9,
+    "learning_objectives_pt": [
+      "Pedir com てください.",
+      "Pedir que não façam com ないでください."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "44e3cb30-91d3-5827-82a2-1b6e6aeee537",
+      "243144cc-6b8d-5ed3-82f1-51a82ccd294f",
+      "cf72d4f0-e347-5d32-94d6-bebb15d8c70b",
+      "ae950cf0-bb9c-5733-9949-0debcc55f2e2",
+      "5d3395ba-778a-50e2-9c38-35377d64fd55",
+      "ab2286f5-bfa2-532e-84b6-8716197db27e",
+      "1c108b1f-8554-52d4-b501-7909ffb76cfa",
+      "7bf3751c-aa26-5c05-91a8-a0a04917b69d",
+      "d81ea4db-959b-5cd1-8c3f-9ac157398d51"
+    ],
+    "exercise_ids": [
+      "299fc7e4-8958-5c9d-b1ee-9c6d32e05c94",
+      "be7605b7-226b-5a85-89bf-ee9c5645ea2d",
+      "0e261307-8f91-58ec-8204-8e26a688d4a8",
+      "7b76a062-e893-5fce-88eb-41a06bba2765",
+      "eed9d1e3-16d1-57e3-9eca-97a88fa3fa25",
+      "bc3e9bb2-eeab-5f08-a08d-8e5497495a43",
+      "da1d7d41-b6a5-5d55-bc13-8f0c809824cf",
+      "d5f49d2b-f63c-5c71-bf50-0358f1b3ed3c",
+      "549693cd-5e4b-566e-9c55-eb8f4f7a1089"
+    ]
+  },
+  {
+    "id": "fe32e69c-4f7a-527c-aa14-c4f7ee4cd59c",
+    "canonical_key": "lesson-n5c-10",
+    "title": "てもいいです e てはいけません",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "46e80ced-c0cd-57ee-b13f-ee11edb75caa"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "N5_COMPLEMENT",
+    "sequence": 10,
+    "learning_objectives_pt": [
+      "Pedir e dar permissão com てもいいです.",
+      "Proibir com てはいけません."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "58e4c83c-4a08-54b0-8cf7-c5c5d0e99bc3",
+      "d3b89dfc-3149-508c-9bda-38aa471d89b9",
+      "d52e231d-535c-5326-88d5-1f9b30146c45",
+      "f0377c3d-0323-5573-aaf7-418e21fbbddd",
+      "6420610f-9189-5dbe-ac8c-f102fab1c070",
+      "37efc662-1c0d-5ff8-866d-18b5a39a4de0",
+      "14f8a706-ff44-5813-bca4-684544a5eee8",
+      "b7ea0f40-3c89-5bbd-bd0a-e3e9d3774a90"
+    ],
+    "exercise_ids": [
+      "5aee4db1-2553-5ab8-843b-20631349d67e",
+      "e2d71f2e-1967-5af4-a458-4553e6cfad39",
+      "9f1d381f-eab3-5c1f-989e-077a90139cc7",
+      "db2954c3-7334-59f3-a49d-59c9d5e88685",
+      "6a75a79c-b7f9-55a6-802d-83d34ea4ddde",
+      "d598ebf0-ac15-5b85-9629-fa3330d3ce9d",
+      "6cae60b1-01df-521b-9277-437a2a170f54",
+      "8fa196a3-8757-5fc2-9d9a-e5e57b510a67"
+    ]
+  },
+  {
+    "id": "20b06867-10bf-59cd-bf0f-9bc37cc5b8b7",
+    "canonical_key": "lesson-n5c-11",
+    "title": "なくてはいけません e なくてもいいです",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "fe32e69c-4f7a-527c-aa14-c4f7ee4cd59c"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "N5_COMPLEMENT",
+    "sequence": 11,
+    "learning_objectives_pt": [
+      "Dizer o que tem que fazer.",
+      "Dizer o que não precisa fazer."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "bab550ae-aa9f-5862-8ca4-3c28ef4909ae",
+      "db5dfe2e-6d8e-51a3-9c1a-02af668f7d16",
+      "5ed8e5e9-7be1-5985-96ff-489470623f50",
+      "3240622a-91e7-5743-803d-bfe4703b0188",
+      "62a44313-5420-54da-b44c-4ec20c23778c"
+    ],
+    "exercise_ids": [
+      "07cb5be6-c91f-503b-9775-8312b7a5afb0",
+      "38feb433-5f69-5659-856f-496cf1e42d1b",
+      "ee038a95-4bf1-59f3-a6da-687497e7bb01",
+      "342545ab-293d-59a3-9dac-da7d0b04d4bd",
+      "7c086f45-e0b0-50b8-8df5-937d985f52fc",
+      "fdc44c98-70d8-5f23-b748-289a7d74c63d",
+      "f4b8b95b-b959-53e8-8b26-bf1a6c5b9a73",
+      "ba65bcf0-efd9-571c-947e-e7f9a9b151d7"
+    ]
+  },
+  {
+    "id": "93b276f1-2593-5663-a35b-e9422a950f38",
+    "canonical_key": "lesson-n5c-12",
+    "title": "ませんか, ましょう e ましょうか",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "20b06867-10bf-59cd-bf0f-9bc37cc5b8b7"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "N5_COMPLEMENT",
+    "sequence": 12,
+    "learning_objectives_pt": [
+      "Convidar com ませんか.",
+      "Aceitar com ましょう.",
+      "Oferecer ajuda com ましょうか."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "591d1f49-daec-50ef-b071-36fb004c98f8",
+      "b8a11cdb-3a59-503d-ab01-07c5ec83d9cb",
+      "6475f254-0731-5391-b8ed-dc3bd0f10f1b",
+      "2b5753f7-8279-58fc-ae67-7543099300df"
+    ],
+    "exercise_ids": [
+      "64c2892b-38b6-509f-8103-b8d00dd55b2e",
+      "52c0f327-7adb-5347-befc-a3ea32c1de21",
+      "6ebfc1f0-f354-59ce-9127-827bd012b358",
+      "a509685a-873c-5cea-b44b-71652f8e5604",
+      "1f36d818-a86a-50c5-9829-2b6a38c523d7",
+      "eee637e6-0219-5021-9b78-bbac05001844",
+      "a099ccd6-38bd-5127-ba9e-de702461aaba",
+      "9ba5ce05-fe64-50b9-a778-57c166751015"
+    ]
+  },
+  {
+    "id": "665b3ad1-d289-5258-93f4-78ae81384267",
+    "canonical_key": "lesson-n5c-13",
+    "title": "まえに, あとで e てから",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "22c1b47b-e43d-5953-bbfc-4dbe1ac3f7a3"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "N5_COMPLEMENT",
+    "sequence": 13,
+    "learning_objectives_pt": [
+      "Ordenar ações com まえに, あとで e てから."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "4265efd5-ccd1-5668-99f5-6eafdd2cf171",
+      "74762837-9bf0-5847-a259-5beb932cbb45",
+      "c97785dc-1313-52b9-bef6-b00cf1080eaf",
+      "b4e54904-7446-5c5d-93e7-99f32bda2b1e"
+    ],
+    "exercise_ids": [
+      "4ae31678-5a69-5e00-8ad3-51790f1635ae",
+      "65ded00f-cb1b-55fe-b3c0-a7104e326a0f",
+      "84167a2f-16c3-53c8-9c94-486b172bcd74",
+      "3513646e-d9c6-543e-9a9e-13a800f75e4f",
+      "cff953eb-6815-5bcb-9cab-639f543daa5b",
+      "aa277b4d-37b2-5c53-8d37-5b38d3b7eb94",
+      "65e266bc-057a-542d-b99f-9b7564b73eb9",
+      "e8b42f44-5067-5391-a882-0c525eda089d",
+      "8571bb92-e173-56d3-9ef3-8f8937df6ad9"
+    ]
+  },
+  {
+    "id": "9ab22ba2-d36c-5918-9b26-d4b26da13aad",
+    "canonical_key": "lesson-n5c-14",
+    "title": "もう e まだ",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "665b3ad1-d289-5258-93f4-78ae81384267"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "N5_COMPLEMENT",
+    "sequence": 14,
+    "learning_objectives_pt": [
+      "Dizer o que já fez com もう.",
+      "Dizer o que ainda não fez com まだ…ていません."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "89c22048-8d7c-593a-a475-4f78c4f29ec4",
+      "2fe6c77d-5944-5340-b2d2-37d09197b158",
+      "bb75d25b-2798-5fc4-b234-efe4ddc0f9e8"
+    ],
+    "exercise_ids": [
+      "77587b60-c84b-54a1-9056-fcc7002a75c3",
+      "018ebe9a-1b64-5c3e-96bc-e9496a72716d",
+      "587bf33b-7b01-593a-9bed-08d19aa0ddf8",
+      "2bcc3fe1-237f-54d6-9938-d2716dccb73c",
+      "fb90a7c9-bbce-5bcd-b7fb-51cf5b359070",
+      "5182eb33-9d26-5379-99f2-fe1292eba695",
+      "eac20fd2-467d-53dc-b06b-caa2714de20a"
+    ]
+  },
+  {
+    "id": "fc52dcb4-3800-5741-bce5-f407f8b14fb1",
+    "canonical_key": "lesson-n5c-15",
+    "title": "でしょう",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "9ab22ba2-d36c-5918-9b26-d4b26da13aad"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "N5_COMPLEMENT",
+    "sequence": 15,
+    "learning_objectives_pt": [
+      "Fazer suposições com でしょう.",
+      "Entender a previsão do tempo."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "a5aee8d6-02f2-5990-9ab1-97a2601ab065",
+      "77f57d67-e15a-52ad-9da0-7fc1a26a8aa3",
+      "b582b1e9-2670-595b-a154-0d760aefa9b7",
+      "2b1906f1-5b5a-5f9f-a561-fe677dced556",
+      "944e8a70-555a-5812-bbfb-f184b595b7d2"
+    ],
+    "exercise_ids": [
+      "bee61d2d-f9bf-5879-ac87-ffcf4f1ad070",
+      "a850e687-f5cf-5be0-b4e7-61852eb0f73d",
+      "534350dd-f4f4-53af-9a1f-5869895d3803",
+      "8174d3f6-8564-5a7e-8290-aa9768385026",
+      "f2723e28-001b-5657-af12-076b77c3aaa3",
+      "bf9c625c-219d-5fe9-9a8e-8073668d929b",
+      "077c8afe-0fea-55ca-a2c6-09efb405d901"
+    ]
+  },
+  {
+    "id": "00ae1118-e324-5d31-ae95-c6193de3a269",
+    "canonical_key": "lesson-n5c-16",
+    "title": "より, いちばん, どちら e じょうず",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "fc52dcb4-3800-5741-bce5-f407f8b14fb1"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "N5_COMPLEMENT",
+    "sequence": 16,
+    "learning_objectives_pt": [
+      "Comparar dois itens com どちら.",
+      "Dizer o mais com いちばん.",
+      "Dizer em que alguém é bom com じょうず / へた."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "ca90a3f6-2f40-5bdb-a94b-0d86828241e8",
+      "f44110d7-089a-59d7-b4f9-d1b13aa09d13",
+      "0d3ddc98-60fc-5497-996a-25d136e2c31c",
+      "c253f826-b2b0-5bd4-a35f-4fd214deb73d",
+      "cf00676a-d2ac-54d0-9d9f-cb4eff6e1322",
+      "a8c53d9b-a8d2-5667-99e8-16d91b23ae08",
+      "694bf4ae-0f0e-5095-ba94-210907f5c590",
+      "80cc756e-2d5a-5a6f-8125-5a88cf4e73b7",
+      "7bdeb27b-8037-5bcf-a25e-5271f4f368d7",
+      "661910d1-30a9-5bd0-9262-c1c1a111bdf3",
+      "4dda550d-b119-56b3-a4ba-76aad7bb6de5",
+      "ab2bd23c-4b8e-55b1-8029-0b900db41873",
+      "144a103c-0d63-5cdc-8384-a60daa969650",
+      "1bbca1dd-03d7-5013-a92c-8c3927d7ee9a",
+      "d06506e6-3b9d-5ad0-8c98-e15116dd180c",
+      "12a72597-5a6b-5c26-987e-ace77ef72292"
+    ],
+    "exercise_ids": [
+      "69de5a8d-5b4a-576c-acec-4625fb6abb21",
+      "2aadf40a-c473-586d-a56e-e932dfe9f109",
+      "832114ee-4816-5fb9-8e21-919a275602f5",
+      "625b243d-2938-5505-8ef1-70cfd0f255ab",
+      "d10af920-994c-5e65-b966-a424eb04a2b2",
+      "90bcde20-f377-58c7-bbbb-5f9390e4c154",
+      "fe35c4e3-c40f-5e55-a25a-f07e8bf2f3eb",
+      "9f887365-3b27-584b-a02d-0d7787fcd8a3"
+    ]
+  }
+]

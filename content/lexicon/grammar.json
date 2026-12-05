@@ -3079,5 +3079,1016 @@
         ]
       }
     ]
+  },
+  {
+    "id": "eb310467-dbc8-5b34-9c72-00b8ba29a2f7",
+    "canonical_key": "grammar-kosoado",
+    "title": "これ, それ, あれ, どれ · この, その, あの · ここ, そこ, あそこ",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "こ- perto de quem fala; そ- perto de quem ouve; あ- longe dos dois; ど- pergunta. これ/それ/あれ/どれ ficam sozinhos; この/その/あの/どの + substantivo; ここ/そこ/あそこ/どこ = lugar.",
+    "meaning_pt": "São as palavras de apontar: isto, isso, aquilo, qual; este livro; aqui, aí, ali.",
+    "usage_conditions": "これは本です (isto é um livro) × この本はたかいです (este livro é caro). Pergunta de lugar: トイレはどこですか.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "これ (sozinho) × この (+ substantivo): このはたかい está errado.",
+      "それ = perto de você; あれ = longe de nós dois."
+    ],
+    "common_errors": [
+      "この は本です: この precisa de um substantivo depois.",
+      "Usar あれ para algo na mão de quem ouve: use それ."
+    ],
+    "examples": [
+      {
+        "id": "f711fcd6-7825-50e9-8977-9cdf50ab2461",
+        "ja": "これはわたしのかばんです。",
+        "reading_kana": "これはわたしのかばんです。",
+        "pt": "Isto é a minha bolsa.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "960537d0-9e07-5be1-91a5-37aab602c98b",
+        "ja": "あの人はだれですか。",
+        "reading_kana": "あのひとはだれですか。",
+        "pt": "Quem é aquela pessoa?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "bb14495a-54e3-545c-8a19-8b7506220f4f",
+        "ja": "トイレはあそこです。",
+        "reading_kana": "トイレはあそこです。",
+        "pt": "O banheiro é ali.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1534c86e-1b65-5650-b71c-0c60961dba99",
+    "canonical_key": "grammar-question-words",
+    "title": "Palavras de pergunta: なに, だれ, どこ, いつ, どう, いくら, どうして",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "A palavra de pergunta entra no lugar da resposta e a frase termina em か: どこに行きますか → こうえんに行きます.",
+    "meaning_pt": "なに (o quê), だれ (quem), どこ (onde), いつ (quando), どう (como), どんな (que tipo de), いくら (quanto custa), どうして / なぜ (por quê).",
+    "usage_conditions": "Com palavra de pergunta, não use は depois dela: だれが来ましたか (não だれは). いつ não leva に.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "なに × なん: なんですか, なにをしますか.",
+      "どう (como está?) × どんな (que tipo de + substantivo)."
+    ],
+    "common_errors": [
+      "いつに行きますか: いつ não leva に.",
+      "だれは来ましたか: depois da palavra de pergunta use が."
+    ],
+    "examples": [
+      {
+        "id": "3e114a22-8f0b-53a8-80a9-632a91869c1c",
+        "ja": "いつ日本に行きますか。",
+        "reading_kana": "いつにほんにいきますか。",
+        "pt": "Quando você vai ao Japão?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "291ed8a4-3c0b-5330-9e56-96db1c461405",
+        "ja": "このかばんはいくらですか。",
+        "reading_kana": "このかばんはいくらですか。",
+        "pt": "Quanto custa esta bolsa?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "230ad32d-f9a5-5c26-9ee4-4aa5e7875851",
+        "ja": "日本ごのべんきょうはどうですか。",
+        "reading_kana": "にほんごのべんきょうはどうですか。",
+        "pt": "Como está o estudo de japonês?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d61b61aa-be49-5c77-b0c7-e1406cf9ec62",
+    "canonical_key": "grammar-noun-past-neg",
+    "title": "Substantivo no negativo e no passado",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[substantivo] です → じゃありません (negativo) · でした (passado) · じゃありませんでした (passado negativo). Também: ではありません.",
+    "meaning_pt": "É o です conjugado: \"não é\", \"era\", \"não era\". O mesmo vale para adjetivos な (しずかでした).",
+    "usage_conditions": "じゃ é a forma falada de では; as duas estão certas. Forma curta: じゃない, だった, じゃなかった.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "Adjetivo い muda sozinho (たかかったです); substantivo e adjetivo な mudam o です (やすみでした)."
+    ],
+    "common_errors": [
+      "やすみかったです: substantivo não usa かった.",
+      "がくせいじゃないでした: o passado negativo é じゃありませんでした."
+    ],
+    "examples": [
+      {
+        "id": "7d90a385-2d77-5116-93a0-13ec140710a7",
+        "ja": "きのうはやすみでした。",
+        "reading_kana": "きのうはやすみでした。",
+        "pt": "Ontem foi folga.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "7ae12b4d-70bc-563c-af1b-e727bda1b81f",
+        "ja": "わたしは先生じゃありません。",
+        "reading_kana": "わたしはせんせいじゃありません。",
+        "pt": "Eu não sou professor.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "d8086b12-451a-5d56-acda-9c790170d39d",
+        "ja": "きのうはいいてんきじゃありませんでした。",
+        "reading_kana": "きのうはいいてんきじゃありませんでした。",
+        "pt": "Ontem o tempo não estava bom.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a00e4c61-1f31-5963-92fb-2b9a40a0a49c",
+    "canonical_key": "grammar-na-adjectives",
+    "title": "Adjetivos な",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[adjetivo な] です (しずかです) · な + substantivo (しずかなまち) · じゃありません / でした / じゃありませんでした.",
+    "meaning_pt": "Adjetivos な se conjugam como substantivos e ganham な antes de um substantivo.",
+    "usage_conditions": "すき, きらい, じょうず e へた levam が: すしがすきです. きれい e きらい terminam em い, mas são な.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "たかい本 (adjetivo い: direto) × しずかなまち (adjetivo な: com な).",
+      "たかくないです × しずかじゃないです."
+    ],
+    "common_errors": [
+      "しずかいです / しずかくないです: adjetivo な não muda como い.",
+      "しずかまち: falta o な."
+    ],
+    "examples": [
+      {
+        "id": "3216e268-5272-5dc0-a488-4b6eb0a1f8a7",
+        "ja": "このまちはしずかです。",
+        "reading_kana": "このまちはしずかです。",
+        "pt": "Esta cidade é tranquila.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "b1642ae3-5dea-5e91-b7a7-3f114ec1fd76",
+        "ja": "しんせつな人ですね。",
+        "reading_kana": "しんせつなひとですね。",
+        "pt": "É uma pessoa gentil, né.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "c3ef627e-884d-58d4-9ac1-129bd920b560",
+        "ja": "きのうはひまじゃありませんでした。",
+        "reading_kana": "きのうはひまじゃありませんでした。",
+        "pt": "Ontem eu não estava livre.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1a2be8d2-e9d8-554d-a5de-cf3bbed2b197",
+    "canonical_key": "grammar-numbers-time",
+    "title": "Números, preços, horas e datas",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Números: いち, に, さん, よん, ご, ろく, なな, はち, きゅう, じゅう; ひゃく (100), せん (1000), まん (10 000). Preço: 〜えん. Horas: 〜じ〜ふん (3じ15ふん), はん (e meia). Datas: 〜がつ〜にち, 〜ようび.",
+    "meaning_pt": "Algumas leituras mudam: 4じ = よじ, 7じ = しちじ, 9じ = くじ; 300 = さんびゃく; 3000 = さんぜん; 10ふん = じゅっぷん.",
+    "usage_conditions": "Horário exato leva に: 7じにおきます. Dias da semana também: げつようびに行きます.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "よじ (4 horas) × よんじゅう (40).",
+      "しがつ (abril) × しちがつ (julho)."
+    ],
+    "common_errors": [
+      "よんじ: 4 horas é よじ.",
+      "さんひゃく: 300 é さんびゃく."
+    ],
+    "examples": [
+      {
+        "id": "d4593cf3-a91f-5419-ac09-d973c3b9fec7",
+        "ja": "このパンは300えんです。",
+        "reading_kana": "このパンはさんびゃくえんです。",
+        "pt": "Este pão custa 300 ienes.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "d091cae6-e14e-5e12-ae2f-c0b3461a02ab",
+        "ja": "いまは3じはんです。",
+        "reading_kana": "いまはさんじはんです。",
+        "pt": "Agora são três e meia.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "080d2e32-4dd5-5050-84fa-faa3b27b6627",
+        "ja": "たんじょうびは4がつ10かです。",
+        "reading_kana": "たんじょうびはしがつとおかです。",
+        "pt": "O aniversário é dia 10 de abril.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ceb3ec8b-faeb-5c08-b33e-22f9a0b9ad3c",
+    "canonical_key": "grammar-ga-mo-he-ya",
+    "title": "Partículas が, も, へ e や",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "が: sujeito novo ou destacado (だれが来ましたか). も: \"também\" (no lugar de は/が/を). へ: direção (日本へ行きます, lê-se \"e\"). や: lista incompleta (りんごやバナナ).",
+    "meaning_pt": "も substitui は, が e を: わたしも行きます. Com outras partículas, fica depois: 日本にも行きます.",
+    "usage_conditions": "へ e に servem para destino; へ destaca a direção. や costuma terminar com など: りんごやバナナなど.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "りんごとバナナ (só essas duas) × りんごやバナナ (essas e outras).",
+      "わたしはも: も já substitui は."
+    ],
+    "common_errors": [
+      "わたしはも行きます: use só わたしも.",
+      "へ lido como \"he\": como partícula, lê-se \"e\"."
+    ],
+    "examples": [
+      {
+        "id": "2ff6ae67-d546-5486-b734-9ef259b235a8",
+        "ja": "わたしもすしがすきです。",
+        "reading_kana": "わたしもすしがすきです。",
+        "pt": "Eu também gosto de sushi.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "d42b7964-d88d-51ee-95a9-e1538d3534b6",
+        "ja": "らいねん日本へ行きます。",
+        "reading_kana": "らいねんにほんへいきます。",
+        "pt": "Ano que vem vou para o Japão.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "358f8831-c3a3-5a4b-bfc0-53063ea145ed",
+        "ja": "スーパーでりんごやバナナをかいました。",
+        "reading_kana": "スーパーでりんごやバナナをかいました。",
+        "pt": "No supermercado comprei maçã, banana e outras coisas.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6bbf2400-76cd-5b64-b18a-319027d80eed",
+    "canonical_key": "grammar-kara-made-ne-yo",
+    "title": "から〜まで, ね e よ",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[início] から [fim] まで: 9じから5じまで. ね no fim: busca concordância (\"né?\"). よ no fim: informa algo que o outro não sabe.",
+    "meaning_pt": "から〜まで marca o intervalo de tempo ou lugar. ね e よ dão o tom da conversa.",
+    "usage_conditions": "から e まで também funcionam sozinhos: 9じから (a partir das 9). Não exagere no よ com superiores: pode soar insistente.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "いいてんきですね (concordo, né?) × あしたはテストですよ (te informo: amanhã tem prova)."
+    ],
+    "common_errors": [
+      "Usar ね para dar uma notícia que o outro não sabe: use よ."
+    ],
+    "examples": [
+      {
+        "id": "4c88e13b-f7cd-562e-bfdd-cdd9322d09cf",
+        "ja": "しごとは9じから5じまでです。",
+        "reading_kana": "しごとはくじからごじまでです。",
+        "pt": "O trabalho é das 9 às 5.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "90687d00-469b-5be8-afd6-b38805023b21",
+        "ja": "きょうはさむいですね。",
+        "reading_kana": "きょうはさむいですね。",
+        "pt": "Hoje está frio, né.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "bb416901-e127-5241-a972-433076ac5560",
+        "ja": "あのレストランはおいしいですよ。",
+        "reading_kana": "あのレストランはおいしいですよ。",
+        "pt": "Aquele restaurante é gostoso, viu.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "243144cc-6b8d-5ed3-82f1-51a82ccd294f",
+    "canonical_key": "grammar-te-kudasai",
+    "title": "Pedidos: てください e ないでください",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[forma て] ください (faça, por favor) · [forma ない] でください (não faça, por favor).",
+    "meaning_pt": "Pedido educado: まってください = espere, por favor. Proibição gentil: すわないでください = não fume, por favor.",
+    "usage_conditions": "Para pedidos ainda mais suaves: てくださいませんか (vem depois). Com objetos: まどをあけてください.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "見てください (veja) × 見ないでください (não veja)."
+    ],
+    "common_errors": [
+      "見ますください: use a forma て.",
+      "見なくてください: o negativo é ないでください."
+    ],
+    "examples": [
+      {
+        "id": "8a4f7fb1-d34e-536a-88c8-c57c9f702094",
+        "ja": "ちょっとまってください。",
+        "reading_kana": "ちょっとまってください。",
+        "pt": "Espere um pouco, por favor.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "14129836-f4f5-5b9e-83f0-f34937587468",
+        "ja": "まどをあけてください。",
+        "reading_kana": "まどをあけてください。",
+        "pt": "Abra a janela, por favor.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "2a0c5312-e81c-5b48-b0b1-2a3e46570cfd",
+        "ja": "ここでしゃしんをとらないでください。",
+        "reading_kana": "ここでしゃしんをとらないでください。",
+        "pt": "Não tire fotos aqui, por favor.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d3b89dfc-3149-508c-9bda-38aa471d89b9",
+    "canonical_key": "grammar-te-mo-ii",
+    "title": "Permissão e proibição: てもいいです, てはいけません",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[forma て] もいいです (pode fazer) · [forma て] はいけません (não pode fazer). Pergunta: てもいいですか.",
+    "meaning_pt": "Pedir permissão: すわってもいいですか (posso sentar?). Proibir: ここでたばこをすってはいけません.",
+    "usage_conditions": "Resposta educada: はい、どうぞ / すみません、ちょっと…. てはいけません soa como regra; para pedir, prefira ないでください.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "しゃしんをとってもいいです (pode) × しゃしんをとってはいけません (não pode)."
+    ],
+    "common_errors": [
+      "とってもいけません: a proibição usa は: とってはいけません.",
+      "とるもいいです: use a forma て."
+    ],
+    "examples": [
+      {
+        "id": "cb12f12b-b089-5f48-ba6a-7d76b2311b55",
+        "ja": "ここにすわってもいいですか。",
+        "reading_kana": "ここにすわってもいいですか。",
+        "pt": "Posso sentar aqui?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "12cacf7d-5ff3-55ed-ad4b-08a2bb324e5c",
+        "ja": "しゃしんをとってもいいです。",
+        "reading_kana": "しゃしんをとってもいいです。",
+        "pt": "Pode tirar fotos.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "e32210e7-01a2-59a9-875e-97eed44f26ab",
+        "ja": "としょかんではなしてはいけません。",
+        "reading_kana": "としょかんではなしてはいけません。",
+        "pt": "Não pode conversar na biblioteca.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "db5dfe2e-6d8e-51a3-9c1a-02af668f7d16",
+    "canonical_key": "grammar-nakute-wa",
+    "title": "Obrigação: なくてはいけません e なくてもいいです",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[forma ない sem い] くてはいけません (tenho que) · くてもいいです (não precisa). 行かない → 行かなくてはいけません / 行かなくてもいいです.",
+    "meaning_pt": "\"Tenho que ir\" e \"não preciso ir\". Na fala, なくてはいけません vira なくちゃ.",
+    "usage_conditions": "Também existe なければなりません, mais formal. なくてもいいです é o contrário de なくてはいけません.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "くすりをのまなくてはいけません (tenho que tomar) × のまなくてもいいです (não precisa tomar).",
+      "ひつようがあります (topico 29) tem sentido parecido, mais formal."
+    ],
+    "common_errors": [
+      "行かないくてはいけません: tire o い de ない: 行かなくて.",
+      "のむなくては: parta da forma ない (のまない)."
+    ],
+    "examples": [
+      {
+        "id": "7643c209-d0f0-5761-9b73-b901a425d6e0",
+        "ja": "あしたははやくおきなくてはいけません。",
+        "reading_kana": "あしたははやくおきなくてはいけません。",
+        "pt": "Amanhã tenho que acordar cedo.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "dcb994ac-01f9-5030-9868-f84ae3e2e49d",
+        "ja": "くすりをのまなくてはいけません。",
+        "reading_kana": "くすりをのまなくてはいけません。",
+        "pt": "Tenho que tomar o remédio.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "e58f8693-4c8a-57a8-b94a-6942782890df",
+        "ja": "どようびはしごとしなくてもいいです。",
+        "reading_kana": "どようびはしごとしなくてもいいです。",
+        "pt": "No sábado não preciso trabalhar.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b8a11cdb-3a59-503d-ab01-07c5ec83d9cb",
+    "canonical_key": "grammar-masenka",
+    "title": "Convites e ofertas: ませんか, ましょう, ましょうか",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[radical] ませんか (não quer…? convite) · ましょう (vamos) · ましょうか (quer que eu…? / vamos?).",
+    "meaning_pt": "ませんか convida com delicadeza, deixando o outro escolher. ましょう aceita ou sugere. ましょうか oferece ajuda: もちましょうか (quer que eu carregue?).",
+    "usage_conditions": "Resposta a ませんか: ええ、いいですね / すみません、ちょっと…. ましょうか com pergunta de ajuda é muito comum em lojas e no trabalho.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "いっしょに行きませんか (convite) × 行きましょう (vamos!) × てつだいましょうか (quer que eu ajude?)."
+    ],
+    "common_errors": [
+      "行かないですか: para convidar, use 行きませんか."
+    ],
+    "examples": [
+      {
+        "id": "c04559c6-d3e5-5fed-8255-e260730cdf3a",
+        "ja": "いっしょにえいがを見ませんか。",
+        "reading_kana": "いっしょにえいがをみませんか。",
+        "pt": "Não quer ver um filme comigo?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "e68ba2db-676c-5975-810f-595fe4b4db83",
+        "ja": "ええ、見ましょう。",
+        "reading_kana": "ええ、みましょう。",
+        "pt": "Sim, vamos ver.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "87f10b5c-c850-5eea-847b-90b7dd054fad",
+        "ja": "てつだいましょうか。",
+        "reading_kana": "てつだいましょうか。",
+        "pt": "Quer que eu ajude?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "74762837-9bf0-5847-a259-5beb932cbb45",
+    "canonical_key": "grammar-mae-ato-tekara",
+    "title": "Antes e depois: まえに, あとで, てから",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[dicionário] まえに (antes de fazer) · [forma た] あとで (depois de fazer) · [forma て] から (depois de fazer, em sequência). Substantivo: ごはんのまえに, しごとのあとで.",
+    "meaning_pt": "Ordem das ações: ねるまえに本をよみます (leio antes de dormir); 食べたあとで (depois de comer); てをあらってから食べます (lavo as mãos e só então como).",
+    "usage_conditions": "まえに sempre com o dicionário, mesmo no passado: 食べるまえに、てをあらいました.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "食べるまえに (antes de comer) × 食べたあとで (depois de comer).",
+      "てから destaca a ordem: primeiro isto, depois aquilo."
+    ],
+    "common_errors": [
+      "食べたまえに: antes de まえに use o dicionário.",
+      "食べるあとで: antes de あとで use a forma た."
+    ],
+    "examples": [
+      {
+        "id": "ff420768-d1b3-5d3d-afbf-77035697c0cb",
+        "ja": "ねるまえに、本をよみます。",
+        "reading_kana": "ねるまえに、ほんをよみます。",
+        "pt": "Antes de dormir, leio um livro.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "062d2bc3-c27b-5a4d-a783-30381341252a",
+        "ja": "しごとのあとで、ジムに行きます。",
+        "reading_kana": "しごとのあとで、ジムにいきます。",
+        "pt": "Depois do trabalho, vou à academia.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "f1806b60-8629-517b-8468-b4ea38db3300",
+        "ja": "てをあらってから、食べます。",
+        "reading_kana": "てをあらってから、たべます。",
+        "pt": "Como depois de lavar as mãos.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2fe6c77d-5944-5340-b2d2-37d09197b158",
+    "canonical_key": "grammar-mou-mada",
+    "title": "もう e まだ",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "もう + passado: もう食べました (já comi). まだ + ていません: まだ食べていません (ainda não comi). まだ + afirmativo: まだ学生です (ainda sou estudante).",
+    "meaning_pt": "もう = já; まだ = ainda. Pergunta: もう食べましたか → いいえ、まだです.",
+    "usage_conditions": "\"Ainda não fiz\" usa ていません, não ませんでした: まだ見ていません.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "見ませんでした (não vi: fato no passado) × まだ見ていません (ainda não vi: pode ver depois)."
+    ],
+    "common_errors": [
+      "まだ食べませんでした: use まだ食べていません."
+    ],
+    "examples": [
+      {
+        "id": "1eee172a-a9ab-5f65-9f59-2b9bb4788c3a",
+        "ja": "もうしゅくだいをしました。",
+        "reading_kana": "もうしゅくだいをしました。",
+        "pt": "Já fiz a lição de casa.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "b1517256-6140-5e8b-83c5-03e4df490e71",
+        "ja": "まだひるごはんを食べていません。",
+        "reading_kana": "まだひるごはんをたべていません。",
+        "pt": "Ainda não almocei.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "e4bc21ed-d4ee-5d27-a1be-b14630682c0b",
+        "ja": "もうえいがを見ましたか。いいえ、まだです。",
+        "reading_kana": "もうえいがをみましたか。いいえ、まだです。",
+        "pt": "Já viu o filme? Não, ainda não.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "77f57d67-e15a-52ad-9da0-7fc1a26a8aa3",
+    "canonical_key": "grammar-deshou",
+    "title": "Provavelmente: でしょう",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[forma curta] でしょう. Substantivo e adjetivo な sem だ: あめでしょう, しずかでしょう. Adjetivo い: さむいでしょう. Verbo: ふるでしょう.",
+    "meaning_pt": "Suposição: \"provavelmente\". É muito usado na previsão do tempo. Com tom de pergunta (でしょう？) pede confirmação.",
+    "usage_conditions": "Combina com たぶん: たぶんあしたはあめでしょう. Forma curta casual: だろう.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "あめです (é chuva: certeza) × あめでしょう (provavelmente chuva).",
+      "とおもいます (opinião pessoal) × でしょう (suposição mais neutra)."
+    ],
+    "common_errors": [
+      "あめだでしょう: tire o だ antes de でしょう.",
+      "ふりますでしょう: use a forma curta (ふる)."
+    ],
+    "examples": [
+      {
+        "id": "24706b5e-13b8-53c0-8607-78ca49042395",
+        "ja": "あしたはあめでしょう。",
+        "reading_kana": "あしたはあめでしょう。",
+        "pt": "Amanhã provavelmente vai chover.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "24eb402b-9d05-5cdf-b099-41f55296b9a0",
+        "ja": "たぶんたなかさんも来るでしょう。",
+        "reading_kana": "たぶんたなかさんもくるでしょう。",
+        "pt": "Provavelmente o Tanaka também vem.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "b89dfc33-0c50-5bbd-b8ce-56b7b74dd657",
+        "ja": "とうきょうはさむいでしょう。",
+        "reading_kana": "とうきょうはさむいでしょう。",
+        "pt": "Tóquio deve estar frio.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f44110d7-089a-59d7-b4f9-d1b13aa09d13",
+    "canonical_key": "grammar-ichiban-dochira",
+    "title": "Escolher: どちら, いちばん e じょうず",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "A と B と、どちらが [adjetivo] ですか → A のほうが… · [grupo] の中で、なに/どこ/だれ がいちばん [adjetivo] ですか → X がいちばん…です. [pessoa] は [coisa] がじょうずです.",
+    "meaning_pt": "どちら compara dois. いちばん é \"o mais\" num grupo. じょうず / へた dizem se alguém é bom ou ruim em algo.",
+    "usage_conditions": "Grupo: くだものの中で (entre as frutas). Para si mesmo, prefira とくい no lugar de じょうず.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "どちら (de dois) × どれ (de três ou mais) + いちばん.",
+      "たなかさんはうたがじょうずです: o que ele faz bem leva が."
+    ],
+    "common_errors": [
+      "どれがいちばん…: para dois itens use どちら.",
+      "うたをじょうずです: com じょうず use が."
+    ],
+    "examples": [
+      {
+        "id": "e5c4c69d-a7b3-5926-b474-42f1eadf45ea",
+        "ja": "すしとラーメンと、どちらがすきですか。",
+        "reading_kana": "すしとラーメンと、どちらがすきですか。",
+        "pt": "Do que você gosta mais, sushi ou lámen?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "68f95ab6-64ba-5d84-96b4-5d2e8900f7c7",
+        "ja": "くだものの中で、りんごがいちばんすきです。",
+        "reading_kana": "くだもののなかで、りんごがいちばんすきです。",
+        "pt": "Entre as frutas, gosto mais de maçã.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "008a21ea-e415-525e-aef4-5113490ccc1c",
+        "ja": "マリアさんはギターがじょうずです。",
+        "reading_kana": "マリアさんはギターがじょうずです。",
+        "pt": "A Maria toca bem violão.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
   }
 ]

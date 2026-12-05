@@ -7,6 +7,7 @@ import { GRAMMAR_M2A, WORDS_M2A } from './lexicon-m2a.ts';
 import { GRAMMAR_M2B, WORDS_M2B } from './lexicon-m2b.ts';
 import { GRAMMAR_M3, WORDS_M3 } from './lexicon-m3.ts';
 import { GRAMMAR_M4, WORDS_M4 } from './lexicon-m4.ts';
+import { GRAMMAR_N5C, WORDS_N5C } from './lexicon-n5c.ts';
 
 const SOURCES = [SRC.michi, SRC.nihongoEasy];
 
@@ -65,6 +66,7 @@ export const WORDS: W[] = [
   ...WORDS_M2B,
   ...WORDS_M3,
   ...WORDS_M4,
+  ...WORDS_N5C,
   { key: 'imasu', w: 'います', r: 'います', pt: ['há, está (pessoas e animais)'], pos: 'VERB', verb: 'ICHIDAN', note: 'Forma de dicionário: いる. Para seres vivos que se mexem.' },
 ];
 
@@ -94,9 +96,11 @@ const KANJI_DATA: K[] = [
   { c: '一', pt: ['um'], on: ['イチ'], kun: ['ひと(つ)'], strokes: 1, words: [['hitotsu', 'KUN'], ['hitori', 'SPECIAL']] },
   { c: '二', pt: ['dois'], on: ['ニ'], kun: ['ふた(つ)'], strokes: 2, words: [['futatsu', 'KUN'], ['futari', 'SPECIAL']] },
   { c: '三', pt: ['três'], on: ['サン'], kun: ['みっ(つ)'], strokes: 3, words: [['mittsu', 'KUN'], ['sannin', 'ON']] },
+  { c: '十', pt: ['dez'], on: ['ジュウ'], kun: ['とお'], strokes: 2, words: [['juu', 'ON']] },
+  { c: '円', pt: ['iene', 'círculo'], on: ['エン'], kun: ['まる(い)'], strokes: 4, words: [['en', 'ON']] },
   { c: '大', pt: ['grande'], on: ['ダイ', 'タイ'], kun: ['おお(きい)'], strokes: 3, words: [['daigaku', 'ON']] },
 ];
-const KANJI_SLUG: Record<string, string> = { 日: 'nichi', 本: 'hon', 人: 'hito', 学: 'gaku', 生: 'sei', 先: 'sen', 上: 'ue', 下: 'shita', 中: 'naka', 山: 'yama', 食: 'shoku', 見: 'miru', 行: 'iku', 花: 'hana', 大: 'dai', 来: 'kuru', 言: 'iu', 出: 'deru', 一: 'ichi', 二: 'ni', 三: 'san' };
+const KANJI_SLUG: Record<string, string> = { 日: 'nichi', 本: 'hon', 人: 'hito', 学: 'gaku', 生: 'sei', 先: 'sen', 上: 'ue', 下: 'shita', 中: 'naka', 山: 'yama', 食: 'shoku', 見: 'miru', 行: 'iku', 花: 'hana', 大: 'dai', 来: 'kuru', 言: 'iu', 出: 'deru', 一: 'ichi', 二: 'ni', 三: 'san', 十: 'juu', 円: 'en' };
 export const kanjiKey = (c: string) => 'kanji-' + KANJI_SLUG[c]!;
 export const kanjiId = (c: string) => uid(kanjiKey(c));
 
@@ -223,5 +227,6 @@ export const GRAMMAR: GrammarPoint[] = [
   ...GRAMMAR_M2B.map(([key, title, p]) => g(key, title, p)),
   ...GRAMMAR_M3.map(([key, title, p]) => g(key, title, p)),
   ...GRAMMAR_M4.map(([key, title, p]) => g(key, title, p)),
+  ...GRAMMAR_N5C.map(([key, title, p]) => g(key, title, p)),
 ];
 export const grammarId = (k: string) => uid('grammar-' + k);

@@ -1,0 +1,502 @@
+[
+  {
+    "id": "b3ad6a6f-9a44-59f1-bcc8-d31da006aee8",
+    "canonical_key": "exam-n5c-bloco-1",
+    "title": "Revisão do bloco 1: lições 1 a 6",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "b5ce81e8-7794-5c48-b46d-231e43ae124f",
+      "caadb131-4acb-554d-8b8d-e93c1cee8c99"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXAM",
+    "exam_kind": "BLOCK_REVIEW",
+    "module_code": "N5_COMPLEMENT",
+    "internal_pass_threshold": 0.7,
+    "sections": [
+      {
+        "section_id": "gramatica",
+        "section_kind": "GRAMMAR_READING",
+        "title_pt": "Gramática",
+        "time_limit_minutes": 8,
+        "exercise_ids": [
+          "887af53c-e369-5e0f-9f35-fb2caa8fa158",
+          "3e0a60ef-349d-56a5-8e94-2ae6648940ef",
+          "f9d9931c-1e0f-5570-b2f6-18d50bceee87",
+          "d51db4cc-35c0-5a57-9403-a972b03d0814",
+          "98e7b316-f67f-5653-8f34-7d9481398129",
+          "868dc915-4966-528e-b73b-05c41b97cf84",
+          "9ad49879-a50c-53de-b763-a86791a0854c",
+          "c8e5742d-f6e2-54c6-b6d9-5dfc836bdcf8",
+          "8e01b631-2e6f-51b8-9bb2-77a54ed0b09b"
+        ],
+        "reported_separately": false
+      },
+      {
+        "section_id": "escrita",
+        "section_kind": "PRODUCTION",
+        "title_pt": "Escrita e leitura",
+        "time_limit_minutes": 12,
+        "exercise_ids": [
+          "2264e2db-0334-5e1c-8b25-6d6d7492a14f",
+          "da9fabe0-b732-5424-a825-d73327c5b1c0",
+          "0a7860e2-2da0-5dfd-96c6-7185aa36c836",
+          "5dbc8dcb-ffb9-5e76-a319-05451e5ab2a7",
+          "66bbb4a1-9ecc-5743-94be-50adc81bb307",
+          "7e6ec335-b7b5-5819-b818-5c510aa1367a",
+          "19093863-9515-5cdb-8b42-78c14325a83e"
+        ],
+        "reported_separately": false
+      }
+    ],
+    "official_score_disclaimer_pt": "Revisão interna do Michi. O mínimo de 70% por seção é uma regra do curso, não uma nota do JLPT."
+  },
+  {
+    "id": "22c1b47b-e43d-5953-bbfc-4dbe1ac3f7a3",
+    "canonical_key": "exam-n5c-bloco-2",
+    "title": "Revisão do bloco 2: lições 7 a 12",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "93b276f1-2593-5663-a35b-e9422a950f38"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXAM",
+    "exam_kind": "BLOCK_REVIEW",
+    "module_code": "N5_COMPLEMENT",
+    "internal_pass_threshold": 0.7,
+    "sections": [
+      {
+        "section_id": "gramatica",
+        "section_kind": "GRAMMAR_READING",
+        "title_pt": "Gramática",
+        "time_limit_minutes": 8,
+        "exercise_ids": [
+          "fb9dcdcb-b570-5d4d-bb45-f8b8b3059b81",
+          "6bb49331-aa56-5c77-b932-68552fc566ea",
+          "80730254-0689-5945-9b77-305c4187d86c",
+          "45891fe3-8607-514d-9681-6be88a40b231",
+          "7d1b29f9-3b3c-5b11-82e5-a7ddb5cbaae2",
+          "b0e2479b-5ddd-58f0-8e4f-20e7bd5e8565",
+          "da9015cb-1aab-58b1-957d-b1be39ee3726",
+          "7eb6c42d-374f-51f0-9946-6dc6fd8d93dc",
+          "4b126302-5535-594d-aa18-6bfa0937dd6b"
+        ],
+        "reported_separately": false
+      },
+      {
+        "section_id": "escrita",
+        "section_kind": "PRODUCTION",
+        "title_pt": "Escrita e leitura",
+        "time_limit_minutes": 12,
+        "exercise_ids": [
+          "1a4d8180-3d14-5db5-8b19-e76f297d53ad",
+          "c6454de6-7f30-506d-ab15-88bc00d1d2e5",
+          "1a3ecf03-720f-5388-aa9f-57c7add56885",
+          "82a9cb46-7f5b-5b8f-9a26-45327774a935",
+          "a7db6283-8ed0-590e-9cb5-11a57ced1f03",
+          "8270bb79-44f8-54ce-8778-c72f9b17d6cd",
+          "8d74b9f6-26f5-5dae-876d-efe3e7667eb3"
+        ],
+        "reported_separately": false
+      }
+    ],
+    "official_score_disclaimer_pt": "Revisão interna do Michi. O mínimo de 70% por seção é uma regra do curso, não uma nota do JLPT."
+  },
+  {
+    "id": "abf2859e-3410-5192-98bf-af94bcfeb9e6",
+    "canonical_key": "exam-n5c-bloco-3",
+    "title": "Revisão do bloco 3: lições 13 a 16",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "00ae1118-e324-5d31-ae95-c6193de3a269"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXAM",
+    "exam_kind": "BLOCK_REVIEW",
+    "module_code": "N5_COMPLEMENT",
+    "internal_pass_threshold": 0.7,
+    "sections": [
+      {
+        "section_id": "gramatica",
+        "section_kind": "GRAMMAR_READING",
+        "title_pt": "Gramática",
+        "time_limit_minutes": 6,
+        "exercise_ids": [
+          "c0a7c7f0-f8ed-502d-818a-9d414ba135c1",
+          "08c8dcf6-9498-5b63-bc2a-938e4213c36e",
+          "3296507f-3efb-5fd5-ad70-e64a1fa1cad2",
+          "9f802a40-a895-522b-8940-03c468070fcb",
+          "8a68ae52-9e03-5507-9146-a71e62341517",
+          "603cfede-1fa7-5c5f-81aa-36e43bec6814",
+          "05a45a64-95c6-52ae-94f0-0d2eb61b14e8"
+        ],
+        "reported_separately": false
+      },
+      {
+        "section_id": "escrita",
+        "section_kind": "PRODUCTION",
+        "title_pt": "Escrita e leitura",
+        "time_limit_minutes": 10,
+        "exercise_ids": [
+          "26d3260c-e08c-5dde-b208-3ffd86f8b679",
+          "1a02a8da-8444-5450-8014-9d413eb62cf9",
+          "ad4f0561-2b06-5ad5-9c02-9a7d9ce248bc",
+          "0217aa59-39db-507e-a68e-7dcdea0d2a4a",
+          "d02ffc97-b929-5bec-b349-88307456a69c"
+        ],
+        "reported_separately": false
+      }
+    ],
+    "official_score_disclaimer_pt": "Revisão interna do Michi. O mínimo de 70% por seção é uma regra do curso, não uma nota do JLPT."
+  },
+  {
+    "id": "5ca47f8b-a5e2-549d-b9d8-c2e4001c774a",
+    "canonical_key": "exam-n5-prova-a",
+    "title": "Prova A: vocabulário, kanji e escrita",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "abf2859e-3410-5192-98bf-af94bcfeb9e6"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXAM",
+    "exam_kind": "N5_PART_A",
+    "module_code": "N5_COMPLEMENT",
+    "internal_pass_threshold": 0.7,
+    "sections": [
+      {
+        "section_id": "kanji",
+        "section_kind": "VOCABULARY",
+        "title_pt": "Leitura de kanji",
+        "time_limit_minutes": 6,
+        "exercise_ids": [
+          "9489004e-670c-58f3-9bac-e8ff8cae52bb",
+          "0702085e-941d-596d-aec7-27d27434dac0",
+          "44c96ae7-09da-54bf-8727-12a2d0119aa7",
+          "c51c197a-9ed2-51bb-adc0-8c58b87a4851",
+          "165e667e-debb-53ee-b79f-20fe837bd2d5",
+          "544e8029-5ecf-5a1c-8b45-7f22b5f40140",
+          "cfe56454-9204-5bfc-b2ea-b803fa03efb0",
+          "fb17f76f-0c93-59af-883d-c57c0f05c10f"
+        ],
+        "reported_separately": false
+      },
+      {
+        "section_id": "vocab",
+        "section_kind": "VOCABULARY",
+        "title_pt": "Vocabulário",
+        "time_limit_minutes": 8,
+        "exercise_ids": [
+          "c668b223-8ccd-5764-aec2-8355305ea4d1",
+          "ea1b875a-4107-55dd-87e2-9fba3eecd4c0",
+          "fd1adf2d-72d8-5a9b-8804-86642ed79995",
+          "be0b3353-5f83-55fa-8dc0-1101e0235819",
+          "3d1ae85d-6e92-5c3d-8502-5a8e4fd07c5e",
+          "710f3dcc-9b4d-518f-a188-118eafc91bac",
+          "7f354718-51e9-5bb3-a8a8-440c6cbfa0c1",
+          "aeda2392-af68-5bc5-9f3d-92b94afd795d"
+        ],
+        "reported_separately": false
+      },
+      {
+        "section_id": "escrita",
+        "section_kind": "KANA",
+        "title_pt": "Escrita: kana e kanji",
+        "time_limit_minutes": 8,
+        "exercise_ids": [
+          "0de305a1-1caa-5f93-ba6c-c2d0a29121cc",
+          "57353ff1-7796-50d9-962f-9f89bf5824af",
+          "99d8aa64-6c4a-5dc0-9e0d-1989b5222665",
+          "c0b088db-9a65-55d0-a999-e03ced3a8d9c",
+          "425fa494-22c9-5e8c-ba1b-6e20c7b262f0",
+          "1cb2ac12-dc7d-5aac-9a3f-30392982b53e"
+        ],
+        "reported_separately": false
+      }
+    ],
+    "official_score_disclaimer_pt": "Prova interna do Michi. O mínimo de 70% por seção é uma regra do curso, não uma nota do JLPT."
+  },
+  {
+    "id": "7b7bec4d-fd0c-5206-bca2-daba024396e2",
+    "canonical_key": "exam-n5-prova-b",
+    "title": "Prova B: gramática e composição",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "5ca47f8b-a5e2-549d-b9d8-c2e4001c774a"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXAM",
+    "exam_kind": "N5_PART_B",
+    "module_code": "N5_COMPLEMENT",
+    "internal_pass_threshold": 0.7,
+    "sections": [
+      {
+        "section_id": "gramatica",
+        "section_kind": "GRAMMAR_READING",
+        "title_pt": "Gramática",
+        "time_limit_minutes": 12,
+        "exercise_ids": [
+          "736b0257-dd23-5787-9203-2253ea78a5e8",
+          "c00c960b-73bb-5ca0-a675-c20c9f23ca64",
+          "2623f4eb-cc50-50c5-a8b1-f77b6b2c1a28",
+          "7717a37f-9f18-5168-88b6-93e6cc943d2b",
+          "ac511009-614c-508d-b007-7c82e3b4c315",
+          "60344bf6-810b-5ad6-b68e-056bd1d230a9",
+          "b6926660-222a-5edd-b353-77cd99e78145",
+          "3336c09e-952f-566a-98b3-e69490d5bc12",
+          "ec578dca-83b1-58d9-b925-48ec606ce922",
+          "ba17aba8-3f98-5a91-b7ae-9b8db799402d"
+        ],
+        "reported_separately": false
+      },
+      {
+        "section_id": "composicao",
+        "section_kind": "PRODUCTION",
+        "title_pt": "Composição",
+        "time_limit_minutes": 18,
+        "exercise_ids": [
+          "76f13882-887a-542b-b082-830a81340186",
+          "ad3054fd-e5a3-5959-b232-98f29c854925",
+          "08ccee0c-9f20-5aba-9fc5-188c19356df3",
+          "3fe62130-66c5-57c6-b342-be6ec35eebe9",
+          "d220d023-de2b-547a-825e-4b55733318a0"
+        ],
+        "reported_separately": false
+      }
+    ],
+    "official_score_disclaimer_pt": "Prova interna do Michi. O mínimo de 70% por seção é uma regra do curso, não uma nota do JLPT."
+  },
+  {
+    "id": "4e108a1f-0619-5c80-b8f0-efb703e490a2",
+    "canonical_key": "exam-n5-prova-c",
+    "title": "Prova C: leitura e escuta",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "7b7bec4d-fd0c-5206-bca2-daba024396e2"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXAM",
+    "exam_kind": "N5_PART_C",
+    "module_code": "N5_COMPLEMENT",
+    "internal_pass_threshold": 0.7,
+    "sections": [
+      {
+        "section_id": "leitura",
+        "section_kind": "READING",
+        "title_pt": "Leitura",
+        "time_limit_minutes": 12,
+        "exercise_ids": [
+          "7835ef30-cfdb-5659-9d47-dc26b42b9781",
+          "39d90640-40eb-5ac8-8c3d-469311d17185",
+          "c100dc68-a5e0-53c2-84a5-ee5f7ab4270c",
+          "38066e6c-4025-5620-9bc8-4ebcd1dd916a",
+          "dbb1bfee-c3e3-5e5e-992b-7df8df9a4782"
+        ],
+        "reported_separately": true
+      },
+      {
+        "section_id": "escuta",
+        "section_kind": "LISTENING",
+        "title_pt": "Escuta",
+        "time_limit_minutes": 10,
+        "exercise_ids": [
+          "f71f4a23-bc0c-53c5-8ee3-65bf24c0ca51",
+          "39b03211-a3c0-5b89-8024-673039edd884",
+          "174fc2bb-cc40-57f5-b4cb-a6dd9b759977",
+          "05ad8afb-477e-5f1e-b9da-f419304bf83f",
+          "ffc5e123-1f22-5109-bb61-7ef70e719602",
+          "0b79a39a-a88a-5b95-ba17-c2a39b2bf62a"
+        ],
+        "reported_separately": true
+      }
+    ],
+    "official_score_disclaimer_pt": "Prova interna do Michi. Leitura e escuta têm notas separadas, como no JLPT. O mínimo de 70% por seção é uma regra do curso, não uma nota do JLPT."
+  },
+  {
+    "id": "ba3b0cb3-8d8c-592d-a010-a8e7c9833c97",
+    "canonical_key": "exam-n5-simulado",
+    "title": "Simulado JLPT N5",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "4e108a1f-0619-5c80-b8f0-efb703e490a2"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXAM",
+    "exam_kind": "N5_MOCK",
+    "module_code": "N5_COMPLEMENT",
+    "internal_pass_threshold": 0.7,
+    "sections": [
+      {
+        "section_id": "moji-goi",
+        "section_kind": "VOCABULARY",
+        "title_pt": "Conhecimento da língua: vocabulário (20 min)",
+        "time_limit_minutes": 20,
+        "exercise_ids": [
+          "1045bb39-4c45-5ce6-89ba-3ab4f21eb416",
+          "ff47183a-8f56-5866-98d0-0d478d671370",
+          "4eedd9e6-72ae-50e5-b8ac-177a55960fef",
+          "98657ba0-328b-55ee-a352-ccd6b0e518a9",
+          "53860ecd-fdee-5acf-bbdd-df1071684ee5",
+          "1f3ccb1d-ded6-5372-b973-506d00f2a829",
+          "2967fa20-86ed-5ab8-8fb7-dbc24152df8a"
+        ],
+        "reported_separately": false
+      },
+      {
+        "section_id": "bunpou-dokkai",
+        "section_kind": "GRAMMAR_READING",
+        "title_pt": "Conhecimento da língua: gramática e leitura (40 min)",
+        "time_limit_minutes": 40,
+        "exercise_ids": [
+          "40d35844-00c2-5b43-9694-4723c899306c",
+          "6ddad6eb-cf46-5426-8942-47ebbf5b954c",
+          "8d33d2af-7033-59b4-878e-be654cdd79a0",
+          "11f5aa18-faa0-55d6-a401-d745bb9d0d39",
+          "db32b605-0d5d-5be5-95ba-452e2e2c9f09",
+          "87189f03-f887-5350-98eb-a32b1d81dc54",
+          "76c8aa6d-ad68-52bc-b65c-18e8d3e78f50"
+        ],
+        "reported_separately": false
+      },
+      {
+        "section_id": "choukai",
+        "section_kind": "LISTENING",
+        "title_pt": "Escuta (30 min)",
+        "time_limit_minutes": 30,
+        "exercise_ids": [
+          "6c9f2097-f84b-5423-aae2-49e0d469d621",
+          "9055264f-f1ae-5137-a578-8315d6b5328b",
+          "54d55a85-fa75-59f0-9ca3-a742e786906e",
+          "6b3ca254-9576-5349-850e-6be7a36631f1"
+        ],
+        "reported_separately": true
+      }
+    ],
+    "official_score_disclaimer_pt": "Simulado interno do Michi, com as 3 seções e os tempos do JLPT N5, mas com menos questões. A nota não equivale à nota oficial do JLPT; o mínimo de 70% por seção é uma regra do curso."
+  }
+]

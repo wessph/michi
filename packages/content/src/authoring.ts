@@ -43,12 +43,12 @@ export function sent(lesson: string, stage: Stage, n: number, prompt_pt: string,
 }
 
 /** A typed single-form answer (a conjugation). `kanji` is the same answer with kanji. */
-export function form(lesson: string, stage: Stage, n: number, prompt_pt: string, answer: string, wrong: string[], targets: string[], hints: string[] = [], o: { kanji?: string; prompt_ja?: string } = {}): AuthoredExercise {
+export function form(lesson: string, stage: Stage, n: number, prompt_pt: string, answer: string, wrong: string[], targets: string[], hints: string[] = [], o: { kanji?: string; prompt_ja?: string; reading?: string } = {}): AuthoredExercise {
   const cases: Case[] = [{ input: answer, expect: 'EXACT_MATCH' }];
   if (o.kanji) cases.push({ input: o.kanji, expect: 'VALID_VARIANT' });
   if (wrong[0]) cases.push({ input: wrong[0], expect: 'CONTEXT_MISMATCH' });
   return typed(lesson, stage, n, {
-    prompt_pt, ...(o.prompt_ja ? { prompt_ja: o.prompt_ja } : {}), answer, reading: answer, forbidden: wrong, targets, hints,
+    prompt_pt, ...(o.prompt_ja ? { prompt_ja: o.prompt_ja } : {}), answer, reading: o.reading ?? answer, forbidden: wrong, targets, hints,
     ...(o.kanji ? { variants: [V.alias('v-kanji', o.kanji, 'Com kanji também está certo.')] } : {}),
   }, cases);
 }

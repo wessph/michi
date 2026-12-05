@@ -1,0 +1,1260 @@
+[
+  {
+    "id": "ca409fd9-b816-592c-a5a2-507cab6f29ed",
+    "canonical_key": "text-n5c-01-loja",
+    "title": "Situação: na loja",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "マリア：すみません、トイレはどこですか。\nてんいん：あそこです。\nマリア：ありがとうございます。あのかばんはいくらですか。\nてんいん：そのかばんですか。これは3000えんです。",
+    "reading_kana": "マリア：すみません、トイレはどこですか。\nてんいん：あそこです。\nマリア：ありがとうございます。あのかばんはいくらですか。\nてんいん：そのかばんですか。これはさんぜんえんです。",
+    "translation_pt": "Maria: Com licença, onde fica o banheiro?\nAtendente: É ali.\nMaria: Obrigada. Quanto custa aquela bolsa?\nAtendente: Essa bolsa? Esta custa 3000 ienes.",
+    "character_count": 85,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Onde fica o banheiro?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "ali"
+          },
+          {
+            "id": "q1-o2",
+            "text": "aqui"
+          },
+          {
+            "id": "q1-o3",
+            "text": "no segundo andar"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "あそこです。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Quanto custa a bolsa?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "3000 ienes"
+          },
+          {
+            "id": "q2-o2",
+            "text": "300 ienes"
+          },
+          {
+            "id": "q2-o3",
+            "text": "30 000 ienes"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "これは3000えんです。"
+      }
+    ]
+  },
+  {
+    "id": "21fd07e0-ebba-51f4-b916-8b5f0867ca21",
+    "canonical_key": "text-n5c-02-entrevista",
+    "title": "Situação: perguntas para a Maria",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "たなか：マリアさんはいつ日本に来ましたか。\nマリア：きょねん来ました。\nたなか：どうして日本に来ましたか。\nマリア：日本ごをべんきょうしたかったからです。\nたなか：日本のせいかつはどうですか。\nマリア：たのしいです。",
+    "reading_kana": "たなか：マリアさんはいつにほんにきましたか。\nマリア：きょねんきました。\nたなか：どうしてにほんにきましたか。\nマリア：にほんごをべんきょうしたかったからです。\nたなか：にほんのせいかつはどうですか。\nマリア：たのしいです。",
+    "translation_pt": "Tanaka: Maria, quando você veio ao Japão?\nMaria: Vim no ano passado.\nTanaka: Por que veio ao Japão?\nMaria: Porque eu queria estudar japonês.\nTanaka: Como é a vida no Japão?\nMaria: É divertida.",
+    "character_count": 103,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Quando a Maria veio ao Japão?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "no ano passado"
+          },
+          {
+            "id": "q1-o2",
+            "text": "este ano"
+          },
+          {
+            "id": "q1-o3",
+            "text": "há dez anos"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "きょねん来ました。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Por que ela veio?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "para estudar japonês"
+          },
+          {
+            "id": "q2-o2",
+            "text": "a trabalho"
+          },
+          {
+            "id": "q2-o3",
+            "text": "para viajar"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "日本ごをべんきょうしたかったからです。"
+      }
+    ]
+  },
+  {
+    "id": "380727b3-f9ef-5d4e-8444-d89ce46ee7c1",
+    "canonical_key": "text-n5c-03-ferias",
+    "title": "Leitura: as férias",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "きのうはやすみでした。でも、いいてんきじゃありませんでした。あめでした。わたしのたんじょうびでしたから、ともだちがいえに来ました。",
+    "reading_kana": "きのうはやすみでした。でも、いいてんきじゃありませんでした。あめでした。わたしのたんじょうびでしたから、ともだちがいえにきました。",
+    "translation_pt": "Ontem foi folga. Mas o tempo não estava bom. Choveu. Como era o meu aniversário, amigos vieram em casa.",
+    "character_count": 65,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Como estava o tempo ontem?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "chuvoso"
+          },
+          {
+            "id": "q1-o2",
+            "text": "bom"
+          },
+          {
+            "id": "q1-o3",
+            "text": "quente"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "いいてんきじゃありませんでした。あめでした。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Por que os amigos vieram?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "era o aniversário da pessoa"
+          },
+          {
+            "id": "q2-o2",
+            "text": "estava chovendo"
+          },
+          {
+            "id": "q2-o3",
+            "text": "era folga"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "わたしのたんじょうびでしたから…"
+      }
+    ]
+  },
+  {
+    "id": "1545b8ec-b744-5866-972f-2ff4197b2969",
+    "canonical_key": "text-n5c-04-cidade",
+    "title": "Leitura: a minha cidade",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "わたしのまちはしずかなまちです。にぎやかじゃありません。でも、えきがちかいですから、べんりです。まちの人はみんなしんせつです。",
+    "reading_kana": "わたしのまちはしずかなまちです。にぎやかじゃありません。でも、えきがちかいですから、べんりです。まちのひとはみんなしんせつです。",
+    "translation_pt": "A minha cidade é uma cidade tranquila. Não é movimentada. Mas a estação é perto, então é prática. As pessoas da cidade são todas gentis.",
+    "character_count": 63,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Como é a cidade?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "tranquila"
+          },
+          {
+            "id": "q1-o2",
+            "text": "movimentada"
+          },
+          {
+            "id": "q1-o3",
+            "text": "grande"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "しずかなまちです。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Por que a cidade é prática?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "a estação é perto"
+          },
+          {
+            "id": "q2-o2",
+            "text": "tem muitas lojas"
+          },
+          {
+            "id": "q2-o3",
+            "text": "as pessoas são gentis"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "えきがちかいですから、べんりです。"
+      }
+    ]
+  },
+  {
+    "id": "94afa38d-47fe-5a98-b424-d73ae2fe28ab",
+    "canonical_key": "text-n5c-05-agenda",
+    "title": "Leitura: a agenda",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "わたしのたんじょうびは5がつ3かです。まいにち7じにおきます。しごとは9じから5じはんまでです。どようびとにちようびはやすみです。",
+    "reading_kana": "わたしのたんじょうびはごがつみっかです。まいにちしちじにおきます。しごとはくじからごじはんまでです。どようびとにちようびはやすみです。",
+    "translation_pt": "Meu aniversário é dia 3 de maio. Acordo às 7 todos os dias. O trabalho é das 9 às 5 e meia. Sábado e domingo são folga.",
+    "character_count": 65,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Até que horas é o trabalho?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "5 e meia"
+          },
+          {
+            "id": "q1-o2",
+            "text": "5 horas"
+          },
+          {
+            "id": "q1-o3",
+            "text": "9 horas"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "9じから5じはんまでです。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Quando é o aniversário?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "3 de maio"
+          },
+          {
+            "id": "q2-o2",
+            "text": "5 de março"
+          },
+          {
+            "id": "q2-o3",
+            "text": "7 de maio"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "5がつ3か"
+      }
+    ]
+  },
+  {
+    "id": "34793240-f5c2-5288-86bf-0e09074c3e17",
+    "canonical_key": "text-n5c-07-compras",
+    "title": "Leitura: compras no supermercado",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "きのう、スーパーへ行きました。りんごやバナナなどのくだものをかいました。パンもかいました。たなかさんもスーパーにいました。",
+    "reading_kana": "きのう、スーパーへいきました。りんごやバナナなどのくだものをかいました。パンもかいました。たなかさんもスーパーにいました。",
+    "translation_pt": "Ontem fui ao supermercado. Comprei frutas como maçã e banana. Comprei pão também. O Tanaka também estava no supermercado.",
+    "character_count": 61,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Que frutas a pessoa comprou?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "maçã, banana e outras"
+          },
+          {
+            "id": "q1-o2",
+            "text": "só maçã"
+          },
+          {
+            "id": "q1-o3",
+            "text": "só banana"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "りんごやバナナなどのくだもの"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Quem também estava no supermercado?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "o Tanaka"
+          },
+          {
+            "id": "q2-o2",
+            "text": "a Maria"
+          },
+          {
+            "id": "q2-o3",
+            "text": "ninguém"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "たなかさんもスーパーにいました。"
+      }
+    ]
+  },
+  {
+    "id": "faa1eb94-35cb-5d1e-a055-59cb7eb6a3fd",
+    "canonical_key": "text-n5c-08-horario",
+    "title": "Situação: o horário da biblioteca",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "マリア：としょかんはなんじからですか。\nたなか：ごぜん9じからごご6じまでですよ。\nマリア：そうですか。にちようびもあいていますか。\nたなか：いいえ、にちようびはやすみですよ。\nマリア：ざんねんですね。",
+    "reading_kana": "マリア：としょかんはなんじからですか。\nたなか：ごぜんくじからごごろくじまでですよ。\nマリア：そうですか。にちようびもあいていますか。\nたなか：いいえ、にちようびはやすみですよ。\nマリア：ざんねんですね。",
+    "translation_pt": "Maria: A biblioteca abre a partir de que horas?\nTanaka: Das 9 da manhã às 6 da tarde.\nMaria: Ah, é? Abre no domingo também?\nTanaka: Não, no domingo fecha.\nMaria: Que pena, né.",
+    "character_count": 97,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Qual é o horário da biblioteca?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "das 9 da manhã às 6 da tarde"
+          },
+          {
+            "id": "q1-o2",
+            "text": "das 6 às 9"
+          },
+          {
+            "id": "q1-o3",
+            "text": "o dia todo"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "ごぜん9じからごご6じまでですよ。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "A biblioteca abre no domingo?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "não"
+          },
+          {
+            "id": "q2-o2",
+            "text": "sim"
+          },
+          {
+            "id": "q2-o3",
+            "text": "só de manhã"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "にちようびはやすみですよ。"
+      }
+    ]
+  },
+  {
+    "id": "44e3cb30-91d3-5827-82a2-1b6e6aeee537",
+    "canonical_key": "text-n5c-09-sala",
+    "title": "Situação: na sala de aula",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "先生：みなさん、すわってください。\n先生：まどをあけてください。\n先生：テストのとき、スマホを見ないでください。\nマリア：先生、ちょっとまってください。ペンがありません。",
+    "reading_kana": "せんせい：みなさん、すわってください。\nせんせい：まどをあけてください。\nせんせい：テストのとき、スマホをみないでください。\nマリア：せんせい、ちょっとまってください。ペンがありません。",
+    "translation_pt": "Professor: Pessoal, sentem-se, por favor.\nProfessor: Abram a janela, por favor.\nProfessor: Durante a prova, não olhem o celular.\nMaria: Professor, espere um pouco, por favor. Estou sem caneta.",
+    "character_count": 82,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que não se pode fazer durante a prova?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "olhar o celular"
+          },
+          {
+            "id": "q1-o2",
+            "text": "abrir a janela"
+          },
+          {
+            "id": "q1-o3",
+            "text": "sentar"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "スマホを見ないでください。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Por que a Maria pede para esperar?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "está sem caneta"
+          },
+          {
+            "id": "q2-o2",
+            "text": "quer ir ao banheiro"
+          },
+          {
+            "id": "q2-o3",
+            "text": "não entendeu"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "ペンがありません。"
+      }
+    ]
+  },
+  {
+    "id": "58e4c83c-4a08-54b0-8cf7-c5c5d0e99bc3",
+    "canonical_key": "text-n5c-10-regras",
+    "title": "Leitura: as regras do museu",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "このびじゅつかんでは、しゃしんをとってもいいです。でも、たばこをすってはいけません。たべものも食べてはいけません。",
+    "reading_kana": "このびじゅつかんでは、しゃしんをとってもいいです。でも、たばこをすってはいけません。たべものもたべてはいけません。",
+    "translation_pt": "Neste museu, pode tirar fotos. Mas não pode fumar. Também não pode comer.",
+    "character_count": 57,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que pode fazer no museu?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "tirar fotos"
+          },
+          {
+            "id": "q1-o2",
+            "text": "fumar"
+          },
+          {
+            "id": "q1-o3",
+            "text": "comer"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "しゃしんをとってもいいです。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Pode fumar?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "não"
+          },
+          {
+            "id": "q2-o2",
+            "text": "sim"
+          },
+          {
+            "id": "q2-o3",
+            "text": "só lá fora"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "たばこをすってはいけません。"
+      }
+    ]
+  },
+  {
+    "id": "bab550ae-aa9f-5862-8ca4-3c28ef4909ae",
+    "canonical_key": "text-n5c-11-medico",
+    "title": "Situação: no médico",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "いしゃ：かぜですね。このくすりをのまなくてはいけません。\nマリア：あしたしごとに行かなくてはいけませんか。\nいしゃ：いいえ、行かなくてもいいです。いえでやすんでください。",
+    "reading_kana": "いしゃ：かぜですね。このくすりをのまなくてはいけません。\nマリア：あしたしごとにいかなくてはいけませんか。\nいしゃ：いいえ、いかなくてもいいです。いえでやすんでください。",
+    "translation_pt": "Médico: É um resfriado. Você tem que tomar este remédio.\nMaria: Amanhã tenho que ir ao trabalho?\nMédico: Não, não precisa ir. Descanse em casa.",
+    "character_count": 83,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a Maria tem que fazer?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "tomar o remédio"
+          },
+          {
+            "id": "q1-o2",
+            "text": "ir ao trabalho"
+          },
+          {
+            "id": "q1-o3",
+            "text": "voltar amanhã"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "このくすりをのまなくてはいけません。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Ela precisa trabalhar amanhã?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "não"
+          },
+          {
+            "id": "q2-o2",
+            "text": "sim"
+          },
+          {
+            "id": "q2-o3",
+            "text": "só de tarde"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "行かなくてもいいです。"
+      }
+    ]
+  },
+  {
+    "id": "591d1f49-daec-50ef-b071-36fb004c98f8",
+    "canonical_key": "text-n5c-12-convite",
+    "title": "Situação: um convite",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "たなか：マリアさん、どようびにいっしょにえいがを見ませんか。\nマリア：いいですね。見ましょう。\nたなか：チケットをかいましょうか。\nマリア：ありがとうございます。おねがいします。",
+    "reading_kana": "たなか：マリアさん、どようびにいっしょにえいがをみませんか。\nマリア：いいですね。みましょう。\nたなか：チケットをかいましょうか。\nマリア：ありがとうございます。おねがいします。",
+    "translation_pt": "Tanaka: Maria, não quer ver um filme comigo no sábado?\nMaria: Boa! Vamos ver.\nTanaka: Quer que eu compre os ingressos?\nMaria: Obrigada. Por favor.",
+    "character_count": 86,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que o Tanaka oferece?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "comprar os ingressos"
+          },
+          {
+            "id": "q1-o2",
+            "text": "pagar o jantar"
+          },
+          {
+            "id": "q1-o3",
+            "text": "buscar a Maria"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "チケットをかいましょうか。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Quando eles vão ao cinema?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "no sábado"
+          },
+          {
+            "id": "q2-o2",
+            "text": "no domingo"
+          },
+          {
+            "id": "q2-o3",
+            "text": "hoje"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "どようびに…"
+      }
+    ]
+  },
+  {
+    "id": "4265efd5-ccd1-5668-99f5-6eafdd2cf171",
+    "canonical_key": "text-n5c-13-rotina",
+    "title": "Leitura: a rotina da noite",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "しごとのあとで、ジムに行きます。いえにかえってから、ばんごはんを食べます。ねるまえに、日本ごの本をよみます。",
+    "reading_kana": "しごとのあとで、ジムにいきます。いえにかえってから、ばんごはんをたべます。ねるまえに、にほんごのほんをよみます。",
+    "translation_pt": "Depois do trabalho, vou à academia. Depois de voltar para casa, janto. Antes de dormir, leio um livro em japonês.",
+    "character_count": 54,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a pessoa faz antes de dormir?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "lê um livro em japonês"
+          },
+          {
+            "id": "q1-o2",
+            "text": "vai à academia"
+          },
+          {
+            "id": "q1-o3",
+            "text": "janta"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "ねるまえに、日本ごの本をよみます。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Quando ela vai à academia?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "depois do trabalho"
+          },
+          {
+            "id": "q2-o2",
+            "text": "antes do trabalho"
+          },
+          {
+            "id": "q2-o3",
+            "text": "antes de dormir"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "しごとのあとで、ジムに行きます。"
+      }
+    ]
+  },
+  {
+    "id": "89c22048-8d7c-593a-a475-4f78c4f29ec4",
+    "canonical_key": "text-n5c-14-ja",
+    "title": "Situação: você já…?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "たなか：もうひるごはんを食べましたか。\nマリア：いいえ、まだです。たなかさんは？\nたなか：わたしはもう食べました。\nマリア：じゃあ、ひとりで食べに行きます。",
+    "reading_kana": "たなか：もうひるごはんをたべましたか。\nマリア：いいえ、まだです。たなかさんは？\nたなか：わたしはもうたべました。\nマリア：じゃあ、ひとりでたべにいきます。",
+    "translation_pt": "Tanaka: Você já almoçou?\nMaria: Não, ainda não. E você?\nTanaka: Eu já comi.\nMaria: Então vou comer sozinha.",
+    "character_count": 75,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "A Maria já almoçou?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "ainda não"
+          },
+          {
+            "id": "q1-o2",
+            "text": "sim"
+          },
+          {
+            "id": "q1-o3",
+            "text": "vai jantar"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "いいえ、まだです。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Com quem ela vai comer?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "sozinha"
+          },
+          {
+            "id": "q2-o2",
+            "text": "com o Tanaka"
+          },
+          {
+            "id": "q2-o3",
+            "text": "com amigos"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "ひとりで食べに行きます。"
+      }
+    ]
+  },
+  {
+    "id": "a5aee8d6-02f2-5990-9ab1-97a2601ab065",
+    "canonical_key": "text-n5c-15-tempo",
+    "title": "Leitura: a previsão do tempo",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "あしたのてんきです。あさははれでしょう。ごごはあめがふるでしょう。よるはさむくなるでしょう。かさをもってください。",
+    "reading_kana": "あしたのてんきです。あさははれでしょう。ごごはあめがふるでしょう。よるはさむくなるでしょう。かさをもってください。",
+    "translation_pt": "Previsão para amanhã. De manhã, provavelmente sol. À tarde, deve chover. À noite, deve esfriar. Levem guarda-chuva.",
+    "character_count": 57,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Como deve estar a tarde?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "com chuva"
+          },
+          {
+            "id": "q1-o2",
+            "text": "com sol"
+          },
+          {
+            "id": "q1-o3",
+            "text": "com neve"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "ごごはあめがふるでしょう。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que a previsão pede?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "levar guarda-chuva"
+          },
+          {
+            "id": "q2-o2",
+            "text": "ficar em casa"
+          },
+          {
+            "id": "q2-o3",
+            "text": "usar casaco"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "かさをもってください。"
+      }
+    ]
+  },
+  {
+    "id": "ca90a3f6-2f40-5bdb-a94b-0d86828241e8",
+    "canonical_key": "text-n5c-16-preferencias",
+    "title": "Situação: do que você gosta mais?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "たなか：すしとラーメンと、どちらがすきですか。\nマリア：すしのほうがすきです。\nたなか：くだものの中で、なにがいちばんすきですか。\nマリア：バナナがいちばんすきです。たなかさんはりょうりがじょうずですね。",
+    "reading_kana": "たなか：すしとラーメンと、どちらがすきですか。\nマリア：すしのほうがすきです。\nたなか：くだもののなかで、なにがいちばんすきですか。\nマリア：バナナがいちばんすきです。たなかさんはりょうりがじょうずですね。",
+    "translation_pt": "Tanaka: Do que você gosta mais, sushi ou lámen?\nMaria: Gosto mais de sushi.\nTanaka: Entre as frutas, de qual você gosta mais?\nMaria: Gosto mais de banana. Você cozinha bem, Tanaka.",
+    "character_count": 99,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Qual fruta a Maria prefere?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "banana"
+          },
+          {
+            "id": "q1-o2",
+            "text": "maçã"
+          },
+          {
+            "id": "q1-o3",
+            "text": "não diz"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "バナナがいちばんすきです。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Em que o Tanaka é bom?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "cozinhar"
+          },
+          {
+            "id": "q2-o2",
+            "text": "cantar"
+          },
+          {
+            "id": "q2-o3",
+            "text": "nadar"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "りょうりがじょうずですね。"
+      }
+    ]
+  },
+  {
+    "id": "ba254284-0ae5-557e-ba9b-126a685bc547",
+    "canonical_key": "text-n5-prova-c-aviso",
+    "title": "Leitura: aviso da biblioteca",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "としょかんのおしらせ\nあいているじかん：ごぜん9じ〜ごご8じ\nやすみ：げつようび\n・本は2しゅうかんかりることができます。\n・としょかんの中で食べないでください。",
+    "reading_kana": "としょかんのおしらせ\nあいているじかん：ごぜんくじ〜ごごはちじ\nやすみ：げつようび\n・ほんはにしゅうかんかりることができます。\n・としょかんのなかでたべないでください。",
+    "translation_pt": "Aviso da biblioteca\nHorário: das 9h às 20h\nFechada: segunda-feira\n· Os livros podem ser emprestados por 2 semanas.\n· Não coma dentro da biblioteca.",
+    "character_count": 77,
+    "difficulty_band": "NOTICE_250",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Em que dia a biblioteca fecha?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "segunda-feira"
+          },
+          {
+            "id": "q1-o2",
+            "text": "domingo"
+          },
+          {
+            "id": "q1-o3",
+            "text": "sábado"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "やすみ：げつようび"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Por quanto tempo se pode pegar um livro?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "2 semanas"
+          },
+          {
+            "id": "q2-o2",
+            "text": "2 dias"
+          },
+          {
+            "id": "q2-o3",
+            "text": "1 mês"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "2しゅうかんかりることができます。"
+      }
+    ]
+  },
+  {
+    "id": "79aa4c83-694d-518d-814d-e4466cc6126a",
+    "canonical_key": "text-n5-prova-c-mail",
+    "title": "Leitura: a mensagem da Maria",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "たなかさん\nこんにちは。マリアです。らいしゅうのどようびはひまですか。わたしのいえでパーティーをします。ごご3じからです。ともだちが5人来ます。たなかさんも来ませんか。のみものはわたしがかいますから、なにももってこなくてもいいですよ。へんじをまっています。",
+    "reading_kana": "たなかさん\nこんにちは。マリアです。らいしゅうのどようびはひまですか。わたしのいえでパーティーをします。ごごさんじからです。ともだちがごにんきます。たなかさんもきませんか。のみものはわたしがかいますから、なにももってこなくてもいいですよ。へんじをまっています。",
+    "translation_pt": "Tanaka,\nOlá. É a Maria. Você está livre no sábado da semana que vem? Vou fazer uma festa em casa. Começa às 15h. Vêm 5 amigos. Não quer vir também? Eu compro as bebidas, então não precisa trazer nada. Aguardo a resposta.",
+    "character_count": 127,
+    "difficulty_band": "MEDIUM_250",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "A que horas começa a festa?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "às 15h"
+          },
+          {
+            "id": "q1-o2",
+            "text": "às 13h"
+          },
+          {
+            "id": "q1-o3",
+            "text": "às 5h"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "ごご3じからです。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que o Tanaka precisa levar?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "nada"
+          },
+          {
+            "id": "q2-o2",
+            "text": "bebidas"
+          },
+          {
+            "id": "q2-o3",
+            "text": "comida"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "なにももってこなくてもいいですよ。"
+      }
+    ]
+  }
+]

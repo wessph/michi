@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { countVisibleCharacters, type AudioAsset, type ExamDefinition, type LessonItem, type TargetSlot, type TextItem } from '@michi/contract';
 import { GRAMMAR, grammarId, kanjiId, vocabId } from './lexicon.ts';
 import { SRC, V, base, clozeSlot, exercise, mc, particleSlot, policy, uid, type AcceptedVariantT, type AuthoredExercise, type Case, type Stage } from './lib.ts';
+import { AUDIO_N5 } from './audio-n5.ts';
 
 const SOURCES = [SRC.michi, SRC.nihongoEasy];
 
@@ -46,12 +47,14 @@ export const TEXTS: TextItem[] = [
 const textId = (k: string) => uid(k);
 
 // ---------- Audio (Gemini TTS, provisional voice) ----------
+// The N5 clips are declared in audio-n5.ts and imported at the top of this file.
 
 export interface AudioSpec { key: string; title: string; ja: string; kana: string; pt: string; slow?: boolean }
 export const AUDIO_SPECS: AudioSpec[] = [
   { key: 'audio-n5c-06-neko', title: 'Áudio: onde está o gato', ja: 'ねこはつくえの上にいます。', kana: 'ねこはつくえのうえにいます。', pt: 'O gato está em cima da mesa.' },
   { key: 'audio-n5c-06-terebi', title: 'Áudio: o que tem no quarto', ja: 'へやにテレビがあります。', kana: 'へやにテレビがあります。', pt: 'Tem uma televisão no quarto.' },
   { key: 'audio-n5c-06-quarto', title: 'Áudio: o meu quarto', ja: TEXTS[2]!.text_ja, kana: TEXTS[2]!.reading_kana, pt: TEXTS[2]!.translation_pt, slow: true },
+  ...AUDIO_N5,
 ];
 const AUDIO_MANIFEST = join(dirname(fileURLToPath(import.meta.url)), '..', 'data', 'audio.json');
 

@@ -13,6 +13,6 @@ The detailed plan (pt-BR) is in [`../plano-mvp.md`](../plano-mvp.md). Each stage
 | [6](etapa-6.md) | Local wrap-up (backup, export, limitations) | Done (2026-12-05) |
 | [7](etapa-7.md) | Server (files only; deploy needs a go-ahead) | Files ready (2026-12-05); deploy awaits go-ahead |
 | [8](etapa-8.md) | Match the approved design | Done (2026-12-05); content of planned topics pending |
-| [9](etapa-9.md) | Course content in batches | In progress (2026-12-05): modules 1 to 4 complete |
+| [9](etapa-9.md) | Course content in batches | In progress (2026-12-05): modules 1 to 4 and the N5 complement complete |
 
 Teacher approval of the MVP content is a separate milestone (see `plano-mvp.md` §5).
