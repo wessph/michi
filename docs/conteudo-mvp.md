@@ -12,7 +12,7 @@ Todo o conteúdo abaixo foi escrito com IA e está **não revisado** (`AI_GENERA
 | EXERCISE | 407 |
 | LESSON | 14 |
 | EXAM | 3 |
-| VOCABULARY | 41 |
+| VOCABULARY | 45 |
 | KANJI | 9 |
 | GRAMMAR | 6 |
 | TEXT | 3 |

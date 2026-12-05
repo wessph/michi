@@ -19,4 +19,4 @@ Jisho URLs: `https://jisho.org/word/<word>` for each word.
 
 Rejected: ありがとう (Jisho tags it N3) and おはようございます (no JLPT tag).
 
-Next step: write entries 1–4 (two sources read). Read a second source for 5–10 before adding them. Example sentences must be original.
+Entries 1–4 written to `packages/content/data/palavras-do-dia.json` for 2026-12-05 to 2026-12-08 (original examples). Read a second source for 5–10 before adding them. Example sentences must be original.

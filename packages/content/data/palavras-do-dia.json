@@ -1,1 +1,60 @@
-[]
+[
+  {
+    "date": "2026-12-05",
+    "written_form": "食べる",
+    "reading_kana": "たべる",
+    "meanings_pt": ["comer"],
+    "part_of_speech": "VERB",
+    "verb_class": "ICHIDAN",
+    "jlpt": "N5",
+    "usage_notes": "O verbo básico para comer. Nas frases educadas aparece como たべます.",
+    "example": { "ja": "まいあさ パンを たべます。", "reading_kana": "まいあさぱんをたべます。", "pt": "Eu como pão toda manhã." },
+    "references": [
+      { "site": "jisho", "url": "https://jisho.org/word/食べる" },
+      { "site": "marugoto", "url": "https://a1.marugotoweb.jp/en/kanji_drill.php" }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "written_form": "飲む",
+    "reading_kana": "のむ",
+    "meanings_pt": ["beber", "tomar (bebida, remédio)"],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "jlpt": "N5",
+    "usage_notes": "Serve para qualquer bebida e também para remédio: くすりを のみます (tomo o remédio).",
+    "example": { "ja": "あさ コーヒーを のみます。", "reading_kana": "あさこーひーをのみます。", "pt": "De manhã eu tomo café." },
+    "references": [
+      { "site": "jisho", "url": "https://jisho.org/word/飲む" },
+      { "site": "marugoto", "url": "https://a1.marugotoweb.jp/en/kanji_drill.php" }
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "written_form": "卵",
+    "reading_kana": "たまご",
+    "meanings_pt": ["ovo"],
+    "part_of_speech": "NOUN",
+    "jlpt": "N5",
+    "usage_notes": "Palavra comum em cardápios e receitas. Muitas vezes aparece escrita em kana: たまご.",
+    "example": { "ja": "たまごが すきです。", "reading_kana": "たまごがすきです。", "pt": "Eu gosto de ovo." },
+    "references": [
+      { "site": "jisho", "url": "https://jisho.org/word/卵" },
+      { "site": "marugoto", "url": "https://a1.marugotoweb.jp/en/kanji_drill.php" }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "written_form": "明日",
+    "reading_kana": "あした",
+    "meanings_pt": ["amanhã"],
+    "part_of_speech": "NOUN",
+    "jlpt": "N5",
+    "usage_notes": "A palavra do dia a dia para amanhã. Os mesmos kanji também se leem あす, mais formal.",
+    "example": { "ja": "あしたは やすみです。", "reading_kana": "あしたはやすみです。", "pt": "Amanhã é folga." },
+    "references": [
+      { "site": "jisho", "url": "https://jisho.org/word/明日" },
+      { "site": "japanesepod101", "url": "https://www.japanesepod101.com/japanese-word-lists/?coreX=5" }
+    ]
+  }
+]

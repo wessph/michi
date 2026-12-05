@@ -1,1 +1,205 @@
-[]
+[
+  {
+    "id": "275b3f92-a384-5657-a1e3-e212a30b4ef6",
+    "canonical_key": "daily-2026-12-05",
+    "title": "Palavra do dia 2026-12-05: 食べる",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "28957a93-28e0-5049-9e4c-d38bfa1982cb",
+      "76a9fb7f-9a07-56e9-94de-9945bdede921"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "review_notes": [
+      "Referências: https://jisho.org/word/食べる https://a1.marugotoweb.jp/en/kanji_drill.php"
+    ],
+    "content_type": "VOCABULARY",
+    "written_form": "食べる",
+    "reading_kana": "たべる",
+    "meanings_pt": [
+      "comer"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "ICHIDAN",
+    "usage_notes": "O verbo básico para comer. Nas frases educadas aparece como たべます.",
+    "kanji_ids": [],
+    "examples": [
+      {
+        "id": "be2ebeac-c356-5c11-9a09-32bc6421ff9b",
+        "ja": "まいあさ パンを たべます。",
+        "reading_kana": "まいあさぱんをたべます。",
+        "pt": "Eu como pão toda manhã.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fab2e389-69bd-50b4-a638-ad1f35970135",
+    "canonical_key": "daily-2026-12-06",
+    "title": "Palavra do dia 2026-12-06: 飲む",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "28957a93-28e0-5049-9e4c-d38bfa1982cb",
+      "76a9fb7f-9a07-56e9-94de-9945bdede921"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "review_notes": [
+      "Referências: https://jisho.org/word/飲む https://a1.marugotoweb.jp/en/kanji_drill.php"
+    ],
+    "content_type": "VOCABULARY",
+    "written_form": "飲む",
+    "reading_kana": "のむ",
+    "meanings_pt": [
+      "beber",
+      "tomar (bebida, remédio)"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "usage_notes": "Serve para qualquer bebida e também para remédio: くすりを のみます (tomo o remédio).",
+    "kanji_ids": [],
+    "examples": [
+      {
+        "id": "e0d8444c-77a4-58f6-8a61-67fb195477f1",
+        "ja": "あさ コーヒーを のみます。",
+        "reading_kana": "あさこーひーをのみます。",
+        "pt": "De manhã eu tomo café.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "606eb2f3-5dad-56e6-be55-09fb1eb41d19",
+    "canonical_key": "daily-2026-12-07",
+    "title": "Palavra do dia 2026-12-07: 卵",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "28957a93-28e0-5049-9e4c-d38bfa1982cb",
+      "76a9fb7f-9a07-56e9-94de-9945bdede921"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "review_notes": [
+      "Referências: https://jisho.org/word/卵 https://a1.marugotoweb.jp/en/kanji_drill.php"
+    ],
+    "content_type": "VOCABULARY",
+    "written_form": "卵",
+    "reading_kana": "たまご",
+    "meanings_pt": [
+      "ovo"
+    ],
+    "part_of_speech": "NOUN",
+    "usage_notes": "Palavra comum em cardápios e receitas. Muitas vezes aparece escrita em kana: たまご.",
+    "kanji_ids": [],
+    "examples": [
+      {
+        "id": "aa8a4c3a-8c99-547d-8f51-a97e01ffb6b0",
+        "ja": "たまごが すきです。",
+        "reading_kana": "たまごがすきです。",
+        "pt": "Eu gosto de ovo.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "90753408-8922-5b79-b463-8ca251e42231",
+    "canonical_key": "daily-2026-12-08",
+    "title": "Palavra do dia 2026-12-08: 明日",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "28957a93-28e0-5049-9e4c-d38bfa1982cb",
+      "59acfb2c-14d8-58df-897d-14f079d61471"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "review_notes": [
+      "Referências: https://jisho.org/word/明日 https://www.japanesepod101.com/japanese-word-lists/?coreX=5"
+    ],
+    "content_type": "VOCABULARY",
+    "written_form": "明日",
+    "reading_kana": "あした",
+    "meanings_pt": [
+      "amanhã"
+    ],
+    "part_of_speech": "NOUN",
+    "usage_notes": "A palavra do dia a dia para amanhã. Os mesmos kanji também se leem あす, mais formal.",
+    "kanji_ids": [],
+    "examples": [
+      {
+        "id": "3f5e538d-0459-502a-9121-da6a9dfd9d09",
+        "ja": "あしたは やすみです。",
+        "reading_kana": "あしたはやすみです。",
+        "pt": "Amanhã é folga.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  }
+]
