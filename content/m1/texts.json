@@ -220,5 +220,375 @@
         "explanation_pt": "やきそばをたべます。"
       }
     ]
+  },
+  {
+    "id": "ff242e5e-73d6-5ecf-8a66-ca7e832c5c2b",
+    "canonical_key": "text-m1-06-rotina",
+    "title": "Situação: a rotina da Maria",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "マリアさんはあさ6じにおきます。コーヒーをのみます。よる11じにねます。",
+    "reading_kana": "マリアさんはあさろくじにおきます。コーヒーをのみます。よるじゅういちじにねます。",
+    "translation_pt": "A Maria acorda às 6 da manhã. Bebe café. Dorme às 11 da noite.",
+    "character_count": 36,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a Maria bebe de manhã?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "café"
+          },
+          {
+            "id": "q1-o2",
+            "text": "chá"
+          },
+          {
+            "id": "q1-o3",
+            "text": "água"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "コーヒーをのみます。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "A que horas ela dorme?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "às 11"
+          },
+          {
+            "id": "q2-o2",
+            "text": "às 6"
+          },
+          {
+            "id": "q2-o3",
+            "text": "às 10"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "よる11じにねます。"
+      }
+    ]
+  },
+  {
+    "id": "352b5b66-0f58-5a56-96ac-08f74624f1db",
+    "canonical_key": "text-m1-07-ontem",
+    "title": "Situação: o que você fez ontem?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "たなか：きのうえいがを見ましたか。\nマリア：はい、見ました。たのしかったです。\nたなか：ばんごはんは。\nマリア：ラーメンを食べました。あしたはすしを食べます。",
+    "reading_kana": "たなか：きのうえいがをみましたか。\nマリア：はい、みました。たのしかったです。\nたなか：ばんごはんは。\nマリア：ラーメンをたべました。あしたはすしをたべます。",
+    "translation_pt": "Tanaka: Você assistiu ao filme ontem?\nMaria: Sim, assisti. Foi divertido.\nTanaka: E o jantar?\nMaria: Comi lámen. Amanhã vou comer sushi.",
+    "character_count": 76,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a Maria jantou ontem?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "lámen"
+          },
+          {
+            "id": "q1-o2",
+            "text": "sushi"
+          },
+          {
+            "id": "q1-o3",
+            "text": "yakisoba"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "ラーメンを食べました。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que ela vai comer amanhã?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "sushi"
+          },
+          {
+            "id": "q2-o2",
+            "text": "lámen"
+          },
+          {
+            "id": "q2-o3",
+            "text": "nada"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "あしたはすしを食べます。"
+      }
+    ]
+  },
+  {
+    "id": "4ef0ecfd-d618-58af-8745-f7eda4eb81b2",
+    "canonical_key": "text-m1-08-sabado",
+    "title": "Situação: os planos de sábado",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "マリア：あしたうみに行きます。たなかさんは。\nたなか：わたしは9じに大学に行きます。\nマリア：そうですか。わたしはおかあさんに花をかいます。",
+    "reading_kana": "マリア：あしたうみにいきます。たなかさんは。\nたなか：わたしはくじにだいがくにいきます。\nマリア：そうですか。わたしはおかあさんにはなをかいます。",
+    "translation_pt": "Maria: Amanhã vou à praia. E você, Tanaka?\nTanaka: Eu vou para a faculdade às 9.\nMaria: Ah, é? Eu vou comprar flores para a minha mãe.",
+    "character_count": 68,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Para onde o Tanaka vai às 9?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "para a faculdade"
+          },
+          {
+            "id": "q1-o2",
+            "text": "para a praia"
+          },
+          {
+            "id": "q1-o3",
+            "text": "para o Japão"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "9じに大学に行きます。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Para quem a Maria vai comprar flores?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "para a mãe"
+          },
+          {
+            "id": "q2-o2",
+            "text": "para o pai"
+          },
+          {
+            "id": "q2-o3",
+            "text": "para o Tanaka"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "おかあさんに花をかいます。"
+      }
+    ]
+  },
+  {
+    "id": "669d4785-86c6-5ed7-bc21-86cdfddf44c3",
+    "canonical_key": "text-m1-09-estudo",
+    "title": "Situação: estudar e trabalhar",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "たなか：マリアさんはしごとをしますか。\nマリア：はい、あさしごとします。よる日本ごをべんきょうします。\nたなか：そうですか。わたしはよるうんどうをします。",
+    "reading_kana": "たなか：マリアさんはしごとをしますか。\nマリア：はい、あさしごとします。よるにほんごをべんきょうします。\nたなか：そうですか。わたしはよるうんどうをします。",
+    "translation_pt": "Tanaka: Você trabalha, Maria?\nMaria: Sim, trabalho de manhã. À noite estudo japonês.\nTanaka: Ah, é? Eu faço exercício à noite.",
+    "character_count": 75,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Quando a Maria estuda japonês?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "à noite"
+          },
+          {
+            "id": "q1-o2",
+            "text": "de manhã"
+          },
+          {
+            "id": "q1-o3",
+            "text": "nunca"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "よる日本ごをべんきょうします。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que o Tanaka faz à noite?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "exercício"
+          },
+          {
+            "id": "q2-o2",
+            "text": "trabalha"
+          },
+          {
+            "id": "q2-o3",
+            "text": "estuda"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "わたしはよるうんどうをします。"
+      }
+    ]
+  },
+  {
+    "id": "c73a2b57-1a4a-5b25-96c6-83826048de80",
+    "canonical_key": "text-m1-10-nao",
+    "title": "Situação: nada deu certo",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "たなか：きのうこうえんに行きましたか。\nマリア：いいえ、行きませんでした。さむかったです。\nたなか：きょうはさむくないですね。\nマリア：はい。でも、きょうはしごとです。",
+    "reading_kana": "たなか：きのうこうえんにいきましたか。\nマリア：いいえ、いきませんでした。さむかったです。\nたなか：きょうはさむくないですね。\nマリア：はい。でも、きょうはしごとです。",
+    "translation_pt": "Tanaka: Você foi ao parque ontem?\nMaria: Não, não fui. Estava frio.\nTanaka: Hoje não está frio, né?\nMaria: É. Mas hoje é dia de trabalho.",
+    "character_count": 81,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "A Maria foi ao parque ontem?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "não"
+          },
+          {
+            "id": "q1-o2",
+            "text": "sim"
+          },
+          {
+            "id": "q1-o3",
+            "text": "não diz"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "いいえ、行きませんでした。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Por quê?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "estava frio"
+          },
+          {
+            "id": "q2-o2",
+            "text": "estava quente"
+          },
+          {
+            "id": "q2-o3",
+            "text": "ela trabalhou"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "さむかったです。"
+      }
+    ]
   }
 ]

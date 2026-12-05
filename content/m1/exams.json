@@ -62,5 +62,99 @@
       }
     ],
     "official_score_disclaimer_pt": "Prova interna do Michi. O mínimo de 70% por seção é uma regra do curso, não uma nota do JLPT."
+  },
+  {
+    "id": "074d962c-cbf4-5ec0-a4b0-cc76f9f15326",
+    "canonical_key": "exam-m1-final",
+    "title": "Prova final do módulo 1",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "eb2038a8-e079-5861-9214-ce969b0631f1"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXAM",
+    "exam_kind": "MODULE_TEST",
+    "module_code": "M1",
+    "internal_pass_threshold": 0.7,
+    "sections": [
+      {
+        "section_id": "escolha",
+        "section_kind": "GRAMMAR_READING",
+        "title_pt": "Parte 1: múltipla escolha",
+        "time_limit_minutes": 4,
+        "exercise_ids": [
+          "9a19d291-46d7-54ae-89f1-869fdae88155",
+          "4624c892-8692-543b-9ebb-9e10339cd663",
+          "eb54b8cb-781f-5153-844c-016a20353df8",
+          "26bc5bac-2353-5c1d-9205-cf40bd0a2cd2",
+          "84bc5545-546e-5cb5-ba58-cc36deac60a1"
+        ],
+        "reported_separately": false
+      },
+      {
+        "section_id": "vf",
+        "section_kind": "GRAMMAR_READING",
+        "title_pt": "Parte 2: verdadeiro ou falso",
+        "time_limit_minutes": 3,
+        "exercise_ids": [
+          "032acc28-d1b3-5677-bb83-a045185772d8",
+          "6650a108-2787-5e75-895d-12463b54dd2f",
+          "f12389c7-4b37-5051-84e1-d44c6db86276",
+          "b2d2bf18-5d06-5e66-af93-1b7e06b34ff0",
+          "487a3e67-d991-583f-a20e-c8c1b2547baf"
+        ],
+        "reported_separately": false
+      },
+      {
+        "section_id": "completar",
+        "section_kind": "PRODUCTION",
+        "title_pt": "Parte 3: complete com a forma certa",
+        "time_limit_minutes": 6,
+        "exercise_ids": [
+          "02914331-520c-5517-9278-6a0729a38da0",
+          "e13db6a6-de43-543e-ad94-a2d0f76e9cbb",
+          "30bb6103-849c-5048-8097-ffc3bc2f22ed",
+          "e70dba40-440f-5d31-a328-3ab2dad4945b",
+          "22c31afe-c19c-5208-8b76-1f65f3af425c"
+        ],
+        "reported_separately": false
+      },
+      {
+        "section_id": "traducao",
+        "section_kind": "PRODUCTION",
+        "title_pt": "Parte 4: tradução",
+        "time_limit_minutes": 17,
+        "exercise_ids": [
+          "e18e6b4d-e2f3-557d-8abd-b7998fe254de",
+          "b11b3091-6fb5-50d5-95b2-e565a6132e96",
+          "d592958f-1373-5a25-b7b9-5d4862790294",
+          "1babc4d1-cb45-5faf-b622-5b1b02d70f05",
+          "a096df6c-c779-5bef-ad04-2bda777325ea",
+          "46aade52-5d00-5812-99c6-966f77e41745",
+          "b57bee05-d19f-54ff-ab63-d04765cd7309",
+          "e0156d92-c17d-56b7-9dcc-3eda2da7fed8"
+        ],
+        "reported_separately": false
+      }
+    ],
+    "official_score_disclaimer_pt": "Prova interna do Michi, no formato da prova de revisão da apostila 1. O mínimo de 70% por parte é uma regra do curso, não uma nota do JLPT."
   }
 ]

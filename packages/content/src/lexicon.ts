@@ -2,6 +2,7 @@
 import type { GrammarPoint, KanjiItem, VocabularyItem } from '@michi/contract';
 import { SRC, base, ex, uid } from './lib.ts';
 import { GRAMMAR_M1B, WORDS_M1B } from './lexicon-m1b.ts';
+import { GRAMMAR_M1C, WORDS_M1C } from './lexicon-m1c.ts';
 
 const SOURCES = [SRC.michi, SRC.nihongoEasy];
 
@@ -55,6 +56,7 @@ export const WORDS: W[] = [
   { key: 'ushiro', w: 'うしろ', r: 'うしろ', pt: ['atrás'], pos: 'NOUN' },
   { key: 'arimasu', w: 'あります', r: 'あります', pt: ['há, existe (coisas e plantas)'], pos: 'VERB', verb: 'GODAN', note: 'Forma de dicionário: ある. Para coisas que não se mexem sozinhas.' },
   ...WORDS_M1B,
+  ...WORDS_M1C,
   { key: 'imasu', w: 'います', r: 'います', pt: ['há, está (pessoas e animais)'], pos: 'VERB', verb: 'ICHIDAN', note: 'Forma de dicionário: いる. Para seres vivos que se mexem.' },
 ];
 
@@ -74,8 +76,13 @@ const KANJI_DATA: K[] = [
   { c: '下', pt: ['embaixo', 'descer'], on: ['カ', 'ゲ'], kun: ['した', 'さ(げる)', 'くだ(さい)'], strokes: 3, words: [['shita', 'KUN']] },
   { c: '中', pt: ['dentro', 'meio'], on: ['チュウ'], kun: ['なか'], strokes: 4, words: [['naka', 'KUN']] },
   { c: '山', pt: ['montanha'], on: ['サン'], kun: ['やま'], strokes: 3, words: [['yama', 'KUN']] },
+  { c: '食', pt: ['comer', 'comida'], on: ['ショク'], kun: ['た(べる)'], strokes: 9, words: [['tabemasu', 'KUN']] },
+  { c: '見', pt: ['ver'], on: ['ケン'], kun: ['み(る)'], strokes: 7, words: [['mimasu', 'KUN']] },
+  { c: '行', pt: ['ir'], on: ['コウ', 'ギョウ'], kun: ['い(く)', 'おこな(う)'], strokes: 6, words: [['ikimasu', 'KUN']] },
+  { c: '花', pt: ['flor'], on: ['カ'], kun: ['はな'], strokes: 7, words: [['hana', 'KUN']] },
+  { c: '大', pt: ['grande'], on: ['ダイ', 'タイ'], kun: ['おお(きい)'], strokes: 3, words: [['daigaku', 'ON']] },
 ];
-const KANJI_SLUG: Record<string, string> = { 日: 'nichi', 本: 'hon', 人: 'hito', 学: 'gaku', 生: 'sei', 先: 'sen', 上: 'ue', 下: 'shita', 中: 'naka', 山: 'yama' };
+const KANJI_SLUG: Record<string, string> = { 日: 'nichi', 本: 'hon', 人: 'hito', 学: 'gaku', 生: 'sei', 先: 'sen', 上: 'ue', 下: 'shita', 中: 'naka', 山: 'yama', 食: 'shoku', 見: 'miru', 行: 'iku', 花: 'hana', 大: 'dai' };
 export const kanjiKey = (c: string) => 'kanji-' + KANJI_SLUG[c]!;
 export const kanjiId = (c: string) => uid(kanjiKey(c));
 
@@ -197,5 +204,6 @@ export const GRAMMAR: GrammarPoint[] = [
     ],
   }),
   ...GRAMMAR_M1B.map(([key, title, p]) => g(key, title, p)),
+  ...GRAMMAR_M1C.map(([key, title, p]) => g(key, title, p)),
 ];
 export const grammarId = (k: string) => uid('grammar-' + k);

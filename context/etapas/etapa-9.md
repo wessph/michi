@@ -14,8 +14,8 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
 | Batch | Content | Status |
 |---|---|---|
 | 1 | M1 topics 3–5 (の, い adjectives past, verb + を), Prova 1.1, kanji 山 | Done (2026-12-05) |
-| 2 | M1 topics 6–10 and the M1 final exam (modelled on Prova de Revisão 1) | Next |
-| 3–4 | M2 topics 11–20, Prova 2.1, M2 final (Prova de Revisão 2) | Planned |
+| 2 | M1 topics 6–10 and the M1 final exam (modelled on Prova de Revisão 1), kanji 食 見 行 花 大 | Done (2026-12-05) |
+| 3–4 | M2 topics 11–20, Prova 2.1, M2 final (Prova de Revisão 2) | Next |
 | 5–6 | M3 topics 21–30, Provas 3.1/3.2 (Provas de Revisão 3.1/3.2) | Planned |
 | 7–8 | M4 topics 31–40 and final (no review exam in the books: original) | Planned |
 | 9+ | Completar o N5: remaining lessons, Provas A/B/C, Simulado | Planned |
@@ -23,3 +23,11 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
 ## Batch 1 notes
 * Corrector limits found: an omitted particle without a following anchor goes to NEEDS_REVIEW; kuromoji reads 日本 as
   にっぽん, so mixed kanji/kana answers with 日本 need an explicit alias.
+
+## Batch 2 notes
+* Verb groups keep the book's names (grupo 1 = 一段, grupo 5 = 五段) but the lesson corrects its simplification: some
+  る verbs (かえる) are group 5.
+* The M1 final exam has the book exam's four parts (multiple choice, true/false, completion, translation) in 30 min;
+  every part is graded separately with the internal 70% minimum.
+* Corrector limits: kuromoji reads 9じ as きゅうじ and 日本 as にっぽん, so those answers need explicit aliases. An
+  alias written with kanji does not cover its all-kana form: add both, or the kana answer goes to NEEDS_REVIEW.

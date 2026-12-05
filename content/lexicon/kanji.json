@@ -522,5 +522,244 @@
         "reading_type": "KUN"
       }
     ]
+  },
+  {
+    "id": "c44d46ae-215d-5581-839a-42b4abc35d28",
+    "canonical_key": "kanji-shoku",
+    "title": "食 (comer)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "食",
+    "meanings_pt": [
+      "comer",
+      "comida"
+    ],
+    "on_readings": [
+      "ショク"
+    ],
+    "kun_readings": [
+      "た(べる)"
+    ],
+    "stroke_count": 9,
+    "word_examples": [
+      {
+        "vocabulary_id": "027a761e-cdd7-5ed5-940a-d3089b796cb0",
+        "written_form": "食べます",
+        "reading_kana": "たべます",
+        "meaning_pt": "comer",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
+    "id": "9b86515c-ed22-5fb9-8a4f-94f33d67ee97",
+    "canonical_key": "kanji-miru",
+    "title": "見 (ver)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "見",
+    "meanings_pt": [
+      "ver"
+    ],
+    "on_readings": [
+      "ケン"
+    ],
+    "kun_readings": [
+      "み(る)"
+    ],
+    "stroke_count": 7,
+    "word_examples": [
+      {
+        "vocabulary_id": "bdca71f6-d712-53c1-aa7d-09a6ab4804cb",
+        "written_form": "見ます",
+        "reading_kana": "みます",
+        "meaning_pt": "ver",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
+    "id": "a42c6e10-f493-5e1a-90ff-00e2c67237f9",
+    "canonical_key": "kanji-iku",
+    "title": "行 (ir)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "行",
+    "meanings_pt": [
+      "ir"
+    ],
+    "on_readings": [
+      "コウ",
+      "ギョウ"
+    ],
+    "kun_readings": [
+      "い(く)",
+      "おこな(う)"
+    ],
+    "stroke_count": 6,
+    "word_examples": [
+      {
+        "vocabulary_id": "43334731-2104-5a7d-a6c4-825dd2d76843",
+        "written_form": "行きます",
+        "reading_kana": "いきます",
+        "meaning_pt": "ir",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
+    "id": "3da0223e-8325-5592-9891-93acea22cc55",
+    "canonical_key": "kanji-hana",
+    "title": "花 (flor)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "花",
+    "meanings_pt": [
+      "flor"
+    ],
+    "on_readings": [
+      "カ"
+    ],
+    "kun_readings": [
+      "はな"
+    ],
+    "stroke_count": 7,
+    "word_examples": [
+      {
+        "vocabulary_id": "91384b53-8007-5518-befe-bf577633f386",
+        "written_form": "花",
+        "reading_kana": "はな",
+        "meaning_pt": "flor",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
+    "id": "3507156b-59b8-57e1-b2d2-39509121ccff",
+    "canonical_key": "kanji-dai",
+    "title": "大 (grande)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "大",
+    "meanings_pt": [
+      "grande"
+    ],
+    "on_readings": [
+      "ダイ",
+      "タイ"
+    ],
+    "kun_readings": [
+      "おお(きい)"
+    ],
+    "stroke_count": 3,
+    "word_examples": [
+      {
+        "vocabulary_id": "51145bf8-c34d-5ebb-a0c7-29e8c1660c60",
+        "written_form": "大学",
+        "reading_kana": "だいがく",
+        "meaning_pt": "faculdade",
+        "reading_type": "ON"
+      }
+    ]
   }
 ]

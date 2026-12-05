@@ -24,8 +24,8 @@ export const WORDS_M1B: W[] = [
   { key: 'samui', w: 'さむい', r: 'さむい', pt: ['frio (clima)'], pos: 'I_ADJECTIVE' },
   { key: 'ii', w: 'いい', r: 'いい', pt: ['bom'], pos: 'I_ADJECTIVE', note: 'Irregular: o passado é よかったです (não いかった).' },
   // Topic 5: verb sentences and を
-  { key: 'tabemasu', w: 'たべます', r: 'たべます', pt: ['comer'], pos: 'VERB', verb: 'ICHIDAN', note: 'Forma de dicionário: たべる.', ex: ['わたしはすしをたべます。', 'わたしはすしをたべます。', 'Eu como sushi.'] },
-  { key: 'mimasu', w: 'みます', r: 'みます', pt: ['ver', 'assistir'], pos: 'VERB', verb: 'ICHIDAN', note: 'Forma de dicionário: みる.', ex: ['マリアさんはアニメをみます。', 'マリアさんはアニメをみます。', 'A Maria assiste anime.'] },
+  { key: 'tabemasu', w: '食べます', r: 'たべます', pt: ['comer'], pos: 'VERB', verb: 'ICHIDAN', kanji: ['食'], note: 'Forma de dicionário: 食べる (たべる). O kanji 食 vem no tópico 7; até lá, em kana.', ex: ['わたしはすしをたべます。', 'わたしはすしをたべます。', 'Eu como sushi.'] },
+  { key: 'mimasu', w: '見ます', r: 'みます', pt: ['ver', 'assistir'], pos: 'VERB', verb: 'ICHIDAN', kanji: ['見'], note: 'Forma de dicionário: 見る (みる). O kanji 見 vem no tópico 7; até lá, em kana.', ex: ['マリアさんはアニメをみます。', 'マリアさんはアニメをみます。', 'A Maria assiste anime.'] },
   { key: 'raamen', w: 'ラーメン', r: 'ラーメン', pt: ['lámen'], pos: 'NOUN', note: 'Katakana, com ー na vogal longa.' },
   { key: 'yakisoba', w: 'やきそば', r: 'やきそば', pt: ['yakisoba'], pos: 'NOUN' },
   { key: 'dorama', w: 'ドラマ', r: 'ドラマ', pt: ['novela', 'série (dorama)'], pos: 'NOUN' },

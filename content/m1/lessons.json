@@ -174,5 +174,297 @@
       "0d358b1b-2180-54e8-8685-5251f6c5e935",
       "cdcdc0d1-b4f1-5443-8fdc-80ef1d608f2f"
     ]
+  },
+  {
+    "id": "2a29444e-9aea-5c60-92b7-7a1d23389438",
+    "canonical_key": "lesson-m1-06",
+    "title": "Grupos verbais",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "d7fb6070-6a77-5b1d-aea6-c3747ca1a8f0"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M1",
+    "sequence": 6,
+    "learning_objectives_pt": [
+      "Passar o verbo do dicionário para a forma ます.",
+      "Distinguir grupo 1 (たべる) e grupo 5 (のむ).",
+      "Lembrar das exceções em る, como かえる."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "ff242e5e-73d6-5ecf-8a66-ca7e832c5c2b",
+      "04a07cc5-4aff-517a-9139-9b647dd9913b",
+      "6b047969-91c3-5e1e-b25e-17120ae265c6",
+      "fd50c18e-97ba-5048-9c1b-0ec0beaba53b",
+      "df065268-70f5-57d3-b313-8b7fa3412c65",
+      "8f93bed6-96bb-58a5-b716-8e0b71cc8fdd",
+      "f47094f2-7b8e-520d-bcaa-04b7be7c16be",
+      "13390a92-ea1b-5b7d-9a61-eb3470f094f8",
+      "8c163a97-5530-5a3d-9433-02093b96ddc7",
+      "666de847-a30e-550b-a3f6-da8a199a5f6a"
+    ],
+    "exercise_ids": [
+      "94a0daaf-f8db-5407-997a-f868d025e731",
+      "56515eb3-5f77-51a7-b1c1-a1fcd55a918c",
+      "3ba89288-3172-51ee-9547-a5d7e06dae17",
+      "45b1d581-a1b2-5442-93d5-092a6104cee4",
+      "a11b1746-cf6a-5264-8b9c-836455d8cc77",
+      "261c3e72-9186-5612-b0fe-fa115ca549e9",
+      "3cd9b2b8-58f5-5054-94ce-e26cae0620e7",
+      "75c7a4c1-6de6-5119-ac9a-46c1eec406f2",
+      "da428f7f-d103-5de9-a21d-534f7806cc64"
+    ]
+  },
+  {
+    "id": "3f66c799-df54-5c5f-b542-5d73aad223bb",
+    "canonical_key": "lesson-m1-07",
+    "title": "Presente, futuro e passado",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "2a29444e-9aea-5c60-92b7-7a1d23389438"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M1",
+    "sequence": 7,
+    "learning_objectives_pt": [
+      "Falar do que você faz e vai fazer com ます.",
+      "Falar do que fez com ました.",
+      "Ler 食べる, 見る e 行く."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "352b5b66-0f58-5a56-96ac-08f74624f1db",
+      "d35a8675-8a95-5565-9726-5dc1276ffd82",
+      "43334731-2104-5a7d-a6c4-825dd2d76843",
+      "237f23d5-cb48-51bf-b5e5-694b3a70b12c",
+      "027a761e-cdd7-5ed5-940a-d3089b796cb0",
+      "bdca71f6-d712-53c1-aa7d-09a6ab4804cb",
+      "c44d46ae-215d-5581-839a-42b4abc35d28",
+      "9b86515c-ed22-5fb9-8a4f-94f33d67ee97",
+      "a42c6e10-f493-5e1a-90ff-00e2c67237f9"
+    ],
+    "exercise_ids": [
+      "620039aa-d7ec-5e89-8600-d74c949eadbd",
+      "cfcd0e0b-be38-5291-88a0-7d69b9ebf0d8",
+      "64bb8f6a-cac2-5cb1-8579-aac83cd3895b",
+      "2d0635d4-4607-540e-8b40-2cdefb9d5783",
+      "d6a20e76-3f40-5d1c-b36b-f9b6cb3decca",
+      "75a40dd1-fe38-5796-8e9a-b608790ae72b",
+      "d11d95b8-1fa2-524e-8bec-615e43e52d97",
+      "105c9b99-37a2-5868-93c0-85dc2af6e31f",
+      "d79930f4-5b78-56a6-855c-673657a0a739"
+    ]
+  },
+  {
+    "id": "200a29f7-11dd-54b9-8b54-a82e87a046e8",
+    "canonical_key": "lesson-m1-08",
+    "title": "Partícula に",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "3f66c799-df54-5c5f-b542-5d73aad223bb"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M1",
+    "sequence": 8,
+    "learning_objectives_pt": [
+      "Dizer para onde vai: うみに行きます.",
+      "Dizer a hora: 8じにおきます.",
+      "Dizer para quem: おかあさんに花をかいました."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "4ef0ecfd-d618-58af-8745-f7eda4eb81b2",
+      "8afb625e-d314-53a7-9da7-3994c8831ea7",
+      "21be3d8f-fa9c-5f37-a82b-07e3f90095ed",
+      "e30c3887-1887-5c8a-a704-8ddfb712af1c",
+      "91384b53-8007-5518-befe-bf577633f386",
+      "51145bf8-c34d-5ebb-a0c7-29e8c1660c60",
+      "055c8b8c-4089-55f4-b1b5-ce07818b86fa",
+      "3da0223e-8325-5592-9891-93acea22cc55",
+      "3507156b-59b8-57e1-b2d2-39509121ccff"
+    ],
+    "exercise_ids": [
+      "b9cdd6b4-7b1b-56e0-8869-c183eab43313",
+      "a3c1bafd-0580-5d8d-81fc-776fcb2561fe",
+      "dec2a7da-26e1-5dc9-a8f3-0201df1f4e41",
+      "c29975f6-a546-5cb2-8fd4-eb7865120534",
+      "436e7361-6a9e-574c-a6b2-c3d8b9df9ad2",
+      "434a6ee0-098b-5a46-931e-8dae9f653db9",
+      "90ef4aa6-e22f-5b0e-8065-5c0a613ed28f",
+      "3c9b5947-f1f6-5f33-a610-04844f01be66",
+      "602b3d35-b37f-5f32-b127-dcd315cccd90",
+      "f7a63689-ce5a-54ae-8209-5bfcde1f74df"
+    ]
+  },
+  {
+    "id": "37804585-cf48-50f7-b445-d4dc46b201f5",
+    "canonical_key": "lesson-m1-09",
+    "title": "Verbo する",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "200a29f7-11dd-54b9-8b54-a82e87a046e8"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M1",
+    "sequence": 9,
+    "learning_objectives_pt": [
+      "Usar します e しました.",
+      "Formar verbos: べんきょうします, しごとします, りょこうします."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "669d4785-86c6-5ed7-bc21-86cdfddf44c3",
+      "8144e344-f109-5e88-89f5-29c9ce0f0f73",
+      "e9f756e6-d271-5aa1-97f7-df9d34fa74a8",
+      "8274e3a8-0c62-55e1-90bb-22deec1a126f",
+      "8c3578d5-bfe8-5922-bb1a-484ed741ff43",
+      "408a0289-07e3-57a7-b640-d34ab14be1e2",
+      "94903a2e-e427-5e64-ac34-1cad453e1386",
+      "88aa9b64-bea6-50df-bb70-9d5c8874a8f0",
+      "d35530a3-fb82-5970-9265-f702ff8177a1"
+    ],
+    "exercise_ids": [
+      "37bfa25e-296f-5881-b35a-ec266a9717d3",
+      "35811e1e-9382-519b-9b5d-c9a35e0561b7",
+      "3aa73bcf-5ffb-5c62-b8c4-4f2403df6c65",
+      "9f73ab49-6379-592b-a087-4ba28f414864",
+      "dd9bdc6b-0f82-51a6-ac92-3180b8f00d50",
+      "162f17a4-fd9a-51f9-baef-85cf860b89fa",
+      "0a833d63-e6b5-5df2-90e8-ee52fd542a08",
+      "576727a4-6b09-5d43-9c8c-dcacb69b0918",
+      "b2b06fd5-41d2-5507-80ca-14f1c2abe739"
+    ]
+  },
+  {
+    "id": "eb2038a8-e079-5861-9214-ce969b0631f1",
+    "canonical_key": "lesson-m1-10",
+    "title": "Negativos",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "37804585-cf48-50f7-b445-d4dc46b201f5"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M1",
+    "sequence": 10,
+    "learning_objectives_pt": [
+      "Negar adjetivos: たかくないです, たかくなかったです.",
+      "Negar verbos: たべません, たべませんでした.",
+      "Usar o irregular いい → よくないです."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "c73a2b57-1a4a-5b25-96c6-83826048de80",
+      "5339374f-1f22-544d-9bf1-6a10bf821a38",
+      "f287798f-d02d-59cf-8477-5ebd1b2371a3",
+      "09f769fa-9b61-5bf6-9efc-a2804a998e50",
+      "245fc9c3-d0cd-5e1e-a683-c51a2835f506"
+    ],
+    "exercise_ids": [
+      "5e2dd312-9268-5997-a755-f5dcacb67d9c",
+      "e0169808-7ccb-5a74-8cc5-119d686f224e",
+      "91fdb4b4-9a30-52ae-9cd1-f8755c30f2fd",
+      "6513103e-f3c9-5868-b948-e8bdf3a71b6a",
+      "1d8aa64e-d584-54a7-a051-f557de74c80f",
+      "7d18ee31-078c-5f94-b4ca-f996e2e1fe99",
+      "0b5658cd-95df-528c-9e72-89d9ad452530",
+      "09d68587-90b3-53a1-8563-713a7a02a07e",
+      "5ff72d51-00ba-56a5-a89c-db6803c44939"
+    ]
   }
 ]

@@ -639,5 +639,374 @@
         ]
       }
     ]
+  },
+  {
+    "id": "04a07cc5-4aff-517a-9139-9b647dd9913b",
+    "canonical_key": "grammar-verb-groups",
+    "title": "Grupos de verbos e a forma ます",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Grupo 1 (一段): tire o る e ponha ます: たべる → たべます. Grupo 5 (五段): troque o \"u\" final pelo \"i\" e ponha ます: のむ → のみます, かう → かいます, いく → いきます.",
+    "meaning_pt": "O verbo aparece no dicionário numa forma (たべる, のむ) e nas frases educadas com ます (たべます, のみます). O jeito de chegar ao ます depende do grupo.",
+    "usage_conditions": "A apostila chama de grupo 1 os verbos em る depois de som \"i\" ou \"e\" (おきる, ねる, たべる, みる). Atenção: alguns verbos em る são do grupo 5 (かえる → かえります). Na dúvida, o dicionário diz o grupo.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "たべる (grupo 1) → たべます; のむ (grupo 5) → のみます.",
+      "かえる parece grupo 1, mas é grupo 5: かえります (não かえます).",
+      "する e くる são irregulares: します, きます."
+    ],
+    "common_errors": [
+      "Tratar todo verbo em る como grupo 1: かえます no lugar de かえります.",
+      "Esquecer de trocar o \"u\": のむます → のみます."
+    ],
+    "examples": [
+      {
+        "id": "9ddcbb27-17cd-5c8f-b56f-f52261709fe1",
+        "ja": "あさ6じにおきます。",
+        "reading_kana": "あさ6じにおきます。",
+        "pt": "Acordo às 6 da manhã.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "f4c45569-86fe-562f-8e8a-dc6d08a6280b",
+        "ja": "みずをのみます。",
+        "reading_kana": "みずをのみます。",
+        "pt": "Bebo água.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "a7fe3754-23a4-57af-8550-da34e2968103",
+        "ja": "本をかいます。",
+        "reading_kana": "ほんをかいます。",
+        "pt": "Compro um livro.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "7b5bf27b-d546-5449-b6c4-c6f513673de3",
+        "ja": "よるねます。",
+        "reading_kana": "よるねます。",
+        "pt": "Durmo à noite.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d35a8675-8a95-5565-9726-5dc1276ffd82",
+    "canonical_key": "grammar-masu-past",
+    "title": "Presente, futuro e passado: ます / ました",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Presente e futuro: 〜ます. Passado: troque ます por ました: たべます → たべました.",
+    "meaning_pt": "A mesma forma 〜ます serve para hábito (\"como sushi\") e futuro (\"vou comer sushi\"). O passado é 〜ました.",
+    "usage_conditions": "Palavras de tempo ajudam a entender: あした (amanhã) com ます é futuro; きのう (ontem) pede ました.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "あしたラーメンを食べます (vou comer) × きのうラーメンを食べました (comi).",
+      "Kanji novos: 食べる (たべる), 見る (みる), 行く (いく)."
+    ],
+    "common_errors": [
+      "Usar ます com きのう: きのう…たべます.",
+      "Escrever 食ます: o kanji fica só com た; べ continua em kana (食べます)."
+    ],
+    "examples": [
+      {
+        "id": "62983964-f8a4-5967-9c6b-eb8f53d91029",
+        "ja": "すしを食べました。",
+        "reading_kana": "すしをたべました。",
+        "pt": "Comi sushi.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "36dd28fc-bb0f-5cc9-9e2a-2e7df339410f",
+        "ja": "きのうえいがを見ました。",
+        "reading_kana": "きのうえいがをみました。",
+        "pt": "Ontem assisti a um filme.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "4f09fc2a-4681-55b9-91ad-7575ebe65afd",
+        "ja": "あしたくるまをかいます。",
+        "reading_kana": "あしたくるまをかいます。",
+        "pt": "Amanhã vou comprar um carro.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8afb625e-d314-53a7-9da7-3994c8831ea7",
+    "canonical_key": "grammar-ni-dest-time",
+    "title": "Partícula に: destino e horário",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[lugar] に 行きます (ir para) · [horário] に [verbo] (às X horas) · [pessoa] に [coisa] を かいます (para alguém).",
+    "meaning_pt": "に aponta para onde se vai, a hora exata em que algo acontece e para quem é algo.",
+    "usage_conditions": "Horas levam に (8じに). きのう, きょう, あした, あさ e よる não levam に. Ordem mais natural: tempo, lugar ou pessoa com に, objeto com を, verbo.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "8じにおきます (com に) × あしたおきます (sem に).",
+      "うみに行きます: に = para."
+    ],
+    "common_errors": [
+      "Pôr に depois de あした: あしたに行きます.",
+      "Usar を para o destino: うみを行きます."
+    ],
+    "examples": [
+      {
+        "id": "87c46fd9-4c87-5454-96a8-b197b190cdba",
+        "ja": "あしたうみに行きます。",
+        "reading_kana": "あしたうみにいきます。",
+        "pt": "Amanhã vou para a praia.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "acfa07ae-7690-5a80-b37c-8958fcbd28dd",
+        "ja": "7じにおきます。",
+        "reading_kana": "7じにおきます。",
+        "pt": "Acordo às 7 horas.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "c9bf411f-3d40-5536-b9b0-ba2a488a30dc",
+        "ja": "おかあさんに花をかいました。",
+        "reading_kana": "おかあさんにはなをかいました。",
+        "pt": "Comprei flores para a minha mãe.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "74d9e06d-7048-5276-83b1-51f8f1f502ce",
+        "ja": "9じに大学に行きます。",
+        "reading_kana": "9じにだいがくにいきます。",
+        "pt": "Vou para a faculdade às 9 horas.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8144e344-f109-5e88-89f5-29c9ce0f0f73",
+    "canonical_key": "grammar-suru",
+    "title": "Verbo する (fazer) e substantivo + します",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[substantivo] を します · [substantivo]します: べんきょうします, しごとします, りょこうします.",
+    "meaning_pt": "する é \"fazer\". Junto com substantivos de ação, forma verbos novos: estudo + fazer = estudar.",
+    "usage_conditions": "Passado: しました. O que se estuda leva を: 日本ごをべんきょうします. O destino da viagem leva に: 日本にりょこうします.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "うんどうをします (faço exercício) e べんきょうします (estudo) são as duas formas comuns.",
+      "する é irregular: します, しました."
+    ],
+    "common_errors": [
+      "Esquecer o を antes do que se estuda: 日本ごべんきょうします (na fala aparece, mas na lição use を).",
+      "Usar を para o destino da viagem."
+    ],
+    "examples": [
+      {
+        "id": "fab29ef0-987a-533f-9639-b5aeb4042c55",
+        "ja": "しゅくだいをしました。",
+        "reading_kana": "しゅくだいをしました。",
+        "pt": "Fiz a lição de casa.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "c0e3ed28-5d32-574a-93f7-55cd35de5914",
+        "ja": "日本ごをべんきょうします。",
+        "reading_kana": "にほんごをべんきょうします。",
+        "pt": "Estudo japonês.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "bb3ea6e5-b3b5-54f0-b693-0b8ff870b825",
+        "ja": "あした日本にりょこうします。",
+        "reading_kana": "あしたにほんにりょこうします。",
+        "pt": "Amanhã vou viajar para o Japão.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5339374f-1f22-544d-9bf1-6a10bf821a38",
+    "canonical_key": "grammar-negatives",
+    "title": "Negativos: 〜くないです e 〜ません",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Adjetivo い: tire o い → くないです (não é) / くなかったです (não era). Verbo: ます → ません (não faço) / ませんでした (não fiz).",
+    "meaning_pt": "Para negar, a terminação muda: たかい → たかくないです; たべます → たべません.",
+    "usage_conditions": "いい é irregular: よくないです, よくなかったです. Na resposta curta: いいえ、たべません。",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "たかくないです (não é caro) × たかくなかったです (não era caro).",
+      "いきません (não vou) × いきませんでした (não fui)."
+    ],
+    "common_errors": [
+      "たかいくないです: o い sai antes do くない.",
+      "たべませんです: ません já é educado, não leva です.",
+      "いくないです no lugar de よくないです."
+    ],
+    "examples": [
+      {
+        "id": "002a1e25-c5ea-5380-868a-a9fcbaac6d1b",
+        "ja": "きょうはあつくないです。",
+        "reading_kana": "きょうはあつくないです。",
+        "pt": "Hoje não está quente.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "ba0571fa-c82c-5a34-bd49-1ac18c819a92",
+        "ja": "すしはやすくなかったです。",
+        "reading_kana": "すしはやすくなかったです。",
+        "pt": "O sushi não estava barato.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "1a6a2084-4100-54ce-842e-8969124cdce8",
+        "ja": "わさびを食べません。",
+        "reading_kana": "わさびをたべません。",
+        "pt": "Não como wasabi.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "b4fae800-4c6a-5b85-8a42-e96f0b77c62a",
+        "ja": "きのうはしごとしませんでした。",
+        "reading_kana": "きのうはしごとしませんでした。",
+        "pt": "Ontem não trabalhei.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
   }
 ]

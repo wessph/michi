@@ -118,7 +118,13 @@ export const PLAN: PlanModule[] = [
       },
       {
         title: 'Tópicos 6 a 10',
-        units: [...topics(6, ['Grupos verbais', 'Presente, futuro e passado', 'Partícula に', 'Verbo する', 'Negativos']), exam('Prova final do módulo 1')],
+        units: [...topics(6, [
+          { title: 'Grupos verbais', key: 'lesson-m1-06', marker: '' },
+          { title: 'Presente, futuro e passado', key: 'lesson-m1-07', marker: '' },
+          { title: 'Partícula に', key: 'lesson-m1-08', marker: '' },
+          { title: 'Verbo する', key: 'lesson-m1-09', marker: '' },
+          { title: 'Negativos', key: 'lesson-m1-10', marker: '' },
+        ]), exam('Prova final do módulo 1', '試', 'exam-m1-final')],
       },
     ],
     links: TEACHERS,
