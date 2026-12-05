@@ -14,12 +14,16 @@ import { ExamsService } from './modules/study/exams.service';
 import { SrsService } from './modules/study/srs.service';
 import { StudyController } from './modules/study/study.controller';
 import { StudyService } from './modules/study/study.service';
+import { providersFromEnv } from './modules/tutor/providers';
+import { TutorController } from './modules/tutor/tutor.controller';
+import { TUTOR_PROVIDERS, TutorService } from './modules/tutor/tutor.service';
 
 @Module({
   imports: [DbModule, AnalyzerModule],
-  controllers: [HealthController, AuthController, StudyController, MediaController],
+  controllers: [HealthController, AuthController, StudyController, MediaController, TutorController],
   providers: [
-    AuthService, ContentService, SrsService, StudyService, AttemptsService, ExamsService,
+    AuthService, ContentService, SrsService, StudyService, AttemptsService, ExamsService, TutorService,
+    { provide: TUTOR_PROVIDERS, useFactory: providersFromEnv },
     { provide: APP_GUARD, useClass: AuthGuard },
     { provide: APP_FILTER, useClass: ContractErrorFilter },
   ],

@@ -2,6 +2,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { api, ApiError, newSessionId } from '../api';
 import { CampoJapones } from './CampoJapones';
+import { Link } from '../router';
 import { Audio, Badge, Ja } from './ui';
 
 export const RESULT_PT: Record<string, string> = {
@@ -204,6 +205,7 @@ export function Exercise({ id, dto: given, examAttemptId, onDone, nextLabel = 'P
             </div>
           )}
           {flagged && <p className="small">{flagged}</p>}
+          {!examAttemptId && <div><Link className="btn" to={`/tutor?tentativa=${res.attempt_id}`}>Perguntar ao tutor</Link></div>}
           {onDone && (
             <div><button type="button" className="btn pri" autoFocus onClick={() => onDone({ correct: !!good, code: res.result_code })}>{nextLabel}</button></div>
           )}

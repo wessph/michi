@@ -11,9 +11,9 @@ export function RouterProvider({ children }: { children: React.ReactNode }) {
     return () => removeEventListener('popstate', f);
   }, []);
   const go = (to: string) => {
-    if (to === location.pathname) return;
+    if (to === location.pathname + location.search) return;
     history.pushState(null, '', to);
-    setPath(to);
+    setPath(to.split('?')[0]!);
     scrollTo(0, 0);
   };
   return <Ctx.Provider value={{ path, go }}>{children}</Ctx.Provider>;

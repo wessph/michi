@@ -168,3 +168,11 @@ test('mini exam: timer, answers saved, result per section with answer key', asyn
   await expect(page.getByRole('heading', { name: 'Gabarito comentado' })).toBeVisible();
   await expect(page.getByText('(em branco)').first()).toBeVisible();
 });
+
+test('tutor off: clear message, the rest of the app works', async ({ page }) => {
+  await login(page);
+  await page.getByRole('link', { name: 'Tutor IA' }).click();
+  await expect(page.getByText('O tutor está desligado nesta instalação.')).toBeVisible();
+  await page.getByRole('link', { name: 'Trilha' }).click();
+  await expect(page.getByRole('heading', { name: 'Trilha' })).toBeVisible();
+});

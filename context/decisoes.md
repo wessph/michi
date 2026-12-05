@@ -4,6 +4,8 @@ Newest first. Contract-level decisions (V1–V10, C1–C13, D1–D3) are detaile
 
 | Date | Decision | Decided by |
 |---|---|---|
+| 2026-12-05 | Tutor provider order Groq → Gemini; Groq has no training on API data (enable Zero Data Retention); Gemini free tier may be human-reviewed, so only course content and the question are sent | Claude (stage 5), learner to enable ZDR |
+| 2026-12-05 | The tutor never retrieves exercises (no answer keys) and never judges; its sentence is a labelled suggestion | Claude (stage 5) |
 | 2026-12-04 | Particle slots keep the following anchor only for the topic particle (omission detection); slots before the verb have none. Contract 1.3 proposals: continue to orthography when the expected particle is found; add an existence-location role | Claude (stage 2) |
 | 2026-12-04 | Context, rules, stage docs, agents and skills live in `context/`; `.claude/agents` and `.claude/skills` are symlinks to it. Daily words and web research via skills, using only `fontes-confiaveis.md` | Learner |
 | 2026-12-04 | Commit messages, README, CLAUDE.md and context docs in English; learner-facing text in pt-BR | Learner |
@@ -25,5 +27,6 @@ Newest first. Contract-level decisions (V1–V10, C1–C13, D1–D3) are detaile
 ## Open
 
 * `APP_ENV=PRIVATE_PROTOTYPE` for personal use — proposed, awaiting confirmation.
+* Enable Zero Data Retention in the Groq console (Data Controls).
 * Domain and server for stage 7.
 * Stroke tracing on screen in the MVP? (currently out; the "Letras" method is shown as offline guidance).
