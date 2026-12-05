@@ -75467,7 +75467,7 @@ Dicas: (1) Leituras de 怒: ド、ヌ、いか.る、おこ.る
 | ゴミ箱 | ごみばこ | lixeira |  |
 | 本箱 | ほんばこ | estante de livros |  |
 | 先輩 | せんぱい | veterano; colega mais antigo |  |
-| 後輩 | こうはい | júnior, novato |  |
+| 後輩 | こうはい | calouro, júnior (quem entrou depois) |  |
 | 我慢 | がまん | aguentar; paciência | 我慢する = aguentar, segurar. |
 | 自慢 | じまん | orgulho, gabar-se |  |
 | 慢性 | まんせい | crônico |  |
@@ -75977,7 +75977,7 @@ Dicas: (1) Leituras de 箱: ソウ、はこ
 |---|---|
 | ごみばこ | EXACT_MATCH |
 
-#### Sem apoio: Como se lê? (veterano, sênior)
+#### Sem apoio: Como se lê? (veterano (quem entrou antes na escola ou no trabalho))
 
 `ex-kanji-u8f29-livre-01` · KANJI_READING · habilidade READING
 
@@ -76000,10 +76000,10 @@ Enunciado: 輩
 
 Opções: **colega, companheiro** · mau, maléfico · desistir · criar animais, alimentar
 
-Dicas: (1) Palavra com ele: 先輩 (veterano, sênior).
+Dicas: (1) Palavra com ele: 先輩 (veterano (quem entrou antes na escola ou no trabalho)).
 
 
-#### Sem apoio: Qual é a escrita de 「せんぱい」 (veterano, sênior)?
+#### Sem apoio: Qual é a escrita de 「せんぱい」 (veterano (quem entrou antes na escola ou no trabalho))?
 
 `ex-kanji-u8f29-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
 
@@ -76012,7 +76012,7 @@ Opções: **先輩** · 先配 · 先敗 · 先背
 Dicas: (1) Significados de 輩: colega, companheiro.
 
 
-#### Sem apoio: Como se lê? (júnior, novato)
+#### Sem apoio: Como se lê? (calouro, júnior (quem entrou depois))
 
 `ex-kanji-u8f29-livre-04` · KANJI_READING · habilidade READING
 
@@ -76632,7 +76632,7 @@ Dicas: (1) Leituras de 寂: ジャク、セキ、さび、さび.しい、さび
 |---|---|
 | せいじゃく | EXACT_MATCH |
 
-#### Sem apoio: Como se lê? (picante, apimentado)
+#### Sem apoio: Como se lê? (picante)
 
 `ex-kanji-u8f9b-livre-01` · KANJI_READING · habilidade READING
 
@@ -76655,10 +76655,10 @@ Enunciado: 辛
 
 Opções: **picante, doloroso** · caixa · solitário, silencioso · repreender, dar bronca
 
-Dicas: (1) Palavra com ele: 辛い (picante, apimentado).
+Dicas: (1) Palavra com ele: 辛い (picante).
 
 
-#### Sem apoio: Qual é a escrita de 「からい」 (picante, apimentado)?
+#### Sem apoio: Qual é a escrita de 「からい」 (picante)?
 
 `ex-kanji-u8f9b-livre-03` · VOCABULARY_CONTEXT · habilidade KANJI_RECOGNITION
 

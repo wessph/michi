@@ -38,4 +38,13 @@ readings of the example words.
 * Typed readings now accept the other common readings of the same JMdict entry (20 words, e.g. 日本 にっぽん, 明日 あす).
 * +37 kanji: the 33 used in M5–M6 lessons that were missing (伺, 召, 覧, 拝, 盗, 鍵…) and 4 from Marugoto A2 (雲, 到, 泳,
   誕). Their cards were adjudicated by Claude; 12 had the most useful word moved first (忘れる before 忘年会, 慣れる before
-  習慣…) and 嫌い got a correct meaning. Groq's review of these cards is pending (daily limit).
+  習慣…) and 嫌い got a correct meaning. Groq's review of these cards: see below.
+
+## Groq review of the 65 cards added after the first pass (2026-12-05)
+
+* Reviewer: Groq `qwen/qwen3.8-27b` (the `gpt-oss-120b` daily budget was kept for the lesson reviews). 4 issues.
+* Accepted: 辛い had the reading つらい with the meaning "picante" — now からい "picante" (forced reading). 先輩/後輩 meanings
+  now say who entered first ("veterano (quem entrou antes na escola ou no trabalho)", "calouro, júnior").
+* Rejected: 田舎 as an example of 舎 (a standard special reading, kept).
+* Claude cross-checked every word with more than one JMdict reading in these 65 cards (37 words): all readings now match
+  their meanings.

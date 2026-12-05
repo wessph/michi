@@ -103147,7 +103147,7 @@
   {
     "id": "88d3b5ad-8461-5805-a9c3-a61504d9f9be",
     "canonical_key": "vocab-kj-d6e494e9a097",
-    "title": "後輩 (júnior, novato)",
+    "title": "後輩 (calouro, júnior (quem entrou depois))",
     "level_scope": [
       "N2"
     ],
@@ -103173,7 +103173,7 @@
     "written_form": "後輩",
     "reading_kana": "こうはい",
     "meanings_pt": [
-      "júnior, novato"
+      "calouro, júnior (quem entrou depois)"
     ],
     "part_of_speech": "NOUN",
     "kanji_ids": [

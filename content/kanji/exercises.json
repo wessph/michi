@@ -295073,7 +295073,7 @@
   {
     "id": "dfdeb670-a985-5c23-a395-c48b625e0cf3",
     "canonical_key": "ex-kanji-u8f29-livre-01",
-    "title": "Como se lê? (veterano, sênior)",
+    "title": "Como se lê? (veterano (quem entrou antes na escola ou no trabalho))",
     "level_scope": [
       "N3"
     ],
@@ -295099,7 +295099,7 @@
     "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
     "exercise_type": "KANJI_READING",
     "prompt_direction": "KANJI_TO_READING",
-    "prompt_pt": "Como se lê? (veterano, sênior)",
+    "prompt_pt": "Como se lê? (veterano (quem entrou antes na escola ou no trabalho))",
     "prompt_ja": "先輩",
     "target_skill": "READING",
     "target_content_ids": [
@@ -295207,13 +295207,13 @@
       }
     ],
     "hints_pt": [
-      "Palavra com ele: 先輩 (veterano, sênior)."
+      "Palavra com ele: 先輩 (veterano (quem entrou antes na escola ou no trabalho))."
     ]
   },
   {
     "id": "b1530771-c3e2-5575-9282-33a778b06e60",
     "canonical_key": "ex-kanji-u8f29-livre-03",
-    "title": "Qual é a escrita de 「せんぱい」 (veterano, sênior)?",
+    "title": "Qual é a escrita de 「せんぱい」 (veterano (quem entrou antes na escola ou no trabalho))?",
     "level_scope": [
       "N3"
     ],
@@ -295239,7 +295239,7 @@
     "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
     "exercise_type": "VOCABULARY_CONTEXT",
     "prompt_direction": "MEANING_TO_JP",
-    "prompt_pt": "Qual é a escrita de 「せんぱい」 (veterano, sênior)?",
+    "prompt_pt": "Qual é a escrita de 「せんぱい」 (veterano (quem entrou antes na escola ou no trabalho))?",
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "3473def8-995d-5f52-a8a5-330416e6878b",
@@ -295278,7 +295278,7 @@
   {
     "id": "b9c1a7de-3689-5a91-a8c0-d2998534f2f2",
     "canonical_key": "ex-kanji-u8f29-livre-04",
-    "title": "Como se lê? (júnior, novato)",
+    "title": "Como se lê? (calouro, júnior (quem entrou depois))",
     "level_scope": [
       "N3"
     ],
@@ -295304,7 +295304,7 @@
     "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
     "exercise_type": "KANJI_READING",
     "prompt_direction": "KANJI_TO_READING",
-    "prompt_pt": "Como se lê? (júnior, novato)",
+    "prompt_pt": "Como se lê? (calouro, júnior (quem entrou depois))",
     "prompt_ja": "後輩",
     "target_skill": "READING",
     "target_content_ids": [
@@ -298719,7 +298719,7 @@
   {
     "id": "bc1e9f37-b023-527e-8767-6c85b589bebf",
     "canonical_key": "ex-kanji-u8f9b-livre-01",
-    "title": "Como se lê? (picante, apimentado)",
+    "title": "Como se lê? (picante)",
     "level_scope": [
       "N3"
     ],
@@ -298745,7 +298745,7 @@
     "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
     "exercise_type": "KANJI_READING",
     "prompt_direction": "KANJI_TO_READING",
-    "prompt_pt": "Como se lê? (picante, apimentado)",
+    "prompt_pt": "Como se lê? (picante)",
     "prompt_ja": "辛い",
     "target_skill": "READING",
     "target_content_ids": [
@@ -298853,13 +298853,13 @@
       }
     ],
     "hints_pt": [
-      "Palavra com ele: 辛い (picante, apimentado)."
+      "Palavra com ele: 辛い (picante)."
     ]
   },
   {
     "id": "0f3acfc2-79d3-5a8a-88a5-5d6dc6ac7fec",
     "canonical_key": "ex-kanji-u8f9b-livre-03",
-    "title": "Qual é a escrita de 「からい」 (picante, apimentado)?",
+    "title": "Qual é a escrita de 「からい」 (picante)?",
     "level_scope": [
       "N3"
     ],
@@ -298885,7 +298885,7 @@
     "lesson_id": "2643dbae-216f-5d38-958b-a3812a056818",
     "exercise_type": "VOCABULARY_CONTEXT",
     "prompt_direction": "MEANING_TO_JP",
-    "prompt_pt": "Qual é a escrita de 「からい」 (picante, apimentado)?",
+    "prompt_pt": "Qual é a escrita de 「からい」 (picante)?",
     "target_skill": "KANJI_RECOGNITION",
     "target_content_ids": [
       "8977a1d2-676c-5622-9ace-b85b54d420f4",

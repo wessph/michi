@@ -14,7 +14,7 @@ adjudicates; new words checked against JMdict and readings against kuromoji.
   について/に関して/に対して/として, だけでなく/ばかりでなく/に限らず, さえ〜ば/しかない). All sentences original.
 * Checks: 30 new words all found in JMdict with the same reading; no exercise shows its answer in the prompt; every
   kanji used is in the kanji track (+10: 丈 忙 怒 慢 曇 礼 祭 舎 誰 諦).
-* Gemini (teacher, `gemini-3.5-flash`, compact learner-facing export): 1 issue, accepted — the "você fala muito bem"
+* Gemini (teacher, `gemini-3.6-flash`, compact learner-facing export): 1 issue, accepted — the "você fala muito bem"
   item now also accepts 話すのが上手 / 日本語が上手 / 上手に話します.
 * Claude: the だけでなく model answer now carries も in the second part (便利なだけでなく、値段も安い); the bare form stays
   accepted.

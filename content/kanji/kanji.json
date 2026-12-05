@@ -63104,14 +63104,14 @@
         "vocabulary_id": "0f9cf02f-2f68-5200-81f0-d6e30c58767e",
         "written_form": "先輩",
         "reading_kana": "せんぱい",
-        "meaning_pt": "veterano, sênior",
+        "meaning_pt": "veterano (quem entrou antes na escola ou no trabalho)",
         "reading_type": "ON"
       },
       {
         "vocabulary_id": "88d3b5ad-8461-5805-a9c3-a61504d9f9be",
         "written_form": "後輩",
         "reading_kana": "こうはい",
-        "meaning_pt": "júnior, novato",
+        "meaning_pt": "calouro, júnior (quem entrou depois)",
         "reading_type": "ON"
       }
     ]
@@ -63876,7 +63876,7 @@
         "vocabulary_id": "87053f17-35e6-5f94-98d4-81d10fee9da1",
         "written_form": "辛い",
         "reading_kana": "からい",
-        "meaning_pt": "picante, apimentado",
+        "meaning_pt": "picante",
         "reading_type": "KUN"
       },
       {

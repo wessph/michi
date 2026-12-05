@@ -68207,7 +68207,7 @@
 {
 "written": "先輩",
 "reading": "せんぱい",
-"meaning_pt": "veterano, sênior",
+"meaning_pt": "veterano (quem entrou antes na escola ou no trabalho)",
 "reading_type": "ON",
 "pos": "NOUN",
 "verb_class": null,
@@ -68230,7 +68230,7 @@
 {
 "written": "後輩",
 "reading": "こうはい",
-"meaning_pt": "júnior, novato",
+"meaning_pt": "calouro, júnior (quem entrou depois)",
 "reading_type": "ON",
 "pos": "NOUN",
 "verb_class": null,
@@ -69030,7 +69030,7 @@
 {
 "written": "辛い",
 "reading": "からい",
-"meaning_pt": "picante, apimentado",
+"meaning_pt": "picante",
 "reading_type": "KUN",
 "pos": "I_ADJECTIVE",
 "verb_class": null,
