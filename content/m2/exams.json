@@ -1,0 +1,66 @@
+[
+  {
+    "id": "00585889-5c96-5ffb-8ac8-4c2ee0baac19",
+    "canonical_key": "exam-m2-1",
+    "title": "Prova 2.1: tópicos 11 a 15",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "d044b0d1-c9b8-51df-b558-9746d4c0a91f"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXAM",
+    "exam_kind": "MODULE_TEST",
+    "module_code": "M2",
+    "internal_pass_threshold": 0.7,
+    "sections": [
+      {
+        "section_id": "vocab",
+        "section_kind": "VOCABULARY",
+        "title_pt": "Vocabulário e formas",
+        "time_limit_minutes": 5,
+        "exercise_ids": [
+          "662b18e9-b2bf-512c-8300-94f6a6f9554c",
+          "c551e8a6-d8f9-5a6c-874d-e941a3358094",
+          "50d7f7f9-a487-5137-a595-e47059a3cc64",
+          "f5315ee6-057e-5228-9a17-b3bf7de365db"
+        ],
+        "reported_separately": false
+      },
+      {
+        "section_id": "grammar",
+        "section_kind": "GRAMMAR_READING",
+        "title_pt": "Gramática, frases e leitura",
+        "time_limit_minutes": 15,
+        "exercise_ids": [
+          "93ad3839-f6e4-5b9f-96f3-c75ae0266dbe",
+          "e60d01ed-4c9b-5b72-b851-6a56d3233544",
+          "53099aab-ba1a-5f82-835f-7e448eedbac5",
+          "1cccc2ba-4b75-58a2-9b82-9f14bd5eba86",
+          "b7b70799-ff84-5905-88af-ff0c02a12a9d",
+          "44c8b01a-842b-5263-9054-f54ab86d7632",
+          "8b0a188f-02d2-5088-9954-350810e01070"
+        ],
+        "reported_separately": false
+      }
+    ],
+    "official_score_disclaimer_pt": "Prova interna do Michi. O mínimo de 70% por seção é uma regra do curso, não uma nota do JLPT."
+  }
+]

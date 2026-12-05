@@ -1,0 +1,5130 @@
+[
+  {
+    "id": "f632b0ea-e92e-52df-89ea-816f79246450",
+    "canonical_key": "ex-lesson-m2-11-guiado-01",
+    "title": "Complete: \"Viajei com a minha família.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "9e084755-fa0e-5c23-8d5f-aa3f2a7269f8",
+    "exercise_type": "PARTICLE_CLOZE",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete: \"Viajei com a minha família.\"",
+    "prompt_ja": "かぞく（　）りょこうしました。",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "15e5e4d6-fe02-5a4e-8207-742a5137c50c"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "と",
+    "canonical_reading_kana": "と",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "comp"
+      ],
+      "required_feature_ids": [
+        "comp"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "comp",
+          "role": "COMPANION_PARTICLE",
+          "expected": [
+            "と"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "forbidden": [
+            "で",
+            "に",
+            "を"
+          ]
+        }
+      ],
+      "accepted_variants": [],
+      "forbidden_variants": [],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Com quem? A partícula é \"com\".",
+      "É と."
+    ]
+  },
+  {
+    "id": "25ebcafc-0bcb-599a-b16d-a1827b353610",
+    "canonical_key": "ex-lesson-m2-11-guiado-02",
+    "title": "Como se diz \"com a minha família\" de forma natural?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "9e084755-fa0e-5c23-8d5f-aa3f2a7269f8",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Como se diz \"com a minha família\" de forma natural?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "15e5e4d6-fe02-5a4e-8207-742a5137c50c",
+      "e4ca6ce0-7a63-54d0-ba2a-0ead32708d41"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "かぞくと",
+    "options": [
+      {
+        "id": "o1",
+        "text": "かぞくと",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "わたしのかぞくで",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "かぞくに",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "かぞくを",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Para a própria família, わたしの não é necessário."
+    ]
+  },
+  {
+    "id": "1013ba00-5480-56eb-99a0-93dfa625c932",
+    "canonical_key": "ex-lesson-m2-11-livre-01",
+    "title": "Escreva em japonês: \"Viajei com amigos.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "9e084755-fa0e-5c23-8d5f-aa3f2a7269f8",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Viajei com amigos.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "15e5e4d6-fe02-5a4e-8207-742a5137c50c",
+      "abea135f-be68-5d69-a23c-6ea48334299b"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "ともだちとりょこうしました。",
+    "canonical_reading_kana": "ともだちとりょこうしました。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "comp"
+      ],
+      "required_feature_ids": [
+        "comp"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "comp",
+          "role": "COMPANION_PARTICLE",
+          "expected": [
+            "と"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "ともだち",
+          "forbidden": [
+            "で",
+            "に",
+            "を"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-w",
+          "text": "わたしはともだちとりょこうしました。",
+          "condition_pt": "Também está certo com o assunto.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "ともだちとりょこうします。",
+        "ともだちでりょこうしました。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Amigos = ともだち.",
+      "ともだちと + りょこうしました."
+    ]
+  },
+  {
+    "id": "a8b16557-84ae-5ef2-8bd8-be5fca6ab6ca",
+    "canonical_key": "ex-lesson-m2-11-livre-02",
+    "title": "Escreva em japonês: \"Estudo com o Tanaka.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "9e084755-fa0e-5c23-8d5f-aa3f2a7269f8",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Estudo com o Tanaka.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "15e5e4d6-fe02-5a4e-8207-742a5137c50c"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "たなかさんとべんきょうします。",
+    "canonical_reading_kana": "たなかさんとべんきょうします。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "comp"
+      ],
+      "required_feature_ids": [
+        "comp"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "comp",
+          "role": "COMPANION_PARTICLE",
+          "expected": [
+            "と"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "たなかさん",
+          "forbidden": [
+            "で",
+            "に",
+            "を"
+          ]
+        }
+      ],
+      "accepted_variants": [],
+      "forbidden_variants": [
+        "たなかさんとべんきょうしました。",
+        "たなかさんにべんきょうします。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Com o Tanaka = たなかさんと."
+    ]
+  },
+  {
+    "id": "ade2b53c-f349-5016-bc16-88eaca14ca63",
+    "canonical_key": "ex-lesson-m2-11-producao-01",
+    "title": "Escreva em japonês: \"Fui à praia com a minha família.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "9e084755-fa0e-5c23-8d5f-aa3f2a7269f8",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Fui à praia com a minha família.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "15e5e4d6-fe02-5a4e-8207-742a5137c50c",
+      "e4ca6ce0-7a63-54d0-ba2a-0ead32708d41"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "かぞくとうみに行きました。",
+    "canonical_reading_kana": "かぞくとうみにいきました。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "comp",
+        "dest"
+      ],
+      "required_feature_ids": [
+        "comp",
+        "dest"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "comp",
+          "role": "COMPANION_PARTICLE",
+          "expected": [
+            "と"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "かぞく",
+          "forbidden": [
+            "で",
+            "に",
+            "を"
+          ]
+        },
+        {
+          "slot_id": "dest",
+          "role": "DESTINATION_PARTICLE",
+          "expected": [
+            "に"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "うみ",
+          "forbidden": [
+            "を",
+            "で"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "行"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-ordem",
+          "text": "うみにかぞくと行きました。",
+          "condition_pt": "Também está certo; o mais comum é と antes de に.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-ordem-k",
+          "text": "うみにかぞくといきました。",
+          "condition_pt": "Também está certo; o mais comum é と antes de に.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "かぞくとうみに行きます。",
+        "かぞくとうみにいきます。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Com quem: かぞくと.",
+      "Para onde: うみに.",
+      "Verbo no fim: 行きました."
+    ]
+  },
+  {
+    "id": "2047a2c2-a81e-5872-b547-8b32dfa26476",
+    "canonical_key": "ex-lesson-m2-11-producao-02",
+    "title": "Escreva em japonês: \"Comprei flores com a minha mãe.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "9e084755-fa0e-5c23-8d5f-aa3f2a7269f8",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Comprei flores com a minha mãe.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "15e5e4d6-fe02-5a4e-8207-742a5137c50c",
+      "21be3d8f-fa9c-5f37-a82b-07e3f90095ed"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "おかあさんと花をかいました。",
+    "canonical_reading_kana": "おかあさんとはなをかいました。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "comp",
+        "obj"
+      ],
+      "required_feature_ids": [
+        "comp",
+        "obj"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "comp",
+          "role": "COMPANION_PARTICLE",
+          "expected": [
+            "と"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "おかあさん",
+          "forbidden": [
+            "で",
+            "に",
+            "を"
+          ]
+        },
+        {
+          "slot_id": "obj",
+          "role": "OBJECT_PARTICLE",
+          "expected": [
+            "を"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "花",
+          "preceding_anchor_kana": "はな",
+          "forbidden": [
+            "は",
+            "が",
+            "に",
+            "で"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "花"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "おかあさんと花をかいます。",
+        "おかあさんとはなをかいます。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Com a mãe = おかあさんと (não \"para\": に)."
+    ]
+  },
+  {
+    "id": "652f6e6c-b434-5ae8-be66-5209bf7b1c06",
+    "canonical_key": "ex-lesson-m2-11-producao-03",
+    "title": "Escreva em japonês: \"Amanhã vou ao parque com o Suzuki.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "9e084755-fa0e-5c23-8d5f-aa3f2a7269f8",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Amanhã vou ao parque com o Suzuki.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "15e5e4d6-fe02-5a4e-8207-742a5137c50c",
+      "09f769fa-9b61-5bf6-9efc-a2804a998e50"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "あしたすずきさんとこうえんに行きます。",
+    "canonical_reading_kana": "あしたすずきさんとこうえんにいきます。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "comp",
+        "dest"
+      ],
+      "required_feature_ids": [
+        "comp",
+        "dest"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "comp",
+          "role": "COMPANION_PARTICLE",
+          "expected": [
+            "と"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "すずきさん",
+          "forbidden": [
+            "で",
+            "に",
+            "を"
+          ]
+        },
+        {
+          "slot_id": "dest",
+          "role": "DESTINATION_PARTICLE",
+          "expected": [
+            "に"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "こうえん",
+          "forbidden": [
+            "を",
+            "で"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "行"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "あしたすずきさんとこうえんに行きました。",
+        "あしたすずきさんとこうえんにいきました。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "あした no começo.",
+      "すずきさんと + こうえんに + 行きます."
+    ]
+  },
+  {
+    "id": "d1d6c1b4-bd84-5d8b-9bb3-a05b46c7f4f1",
+    "canonical_key": "ex-lesson-m2-11-avaliacao-01",
+    "title": "Leia o diálogo. Com quem a Maria foi à praia?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "9e084755-fa0e-5c23-8d5f-aa3f2a7269f8",
+    "exercise_type": "TEXT_INFORMATION_RETRIEVAL",
+    "prompt_direction": "JP_TO_PT",
+    "prompt_pt": "Leia o diálogo. Com quem a Maria foi à praia?",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "09066b66-1a92-5a3d-a20f-3830ef7b252b"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "com a família",
+    "options": [
+      {
+        "id": "o1",
+        "text": "com a família",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "com amigos",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "com o Tanaka",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "sozinha",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Procure と."
+    ],
+    "text_id": "09066b66-1a92-5a3d-a20f-3830ef7b252b"
+  },
+  {
+    "id": "c0299ed2-afbe-556b-b9b1-9122d0b8ece6",
+    "canonical_key": "ex-lesson-m2-12-guiado-01",
+    "title": "Complete: \"Estudo na faculdade.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "c0d71f76-c770-59cc-b051-0ec9e8255a68",
+    "exercise_type": "PARTICLE_CLOZE",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete: \"Estudo na faculdade.\"",
+    "prompt_ja": "大学（　）べんきょうします。",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "a7297aac-a8ba-526b-b082-3021429c92f2"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "で",
+    "canonical_reading_kana": "で",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "place"
+      ],
+      "required_feature_ids": [
+        "place"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "place",
+          "role": "LOCATION_ACTION_PARTICLE",
+          "expected": [
+            "で"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "forbidden": [
+            "に",
+            "を"
+          ]
+        }
+      ],
+      "accepted_variants": [],
+      "forbidden_variants": [],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "É o lugar onde a ação acontece.",
+      "É で."
+    ]
+  },
+  {
+    "id": "24123d19-3118-5de4-8ab2-294a771f8119",
+    "canonical_key": "ex-lesson-m2-12-guiado-02",
+    "title": "Qual quer dizer \"corro NO parque\"?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "c0d71f76-c770-59cc-b051-0ec9e8255a68",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Qual quer dizer \"corro NO parque\"?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "a7297aac-a8ba-526b-b082-3021429c92f2",
+      "20949211-c66d-5cf0-a8e5-efcc51cbf5d1"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "こうえんではしります。",
+    "options": [
+      {
+        "id": "o1",
+        "text": "こうえんではしります。",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "こうえんにはしります。",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "こうえんをはしります。",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "こうえんとはしります。",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "に = para o parque; で = no parque."
+    ]
+  },
+  {
+    "id": "7c975a6c-6c44-56f7-b79e-2940093b2a68",
+    "canonical_key": "ex-lesson-m2-12-guiado-03",
+    "title": "Complete: \"Vou de ônibus.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "c0d71f76-c770-59cc-b051-0ec9e8255a68",
+    "exercise_type": "PARTICLE_CLOZE",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete: \"Vou de ônibus.\"",
+    "prompt_ja": "バス（　）行きます。",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "a7297aac-a8ba-526b-b082-3021429c92f2"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "で",
+    "canonical_reading_kana": "で",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "means"
+      ],
+      "required_feature_ids": [
+        "means"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "means",
+          "role": "LOCATION_ACTION_PARTICLE",
+          "expected": [
+            "で"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "forbidden": [
+            "に",
+            "を",
+            "と"
+          ]
+        }
+      ],
+      "accepted_variants": [],
+      "forbidden_variants": [],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "O meio de transporte também usa で."
+    ]
+  },
+  {
+    "id": "9c8604d5-e1ac-5bdd-80c8-407dbccc2c06",
+    "canonical_key": "ex-lesson-m2-12-livre-01",
+    "title": "Escreva em japonês: \"Estudo na escola.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "c0d71f76-c770-59cc-b051-0ec9e8255a68",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Estudo na escola.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "a7297aac-a8ba-526b-b082-3021429c92f2",
+      "f96b40c3-4129-5e06-a4e1-abcf641c969b"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "がっこうでべんきょうします。",
+    "canonical_reading_kana": "がっこうでべんきょうします。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "place"
+      ],
+      "required_feature_ids": [
+        "place"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "place",
+          "role": "LOCATION_ACTION_PARTICLE",
+          "expected": [
+            "で"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "がっこう",
+          "forbidden": [
+            "に",
+            "を"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-w",
+          "text": "わたしはがっこうでべんきょうします。",
+          "condition_pt": "Também está certo com o assunto.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "がっこうでべんきょうしました。",
+        "がこうでべんきょうします。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Escola = がっこう (com っ).",
+      "Lugar da ação + で."
+    ]
+  },
+  {
+    "id": "36325d64-604b-52ae-881c-a864339f8413",
+    "canonical_key": "ex-lesson-m2-12-livre-02",
+    "title": "Escreva em japonês: \"Viajei de carro.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "c0d71f76-c770-59cc-b051-0ec9e8255a68",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Viajei de carro.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "a7297aac-a8ba-526b-b082-3021429c92f2",
+      "9fb25f6e-1801-5d64-818e-341d18a968eb"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "くるまでりょこうしました。",
+    "canonical_reading_kana": "くるまでりょこうしました。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "means"
+      ],
+      "required_feature_ids": [
+        "means"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "means",
+          "role": "LOCATION_ACTION_PARTICLE",
+          "expected": [
+            "で"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "くるま",
+          "forbidden": [
+            "に",
+            "を",
+            "と"
+          ]
+        }
+      ],
+      "accepted_variants": [],
+      "forbidden_variants": [
+        "くるまでりょこうします。",
+        "くるまとりょこうしました。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "De carro = くるまで."
+    ]
+  },
+  {
+    "id": "0cedbd4f-e73b-5a61-91d9-8a1ae7e26ba6",
+    "canonical_key": "ex-lesson-m2-12-producao-01",
+    "title": "Escreva em japonês: \"Assisti a um filme no computador.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "c0d71f76-c770-59cc-b051-0ec9e8255a68",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Assisti a um filme no computador.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "a7297aac-a8ba-526b-b082-3021429c92f2",
+      "00504af2-abd1-5a3f-99fd-4d7146b0d81e"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "パソコンでえいがを見ました。",
+    "canonical_reading_kana": "パソコンでえいがをみました。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "means",
+        "obj"
+      ],
+      "required_feature_ids": [
+        "means",
+        "obj"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "means",
+          "role": "LOCATION_ACTION_PARTICLE",
+          "expected": [
+            "で"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "パソコン",
+          "preceding_anchor_kana": "ぱそこん",
+          "forbidden": [
+            "に",
+            "を"
+          ]
+        },
+        {
+          "slot_id": "obj",
+          "role": "OBJECT_PARTICLE",
+          "expected": [
+            "を"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "えいが",
+          "forbidden": [
+            "は",
+            "が",
+            "に",
+            "で"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "見"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-katakana",
+          "condition_pt": "Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.",
+          "acceptance_condition": {
+            "rule_type": "KATAKANA_AS_HIRAGANA",
+            "allowed_for_skills": [
+              "PRODUCTION",
+              "GRAMMAR",
+              "MEANING",
+              "READING"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "パソコンでえいがを見ます。",
+        "パソコンでえいがをみます。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Computador = パソコン.",
+      "パソコンで + えいがを + 見ました."
+    ]
+  },
+  {
+    "id": "8cbb08f7-7d5a-5cfe-84f1-027722a9ace8",
+    "canonical_key": "ex-lesson-m2-12-producao-02",
+    "title": "Escreva em japonês: \"Fui à praia de carro.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "c0d71f76-c770-59cc-b051-0ec9e8255a68",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Fui à praia de carro.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "a7297aac-a8ba-526b-b082-3021429c92f2"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "くるまでうみに行きました。",
+    "canonical_reading_kana": "くるまでうみにいきました。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "means",
+        "dest"
+      ],
+      "required_feature_ids": [
+        "means",
+        "dest"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "means",
+          "role": "LOCATION_ACTION_PARTICLE",
+          "expected": [
+            "で"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "くるま",
+          "forbidden": [
+            "に",
+            "を"
+          ]
+        },
+        {
+          "slot_id": "dest",
+          "role": "DESTINATION_PARTICLE",
+          "expected": [
+            "に"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "うみ",
+          "forbidden": [
+            "を",
+            "で"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "行"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-ordem",
+          "text": "うみにくるまで行きました。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-ordem-k",
+          "text": "うみにくるまでいきました。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "くるまでうみに行きます。",
+        "くるまでうみにいきます。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "De carro = くるまで; para a praia = うみに."
+    ]
+  },
+  {
+    "id": "09e469c0-52a6-58ca-99cd-04377b2c1c8b",
+    "canonical_key": "ex-lesson-m2-12-producao-03",
+    "title": "Escreva em japonês: \"Leio um livro em casa.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "c0d71f76-c770-59cc-b051-0ec9e8255a68",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Leio um livro em casa.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "a7297aac-a8ba-526b-b082-3021429c92f2",
+      "3a51bec3-2e27-583c-a78c-9f6b2d048e5d",
+      "499b3bdd-0909-5e75-a37b-94e498ad890e"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "いえで本をよみます。",
+    "canonical_reading_kana": "いえでほんをよみます。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "place",
+        "obj"
+      ],
+      "required_feature_ids": [
+        "place",
+        "obj"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "place",
+          "role": "LOCATION_ACTION_PARTICLE",
+          "expected": [
+            "で"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "いえ",
+          "forbidden": [
+            "に",
+            "を"
+          ]
+        },
+        {
+          "slot_id": "obj",
+          "role": "OBJECT_PARTICLE",
+          "expected": [
+            "を"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "本",
+          "preceding_anchor_kana": "ほん",
+          "forbidden": [
+            "は",
+            "が",
+            "に",
+            "で"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "本"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-uchi",
+          "text": "うちで本をよみます。",
+          "condition_pt": "うち também quer dizer casa.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-uchi-k",
+          "text": "うちでほんをよみます。",
+          "condition_pt": "うち também quer dizer casa.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "いえで本をよみました。",
+        "いえでほんをよみました。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Em casa = いえで.",
+      "Ler = よみます."
+    ]
+  },
+  {
+    "id": "7662affb-9864-58b5-be31-01c5cf098264",
+    "canonical_key": "ex-lesson-m2-12-avaliacao-01",
+    "title": "Leia o diálogo. Como a Maria vai para a faculdade?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "c0d71f76-c770-59cc-b051-0ec9e8255a68",
+    "exercise_type": "TEXT_INFORMATION_RETRIEVAL",
+    "prompt_direction": "JP_TO_PT",
+    "prompt_pt": "Leia o diálogo. Como a Maria vai para a faculdade?",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "e33cfb7c-6c83-5051-a6d0-d0df11108e51"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "de carro",
+    "options": [
+      {
+        "id": "o1",
+        "text": "de carro",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "de ônibus",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "de avião",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "a pé",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Procure で depois de um transporte."
+    ],
+    "text_id": "e33cfb7c-6c83-5051-a6d0-d0df11108e51"
+  },
+  {
+    "id": "4fa781f8-4864-5223-9b86-0e90e1cdbb49",
+    "canonical_key": "ex-lesson-m2-13-guiado-01",
+    "title": "Qual é a forma て de 食べる?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "18a9891e-4eaa-596e-8074-0f0f10a25ed5",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Qual é a forma て de 食べる?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "608824f9-a552-55fa-ad14-4cc591a58eb8"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "食べて",
+    "options": [
+      {
+        "id": "o1",
+        "text": "食べて",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "食べって",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "食べんで",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "食べいて",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Grupo 1: る → て."
+    ]
+  },
+  {
+    "id": "d112348a-8c44-50df-a7a7-e9ff41fdb28e",
+    "canonical_key": "ex-lesson-m2-13-guiado-02",
+    "title": "Escreva a forma て de のむ (beber).",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "18a9891e-4eaa-596e-8074-0f0f10a25ed5",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva a forma て de のむ (beber).",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "608824f9-a552-55fa-ad14-4cc591a58eb8"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "のんで",
+    "canonical_reading_kana": "のんで",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [],
+      "forbidden_variants": [
+        "のみて",
+        "のむて",
+        "のって"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "む → んで."
+    ]
+  },
+  {
+    "id": "980cdfec-cf86-5eaf-8fb2-58042230c374",
+    "canonical_key": "ex-lesson-m2-13-guiado-03",
+    "title": "Escreva a forma て de かう (comprar).",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "18a9891e-4eaa-596e-8074-0f0f10a25ed5",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva a forma て de かう (comprar).",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "608824f9-a552-55fa-ad14-4cc591a58eb8"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "かって",
+    "canonical_reading_kana": "かって",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [],
+      "forbidden_variants": [
+        "かいて",
+        "かうて",
+        "かんで"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "う → って."
+    ]
+  },
+  {
+    "id": "ba2c2a2d-fb21-5414-b3a7-4f87535bb712",
+    "canonical_key": "ex-lesson-m2-13-guiado-04",
+    "title": "Escreva a forma て de かく (escrever).",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "18a9891e-4eaa-596e-8074-0f0f10a25ed5",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva a forma て de かく (escrever).",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "608824f9-a552-55fa-ad14-4cc591a58eb8"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "かいて",
+    "canonical_reading_kana": "かいて",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [],
+      "forbidden_variants": [
+        "かきて",
+        "かって",
+        "かくて"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "く → いて."
+    ]
+  },
+  {
+    "id": "87e2b5c3-568d-5f1d-b723-250d0f7ec489",
+    "canonical_key": "ex-lesson-m2-13-guiado-05",
+    "title": "Escreva a forma て de 行く (ir).",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "18a9891e-4eaa-596e-8074-0f0f10a25ed5",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva a forma て de 行く (ir).",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "608824f9-a552-55fa-ad14-4cc591a58eb8"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "いって",
+    "canonical_reading_kana": "いって",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [
+        {
+          "variant_id": "v-kanji",
+          "text": "行って",
+          "condition_pt": "Com kanji também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "いいて",
+        "いきて",
+        "いくて"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Exceção: 行く → 行って."
+    ]
+  },
+  {
+    "id": "fbb83dd2-7741-51e8-9d7f-174d5c7ee410",
+    "canonical_key": "ex-lesson-m2-13-guiado-06",
+    "title": "Escreva a forma て de はなす (conversar).",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "18a9891e-4eaa-596e-8074-0f0f10a25ed5",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva a forma て de はなす (conversar).",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "608824f9-a552-55fa-ad14-4cc591a58eb8"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "はなして",
+    "canonical_reading_kana": "はなして",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [],
+      "forbidden_variants": [
+        "はなしって",
+        "はなすて",
+        "はなんで"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "す → して."
+    ]
+  },
+  {
+    "id": "2646d949-c240-5965-8582-67a75cc1b664",
+    "canonical_key": "ex-lesson-m2-13-guiado-07",
+    "title": "Escreva a forma て de およぐ (nadar).",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "18a9891e-4eaa-596e-8074-0f0f10a25ed5",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva a forma て de およぐ (nadar).",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "608824f9-a552-55fa-ad14-4cc591a58eb8"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "およいで",
+    "canonical_reading_kana": "およいで",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [],
+      "forbidden_variants": [
+        "およいて",
+        "およぎて",
+        "およって"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "ぐ → いで."
+    ]
+  },
+  {
+    "id": "2a802200-4a35-5485-965e-ad422e2a2fb5",
+    "canonical_key": "ex-lesson-m2-13-guiado-08",
+    "title": "Escreva a forma て de べんきょうする (estudar).",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "18a9891e-4eaa-596e-8074-0f0f10a25ed5",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva a forma て de べんきょうする (estudar).",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "608824f9-a552-55fa-ad14-4cc591a58eb8"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "べんきょうして",
+    "canonical_reading_kana": "べんきょうして",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [],
+      "forbidden_variants": [
+        "べんきょうすて",
+        "べんきょうしって"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "する → して."
+    ]
+  },
+  {
+    "id": "9d443d24-546e-5be9-bf2a-b8b1e08ed6c9",
+    "canonical_key": "ex-lesson-m2-13-guiado-09",
+    "title": "Escreva a forma て de かえる (voltar, grupo 5).",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "18a9891e-4eaa-596e-8074-0f0f10a25ed5",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva a forma て de かえる (voltar, grupo 5).",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "608824f9-a552-55fa-ad14-4cc591a58eb8"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "かえって",
+    "canonical_reading_kana": "かえって",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [],
+      "forbidden_variants": [
+        "かえて",
+        "かえりて"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Grupo 5 em る: って."
+    ]
+  },
+  {
+    "id": "d888f1d7-c20f-5de4-bec9-c8c6333c0f66",
+    "canonical_key": "ex-lesson-m2-13-avaliacao-01",
+    "title": "Leia a lista da Maria. Qual é a forma て de 行く?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "18a9891e-4eaa-596e-8074-0f0f10a25ed5",
+    "exercise_type": "TEXT_INFORMATION_RETRIEVAL",
+    "prompt_direction": "JP_TO_PT",
+    "prompt_pt": "Leia a lista da Maria. Qual é a forma て de 行く?",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "d0ca35f1-d27b-5d50-8a31-898ab87f2126"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "行って",
+    "options": [
+      {
+        "id": "o1",
+        "text": "行って",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "行いて",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "行きて",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "行んで",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "É a exceção da regra."
+    ],
+    "text_id": "d0ca35f1-d27b-5d50-8a31-898ab87f2126"
+  },
+  {
+    "id": "cf61e526-6ece-5a44-a1d1-4879d46114e1",
+    "canonical_key": "ex-lesson-m2-14-guiado-01",
+    "title": "Qual frase quer dizer \"Acordei às 7 e comi pão\"?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "87736d2a-2440-5229-ae75-30479be02a9f",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Qual frase quer dizer \"Acordei às 7 e comi pão\"?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "69164cd5-b57f-545f-a0c2-15c434fa64ec"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "7じにおきて、パンを食べました。",
+    "options": [
+      {
+        "id": "o1",
+        "text": "7じにおきて、パンを食べました。",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "7じにおきました、パンを食べて。",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "7じにおきて、パンを食べて。",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "7じにおきます、パンを食べました。",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Só a última ação leva o tempo."
+    ]
+  },
+  {
+    "id": "852204e0-8c5b-5665-9c8f-95951cbcf7f1",
+    "canonical_key": "ex-lesson-m2-14-guiado-02",
+    "title": "Complete: \"Fui ao restaurante. ( ), comi sorvete.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "87736d2a-2440-5229-ae75-30479be02a9f",
+    "exercise_type": "VOCABULARY_CONTEXT",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete: \"Fui ao restaurante. ( ), comi sorvete.\"",
+    "target_skill": "MEANING",
+    "target_content_ids": [
+      "58e2db54-036e-5b83-8fd6-df6d157c8043"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "それから",
+    "options": [
+      {
+        "id": "o1",
+        "text": "それから",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "でも",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "だれ",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "なん",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "\"Depois disso\"."
+    ]
+  },
+  {
+    "id": "73db567b-e48e-53dd-8937-1a54ae3bbca7",
+    "canonical_key": "ex-lesson-m2-14-livre-01",
+    "title": "Escreva em japonês: \"Fui à academia e fiz exercício.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "87736d2a-2440-5229-ae75-30479be02a9f",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Fui à academia e fiz exercício.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "69164cd5-b57f-545f-a0c2-15c434fa64ec",
+      "66dde35f-590a-5abb-b7b0-1bbe42fdb8ad"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "ジムに行って、うんどうしました。",
+    "canonical_reading_kana": "ジムにいって、うんどうしました。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "dest"
+      ],
+      "required_feature_ids": [
+        "dest"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "dest",
+          "role": "DESTINATION_PARTICLE",
+          "expected": [
+            "に"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "ジム",
+          "preceding_anchor_kana": "じむ",
+          "forbidden": [
+            "を",
+            "で"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "行"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-katakana",
+          "condition_pt": "Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.",
+          "acceptance_condition": {
+            "rule_type": "KATAKANA_AS_HIRAGANA",
+            "allowed_for_skills": [
+              "PRODUCTION",
+              "GRAMMAR",
+              "MEANING",
+              "READING"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-semvirg",
+          "text": "ジムに行ってうんどうしました。",
+          "condition_pt": "Sem a vírgula também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-semvirg-k",
+          "text": "ジムにいってうんどうしました。",
+          "condition_pt": "Sem a vírgula também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-wo",
+          "text": "ジムに行って、うんどうをしました。",
+          "condition_pt": "うんどうをしました também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "ジムに行きました、うんどうしました。",
+        "ジムに行って、うんどうして。",
+        "ジムに行って、うんどうします。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "行く → 行って.",
+      "A última ação no passado: うんどうしました."
+    ]
+  },
+  {
+    "id": "8ed1e2fe-f474-5286-95d5-180872669191",
+    "canonical_key": "ex-lesson-m2-14-livre-02",
+    "title": "Escreva em japonês: \"Acordei às 7 e comi pão.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "87736d2a-2440-5229-ae75-30479be02a9f",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Acordei às 7 e comi pão.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "69164cd5-b57f-545f-a0c2-15c434fa64ec",
+      "d473bbaf-989c-5f9f-b5e1-e9f04ea4e1d1"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "7じにおきて、パンを食べました。",
+    "canonical_reading_kana": "しちじにおきて、パンをたべました。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "obj"
+      ],
+      "required_feature_ids": [
+        "obj"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "obj",
+          "role": "OBJECT_PARTICLE",
+          "expected": [
+            "を"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "パン",
+          "preceding_anchor_kana": "ぱん",
+          "forbidden": [
+            "は",
+            "が",
+            "に",
+            "で"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "食"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-katakana",
+          "condition_pt": "Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.",
+          "acceptance_condition": {
+            "rule_type": "KATAKANA_AS_HIRAGANA",
+            "allowed_for_skills": [
+              "PRODUCTION",
+              "GRAMMAR",
+              "MEANING",
+              "READING"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-k",
+          "text": "7じにおきて、パンをたべました。",
+          "condition_pt": "Em kana também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-semvirg",
+          "text": "7じにおきてパンを食べました。",
+          "condition_pt": "Sem a vírgula também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-semvirg-k",
+          "text": "7じにおきてパンをたべました。",
+          "condition_pt": "Sem a vírgula também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "7じにおきました、パンを食べました。",
+        "7じにおきて、パンを食べます。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "おきる → おきて.",
+      "パンを食べました no fim."
+    ]
+  },
+  {
+    "id": "b57b0ac0-b452-5566-bc98-ec14ce6654f7",
+    "canonical_key": "ex-lesson-m2-14-producao-01",
+    "title": "Escreva em japonês: \"Encontrei amigos e conversamos bastante.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "87736d2a-2440-5229-ae75-30479be02a9f",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Encontrei amigos e conversamos bastante.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "69164cd5-b57f-545f-a0c2-15c434fa64ec",
+      "1c6abfe0-1857-550a-8fdd-c9f68eee2181",
+      "1be98678-7f53-5069-bd04-a559c24de0d5"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "ともだちにあって、たくさんはなしました。",
+    "canonical_reading_kana": "ともだちにあって、たくさんはなしました。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "meet"
+      ],
+      "required_feature_ids": [
+        "meet"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "meet",
+          "role": "DESTINATION_PARTICLE",
+          "expected": [
+            "に"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "ともだち",
+          "forbidden": [
+            "を",
+            "で"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-semvirg",
+          "text": "ともだちにあってたくさんはなしました。",
+          "condition_pt": "Sem a vírgula também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-to",
+          "text": "ともだちとあって、たくさんはなしました。",
+          "condition_pt": "ともだちとあう também se usa (encontrar-se com).",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "ともだちにあって、たくさんはなします。",
+        "ともだちにあいて、たくさんはなしました。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Encontrar alguém: ともだちにあう.",
+      "あう → あって.",
+      "たくさんはなしました no fim."
+    ]
+  },
+  {
+    "id": "7f9b8a9c-3578-558a-93f7-ead371207b49",
+    "canonical_key": "ex-lesson-m2-14-producao-02",
+    "title": "Escreva em japonês: \"Jantei, tomei banho e dormi.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "87736d2a-2440-5229-ae75-30479be02a9f",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Jantei, tomei banho e dormi.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "69164cd5-b57f-545f-a0c2-15c434fa64ec",
+      "9eda4052-72a6-5dfe-bd23-970119d11c9d"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "ばんごはんを食べて、おふろにはいって、ねました。",
+    "canonical_reading_kana": "ばんごはんをたべて、おふろにはいって、ねました。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "obj"
+      ],
+      "required_feature_ids": [
+        "obj"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "obj",
+          "role": "OBJECT_PARTICLE",
+          "expected": [
+            "を"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "ばんごはん",
+          "forbidden": [
+            "は",
+            "が",
+            "に",
+            "で"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "食"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-semvirg",
+          "text": "ばんごはんを食べておふろにはいってねました。",
+          "condition_pt": "Sem as vírgulas também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-semvirg-k",
+          "text": "ばんごはんをたべておふろにはいってねました。",
+          "condition_pt": "Sem as vírgulas também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "ばんごはんを食べて、おふろにはいって、ねます。",
+        "ばんごはんを食べて、おふろにはいて、ねました。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Três ações: 食べて, はいって, ねました.",
+      "はいる é do grupo 5: はいって."
+    ]
+  },
+  {
+    "id": "bf50a6e4-6236-58fc-84fa-78ec4550e43f",
+    "canonical_key": "ex-lesson-m2-14-avaliacao-01",
+    "title": "Leia o texto. O que o Tanaka fez à noite?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "87736d2a-2440-5229-ae75-30479be02a9f",
+    "exercise_type": "TEXT_INFORMATION_RETRIEVAL",
+    "prompt_direction": "JP_TO_PT",
+    "prompt_pt": "Leia o texto. O que o Tanaka fez à noite?",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "eb9eaafb-90fc-55b2-88e9-2bd89be4dc71"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "encontrou amigos",
+    "options": [
+      {
+        "id": "o1",
+        "text": "encontrou amigos",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "foi à academia",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "dormiu cedo",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "comeu pão",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Procure よるは."
+    ],
+    "text_id": "eb9eaafb-90fc-55b2-88e9-2bd89be4dc71"
+  },
+  {
+    "id": "c7572435-5f57-5bc2-b99a-ef8cc680de74",
+    "canonical_key": "ex-lesson-m2-15-guiado-01",
+    "title": "Como se diz \"estou comendo\"?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "d044b0d1-c9b8-51df-b558-9746d4c0a91f",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Como se diz \"estou comendo\"?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "2dfd9ff3-9584-5c03-bc86-a91ee9bfda51"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "食べています",
+    "options": [
+      {
+        "id": "o1",
+        "text": "食べています",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "食べます",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "食べますいます",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "食べいます",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Forma て + います."
+    ]
+  },
+  {
+    "id": "8b5d97b4-2f2e-557d-9062-38cec886fcbd",
+    "canonical_key": "ex-lesson-m2-15-guiado-02",
+    "title": "おきています quer dizer…",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "d044b0d1-c9b8-51df-b558-9746d4c0a91f",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "おきています quer dizer…",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "2dfd9ff3-9584-5c03-bc86-a91ee9bfda51"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "estou acordado",
+    "options": [
+      {
+        "id": "o1",
+        "text": "estou acordado",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "vou acordar",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "acordei",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "não acordo",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Com verbos de mudança, ています é o estado."
+    ]
+  },
+  {
+    "id": "30c5a896-8934-5eed-bbdf-5f1de8433a0e",
+    "canonical_key": "ex-lesson-m2-15-livre-01",
+    "title": "Escreva em japonês: \"Estou comendo sushi.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "d044b0d1-c9b8-51df-b558-9746d4c0a91f",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Estou comendo sushi.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "2dfd9ff3-9584-5c03-bc86-a91ee9bfda51"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "すしを食べています。",
+    "canonical_reading_kana": "すしをたべています。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "obj"
+      ],
+      "required_feature_ids": [
+        "obj"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "obj",
+          "role": "OBJECT_PARTICLE",
+          "expected": [
+            "を"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "すし",
+          "forbidden": [
+            "は",
+            "が",
+            "に",
+            "で"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "食"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-w",
+          "text": "わたしはすしを食べています。",
+          "condition_pt": "Também está certo com o assunto.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-wk",
+          "text": "わたしはすしをたべています。",
+          "condition_pt": "Também está certo com o assunto.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "すしを食べます。",
+        "すしをたべます。",
+        "すしを食べていました。",
+        "すしをたべていました。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "食べる → 食べて.",
+      "+ います."
+    ]
+  },
+  {
+    "id": "fbb8f64c-4b20-5d50-8a38-c345eed4587c",
+    "canonical_key": "ex-lesson-m2-15-livre-02",
+    "title": "Escreva em japonês: \"Às 11 eu estava dormindo.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "d044b0d1-c9b8-51df-b558-9746d4c0a91f",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Às 11 eu estava dormindo.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "2dfd9ff3-9584-5c03-bc86-a91ee9bfda51",
+      "fd50c18e-97ba-5048-9c1b-0ec0beaba53b"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "11じにねていました。",
+    "canonical_reading_kana": "じゅういちじにねていました。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [
+        {
+          "variant_id": "v-w",
+          "text": "わたしは11じにねていました。",
+          "condition_pt": "Também está certo com o assunto.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-kanji",
+          "text": "11時にねていました。",
+          "condition_pt": "Com o kanji 時 também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "11じにねています。",
+        "11じにねました。",
+        "11じでねていました。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "ねる → ねて.",
+      "Passado: ていました."
+    ]
+  },
+  {
+    "id": "3dd4f057-f335-5b48-963a-0fc0140dd965",
+    "canonical_key": "ex-lesson-m2-15-producao-01",
+    "title": "Escreva em japonês: \"Agora estou estudando japonês em casa.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "d044b0d1-c9b8-51df-b558-9746d4c0a91f",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Agora estou estudando japonês em casa.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "2dfd9ff3-9584-5c03-bc86-a91ee9bfda51",
+      "13d452ea-43d0-5dfc-ac20-04f05e19d176"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "いまいえで日本ごをべんきょうしています。",
+    "canonical_reading_kana": "いまいえでにほんごをべんきょうしています。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "place",
+        "obj"
+      ],
+      "required_feature_ids": [
+        "place",
+        "obj"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "place",
+          "role": "LOCATION_ACTION_PARTICLE",
+          "expected": [
+            "で"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "いえ",
+          "forbidden": [
+            "に",
+            "を"
+          ]
+        },
+        {
+          "slot_id": "obj",
+          "role": "OBJECT_PARTICLE",
+          "expected": [
+            "を"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "日本ご",
+          "preceding_anchor_kana": "にほんご",
+          "forbidden": [
+            "は",
+            "が",
+            "に",
+            "で"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "日",
+              "本"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-go",
+          "text": "いまいえで日本語をべんきょうしています。",
+          "condition_pt": "Com o kanji 語 também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "いまいえで日本ごをべんきょうします。",
+        "いまいえでにほんごをべんきょうします。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Agora = いま.",
+      "Em casa = いえで.",
+      "べんきょうしています."
+    ]
+  },
+  {
+    "id": "bce3d424-2f79-55c3-aea3-6d8f43692bc3",
+    "canonical_key": "ex-lesson-m2-15-producao-02",
+    "title": "Escreva em japonês: \"Hoje estou cansado.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "d044b0d1-c9b8-51df-b558-9746d4c0a91f",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Hoje estou cansado.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "2dfd9ff3-9584-5c03-bc86-a91ee9bfda51",
+      "0096741c-a48f-5fe2-8524-dad561f36fa5"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "きょうはつかれています。",
+    "canonical_reading_kana": "きょうはつかれています。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "topic"
+      ],
+      "required_feature_ids": [
+        "topic"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "topic",
+          "role": "TOPIC_PARTICLE",
+          "expected": [
+            "は"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "きょう",
+          "forbidden": [
+            "が",
+            "を"
+          ]
+        }
+      ],
+      "accepted_variants": [],
+      "forbidden_variants": [
+        "きょうはつかれます。",
+        "きょうはつかれました。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Estado: つかれています."
+    ]
+  },
+  {
+    "id": "bb778447-594e-5b1f-be5f-a17dbd74af03",
+    "canonical_key": "ex-lesson-m2-15-producao-03",
+    "title": "Escreva em japonês: \"Não estou indo à praia.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "d044b0d1-c9b8-51df-b558-9746d4c0a91f",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Não estou indo à praia.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "2dfd9ff3-9584-5c03-bc86-a91ee9bfda51"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "うみに行っていません。",
+    "canonical_reading_kana": "うみにいっていません。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "dest"
+      ],
+      "required_feature_ids": [
+        "dest"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "dest",
+          "role": "DESTINATION_PARTICLE",
+          "expected": [
+            "に"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "うみ",
+          "forbidden": [
+            "を",
+            "で"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "行"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "うみに行きません。",
+        "うみにいきません。",
+        "うみに行っています。",
+        "うみにいっています。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "行く → 行って.",
+      "Negativo: ていません."
+    ]
+  },
+  {
+    "id": "0fe6ba3a-9c7b-5ef3-9c4f-9735ef02b81f",
+    "canonical_key": "ex-lesson-m2-15-avaliacao-01",
+    "title": "Leia o diálogo. Como o Tanaka está?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "d044b0d1-c9b8-51df-b558-9746d4c0a91f",
+    "exercise_type": "TEXT_INFORMATION_RETRIEVAL",
+    "prompt_direction": "JP_TO_PT",
+    "prompt_pt": "Leia o diálogo. Como o Tanaka está?",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "aa131bff-10ae-5c46-b524-1648f48b50b1"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "cansado",
+    "options": [
+      {
+        "id": "o1",
+        "text": "cansado",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "estudando",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "dormindo",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "na praia",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Procure つかれています."
+    ],
+    "text_id": "aa131bff-10ae-5c46-b524-1648f48b50b1"
+  },
+  {
+    "id": "662b18e9-b2bf-512c-8300-94f6a6f9554c",
+    "canonical_key": "ex-exam-m2-1-prova-01",
+    "title": "Qual palavra quer dizer \"família\"?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "00585889-5c96-5ffb-8ac8-4c2ee0baac19",
+    "exercise_type": "VOCABULARY_CONTEXT",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Qual palavra quer dizer \"família\"?",
+    "target_skill": "MEANING",
+    "target_content_ids": [
+      "e4ca6ce0-7a63-54d0-ba2a-0ead32708d41"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "かぞく",
+    "options": [
+      {
+        "id": "o1",
+        "text": "かぞく",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "ともだち",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "かいしゃ",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "がっこう",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "c551e8a6-d8f9-5a6c-874d-e941a3358094",
+    "canonical_key": "ex-exam-m2-1-prova-02",
+    "title": "Complete: ひこうき（　）日本に行きました。",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "00585889-5c96-5ffb-8ac8-4c2ee0baac19",
+    "exercise_type": "VOCABULARY_CONTEXT",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete: ひこうき（　）日本に行きました。",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "a7297aac-a8ba-526b-b082-3021429c92f2"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "で",
+    "options": [
+      {
+        "id": "o1",
+        "text": "で",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "に",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "を",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "と",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "50d7f7f9-a487-5137-a595-e47059a3cc64",
+    "canonical_key": "ex-exam-m2-1-prova-03",
+    "title": "Qual é a forma て de よむ (ler)?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "00585889-5c96-5ffb-8ac8-4c2ee0baac19",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Qual é a forma て de よむ (ler)?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "608824f9-a552-55fa-ad14-4cc591a58eb8"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "よんで",
+    "options": [
+      {
+        "id": "o1",
+        "text": "よんで",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "よみて",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "よって",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "よいて",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "f5315ee6-057e-5228-9a17-b3bf7de365db",
+    "canonical_key": "ex-exam-m2-1-prova-04",
+    "title": "つかれています quer dizer…",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "00585889-5c96-5ffb-8ac8-4c2ee0baac19",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "つかれています quer dizer…",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "2dfd9ff3-9584-5c03-bc86-a91ee9bfda51"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "estou cansado",
+    "options": [
+      {
+        "id": "o1",
+        "text": "estou cansado",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "vou cansar",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "cansei ontem",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "não canso",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "93ad3839-f6e4-5b9f-96f3-c75ae0266dbe",
+    "canonical_key": "ex-exam-m2-1-prova-05",
+    "title": "Complete com a partícula.",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "00585889-5c96-5ffb-8ac8-4c2ee0baac19",
+    "exercise_type": "PARTICLE_CLOZE",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete com a partícula.",
+    "prompt_ja": "ともだち（　）えいがを見ました。",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "15e5e4d6-fe02-5a4e-8207-742a5137c50c"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "と",
+    "canonical_reading_kana": "と",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "comp"
+      ],
+      "required_feature_ids": [
+        "comp"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "comp",
+          "role": "COMPANION_PARTICLE",
+          "expected": [
+            "と"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "forbidden": [
+            "で",
+            "に",
+            "を"
+          ]
+        }
+      ],
+      "accepted_variants": [],
+      "forbidden_variants": [],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": []
+  },
+  {
+    "id": "e60d01ed-4c9b-5b72-b851-6a56d3233544",
+    "canonical_key": "ex-exam-m2-1-prova-06",
+    "title": "Complete com a partícula.",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "00585889-5c96-5ffb-8ac8-4c2ee0baac19",
+    "exercise_type": "PARTICLE_CLOZE",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete com a partícula.",
+    "prompt_ja": "かいしゃ（　）しごとします。",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "a7297aac-a8ba-526b-b082-3021429c92f2"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "で",
+    "canonical_reading_kana": "で",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "place"
+      ],
+      "required_feature_ids": [
+        "place"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "place",
+          "role": "LOCATION_ACTION_PARTICLE",
+          "expected": [
+            "で"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "forbidden": [
+            "に",
+            "を"
+          ]
+        }
+      ],
+      "accepted_variants": [],
+      "forbidden_variants": [],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": []
+  },
+  {
+    "id": "53099aab-ba1a-5f82-835f-7e448eedbac5",
+    "canonical_key": "ex-exam-m2-1-prova-07",
+    "title": "Escreva a forma て de のむ.",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "00585889-5c96-5ffb-8ac8-4c2ee0baac19",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva a forma て de のむ.",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "608824f9-a552-55fa-ad14-4cc591a58eb8"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "のんで",
+    "canonical_reading_kana": "のんで",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [],
+      "forbidden_variants": [
+        "のみて",
+        "のって"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": []
+  },
+  {
+    "id": "1cccc2ba-4b75-58a2-9b82-9f14bd5eba86",
+    "canonical_key": "ex-exam-m2-1-prova-08",
+    "title": "Escreva em japonês: \"Trabalho na empresa com o Tanaka.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "00585889-5c96-5ffb-8ac8-4c2ee0baac19",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Trabalho na empresa com o Tanaka.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "a7297aac-a8ba-526b-b082-3021429c92f2",
+      "15e5e4d6-fe02-5a4e-8207-742a5137c50c"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "かいしゃでたなかさんとしごとします。",
+    "canonical_reading_kana": "かいしゃでたなかさんとしごとします。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "place",
+        "comp"
+      ],
+      "required_feature_ids": [
+        "place",
+        "comp"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "place",
+          "role": "LOCATION_ACTION_PARTICLE",
+          "expected": [
+            "で"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "かいしゃ",
+          "forbidden": [
+            "に",
+            "を"
+          ]
+        },
+        {
+          "slot_id": "comp",
+          "role": "COMPANION_PARTICLE",
+          "expected": [
+            "と"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "たなかさん",
+          "forbidden": [
+            "で",
+            "に",
+            "を"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-ordem",
+          "text": "たなかさんとかいしゃでしごとします。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "かいしゃでたなかさんとしごとしました。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": []
+  },
+  {
+    "id": "b7b70799-ff84-5905-88af-ff0c02a12a9d",
+    "canonical_key": "ex-exam-m2-1-prova-09",
+    "title": "Escreva em japonês: \"Fui à escola e estudei japonês.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "00585889-5c96-5ffb-8ac8-4c2ee0baac19",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Fui à escola e estudei japonês.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "69164cd5-b57f-545f-a0c2-15c434fa64ec"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "がっこうに行って、日本ごをべんきょうしました。",
+    "canonical_reading_kana": "がっこうにいって、にほんごをべんきょうしました。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "dest",
+        "obj"
+      ],
+      "required_feature_ids": [
+        "dest",
+        "obj"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "dest",
+          "role": "DESTINATION_PARTICLE",
+          "expected": [
+            "に"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "がっこう",
+          "forbidden": [
+            "を",
+            "で"
+          ]
+        },
+        {
+          "slot_id": "obj",
+          "role": "OBJECT_PARTICLE",
+          "expected": [
+            "を"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "日本ご",
+          "preceding_anchor_kana": "にほんご",
+          "forbidden": [
+            "は",
+            "が",
+            "に",
+            "で"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "行",
+              "日",
+              "本"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-semvirg",
+          "text": "がっこうに行って日本ごをべんきょうしました。",
+          "condition_pt": "Sem a vírgula também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-semvirg-k",
+          "text": "がっこうにいってにほんごをべんきょうしました。",
+          "condition_pt": "Sem a vírgula também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "がっこうに行って、日本ごをべんきょうします。",
+        "がっこうにいって、にほんごをべんきょうします。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": []
+  },
+  {
+    "id": "44c8b01a-842b-5263-9054-f54ab86d7632",
+    "canonical_key": "ex-exam-m2-1-prova-10",
+    "title": "Escreva em japonês: \"Estou assistindo anime no celular.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "00585889-5c96-5ffb-8ac8-4c2ee0baac19",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Estou assistindo anime no celular.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "2dfd9ff3-9584-5c03-bc86-a91ee9bfda51",
+      "1ebeab87-a25b-5d56-8476-0ecc75af5226"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "スマホでアニメを見ています。",
+    "canonical_reading_kana": "スマホでアニメをみています。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "means",
+        "obj"
+      ],
+      "required_feature_ids": [
+        "means",
+        "obj"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "means",
+          "role": "LOCATION_ACTION_PARTICLE",
+          "expected": [
+            "で"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "スマホ",
+          "preceding_anchor_kana": "すまほ",
+          "forbidden": [
+            "に",
+            "を"
+          ]
+        },
+        {
+          "slot_id": "obj",
+          "role": "OBJECT_PARTICLE",
+          "expected": [
+            "を"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "アニメ",
+          "preceding_anchor_kana": "あにめ",
+          "forbidden": [
+            "は",
+            "が",
+            "に",
+            "で"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "見"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-katakana",
+          "condition_pt": "Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.",
+          "acceptance_condition": {
+            "rule_type": "KATAKANA_AS_HIRAGANA",
+            "allowed_for_skills": [
+              "PRODUCTION",
+              "GRAMMAR",
+              "MEANING",
+              "READING"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "スマホでアニメを見ます。",
+        "スマホでアニメをみます。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": []
+  },
+  {
+    "id": "8b0a188f-02d2-5088-9954-350810e01070",
+    "canonical_key": "ex-exam-m2-1-prova-11",
+    "title": "Leia o diálogo. Onde a Maria estuda?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "00585889-5c96-5ffb-8ac8-4c2ee0baac19",
+    "exercise_type": "TEXT_INFORMATION_RETRIEVAL",
+    "prompt_direction": "JP_TO_PT",
+    "prompt_pt": "Leia o diálogo. Onde a Maria estuda?",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "e33cfb7c-6c83-5051-a6d0-d0df11108e51"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "em casa",
+    "options": [
+      {
+        "id": "o1",
+        "text": "em casa",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "na faculdade",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "na empresa",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "na escola",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [],
+    "text_id": "e33cfb7c-6c83-5051-a6d0-d0df11108e51"
+  }
+]

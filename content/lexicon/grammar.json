@@ -1008,5 +1008,363 @@
         ]
       }
     ]
+  },
+  {
+    "id": "15e5e4d6-fe02-5a4e-8207-742a5137c50c",
+    "canonical_key": "grammar-to-companion",
+    "title": "Partícula と: com alguém",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[pessoa] と [verbo] · ordem mais comum: と, に, を, verbo.",
+    "meaning_pt": "と diz com quem você faz algo: ともだちと行きました (fui com amigos).",
+    "usage_conditions": "Para a própria família e amigos, não precisa de わたしの: かぞくとりょこうしました = viajei com a minha família.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "ともだちと (com amigos) × ともだちに (para os amigos / encontrar amigos).",
+      "と também liga substantivos (pão e café), mas isso vem depois."
+    ],
+    "common_errors": [
+      "Usar で para companhia: ともだちで行きました."
+    ],
+    "examples": [
+      {
+        "id": "e222143c-99c9-5e0e-8c65-89becc0229fd",
+        "ja": "かぞくとりょこうしました。",
+        "reading_kana": "かぞくとりょこうしました。",
+        "pt": "Viajei com a minha família.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "ef7b3dd8-d04f-58c3-9977-0cde6c42e1de",
+        "ja": "ともだちとこうえんに行きました。",
+        "reading_kana": "ともだちとこうえんにいきました。",
+        "pt": "Fui ao parque com amigos.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "05217f10-2a3e-512e-bbdc-a0a7fb98a70f",
+        "ja": "たなかさんと日本ごをべんきょうします。",
+        "reading_kana": "たなかさんとにほんごをべんきょうします。",
+        "pt": "Estudo japonês com o Tanaka.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a7297aac-a8ba-526b-b082-3021429c92f2",
+    "canonical_key": "grammar-de-place-means",
+    "title": "Partícula で: onde a ação acontece e com o quê",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[lugar] で [ação] · [meio] で [ação].",
+    "meaning_pt": "で marca o lugar onde algo é feito (大学でべんきょうします) e o meio usado (バスで行きます, スマホで見ます).",
+    "usage_conditions": "に é PARA onde se vai ou onde algo está; で é ONDE a ação acontece. こうえんにはしります = corro para o parque; こうえんではしります = corro no parque.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "いえにいます (estou em casa: existência, に) × いえでべんきょうします (estudo em casa: ação, で).",
+      "バスで行きます: で = de, por meio de."
+    ],
+    "common_errors": [
+      "Usar に para o lugar da ação: 大学にべんきょうします.",
+      "Usar に para o meio: バスに行きます."
+    ],
+    "examples": [
+      {
+        "id": "372f7bcd-c9b6-5463-b032-1c2b6f050db1",
+        "ja": "大学でべんきょうします。",
+        "reading_kana": "だいがくでべんきょうします。",
+        "pt": "Estudo na faculdade.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "c7ad7b40-aea3-538c-a83c-c225bbdefaf9",
+        "ja": "いえでえいがを見ます。",
+        "reading_kana": "いえでえいがをみます。",
+        "pt": "Assisto a filmes em casa.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "1dd2a433-23a5-5a3e-8dc2-04c8d9bfdc57",
+        "ja": "バスでかいしゃに行きます。",
+        "reading_kana": "バスでかいしゃにいきます。",
+        "pt": "Vou para a empresa de ônibus.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "94d63fad-5864-5254-8fbc-e3c2df602013",
+        "ja": "スマホでアニメを見ました。",
+        "reading_kana": "スマホでアニメをみました。",
+        "pt": "Assisti anime no celular.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "608824f9-a552-55fa-ad14-4cc591a58eb8",
+    "canonical_key": "grammar-te-form",
+    "title": "Forma て",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Grupo 1: る → て (食べる → 食べて). Grupo 5: う/つ/る → って (かう → かって); む/ぶ/ぬ → んで (のむ → のんで); く → いて (かく → かいて); ぐ → いで (およぐ → およいで); す → して (はなす → はなして). する → して. Exceção: 行く → 行って.",
+    "meaning_pt": "A forma て não tem tempo sozinha: ela liga frases e forma outras estruturas (ています, てください).",
+    "usage_conditions": "Para chegar nela, parta da forma de dicionário. Dica: a forma ます ajuda a descobrir o dicionário (のみます → のむ).",
+    "register": "CONTEXTUAL",
+    "contrast_points": [
+      "のむ → のんで (não のみて).",
+      "行く → 行って, apesar de terminar em く.",
+      "かえる (grupo 5) → かえって; たべる (grupo 1) → たべて."
+    ],
+    "common_errors": [
+      "のみて, かきて: aplicar a regra do grupo 1 a um verbo do grupo 5.",
+      "行いて no lugar de 行って."
+    ],
+    "examples": [
+      {
+        "id": "cedbe074-a615-53a8-b6fb-71d9bf145689",
+        "ja": "食べる → 食べて",
+        "reading_kana": "たべる → たべて",
+        "pt": "comer",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "1c00f5f3-9bb8-58d1-9645-fe1f5bc4f3e9",
+        "ja": "のむ → のんで",
+        "reading_kana": "のむ → のんで",
+        "pt": "beber",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "bf2a24b4-416c-5312-a963-c8bcfbfddade",
+        "ja": "かく → かいて",
+        "reading_kana": "かく → かいて",
+        "pt": "escrever",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "d20a4b4e-d6e7-52f6-9c21-f93eebf7a551",
+        "ja": "行く → 行って",
+        "reading_kana": "いく → いって",
+        "pt": "ir",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "69164cd5-b57f-545f-a0c2-15c434fa64ec",
+    "canonical_key": "grammar-te-sequence",
+    "title": "Juntar ações com a forma て",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[ação 1 em て]、[ação 2 em て]、[última ação com o tempo da frase].",
+    "meaning_pt": "Várias ações em sequência: \"acordei, comi e fui\". Só a última leva o tempo (ます, ました).",
+    "usage_conditions": "Para começar uma frase nova com \"e\", use そして ou それから: …ました。それから、…",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "おきて、食べて、行きました (passado só no fim).",
+      "そして/それから ligam frases; a forma て liga ações dentro da frase."
+    ],
+    "common_errors": [
+      "Pôr o tempo em todas as ações: おきました、食べました、行きました (não é errado, mas soa como lista solta).",
+      "Deixar a última ação na forma て: …行って。"
+    ],
+    "examples": [
+      {
+        "id": "854c3610-421b-56d5-88ec-fc78bb0c8b96",
+        "ja": "7じにおきて、パンを食べました。",
+        "reading_kana": "しちじにおきて、パンをたべました。",
+        "pt": "Acordei às 7 e comi pão.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "4912cb37-1dd6-5507-be69-77c1a36fad8c",
+        "ja": "ジムに行って、うんどうしました。",
+        "reading_kana": "ジムにいって、うんどうしました。",
+        "pt": "Fui à academia e fiz exercício.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "dfbcf52c-da35-5804-b753-26df678bd4c0",
+        "ja": "ともだちにあって、たくさんはなしました。",
+        "reading_kana": "ともだちにあって、たくさんはなしました。",
+        "pt": "Encontrei amigos e conversamos bastante.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2dfd9ff3-9584-5c03-bc86-a91ee9bfda51",
+    "canonical_key": "grammar-te-iru",
+    "title": "Estar fazendo: 〜ています",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[forma て] います (estou fazendo) · ていました (estava fazendo) · ていません (não estou fazendo).",
+    "meaning_pt": "Ação em andamento: すしを食べています = estou comendo sushi. Também um estado que continua: つかれています = estou cansado.",
+    "usage_conditions": "Com verbos de mudança, ています descreve o estado: おきています = estou acordado (não \"estou acordando\").",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "食べます (como / vou comer) × 食べています (estou comendo).",
+      "おきます (acordo) × おきています (estou acordado)."
+    ],
+    "common_errors": [
+      "Esquecer o い: 食べてます aparece na fala, mas na lição escreva 食べています.",
+      "Usar a forma ます antes de います: 食べますいます."
+    ],
+    "examples": [
+      {
+        "id": "1473f726-5585-5386-a281-0add97945b0d",
+        "ja": "いま日本ごをべんきょうしています。",
+        "reading_kana": "いまにほんごをべんきょうしています。",
+        "pt": "Agora estou estudando japonês.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "84dbeb59-423b-53d6-aae6-f0ef440c03c1",
+        "ja": "11じにねていました。",
+        "reading_kana": "じゅういちじにねていました。",
+        "pt": "Às 11 eu estava dormindo.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "68eab2cd-eca6-5466-9604-e8169cd0897d",
+        "ja": "きょうはつかれています。",
+        "reading_kana": "きょうはつかれています。",
+        "pt": "Hoje estou cansado.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
   }
 ]

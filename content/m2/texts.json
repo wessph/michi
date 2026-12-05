@@ -1,0 +1,372 @@
+[
+  {
+    "id": "09066b66-1a92-5a3d-a20f-3830ef7b252b",
+    "canonical_key": "text-m2-11-viagem",
+    "title": "Situação: com quem você foi?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "たなか：きのうはなにをしましたか。\nマリア：かぞくとうみに行きました。\nたなか：いいですね。わたしはともだちとこうえんに行きました。",
+    "reading_kana": "たなか：きのうはなにをしましたか。\nマリア：かぞくとうみにいきました。\nたなか：いいですね。わたしはともだちとこうえんにいきました。",
+    "translation_pt": "Tanaka: O que você fez ontem?\nMaria: Fui à praia com a minha família.\nTanaka: Que bom! Eu fui ao parque com amigos.",
+    "character_count": 64,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Com quem a Maria foi à praia?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "com a família"
+          },
+          {
+            "id": "q1-o2",
+            "text": "com amigos"
+          },
+          {
+            "id": "q1-o3",
+            "text": "com o Tanaka"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "かぞくとうみに行きました。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Para onde o Tanaka foi?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "ao parque"
+          },
+          {
+            "id": "q2-o2",
+            "text": "à praia"
+          },
+          {
+            "id": "q2-o3",
+            "text": "à faculdade"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "ともだちとこうえんに行きました。"
+      }
+    ]
+  },
+  {
+    "id": "e33cfb7c-6c83-5051-a6d0-d0df11108e51",
+    "canonical_key": "text-m2-12-onde",
+    "title": "Situação: onde e como",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "マリア：たなかさんはどこでべんきょうしますか。\nたなか：大学でべんきょうします。マリアさんは。\nマリア：いえでパソコンでべんきょうします。\nたなか：大学にバスで行きますか。\nマリア：いいえ、くるまで行きます。",
+    "reading_kana": "マリア：たなかさんはどこでべんきょうしますか。\nたなか：だいがくでべんきょうします。マリアさんは。\nマリア：いえでパソコンでべんきょうします。\nたなか：だいがくにバスでいきますか。\nマリア：いいえ、くるまでいきます。",
+    "translation_pt": "Maria: Onde você estuda, Tanaka?\nTanaka: Estudo na faculdade. E você, Maria?\nMaria: Estudo em casa, no computador.\nTanaka: Você vai para a faculdade de ônibus?\nMaria: Não, vou de carro.",
+    "character_count": 100,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Onde a Maria estuda?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "em casa"
+          },
+          {
+            "id": "q1-o2",
+            "text": "na faculdade"
+          },
+          {
+            "id": "q1-o3",
+            "text": "na empresa"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "いえでパソコンでべんきょうします。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Como a Maria vai para a faculdade?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "de carro"
+          },
+          {
+            "id": "q2-o2",
+            "text": "de ônibus"
+          },
+          {
+            "id": "q2-o3",
+            "text": "de avião"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "くるまで行きます。"
+      }
+    ]
+  },
+  {
+    "id": "d0ca35f1-d27b-5d50-8a31-898ab87f2126",
+    "canonical_key": "text-m2-13-lista",
+    "title": "Leitura: a lista de verbos da Maria",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "マリアさんはかきました。のむ、のんで。かく、かいて。行く、行って。はなす、はなして。",
+    "reading_kana": "マリアさんはかきました。のむ、のんで。かく、かいて。いく、いって。はなす、はなして。",
+    "translation_pt": "A Maria escreveu: beber, bebendo… (forma て de のむ, かく, 行く e はなす).",
+    "character_count": 42,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Qual é a forma て de のむ, segundo a lista?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "のんで"
+          },
+          {
+            "id": "q1-o2",
+            "text": "のみて"
+          },
+          {
+            "id": "q1-o3",
+            "text": "のって"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "のむ、のんで。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "E de 行く?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "行って"
+          },
+          {
+            "id": "q2-o2",
+            "text": "行いて"
+          },
+          {
+            "id": "q2-o3",
+            "text": "行きて"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "行く、行って。"
+      }
+    ]
+  },
+  {
+    "id": "eb9eaafb-90fc-55b2-88e9-2bd89be4dc71",
+    "canonical_key": "text-m2-14-dia",
+    "title": "Leitura: o sábado do Tanaka",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "たなかさんは8じにおきて、パンを食べました。それから、ジムに行って、うんどうしました。よるはともだちにあって、たくさんはなしました。",
+    "reading_kana": "たなかさんははちじにおきて、パンをたべました。それから、ジムにいって、うんどうしました。よるはともだちにあって、たくさんはなしました。",
+    "translation_pt": "O Tanaka acordou às 8 e comeu pão. Depois foi à academia e fez exercício. À noite encontrou amigos e conversou bastante.",
+    "character_count": 66,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que o Tanaka comeu?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "pão"
+          },
+          {
+            "id": "q1-o2",
+            "text": "sushi"
+          },
+          {
+            "id": "q1-o3",
+            "text": "lámen"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "パンを食べました。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que ele fez à noite?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "encontrou amigos"
+          },
+          {
+            "id": "q2-o2",
+            "text": "foi à academia"
+          },
+          {
+            "id": "q2-o3",
+            "text": "dormiu cedo"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "よるはともだちにあって…"
+      }
+    ]
+  },
+  {
+    "id": "aa131bff-10ae-5c46-b524-1648f48b50b1",
+    "canonical_key": "text-m2-15-agora",
+    "title": "Situação: o que você está fazendo?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "たなか：マリアさん、いまなにをしていますか。\nマリア：いえで日本ごをべんきょうしています。\nたなか：そうですか。わたしはつかれています。きのうはしごとをしていました。",
+    "reading_kana": "たなか：マリアさん、いまなにをしていますか。\nマリア：いえでにほんごをべんきょうしています。\nたなか：そうですか。わたしはつかれています。きのうはしごとをしていました。",
+    "translation_pt": "Tanaka: Maria, o que você está fazendo agora?\nMaria: Estou estudando japonês em casa.\nTanaka: Ah, é? Eu estou cansado. Ontem estive trabalhando.",
+    "character_count": 81,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a Maria está fazendo agora?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "estudando japonês"
+          },
+          {
+            "id": "q1-o2",
+            "text": "trabalhando"
+          },
+          {
+            "id": "q1-o3",
+            "text": "dormindo"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "日本ごをべんきょうしています。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Como o Tanaka está?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "cansado"
+          },
+          {
+            "id": "q2-o2",
+            "text": "acordado agora há pouco"
+          },
+          {
+            "id": "q2-o3",
+            "text": "na academia"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "わたしはつかれています。"
+      }
+    ]
+  }
+]

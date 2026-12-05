@@ -1,0 +1,280 @@
+[
+  {
+    "id": "9e084755-fa0e-5c23-8d5f-aa3f2a7269f8",
+    "canonical_key": "lesson-m2-11",
+    "title": "Partícula と",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "074d962c-cbf4-5ec0-a4b0-cc76f9f15326"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M2",
+    "sequence": 11,
+    "learning_objectives_pt": [
+      "Dizer com quem você faz algo: ともだちと行きました.",
+      "Ordenar と, に e を antes do verbo."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "09066b66-1a92-5a3d-a20f-3830ef7b252b",
+      "15e5e4d6-fe02-5a4e-8207-742a5137c50c",
+      "e4ca6ce0-7a63-54d0-ba2a-0ead32708d41",
+      "abea135f-be68-5d69-a23c-6ea48334299b",
+      "1e9dda96-bcc5-5432-8952-7519e62d0acc"
+    ],
+    "exercise_ids": [
+      "f632b0ea-e92e-52df-89ea-816f79246450",
+      "25ebcafc-0bcb-599a-b16d-a1827b353610",
+      "1013ba00-5480-56eb-99a0-93dfa625c932",
+      "a8b16557-84ae-5ef2-8bd8-be5fca6ab6ca",
+      "ade2b53c-f349-5016-bc16-88eaca14ca63",
+      "2047a2c2-a81e-5872-b547-8b32dfa26476",
+      "652f6e6c-b434-5ae8-be66-5209bf7b1c06",
+      "d1d6c1b4-bd84-5d8b-9bb3-a05b46c7f4f1"
+    ]
+  },
+  {
+    "id": "c0d71f76-c770-59cc-b051-0ec9e8255a68",
+    "canonical_key": "lesson-m2-12",
+    "title": "Partícula で",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "9e084755-fa0e-5c23-8d5f-aa3f2a7269f8"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M2",
+    "sequence": 12,
+    "learning_objectives_pt": [
+      "Dizer onde a ação acontece: 大学でべんきょうします.",
+      "Dizer o meio: バスで行きます.",
+      "Distinguir に (para) e で (em)."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "e33cfb7c-6c83-5051-a6d0-d0df11108e51",
+      "a7297aac-a8ba-526b-b082-3021429c92f2",
+      "f96b40c3-4129-5e06-a4e1-abcf641c969b",
+      "f1a5ba4e-1356-580e-a73d-e046717a98db",
+      "3a51bec3-2e27-583c-a78c-9f6b2d048e5d",
+      "66dde35f-590a-5abb-b7b0-1bbe42fdb8ad",
+      "a91a937a-6698-539a-9919-a0ec45e6fc99",
+      "a04031df-1f94-5af5-80f7-7c72e4255bc0",
+      "00504af2-abd1-5a3f-99fd-4d7146b0d81e",
+      "1ebeab87-a25b-5d56-8476-0ecc75af5226",
+      "499b3bdd-0909-5e75-a37b-94e498ad890e",
+      "20949211-c66d-5cf0-a8e5-efcc51cbf5d1"
+    ],
+    "exercise_ids": [
+      "c0299ed2-afbe-556b-b9b1-9122d0b8ece6",
+      "24123d19-3118-5de4-8ab2-294a771f8119",
+      "7c975a6c-6c44-56f7-b79e-2940093b2a68",
+      "9c8604d5-e1ac-5bdd-80c8-407dbccc2c06",
+      "36325d64-604b-52ae-881c-a864339f8413",
+      "0cedbd4f-e73b-5a61-91d9-8a1ae7e26ba6",
+      "8cbb08f7-7d5a-5cfe-84f1-027722a9ace8",
+      "09e469c0-52a6-58ca-99cd-04377b2c1c8b",
+      "7662affb-9864-58b5-be31-01c5cf098264"
+    ]
+  },
+  {
+    "id": "18a9891e-4eaa-596e-8074-0f0f10a25ed5",
+    "canonical_key": "lesson-m2-13",
+    "title": "Forma て",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "c0d71f76-c770-59cc-b051-0ec9e8255a68"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M2",
+    "sequence": 13,
+    "learning_objectives_pt": [
+      "Formar a forma て dos grupos 1 e 5 e de する.",
+      "Lembrar a exceção 行く → 行って."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "d0ca35f1-d27b-5d50-8a31-898ab87f2126",
+      "608824f9-a552-55fa-ad14-4cc591a58eb8",
+      "49c83be4-446d-54e4-a3fa-cf39fcd45377",
+      "8a3a4e2c-bb80-5fac-bef1-0dddbb2686cc",
+      "3c0d8f90-d149-54f2-8fb8-d15b9ab4b08b"
+    ],
+    "exercise_ids": [
+      "4fa781f8-4864-5223-9b86-0e90e1cdbb49",
+      "d112348a-8c44-50df-a7a7-e9ff41fdb28e",
+      "980cdfec-cf86-5eaf-8fb2-58042230c374",
+      "ba2c2a2d-fb21-5414-b3a7-4f87535bb712",
+      "87e2b5c3-568d-5f1d-b723-250d0f7ec489",
+      "fbb83dd2-7741-51e8-9d7f-174d5c7ee410",
+      "2646d949-c240-5965-8582-67a75cc1b664",
+      "2a802200-4a35-5485-965e-ad422e2a2fb5",
+      "9d443d24-546e-5be9-bf2a-b8b1e08ed6c9",
+      "d888f1d7-c20f-5de4-bec9-c8c6333c0f66"
+    ]
+  },
+  {
+    "id": "87736d2a-2440-5229-ae75-30479be02a9f",
+    "canonical_key": "lesson-m2-14",
+    "title": "Soma de orações",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "18a9891e-4eaa-596e-8074-0f0f10a25ed5"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M2",
+    "sequence": 14,
+    "learning_objectives_pt": [
+      "Contar ações em sequência com a forma て.",
+      "Começar frases com そして e それから."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "eb9eaafb-90fc-55b2-88e9-2bd89be4dc71",
+      "69164cd5-b57f-545f-a0c2-15c434fa64ec",
+      "1c6abfe0-1857-550a-8fdd-c9f68eee2181",
+      "9eda4052-72a6-5dfe-bd23-970119d11c9d",
+      "1be98678-7f53-5069-bd04-a559c24de0d5",
+      "d473bbaf-989c-5f9f-b5e1-e9f04ea4e1d1",
+      "0257dedd-11a6-57c1-b49d-642863e4bd1e",
+      "58e2db54-036e-5b83-8fd6-df6d157c8043"
+    ],
+    "exercise_ids": [
+      "cf61e526-6ece-5a44-a1d1-4879d46114e1",
+      "852204e0-8c5b-5665-9c8f-95951cbcf7f1",
+      "73db567b-e48e-53dd-8937-1a54ae3bbca7",
+      "8ed1e2fe-f474-5286-95d5-180872669191",
+      "b57b0ac0-b452-5566-bc98-ec14ce6654f7",
+      "7f9b8a9c-3578-558a-93f7-ead371207b49",
+      "bf50a6e4-6236-58fc-84fa-78ec4550e43f"
+    ]
+  },
+  {
+    "id": "d044b0d1-c9b8-51df-b558-9746d4c0a91f",
+    "canonical_key": "lesson-m2-15",
+    "title": "Gerúndio (ています)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "87736d2a-2440-5229-ae75-30479be02a9f"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M2",
+    "sequence": 15,
+    "learning_objectives_pt": [
+      "Dizer o que está fazendo: 食べています.",
+      "Dizer o que estava fazendo: ていました.",
+      "Descrever estados: つかれています."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "aa131bff-10ae-5c46-b524-1648f48b50b1",
+      "2dfd9ff3-9584-5c03-bc86-a91ee9bfda51",
+      "13d452ea-43d0-5dfc-ac20-04f05e19d176",
+      "0096741c-a48f-5fe2-8524-dad561f36fa5"
+    ],
+    "exercise_ids": [
+      "c7572435-5f57-5bc2-b99a-ef8cc680de74",
+      "8b5d97b4-2f2e-557d-9062-38cec886fcbd",
+      "30c5a896-8934-5eed-bbdf-5f1de8433a0e",
+      "fbb8f64c-4b20-5d50-8a38-c345eed4587c",
+      "3dd4f057-f335-5b48-963a-0fc0140dd965",
+      "bce3d424-2f79-55c3-aea3-6d8f43692bc3",
+      "bb778447-594e-5b1f-be5f-a17dbd74af03",
+      "0fe6ba3a-9c7b-5ef3-9c4f-9735ef02b81f"
+    ]
+  }
+]

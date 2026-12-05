@@ -9,15 +9,15 @@ Todo o conteúdo abaixo foi escrito com IA e está **não revisado** (`AI_GENERA
 | Tipo | Quantidade |
 |---|---|
 | KANA | 228 |
-| EXERCISE | 514 |
-| LESSON | 22 |
-| EXAM | 5 |
-| VOCABULARY | 89 |
+| EXERCISE | 567 |
+| LESSON | 27 |
+| EXAM | 6 |
+| VOCABULARY | 113 |
 | KANJI | 15 |
-| GRAMMAR | 14 |
-| TEXT | 11 |
+| GRAMMAR | 19 |
+| TEXT | 16 |
 | AUDIO | 3 |
-| Casos de teste do corretor | 426 |
+| Casos de teste do corretor | 518 |
 
 ## Módulo 0: kana
 
@@ -2666,6 +2666,934 @@ Opções: **estava frio** · estava quente · ela trabalhou · ela dormiu
 Dicas: (1) Veja a frase depois de 行きませんでした.
 
 
+## M2 · lição 11: Partícula と
+
+* Dizer com quem você faz algo: ともだちと行きました.
+* Ordenar と, に e を antes do verbo.
+
+### Situação: com quem você foi?
+
+```text
+たなか：きのうはなにをしましたか。
+マリア：かぞくとうみに行きました。
+たなか：いいですね。わたしはともだちとこうえんに行きました。
+```
+
+*Tanaka: O que você fez ontem?<br>Maria: Fui à praia com a minha família.<br>Tanaka: Que bom! Eu fui ao parque com amigos.*
+
+### Gramática: Partícula と: com alguém
+
+**Forma:** [pessoa] と [verbo] · ordem mais comum: と, に, を, verbo.
+
+と diz com quem você faz algo: ともだちと行きました (fui com amigos).
+
+**Quando usar:** Para a própria família e amigos, não precisa de わたしの: かぞくとりょこうしました = viajei com a minha família.
+
+* ともだちと (com amigos) × ともだちに (para os amigos / encontrar amigos).
+* と também liga substantivos (pão e café), mas isso vem depois.
+* Erro comum: Usar で para companhia: ともだちで行きました.
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| かぞくとりょこうしました。 | かぞくとりょこうしました。 | Viajei com a minha família. |
+| ともだちとこうえんに行きました。 | ともだちとこうえんにいきました。 | Fui ao parque com amigos. |
+| たなかさんと日本ごをべんきょうします。 | たなかさんとにほんごをべんきょうします。 | Estudo japonês com o Tanaka. |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+| かぞく | かぞく | família | Falando da própria família, não precisa de わたしの. |
+| ともだち | ともだち | amigo; amigos |  |
+| どこ | どこ | onde | どこでべんきょうしますか = onde você estuda? |
+
+### Exercícios
+
+#### Guiado: Complete: "Viajei com a minha família."
+
+`ex-lesson-m2-11-guiado-01` · PARTICLE_CLOZE · habilidade GRAMMAR
+
+Enunciado: かぞく（　）りょこうしました。
+
+Resposta de referência: **と** (と)
+
+Dicas: (1) Com quem? A partícula é "com". (2) É と.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| と | EXACT_MATCH |
+| で | PARTICLE_ERROR |
+
+#### Guiado: Como se diz "com a minha família" de forma natural?
+
+`ex-lesson-m2-11-guiado-02` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **かぞくと** · わたしのかぞくで · かぞくに · かぞくを
+
+Dicas: (1) Para a própria família, わたしの não é necessário.
+
+
+#### Sem apoio: Escreva em japonês: "Viajei com amigos."
+
+`ex-lesson-m2-11-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **ともだちとりょこうしました。** (ともだちとりょこうしました。)
+
+Também aceito:
+
+* わたしはともだちとりょこうしました。 — Também está certo com o assunto.
+
+Formas que não servem aqui: ともだちとりょこうします。 · ともだちでりょこうしました。
+
+Dicas: (1) Amigos = ともだち. (2) ともだちと + りょこうしました.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| ともだちとりょこうしました。 | EXACT_MATCH |
+| ともだちでりょこうしました | CONTEXT_MISMATCH (で no lugar de と (cadastrado)) |
+| ともだちとりょこうします | CONTEXT_MISMATCH |
+
+#### Sem apoio: Escreva em japonês: "Estudo com o Tanaka."
+
+`ex-lesson-m2-11-livre-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **たなかさんとべんきょうします。** (たなかさんとべんきょうします。)
+
+Formas que não servem aqui: たなかさんとべんきょうしました。 · たなかさんにべんきょうします。
+
+Dicas: (1) Com o Tanaka = たなかさんと.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| たなかさんとべんきょうします。 | EXACT_MATCH |
+| たなかさんにべんきょうします | CONTEXT_MISMATCH (に no lugar de と (cadastrado)) |
+
+#### Produção: Escreva em japonês: "Fui à praia com a minha família."
+
+`ex-lesson-m2-11-producao-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **かぞくとうみに行きました。** (かぞくとうみにいきました。)
+
+Também aceito:
+
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* うみにかぞくと行きました。 — Também está certo; o mais comum é と antes de に.
+* うみにかぞくといきました。 — Também está certo; o mais comum é と antes de に.
+
+Formas que não servem aqui: かぞくとうみに行きます。 · かぞくとうみにいきます。
+
+Dicas: (1) Com quem: かぞくと. (2) Para onde: うみに. (3) Verbo no fim: 行きました.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| かぞくとうみに行きました。 | EXACT_MATCH |
+| かぞくとうみにいきました | VALID_VARIANT |
+| うみにかぞくといきました | VALID_VARIANT |
+| かぞくでうみにいきました | PARTICLE_ERROR |
+
+#### Produção: Escreva em japonês: "Comprei flores com a minha mãe."
+
+`ex-lesson-m2-11-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **おかあさんと花をかいました。** (おかあさんとはなをかいました。)
+
+Também aceito:
+
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: おかあさんと花をかいます。 · おかあさんとはなをかいます。
+
+Dicas: (1) Com a mãe = おかあさんと (não "para": に).
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| おかあさんと花をかいました。 | EXACT_MATCH |
+| おかあさんとはなをかいました | VALID_VARIANT |
+| おかあさんではなをかいました | PARTICLE_ERROR |
+
+#### Produção: Escreva em japonês: "Amanhã vou ao parque com o Suzuki."
+
+`ex-lesson-m2-11-producao-03` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **あしたすずきさんとこうえんに行きます。** (あしたすずきさんとこうえんにいきます。)
+
+Também aceito:
+
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: あしたすずきさんとこうえんに行きました。 · あしたすずきさんとこうえんにいきました。
+
+Dicas: (1) あした no começo. (2) すずきさんと + こうえんに + 行きます.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| あしたすずきさんとこうえんに行きます。 | EXACT_MATCH |
+| あしたすずきさんとこうえんにいきます | VALID_VARIANT |
+| あしたすずきさんとこうえんにいきました | CONTEXT_MISMATCH |
+
+#### Avaliação: Leia o diálogo. Com quem a Maria foi à praia?
+
+`ex-lesson-m2-11-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **com a família** · com amigos · com o Tanaka · sozinha
+
+Dicas: (1) Procure と.
+
+
+## M2 · lição 12: Partícula で
+
+* Dizer onde a ação acontece: 大学でべんきょうします.
+* Dizer o meio: バスで行きます.
+* Distinguir に (para) e で (em).
+
+### Situação: onde e como
+
+```text
+マリア：たなかさんはどこでべんきょうしますか。
+たなか：大学でべんきょうします。マリアさんは。
+マリア：いえでパソコンでべんきょうします。
+たなか：大学にバスで行きますか。
+マリア：いいえ、くるまで行きます。
+```
+
+*Maria: Onde você estuda, Tanaka?<br>Tanaka: Estudo na faculdade. E você, Maria?<br>Maria: Estudo em casa, no computador.<br>Tanaka: Você vai para a faculdade de ônibus?<br>Maria: Não, vou de carro.*
+
+### Gramática: Partícula で: onde a ação acontece e com o quê
+
+**Forma:** [lugar] で [ação] · [meio] で [ação].
+
+で marca o lugar onde algo é feito (大学でべんきょうします) e o meio usado (バスで行きます, スマホで見ます).
+
+**Quando usar:** に é PARA onde se vai ou onde algo está; で é ONDE a ação acontece. こうえんにはしります = corro para o parque; こうえんではしります = corro no parque.
+
+* いえにいます (estou em casa: existência, に) × いえでべんきょうします (estudo em casa: ação, で).
+* バスで行きます: で = de, por meio de.
+* Erro comum: Usar に para o lugar da ação: 大学にべんきょうします.
+* Erro comum: Usar に para o meio: バスに行きます.
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| 大学でべんきょうします。 | だいがくでべんきょうします。 | Estudo na faculdade. |
+| いえでえいがを見ます。 | いえでえいがをみます。 | Assisto a filmes em casa. |
+| バスでかいしゃに行きます。 | バスでかいしゃにいきます。 | Vou para a empresa de ônibus. |
+| スマホでアニメを見ました。 | スマホでアニメをみました。 | Assisti anime no celular. |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+| がっこう | がっこう | escola | Com っ pequeno: がっこう. |
+| かいしゃ | かいしゃ | empresa |  |
+| いえ | いえ | casa | うち também quer dizer casa, mais pessoal (o meu lar). |
+| ジム | ジム | academia |  |
+| ひこうき | ひこうき | avião |  |
+| バス | バス | ônibus |  |
+| パソコン | パソコン | computador |  |
+| スマホ | スマホ | celular (smartphone) |  |
+| よみます | よみます | ler | Grupo 5. Dicionário: よむ. Forma て: よんで. |
+| はしります | はしります | correr | Termina em る, mas é do grupo 5: はしります, はしって. |
+
+### Exercícios
+
+#### Guiado: Complete: "Estudo na faculdade."
+
+`ex-lesson-m2-12-guiado-01` · PARTICLE_CLOZE · habilidade GRAMMAR
+
+Enunciado: 大学（　）べんきょうします。
+
+Resposta de referência: **で** (で)
+
+Dicas: (1) É o lugar onde a ação acontece. (2) É で.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| で | EXACT_MATCH |
+| に | PARTICLE_ERROR |
+
+#### Guiado: Qual quer dizer "corro NO parque"?
+
+`ex-lesson-m2-12-guiado-02` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **こうえんではしります。** · こうえんにはしります。 · こうえんをはしります。 · こうえんとはしります。
+
+Dicas: (1) に = para o parque; で = no parque.
+
+
+#### Guiado: Complete: "Vou de ônibus."
+
+`ex-lesson-m2-12-guiado-03` · PARTICLE_CLOZE · habilidade GRAMMAR
+
+Enunciado: バス（　）行きます。
+
+Resposta de referência: **で** (で)
+
+Dicas: (1) O meio de transporte também usa で.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| で | EXACT_MATCH |
+| に | PARTICLE_ERROR |
+
+#### Sem apoio: Escreva em japonês: "Estudo na escola."
+
+`ex-lesson-m2-12-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **がっこうでべんきょうします。** (がっこうでべんきょうします。)
+
+Também aceito:
+
+* わたしはがっこうでべんきょうします。 — Também está certo com o assunto.
+
+Formas que não servem aqui: がっこうでべんきょうしました。 · がこうでべんきょうします。
+
+Dicas: (1) Escola = がっこう (com っ). (2) Lugar da ação + で.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| がっこうでべんきょうします。 | EXACT_MATCH |
+| がっこうにべんきょうします | PARTICLE_ERROR |
+| がこうでべんきょうします | CONTEXT_MISMATCH (faltou っ (cadastrado)) |
+
+#### Sem apoio: Escreva em japonês: "Viajei de carro."
+
+`ex-lesson-m2-12-livre-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **くるまでりょこうしました。** (くるまでりょこうしました。)
+
+Formas que não servem aqui: くるまでりょこうします。 · くるまとりょこうしました。
+
+Dicas: (1) De carro = くるまで.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| くるまでりょこうしました。 | EXACT_MATCH |
+| くるまにりょこうしました | PARTICLE_ERROR |
+
+#### Produção: Escreva em japonês: "Assisti a um filme no computador."
+
+`ex-lesson-m2-12-producao-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **パソコンでえいがを見ました。** (パソコンでえいがをみました。)
+
+Também aceito:
+
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: パソコンでえいがを見ます。 · パソコンでえいがをみます。
+
+Dicas: (1) Computador = パソコン. (2) パソコンで + えいがを + 見ました.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| パソコンでえいがを見ました。 | EXACT_MATCH |
+| パソコンでえいがをみました | VALID_VARIANT |
+| ぱそこんでえいがをみました | VALID_VARIANT (katakana em hiragana) |
+| パソコンにえいがをみました | PARTICLE_ERROR |
+
+#### Produção: Escreva em japonês: "Fui à praia de carro."
+
+`ex-lesson-m2-12-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **くるまでうみに行きました。** (くるまでうみにいきました。)
+
+Também aceito:
+
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* うみにくるまで行きました。 — Também está certo.
+* うみにくるまでいきました。 — Também está certo.
+
+Formas que não servem aqui: くるまでうみに行きます。 · くるまでうみにいきます。
+
+Dicas: (1) De carro = くるまで; para a praia = うみに.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| くるまでうみに行きました。 | EXACT_MATCH |
+| くるまでうみにいきました | VALID_VARIANT |
+| くるまでうみでいきました | NEEDS_REVIEW (dois で: revisão humana (limitação)) |
+
+#### Produção: Escreva em japonês: "Leio um livro em casa."
+
+`ex-lesson-m2-12-producao-03` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **いえで本をよみます。** (いえでほんをよみます。)
+
+Também aceito:
+
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* うちで本をよみます。 — うち também quer dizer casa.
+* うちでほんをよみます。 — うち também quer dizer casa.
+
+Formas que não servem aqui: いえで本をよみました。 · いえでほんをよみました。
+
+Dicas: (1) Em casa = いえで. (2) Ler = よみます.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| いえで本をよみます。 | EXACT_MATCH |
+| いえでほんをよみます | VALID_VARIANT |
+| うちでほんをよみます | VALID_VARIANT |
+| いえにほんをよみます | PARTICLE_ERROR |
+
+#### Avaliação: Leia o diálogo. Como a Maria vai para a faculdade?
+
+`ex-lesson-m2-12-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **de carro** · de ônibus · de avião · a pé
+
+Dicas: (1) Procure で depois de um transporte.
+
+
+## M2 · lição 13: Forma て
+
+* Formar a forma て dos grupos 1 e 5 e de する.
+* Lembrar a exceção 行く → 行って.
+
+### Leitura: a lista de verbos da Maria
+
+```text
+マリアさんはかきました。のむ、のんで。かく、かいて。行く、行って。はなす、はなして。
+```
+
+*A Maria escreveu: beber, bebendo… (forma て de のむ, かく, 行く e はなす).*
+
+### Gramática: Forma て
+
+**Forma:** Grupo 1: る → て (食べる → 食べて). Grupo 5: う/つ/る → って (かう → かって); む/ぶ/ぬ → んで (のむ → のんで); く → いて (かく → かいて); ぐ → いで (およぐ → およいで); す → して (はなす → はなして). する → して. Exceção: 行く → 行って.
+
+A forma て não tem tempo sozinha: ela liga frases e forma outras estruturas (ています, てください).
+
+**Quando usar:** Para chegar nela, parta da forma de dicionário. Dica: a forma ます ajuda a descobrir o dicionário (のみます → のむ).
+
+* のむ → のんで (não のみて).
+* 行く → 行って, apesar de terminar em く.
+* かえる (grupo 5) → かえって; たべる (grupo 1) → たべて.
+* Erro comum: のみて, かきて: aplicar a regra do grupo 1 a um verbo do grupo 5.
+* Erro comum: 行いて no lugar de 行って.
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| 食べる → 食べて | たべる → たべて | comer |
+| のむ → のんで | のむ → のんで | beber |
+| かく → かいて | かく → かいて | escrever |
+| 行く → 行って | いく → いって | ir |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+| かきます | かきます | escrever | Grupo 5. Dicionário: かく. Forma て: かいて. |
+| およぎます | およぎます | nadar | Grupo 5. Dicionário: およぐ. Forma て: およいで. |
+| はなします | はなします | conversar; falar | Grupo 5. Dicionário: はなす. Forma て: はなして. |
+
+### Exercícios
+
+#### Guiado: Qual é a forma て de 食べる?
+
+`ex-lesson-m2-13-guiado-01` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **食べて** · 食べって · 食べんで · 食べいて
+
+Dicas: (1) Grupo 1: る → て.
+
+
+#### Guiado: Escreva a forma て de のむ (beber).
+
+`ex-lesson-m2-13-guiado-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **のんで** (のんで)
+
+Formas que não servem aqui: のみて · のむて · のって
+
+Dicas: (1) む → んで.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| のんで | EXACT_MATCH |
+| のみて | CONTEXT_MISMATCH |
+
+#### Guiado: Escreva a forma て de かう (comprar).
+
+`ex-lesson-m2-13-guiado-03` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **かって** (かって)
+
+Formas que não servem aqui: かいて · かうて · かんで
+
+Dicas: (1) う → って.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| かって | EXACT_MATCH |
+| かいて | CONTEXT_MISMATCH |
+
+#### Guiado: Escreva a forma て de かく (escrever).
+
+`ex-lesson-m2-13-guiado-04` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **かいて** (かいて)
+
+Formas que não servem aqui: かきて · かって · かくて
+
+Dicas: (1) く → いて.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| かいて | EXACT_MATCH |
+| かきて | CONTEXT_MISMATCH |
+
+#### Guiado: Escreva a forma て de 行く (ir).
+
+`ex-lesson-m2-13-guiado-05` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **いって** (いって)
+
+Também aceito:
+
+* 行って — Com kanji também está certo.
+
+Formas que não servem aqui: いいて · いきて · いくて
+
+Dicas: (1) Exceção: 行く → 行って.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| いって | EXACT_MATCH |
+| 行って | VALID_VARIANT (com kanji) |
+| いいて | CONTEXT_MISMATCH |
+
+#### Guiado: Escreva a forma て de はなす (conversar).
+
+`ex-lesson-m2-13-guiado-06` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **はなして** (はなして)
+
+Formas que não servem aqui: はなしって · はなすて · はなんで
+
+Dicas: (1) す → して.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| はなして | EXACT_MATCH |
+
+#### Guiado: Escreva a forma て de およぐ (nadar).
+
+`ex-lesson-m2-13-guiado-07` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **およいで** (およいで)
+
+Formas que não servem aqui: およいて · およぎて · およって
+
+Dicas: (1) ぐ → いで.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| およいで | EXACT_MATCH |
+| およいて | CONTEXT_MISMATCH (faltou o dakuten) |
+
+#### Guiado: Escreva a forma て de べんきょうする (estudar).
+
+`ex-lesson-m2-13-guiado-08` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **べんきょうして** (べんきょうして)
+
+Formas que não servem aqui: べんきょうすて · べんきょうしって
+
+Dicas: (1) する → して.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| べんきょうして | EXACT_MATCH |
+
+#### Guiado: Escreva a forma て de かえる (voltar, grupo 5).
+
+`ex-lesson-m2-13-guiado-09` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **かえって** (かえって)
+
+Formas que não servem aqui: かえて · かえりて
+
+Dicas: (1) Grupo 5 em る: って.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| かえって | EXACT_MATCH |
+| かえて | CONTEXT_MISMATCH (tratou como grupo 1) |
+
+#### Avaliação: Leia a lista da Maria. Qual é a forma て de 行く?
+
+`ex-lesson-m2-13-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **行って** · 行いて · 行きて · 行んで
+
+Dicas: (1) É a exceção da regra.
+
+
+## M2 · lição 14: Soma de orações
+
+* Contar ações em sequência com a forma て.
+* Começar frases com そして e それから.
+
+### Leitura: o sábado do Tanaka
+
+```text
+たなかさんは8じにおきて、パンを食べました。それから、ジムに行って、うんどうしました。よるはともだちにあって、たくさんはなしました。
+```
+
+*O Tanaka acordou às 8 e comeu pão. Depois foi à academia e fez exercício. À noite encontrou amigos e conversou bastante.*
+
+### Gramática: Juntar ações com a forma て
+
+**Forma:** [ação 1 em て]、[ação 2 em て]、[última ação com o tempo da frase].
+
+Várias ações em sequência: "acordei, comi e fui". Só a última leva o tempo (ます, ました).
+
+**Quando usar:** Para começar uma frase nova com "e", use そして ou それから: …ました。それから、…
+
+* おきて、食べて、行きました (passado só no fim).
+* そして/それから ligam frases; a forma て liga ações dentro da frase.
+* Erro comum: Pôr o tempo em todas as ações: おきました、食べました、行きました (não é errado, mas soa como lista solta).
+* Erro comum: Deixar a última ação na forma て: …行って。
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| 7じにおきて、パンを食べました。 | しちじにおきて、パンをたべました。 | Acordei às 7 e comi pão. |
+| ジムに行って、うんどうしました。 | ジムにいって、うんどうしました。 | Fui à academia e fiz exercício. |
+| ともだちにあって、たくさんはなしました。 | ともだちにあって、たくさんはなしました。 | Encontrei amigos e conversamos bastante. |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+| あいます | あいます | encontrar (alguém) | A pessoa leva に: ともだちにあいます. Forma て: あって. |
+| おふろにはいります | おふろにはいります | tomar banho (de banheira) | はいる é do grupo 5: はいります, はいって. |
+| たくさん | たくさん | bastante; muito |  |
+| パン | パン | pão |  |
+| そして | そして | e; e então | Começa uma frase nova: …ました。そして、… |
+| それから | それから | depois disso; e aí |  |
+
+### Exercícios
+
+#### Guiado: Qual frase quer dizer "Acordei às 7 e comi pão"?
+
+`ex-lesson-m2-14-guiado-01` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **7じにおきて、パンを食べました。** · 7じにおきました、パンを食べて。 · 7じにおきて、パンを食べて。 · 7じにおきます、パンを食べました。
+
+Dicas: (1) Só a última ação leva o tempo.
+
+
+#### Guiado: Complete: "Fui ao restaurante. ( ), comi sorvete."
+
+`ex-lesson-m2-14-guiado-02` · VOCABULARY_CONTEXT · habilidade MEANING
+
+Opções: **それから** · でも · だれ · なん
+
+Dicas: (1) "Depois disso".
+
+
+#### Sem apoio: Escreva em japonês: "Fui à academia e fiz exercício."
+
+`ex-lesson-m2-14-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **ジムに行って、うんどうしました。** (ジムにいって、うんどうしました。)
+
+Também aceito:
+
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+* ジムに行ってうんどうしました。 — Sem a vírgula também está certo.
+* ジムにいってうんどうしました。 — Sem a vírgula também está certo.
+* ジムに行って、うんどうをしました。 — うんどうをしました também está certo.
+
+Formas que não servem aqui: ジムに行きました、うんどうしました。 · ジムに行って、うんどうして。 · ジムに行って、うんどうします。
+
+Dicas: (1) 行く → 行って. (2) A última ação no passado: うんどうしました.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| ジムに行って、うんどうしました。 | EXACT_MATCH |
+| ジムにいってうんどうしました | VALID_VARIANT |
+| ジムにいって、うんどうして | NEEDS_REVIEW (terminou na forma て: revisão (o kanji não bate com a forma proibida)) |
+| ジムに行って、うんどうします | CONTEXT_MISMATCH (tempo errado) |
+
+#### Sem apoio: Escreva em japonês: "Acordei às 7 e comi pão."
+
+`ex-lesson-m2-14-livre-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **7じにおきて、パンを食べました。** (しちじにおきて、パンをたべました。)
+
+Também aceito:
+
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+* 7じにおきて、パンをたべました。 — Em kana também está certo.
+* 7じにおきてパンを食べました。 — Sem a vírgula também está certo.
+* 7じにおきてパンをたべました。 — Sem a vírgula também está certo.
+
+Formas que não servem aqui: 7じにおきました、パンを食べました。 · 7じにおきて、パンを食べます。
+
+Dicas: (1) おきる → おきて. (2) パンを食べました no fim.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 7じにおきて、パンを食べました。 | EXACT_MATCH |
+| 7じにおきてパンをたべました | VALID_VARIANT |
+| 7じにおきて、パンを食べます | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Encontrei amigos e conversamos bastante."
+
+`ex-lesson-m2-14-producao-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **ともだちにあって、たくさんはなしました。** (ともだちにあって、たくさんはなしました。)
+
+Também aceito:
+
+* ともだちにあってたくさんはなしました。 — Sem a vírgula também está certo.
+* ともだちとあって、たくさんはなしました。 — ともだちとあう também se usa (encontrar-se com).
+
+Formas que não servem aqui: ともだちにあって、たくさんはなします。 · ともだちにあいて、たくさんはなしました。
+
+Dicas: (1) Encontrar alguém: ともだちにあう. (2) あう → あって. (3) たくさんはなしました no fim.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| ともだちにあって、たくさんはなしました。 | EXACT_MATCH |
+| ともだちをあって、たくさんはなしました | PARTICLE_ERROR |
+| ともだちにあいて、たくさんはなしました | CONTEXT_MISMATCH (あう → あって) |
+
+#### Produção: Escreva em japonês: "Jantei, tomei banho e dormi."
+
+`ex-lesson-m2-14-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **ばんごはんを食べて、おふろにはいって、ねました。** (ばんごはんをたべて、おふろにはいって、ねました。)
+
+Também aceito:
+
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* ばんごはんを食べておふろにはいってねました。 — Sem as vírgulas também está certo.
+* ばんごはんをたべておふろにはいってねました。 — Sem as vírgulas também está certo.
+
+Formas que não servem aqui: ばんごはんを食べて、おふろにはいって、ねます。 · ばんごはんを食べて、おふろにはいて、ねました。
+
+Dicas: (1) Três ações: 食べて, はいって, ねました. (2) はいる é do grupo 5: はいって.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| ばんごはんを食べて、おふろにはいって、ねました。 | EXACT_MATCH |
+| ばんごはんをたべて、おふろにはいって、ねました | VALID_VARIANT |
+| ばんごはんを食べて、おふろにはいて、ねました | CONTEXT_MISMATCH (はいる é grupo 5) |
+
+#### Avaliação: Leia o texto. O que o Tanaka fez à noite?
+
+`ex-lesson-m2-14-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **encontrou amigos** · foi à academia · dormiu cedo · comeu pão
+
+Dicas: (1) Procure よるは.
+
+
+## M2 · lição 15: Gerúndio (ています)
+
+* Dizer o que está fazendo: 食べています.
+* Dizer o que estava fazendo: ていました.
+* Descrever estados: つかれています.
+
+### Situação: o que você está fazendo?
+
+```text
+たなか：マリアさん、いまなにをしていますか。
+マリア：いえで日本ごをべんきょうしています。
+たなか：そうですか。わたしはつかれています。きのうはしごとをしていました。
+```
+
+*Tanaka: Maria, o que você está fazendo agora?<br>Maria: Estou estudando japonês em casa.<br>Tanaka: Ah, é? Eu estou cansado. Ontem estive trabalhando.*
+
+### Gramática: Estar fazendo: 〜ています
+
+**Forma:** [forma て] います (estou fazendo) · ていました (estava fazendo) · ていません (não estou fazendo).
+
+Ação em andamento: すしを食べています = estou comendo sushi. Também um estado que continua: つかれています = estou cansado.
+
+**Quando usar:** Com verbos de mudança, ています descreve o estado: おきています = estou acordado (não "estou acordando").
+
+* 食べます (como / vou comer) × 食べています (estou comendo).
+* おきます (acordo) × おきています (estou acordado).
+* Erro comum: Esquecer o い: 食べてます aparece na fala, mas na lição escreva 食べています.
+* Erro comum: Usar a forma ます antes de います: 食べますいます.
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| いま日本ごをべんきょうしています。 | いまにほんごをべんきょうしています。 | Agora estou estudando japonês. |
+| 11じにねていました。 | じゅういちじにねていました。 | Às 11 eu estava dormindo. |
+| きょうはつかれています。 | きょうはつかれています。 | Hoje estou cansado. |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+| いま | いま | agora | O kanji é 今. |
+| つかれます | つかれます | cansar | つかれています = estou cansado (estado). |
+
+### Exercícios
+
+#### Guiado: Como se diz "estou comendo"?
+
+`ex-lesson-m2-15-guiado-01` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **食べています** · 食べます · 食べますいます · 食べいます
+
+Dicas: (1) Forma て + います.
+
+
+#### Guiado: おきています quer dizer…
+
+`ex-lesson-m2-15-guiado-02` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **estou acordado** · vou acordar · acordei · não acordo
+
+Dicas: (1) Com verbos de mudança, ています é o estado.
+
+
+#### Sem apoio: Escreva em japonês: "Estou comendo sushi."
+
+`ex-lesson-m2-15-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **すしを食べています。** (すしをたべています。)
+
+Também aceito:
+
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* わたしはすしを食べています。 — Também está certo com o assunto.
+* わたしはすしをたべています。 — Também está certo com o assunto.
+
+Formas que não servem aqui: すしを食べます。 · すしをたべます。 · すしを食べていました。 · すしをたべていました。
+
+Dicas: (1) 食べる → 食べて. (2) + います.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| すしを食べています。 | EXACT_MATCH |
+| すしをたべています | VALID_VARIANT |
+| すしをたべます | CONTEXT_MISMATCH |
+
+#### Sem apoio: Escreva em japonês: "Às 11 eu estava dormindo."
+
+`ex-lesson-m2-15-livre-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **11じにねていました。** (じゅういちじにねていました。)
+
+Também aceito:
+
+* わたしは11じにねていました。 — Também está certo com o assunto.
+* 11時にねていました。 — Com o kanji 時 também está certo.
+
+Formas que não servem aqui: 11じにねています。 · 11じにねました。 · 11じでねていました。
+
+Dicas: (1) ねる → ねて. (2) Passado: ていました.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 11じにねていました。 | EXACT_MATCH |
+| 11じにねています | CONTEXT_MISMATCH |
+| 11じにねました | CONTEXT_MISMATCH ("dormi", não "estava dormindo") |
+
+#### Produção: Escreva em japonês: "Agora estou estudando japonês em casa."
+
+`ex-lesson-m2-15-producao-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **いまいえで日本ごをべんきょうしています。** (いまいえでにほんごをべんきょうしています。)
+
+Também aceito:
+
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* いまいえで日本語をべんきょうしています。 — Com o kanji 語 também está certo.
+
+Formas que não servem aqui: いまいえで日本ごをべんきょうします。 · いまいえでにほんごをべんきょうします。
+
+Dicas: (1) Agora = いま. (2) Em casa = いえで. (3) べんきょうしています.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| いまいえで日本ごをべんきょうしています。 | EXACT_MATCH |
+| いまいえでにほんごをべんきょうしています | VALID_VARIANT |
+| いまいえでにほんごをべんきょうします | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Hoje estou cansado."
+
+`ex-lesson-m2-15-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **きょうはつかれています。** (きょうはつかれています。)
+
+Formas que não servem aqui: きょうはつかれます。 · きょうはつかれました。
+
+Dicas: (1) Estado: つかれています.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| きょうはつかれています。 | EXACT_MATCH |
+| きょうはつかれます | CONTEXT_MISMATCH |
+
+#### Produção: Escreva em japonês: "Não estou indo à praia."
+
+`ex-lesson-m2-15-producao-03` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **うみに行っていません。** (うみにいっていません。)
+
+Também aceito:
+
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: うみに行きません。 · うみにいきません。 · うみに行っています。 · うみにいっています。
+
+Dicas: (1) 行く → 行って. (2) Negativo: ていません.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| うみに行っていません。 | EXACT_MATCH |
+| うみにいっていません | VALID_VARIANT |
+| うみにいきません | CONTEXT_MISMATCH |
+
+#### Avaliação: Leia o diálogo. Como o Tanaka está?
+
+`ex-lesson-m2-15-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **cansado** · estudando · dormindo · na praia
+
+Dicas: (1) Procure つかれています.
+
+
 ## Miniprova: lições 1, 2 e あります/います
 
 Mínimo interno: 70% por seção. Miniprova interna do Michi. O mínimo de 70% por seção é uma regra do curso, não uma nota do JLPT.
@@ -3256,5 +4184,148 @@ Formas que não servem aqui: あした本をかいました。 · あしたほ�
 `ex-exam-m1-final-prova-23` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
 
 Opções: **para a mãe** · para o pai · para o Tanaka · para ela mesma
+
+
+## Prova 2.1: tópicos 11 a 15
+
+Mínimo interno: 70% por seção. Prova interna do Michi. O mínimo de 70% por seção é uma regra do curso, não uma nota do JLPT.
+
+### Vocabulário e formas (5 min)
+
+#### Prova: Qual palavra quer dizer "família"?
+
+`ex-exam-m2-1-prova-01` · VOCABULARY_CONTEXT · habilidade MEANING
+
+Opções: **かぞく** · ともだち · かいしゃ · がっこう
+
+
+#### Prova: Complete: ひこうき（　）日本に行きました。
+
+`ex-exam-m2-1-prova-02` · VOCABULARY_CONTEXT · habilidade GRAMMAR
+
+Opções: **で** · に · を · と
+
+
+#### Prova: Qual é a forma て de よむ (ler)?
+
+`ex-exam-m2-1-prova-03` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **よんで** · よみて · よって · よいて
+
+
+#### Prova: つかれています quer dizer…
+
+`ex-exam-m2-1-prova-04` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **estou cansado** · vou cansar · cansei ontem · não canso
+
+
+### Gramática, frases e leitura (15 min)
+
+#### Prova: Complete com a partícula.
+
+`ex-exam-m2-1-prova-05` · PARTICLE_CLOZE · habilidade GRAMMAR
+
+Enunciado: ともだち（　）えいがを見ました。
+
+Resposta de referência: **と** (と)
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| と | EXACT_MATCH |
+| で | PARTICLE_ERROR |
+
+#### Prova: Complete com a partícula.
+
+`ex-exam-m2-1-prova-06` · PARTICLE_CLOZE · habilidade GRAMMAR
+
+Enunciado: かいしゃ（　）しごとします。
+
+Resposta de referência: **で** (で)
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| で | EXACT_MATCH |
+| に | PARTICLE_ERROR |
+
+#### Prova: Escreva a forma て de のむ.
+
+`ex-exam-m2-1-prova-07` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **のんで** (のんで)
+
+Formas que não servem aqui: のみて · のって
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| のんで | EXACT_MATCH |
+| のみて | CONTEXT_MISMATCH |
+
+#### Prova: Escreva em japonês: "Trabalho na empresa com o Tanaka."
+
+`ex-exam-m2-1-prova-08` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **かいしゃでたなかさんとしごとします。** (かいしゃでたなかさんとしごとします。)
+
+Também aceito:
+
+* たなかさんとかいしゃでしごとします。 — Também está certo.
+
+Formas que não servem aqui: かいしゃでたなかさんとしごとしました。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| かいしゃでたなかさんとしごとします。 | EXACT_MATCH |
+| たなかさんとかいしゃでしごとします | VALID_VARIANT |
+| かいしゃにたなかさんとしごとします | NEEDS_REVIEW (revisão humana (limitação)) |
+
+#### Prova: Escreva em japonês: "Fui à escola e estudei japonês."
+
+`ex-exam-m2-1-prova-09` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **がっこうに行って、日本ごをべんきょうしました。** (がっこうにいって、にほんごをべんきょうしました。)
+
+Também aceito:
+
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* がっこうに行って日本ごをべんきょうしました。 — Sem a vírgula também está certo.
+* がっこうにいってにほんごをべんきょうしました。 — Sem a vírgula também está certo.
+
+Formas que não servem aqui: がっこうに行って、日本ごをべんきょうします。 · がっこうにいって、にほんごをべんきょうします。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| がっこうにいって、にほんごをべんきょうしました | VALID_VARIANT |
+| がっこうにいって、にほんごをべんきょうします | CONTEXT_MISMATCH |
+
+#### Prova: Escreva em japonês: "Estou assistindo anime no celular."
+
+`ex-exam-m2-1-prova-10` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **スマホでアニメを見ています。** (スマホでアニメをみています。)
+
+Também aceito:
+
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: スマホでアニメを見ます。 · スマホでアニメをみます。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| スマホでアニメをみています | VALID_VARIANT |
+| スマホでアニメをみます | CONTEXT_MISMATCH |
+
+#### Prova: Leia o diálogo. Onde a Maria estuda?
+
+`ex-exam-m2-1-prova-11` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **em casa** · na faculdade · na empresa · na escola
 
 

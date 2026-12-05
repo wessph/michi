@@ -132,7 +132,13 @@ export const PLAN: PlanModule[] = [
   {
     code: 'M2', number: '2', title: 'Conectando ideias', subtitle: 'Base do N5, tópicos 11 a 20', level: 'N5', color: 'var(--m2)',
     sections: [
-      { title: 'Tópicos 11 a 15', units: [...topics(11, ['Partícula と', 'Partícula で', 'Forma て', 'Soma de orações', 'Gerúndio (ています)']), exam('Prova 2.1')] },
+      { title: 'Tópicos 11 a 15', units: [...topics(11, [
+        { title: 'Partícula と', key: 'lesson-m2-11', marker: '' },
+        { title: 'Partícula で', key: 'lesson-m2-12', marker: '' },
+        { title: 'Forma て', key: 'lesson-m2-13', marker: '' },
+        { title: 'Soma de orações', key: 'lesson-m2-14', marker: '' },
+        { title: 'Gerúndio (ています)', key: 'lesson-m2-15', marker: '' },
+      ]), exam('Prova 2.1', '試', 'exam-m2-1')] },
       { title: 'Tópicos 16 a 20', units: [...topics(16, ['ましょう e desejos', 'Forma curta', 'けど e から', 'Substantivação (こと, の)', 'Comparação']), exam('Prova final do módulo 2')] },
     ],
     links: TEACHERS,

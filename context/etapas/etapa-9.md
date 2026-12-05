@@ -15,7 +15,8 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
 |---|---|---|
 | 1 | M1 topics 3–5 (の, い adjectives past, verb + を), Prova 1.1, kanji 山 | Done (2026-12-05) |
 | 2 | M1 topics 6–10 and the M1 final exam (modelled on Prova de Revisão 1), kanji 食 見 行 花 大 | Done (2026-12-05) |
-| 3–4 | M2 topics 11–20, Prova 2.1, M2 final (Prova de Revisão 2) | Next |
+| 3 | M2 topics 11–15 (と, で, て form, joining actions, ています) and Prova 2.1 | Done (2026-12-05) |
+| 4 | M2 topics 16–20 and the M2 final (Prova de Revisão 2) | Next |
 | 5–6 | M3 topics 21–30, Provas 3.1/3.2 (Provas de Revisão 3.1/3.2) | Planned |
 | 7–8 | M4 topics 31–40 and final (no review exam in the books: original) | Planned |
 | 9+ | Completar o N5: remaining lessons, Provas A/B/C, Simulado | Planned |
