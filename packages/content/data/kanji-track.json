@@ -67001,8 +67001,71 @@
 ]
 },
 {
-"c": "娘",
+"c": "宝",
 "index": 1041,
+"group": 21,
+"level": "N3",
+"jlpt_old": 2,
+"freq": 1139,
+"strokes": 8,
+"on": [
+"ホウ"
+],
+"kun": [
+"たから"
+],
+"meanings_pt": [
+"tesouro",
+"riqueza"
+],
+"words": [
+{
+"written": "宝",
+"reading": "たから",
+"meaning_pt": "tesouro",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"保",
+"放",
+"訪"
+],
+"alt_readings": []
+},
+{
+"written": "宝石",
+"reading": "ほうせき",
+"meaning_pt": "pedra preciosa",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"方石",
+"法石",
+"保石"
+],
+"alt_readings": []
+},
+{
+"written": "宝くじ",
+"reading": "たからくじ",
+"meaning_pt": "loteria",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"方くじ",
+"法くじ",
+"保くじ"
+],
+"alt_readings": []
+}
+]
+},
+{
+"c": "娘",
+"index": 1042,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -67060,7 +67123,7 @@
 },
 {
 "c": "舎",
-"index": 1042,
+"index": 1043,
 "group": 21,
 "level": "N2",
 "jlpt_old": 1,
@@ -67133,7 +67196,7 @@
 },
 {
 "c": "慣",
-"index": 1043,
+"index": 1044,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -67192,7 +67255,7 @@
 },
 {
 "c": "尊",
-"index": 1044,
+"index": 1045,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -67261,7 +67324,7 @@
 },
 {
 "c": "祝",
-"index": 1045,
+"index": 1046,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -67334,7 +67397,7 @@
 },
 {
 "c": "礼",
-"index": 1046,
+"index": 1047,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -67406,7 +67469,7 @@
 },
 {
 "c": "窓",
-"index": 1047,
+"index": 1048,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -67481,7 +67544,7 @@
 },
 {
 "c": "嫌",
-"index": 1048,
+"index": 1049,
 "group": 21,
 "level": "N2",
 "jlpt_old": 1,
@@ -67565,8 +67628,8 @@
 },
 {
 "c": "怒",
-"index": 1049,
-"group": 21,
+"index": 1050,
+"group": 22,
 "level": "N3",
 "jlpt_old": 2,
 "freq": 1221,
@@ -67639,7 +67702,7 @@
 },
 {
 "c": "泳",
-"index": 1050,
+"index": 1051,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -67705,7 +67768,7 @@
 },
 {
 "c": "祖",
-"index": 1051,
+"index": 1052,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -67784,7 +67847,7 @@
 },
 {
 "c": "荷",
-"index": 1052,
+"index": 1053,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -67842,7 +67905,7 @@
 },
 {
 "c": "甘",
-"index": 1053,
+"index": 1054,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -67917,7 +67980,7 @@
 },
 {
 "c": "雲",
-"index": 1054,
+"index": 1055,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -67970,7 +68033,7 @@
 },
 {
 "c": "疲",
-"index": 1055,
+"index": 1056,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68044,8 +68107,76 @@
 ]
 },
 {
+"c": "皆",
+"index": 1057,
+"group": 22,
+"level": "N3",
+"jlpt_old": 2,
+"freq": 1267,
+"strokes": 9,
+"on": [
+"カイ"
+],
+"kun": [
+"みな",
+"みんな"
+],
+"meanings_pt": [
+"todos",
+"tudo"
+],
+"words": [
+{
+"written": "皆",
+"reading": "みな",
+"meaning_pt": "todos",
+"reading_type": "KUN",
+"pos": "ADVERB",
+"verb_class": null,
+"fakes": [
+"壊"
+],
+"alt_readings": [
+"みんな"
+],
+"sentence": {
+"tatoeba_jpn": 1410992,
+"tatoeba_por": 1412313,
+"ja": "皆は幸せになりたいんだ。",
+"reading": "みなはしあわせになりたいんだ。",
+"pt": "Todos nós queremos ser felizes.",
+"jpn_author": "Sim5634",
+"por_author": "alexmarcelo"
+}
+},
+{
+"written": "皆さん",
+"reading": "みなさん",
+"meaning_pt": "pessoal, todos",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"会さん",
+"回さん",
+"開さん"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 8749685,
+"tatoeba_por": 14120482,
+"ja": "皆さん全員、初心者ですか？",
+"reading": "みなさんぜんいん、しょしんしゃですか？",
+"pt": "Vocês são todos principiantes?",
+"jpn_author": "bunbuku",
+"por_author": "Tonho"
+}
+}
+]
+},
+{
 "c": "眠",
-"index": 1056,
+"index": 1058,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68113,7 +68244,7 @@
 },
 {
 "c": "箱",
-"index": 1057,
+"index": 1059,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68184,7 +68315,7 @@
 },
 {
 "c": "輩",
-"index": 1058,
+"index": 1060,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68245,7 +68376,7 @@
 },
 {
 "c": "慢",
-"index": 1059,
+"index": 1061,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68313,7 +68444,7 @@
 },
 {
 "c": "丈",
-"index": 1060,
+"index": 1062,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68404,7 +68535,7 @@
 },
 {
 "c": "泣",
-"index": 1061,
+"index": 1063,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68462,7 +68593,7 @@
 },
 {
 "c": "暇",
-"index": 1062,
+"index": 1064,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68526,7 +68657,7 @@
 },
 {
 "c": "飼",
-"index": 1063,
+"index": 1065,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68589,7 +68720,7 @@
 },
 {
 "c": "晩",
-"index": 1064,
+"index": 1066,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68659,7 +68790,7 @@
 },
 {
 "c": "拝",
-"index": 1065,
+"index": 1067,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68733,7 +68864,7 @@
 },
 {
 "c": "忙",
-"index": 1066,
+"index": 1068,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68795,7 +68926,7 @@
 },
 {
 "c": "覧",
-"index": 1067,
+"index": 1069,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68853,7 +68984,7 @@
 },
 {
 "c": "召",
-"index": 1068,
+"index": 1070,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68902,7 +69033,7 @@
 },
 {
 "c": "謙",
-"index": 1069,
+"index": 1071,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68951,7 +69082,7 @@
 },
 {
 "c": "寂",
-"index": 1070,
+"index": 1072,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69006,7 +69137,7 @@
 },
 {
 "c": "辛",
-"index": 1071,
+"index": 1073,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -69082,7 +69213,7 @@
 },
 {
 "c": "邪",
-"index": 1072,
+"index": 1074,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69148,7 +69279,7 @@
 },
 {
 "c": "傘",
-"index": 1073,
+"index": 1075,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69202,7 +69333,7 @@
 },
 {
 "c": "符",
-"index": 1074,
+"index": 1076,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -69273,7 +69404,7 @@
 },
 {
 "c": "皿",
-"index": 1075,
+"index": 1077,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -69334,7 +69465,7 @@
 },
 {
 "c": "坊",
-"index": 1076,
+"index": 1078,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -69405,7 +69536,7 @@
 },
 {
 "c": "曇",
-"index": 1077,
+"index": 1079,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -69456,7 +69587,7 @@
 },
 {
 "c": "誰",
-"index": 1078,
+"index": 1080,
 "group": 22,
 "level": "N2",
 "jlpt_old": null,
@@ -69545,7 +69676,7 @@
 },
 {
 "c": "渇",
-"index": 1079,
+"index": 1081,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69588,7 +69719,7 @@
 },
 {
 "c": "叔",
-"index": 1080,
+"index": 1082,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69653,7 +69784,7 @@
 },
 {
 "c": "鍵",
-"index": 1081,
+"index": 1083,
 "group": 22,
 "level": "N2",
 "jlpt_old": null,
@@ -69710,7 +69841,7 @@
 },
 {
 "c": "褒",
-"index": 1082,
+"index": 1084,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69759,7 +69890,7 @@
 },
 {
 "c": "伺",
-"index": 1083,
+"index": 1085,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -69808,7 +69939,7 @@
 },
 {
 "c": "叱",
-"index": 1084,
+"index": 1086,
 "group": 22,
 "level": "N2",
 "jlpt_old": null,
@@ -69845,7 +69976,7 @@
 },
 {
 "c": "諦",
-"index": 1085,
+"index": 1087,
 "group": 22,
 "level": "N2",
 "jlpt_old": null,

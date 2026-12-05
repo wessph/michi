@@ -309,24 +309,30 @@ export const PLAN: PlanModule[] = [
     ],
   },
   {
-    code: 'M7', number: '7', title: 'N2 e fluência', subtitle: 'Em preparação: do estudante ao falante', level: 'N2', color: 'var(--pri)',
-    sections: [{ title: 'Lições', units: [...topics(1, [
-        'をきっかけに, に基づいて, に際して',
-        'をめぐって, にかけては, に応じて',
-        'っこない, どころではない, どころか',
-        'ざるを得ない, ずにはいられない, かねない',
-        'にもかかわらず, ものの',
+    code: 'M7', number: '7', title: 'N2 e fluência', subtitle: 'Do estudante ao falante: 15 lições, 3 provas e o simulado', level: 'N2', color: 'var(--pri)',
+    sections: [
+      { title: 'Lições 1 a 5', units: [...topics(1, [
+        { title: 'をきっかけに, に基づいて, に際して', key: 'lesson-m7-01', marker: '' },
+        { title: 'をめぐって, にかけては, に応じて', key: 'lesson-m7-02', marker: '' },
+        { title: 'っこない, どころではない, どころか', key: 'lesson-m7-03', marker: '' },
+        { title: 'ざるを得ない, ずにはいられない, かねない', key: 'lesson-m7-04', marker: '' },
+        { title: 'にもかかわらず, ものの', key: 'lesson-m7-05', marker: '' },
+      ]), exam('Prova 7.1', '試', 'exam-m7-1')] },
+      { title: 'Lições 6 a 11', units: [...topics(6, [
         'を問わず, 抜きで, に限って',
         'ものなら, ないことには, としたら, にせよ',
         'にすぎない, にほかならない',
         'ものだ × ことだ',
         'につれて, に伴って, つつある',
         'くせに, げ, まい',
+      ]), exam('Prova 7.2')] },
+      { title: 'Lições 12 a 15', units: [...topics(12, [
         'Japonês de trabalho: telefone, e-mail, desculpas',
         'Suavizar opiniões e palavras de amortecimento',
         'あいづち, preenchimentos e interrupções educadas',
         'Leitura de editoriais e textos de opinião',
-      ]), exam('Simulado JLPT N2')] }],
+      ]), exam('Prova 7.3'), exam('Simulado JLPT N2')] },
+    ],
   },
 ];
 

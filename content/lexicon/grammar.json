@@ -6884,5 +6884,351 @@
         ]
       }
     ]
+  },
+  {
+    "id": "277a49d4-836d-5d8b-a22d-cb45c1e9be00",
+    "canonical_key": "grammar-kikkake-ni",
+    "title": "をきっかけに, に基づいて, に際して",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Substantivo + をきっかけに(して). Substantivo + に基づいて (antes de substantivo: に基づいた / に基づく). Substantivo ou verbo na forma de dicionário + に際して (antes de substantivo: に際しての).",
+    "meaning_pt": "をきっかけに: \"a partir de, motivado por\" — um acontecimento que deu início a uma mudança. に基づいて: \"com base em\" (dados, regras, fatos). に際して: \"por ocasião de, ao (fazer algo importante)\" — formal.",
+    "usage_conditions": "をきっかけに conta como algo começou (留学をきっかけに日本語を始めた). に基づいて aparece em relatórios e regras. に際して é para momentos formais: 出発に際して, 契約に際して; na fala comum, 〜とき.",
+    "register": "CONTEXTUAL",
+    "contrast_points": [
+      "をきっかけに (o fato que disparou uma mudança) × に基づいて (a base de uma decisão ou texto).",
+      "に際して (formal, momento especial) × とき (comum)."
+    ],
+    "common_errors": [
+      "事実を基づいて: a partícula é に: 事実に基づいて.",
+      "Usar に際して para coisas do dia a dia: ×朝ご飯に際して."
+    ],
+    "examples": [
+      {
+        "id": "f279d383-98d7-5163-a9eb-1e3d71e0850b",
+        "ja": "日本のアニメをきっかけに、日本語の勉強を始めました。",
+        "reading_kana": "にほんのアニメをきっかけに、にほんごのべんきょうをはじめました。",
+        "pt": "Comecei a estudar japonês por causa dos animes japoneses.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "97e9392a-bec6-5036-b974-d2b944fcaf7c",
+        "ja": "この映画は事実に基づいて作られた。",
+        "reading_kana": "このえいがはじじつにもとづいてつくられた。",
+        "pt": "Este filme foi feito com base em fatos reais.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "6e6c7e25-a4a9-51a8-8fa4-820efd5f6c3a",
+        "ja": "契約に際して、身分証明書が必要です。",
+        "reading_kana": "けいやくにさいして、みぶんしょうめいしょがひつようです。",
+        "pt": "Para assinar o contrato, é preciso um documento de identidade.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ffe67f71-12aa-5152-ac62-1a2cf94c18d8",
+    "canonical_key": "grammar-wo-megutte",
+    "title": "をめぐって, にかけては, に応じて",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Substantivo + をめぐって (antes de substantivo: をめぐる). Substantivo + にかけては. Substantivo + に応じて (antes de substantivo: に応じた).",
+    "meaning_pt": "をめぐって: \"em torno de\" — o assunto de uma disputa ou debate. にかけては: \"em matéria de, quando se trata de\" — elogia a habilidade de alguém num campo. に応じて: \"de acordo com, conforme\" (muda conforme a situação).",
+    "usage_conditions": "をめぐって pede verbos de debate ou conflito (議論する, 争う, 対立する). にかけては vem com elogio forte (だれにも負けない). に応じて mostra ajuste: 能力に応じて給料が決まる.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "をめぐって (assunto disputado) × について (qualquer assunto, neutro)."
+    ],
+    "common_errors": [
+      "をめぐって com verbos neutros: ×天気をめぐって話した. Use について."
+    ],
+    "examples": [
+      {
+        "id": "3692a131-1bde-507c-848d-91818a49c986",
+        "ja": "親の遺産をめぐって、兄弟がけんかしている。",
+        "reading_kana": "おやのいさんをめぐって、きょうだいがけんかしている。",
+        "pt": "Os irmãos estão brigando por causa da herança dos pais.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "f8fbae0d-54b2-5f44-8303-1eec0e957c7d",
+        "ja": "料理にかけては、父はだれにも負けない。",
+        "reading_kana": "りょうりにかけては、ちちはだれにもまけない。",
+        "pt": "Em matéria de cozinha, meu pai não perde para ninguém.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "520a2339-c159-5788-bfdd-b3ef1a1e4b71",
+        "ja": "お客様の希望に応じて、料理の量を変えます。",
+        "reading_kana": "おきゃくさまのきぼうにおうじて、りょうりのりょうをかえます。",
+        "pt": "Mudamos a quantidade da comida conforme o pedido do cliente.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a81df817-5c6a-5b75-aeb6-4b098dd2712b",
+    "canonical_key": "grammar-kkonai",
+    "title": "っこない, どころではない, どころか",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Radical do verbo + っこない (勝ちっこない, わかりっこない). Substantivo ou forma de dicionário + どころではない. Forma curta (substantivo e adjetivo な sem だ) + どころか.",
+    "meaning_pt": "っこない: \"de jeito nenhum vai…\" — impossibilidade, na fala casual. どころではない: \"não é hora para…, não dá para pensar em…\". どころか: \"longe de…, pelo contrário\" — o real é o oposto ou muito mais.",
+    "usage_conditions": "っこない é casual e emocional; na escrita, わけがない. どころではない mostra que uma situação urgente impede outra coisa: 忙しくて旅行どころではない.",
+    "register": "CASUAL",
+    "contrast_points": [
+      "勝ちっこない (casual) × 勝つわけがない (neutro).",
+      "休むどころか、もっと忙しくなった (o oposto) × 休むどころではない (não dá nem para pensar em descansar)."
+    ],
+    "common_errors": [
+      "勝つっこない: use o radical: 勝ちっこない."
+    ],
+    "examples": [
+      {
+        "id": "fc9b87b2-4bee-5fca-b7b1-75d29352dfc3",
+        "ja": "宝くじなんて、当たりっこないよ。",
+        "reading_kana": "たからくじなんて、あたりっこないよ。",
+        "pt": "Loteria? Não vai ganhar nunca.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "35559baf-f27b-578a-8196-24fbec1803ca",
+        "ja": "足を骨折して、旅行どころではなくなった。",
+        "reading_kana": "あしをこっせつして、りょこうどころではなくなった。",
+        "pt": "Quebrei a perna e nem dá mais para pensar em viagem.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "486da047-89d1-592e-86b1-fb1918e782b0",
+        "ja": "薬を飲んだのに、よくなるどころか、もっと悪くなった。",
+        "reading_kana": "くすりをのんだのに、よくなるどころか、もっとわるくなった。",
+        "pt": "Tomei o remédio e, longe de melhorar, piorei.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4dfbf52c-cc75-52df-a011-514bd66fd94d",
+    "canonical_key": "grammar-zaru-wo-enai",
+    "title": "ざるを得ない, ずにはいられない, かねない, かねる",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Forma ない sem ない + ざるを得ない (行かざるを得ない; する → せざるを得ない). Forma ない sem ない + ずにはいられない (笑わずにはいられない; する → せずには). Radical + かねない / かねる (言いかねない, 決めかねる).",
+    "meaning_pt": "ざるを得ない: \"não tenho escolha senão…\". ずにはいられない: \"não consigo deixar de…\" (impulso). かねない: \"é capaz de (algo ruim) acontecer\". かねる: \"não posso… (recusa educada)\" — お答えしかねます = não posso responder.",
+    "usage_conditions": "かねる aparece muito em atendimento: わかりかねます (não sei informar). Cuidado: かねない é positivo na forma e negativo no sentido (= pode acontecer), かねる é o contrário (= não pode).",
+    "register": "CONTEXTUAL",
+    "contrast_points": [
+      "事故を起こしかねない (pode causar um acidente) × お答えしかねます (não posso responder).",
+      "ざるを得ない (obrigação externa) × ずにはいられない (impulso interno)."
+    ],
+    "common_errors": [
+      "するざるを得ない: a forma de する é せざるを得ない.",
+      "しないかねない: かねない já é \"pode acontecer\"; use o radical: しかねない."
+    ],
+    "examples": [
+      {
+        "id": "fc551a01-3d36-5add-92b4-3dc0a908c533",
+        "ja": "台風で、試合は中止せざるを得なかった。",
+        "reading_kana": "たいふうで、しあいはちゅうしせざるをえなかった。",
+        "pt": "Por causa do tufão, não houve escolha senão cancelar o jogo.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "f2e7fc66-0b71-5a10-9e6d-9f8120e5e303",
+        "ja": "あの映画を見て、泣かずにはいられなかった。",
+        "reading_kana": "あのえいがをみて、なかずにはいられなかった。",
+        "pt": "Vendo aquele filme, não consegui segurar o choro.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "2ac40f5e-9ad1-5642-b991-6b5800b4684d",
+        "ja": "そんなに無理をすると、病気になりかねない。",
+        "reading_kana": "そんなにむりをすると、びょうきになりかねない。",
+        "pt": "Se você se esforçar tanto assim, é capaz de ficar doente.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "7192fa14-8821-5d95-a3c0-cb92a5146ebb",
+        "ja": "申し訳ございませんが、その質問にはお答えしかねます。",
+        "reading_kana": "もうしわけございませんが、そのしつもんにはおこたえしかねます。",
+        "pt": "Lamentamos, mas não podemos responder a essa pergunta.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4c8a6903-f28a-5f54-ab6d-9a39e1b5d1e7",
+    "canonical_key": "grammar-nimo-kakawarazu",
+    "title": "にもかかわらず, ものの",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Forma curta (substantivo e adjetivo な: である ou direto) + にもかかわらず. Forma curta (adjetivo な + な / である) + ものの.",
+    "meaning_pt": "にもかかわらず: \"apesar de\" — o resultado contraria o esperado; formal. ものの: \"embora, se bem que\" — admite um fato e acrescenta uma limitação.",
+    "usage_conditions": "Ambos são mais escritos que のに. ものの costuma vir com algo que ficou pela metade: 買ったものの、使っていない. Depois deles não vêm pedidos nem ordens.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "雨にもかかわらず、たくさん来た (contra a expectativa) × 買ったものの、使っていない (admite e limita).",
+      "のに (fala, com queixa) × にもかかわらず (escrito, neutro)."
+    ],
+    "common_errors": [
+      "にもかかわらず + pedido: ×雨にもかかわらず、来てください.",
+      "便利ものの: adjetivo な + な: 便利なものの."
+    ],
+    "examples": [
+      {
+        "id": "ad881ffd-0127-5303-94c4-1728f96028e8",
+        "ja": "雨にもかかわらず、たくさんの人が集まった。",
+        "reading_kana": "あめにもかかわらず、たくさんのひとがあつまった。",
+        "pt": "Apesar da chuva, muita gente se reuniu.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "6b24ca4a-1091-52bf-8e75-ac7722ccfd38",
+        "ja": "努力したにもかかわらず、目標を達成できなかった。",
+        "reading_kana": "どりょくしたにもかかわらず、もくひょうをたっせいできなかった。",
+        "pt": "Apesar do esforço, não consegui atingir a meta.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "846af028-d7d0-5339-8d42-a7b4a792d5aa",
+        "ja": "ギターを買ったものの、ほとんど弾いていない。",
+        "reading_kana": "ギターをかったものの、ほとんどひいていない。",
+        "pt": "Comprei um violão, mas quase não toco.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
   }
 ]

@@ -96,6 +96,9 @@ describe('study API', () => {
     expect(m6.sections[2].units[0]).toMatchObject({ kind: 'LESSON', status: 'LOCKED', marker: '12' });
     expect(m6.sections.flatMap((s: any) => s.units).some((u: any) => u.status === 'PLANNED')).toBe(false);
     expect(m6.sections.at(-1).units.at(-1)).toMatchObject({ kind: 'EXAM', title: 'Simulado JLPT N3' });
+    const m7 = r.body.modules.find((m: any) => m.code === 'M7');
+    expect(m7.sections[0].units[0]).toMatchObject({ kind: 'LESSON', status: 'LOCKED', marker: '1' });
+    expect(m7.sections[1].units[0]).toMatchObject({ status: 'PLANNED', marker: '6' });
     expect(r.body.modules.some((m: any) => m.sections.some((s: any) => s.units.some((u: any) => /Grupo \d/.test(u.title))))).toBe(false);
     expect(r.body.modules.find((m: any) => m.code === 'M2').status).toBe('LOCKED');
     expect(r.body.modules.find((m: any) => m.code === 'M3').status).toBe('LOCKED');

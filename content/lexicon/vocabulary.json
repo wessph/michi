@@ -20310,6 +20310,687 @@
     "examples": []
   },
   {
+    "id": "c4ecb3a6-63a5-5e1a-ab00-ef262fa7acf5",
+    "canonical_key": "vocab-kikkake",
+    "title": "きっかけ (motivo, ponto de partida)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "きっかけ",
+    "reading_kana": "きっかけ",
+    "meanings_pt": [
+      "motivo, ponto de partida"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "2cb4cb7d-41f3-5026-9bd0-f42a295132a8",
+    "canonical_key": "vocab-jijitsu",
+    "title": "事実 (fato)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "事実",
+    "reading_kana": "じじつ",
+    "meanings_pt": [
+      "fato"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "ff5e01fd-4809-5bc9-9f02-dec71bc19877",
+      "7ecfeeee-c882-5691-8583-2ea961f7042a"
+    ],
+    "examples": []
+  },
+  {
+    "id": "9f3bb348-ae05-51f5-9c3c-6a13ccbf90a8",
+    "canonical_key": "vocab-keiyaku",
+    "title": "契約 (contrato)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "契約",
+    "reading_kana": "けいやく",
+    "meanings_pt": [
+      "contrato"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "b4126732-df04-58bf-b551-26a741a38f3c",
+      "c63f6d04-f1ef-5d49-8186-91299e97a0d8"
+    ],
+    "examples": []
+  },
+  {
+    "id": "8bc015c0-a9df-549c-8ce7-74ca86139b0f",
+    "canonical_key": "vocab-shuppatsu",
+    "title": "出発 (partida, saída)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "出発",
+    "reading_kana": "しゅっぱつ",
+    "meanings_pt": [
+      "partida, saída"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "9975f709-8431-5b9e-89ab-aac19224f614",
+      "fc7a6162-1c69-54e1-97d5-a6136e9d8559"
+    ],
+    "examples": []
+  },
+  {
+    "id": "34014137-5e9c-5c20-9c5d-49b0a0ff8cb2",
+    "canonical_key": "vocab-giron",
+    "title": "議論 (discussão, debate)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "議論",
+    "reading_kana": "ぎろん",
+    "meanings_pt": [
+      "discussão, debate"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "38d158f8-9305-5643-88b4-4f60a28d8bac",
+      "8265e16f-0548-557a-b20a-89950538686d"
+    ],
+    "examples": []
+  },
+  {
+    "id": "4575caa6-ac3b-5969-a665-48f3e1ceeffc",
+    "canonical_key": "vocab-isan",
+    "title": "遺産 (herança)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "遺産",
+    "reading_kana": "いさん",
+    "meanings_pt": [
+      "herança"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "36b8f57e-3c17-582b-b52e-8b562dbd7303",
+      "d4d6ab64-a45b-5479-9e3e-a5a16e3a85b7"
+    ],
+    "examples": []
+  },
+  {
+    "id": "13b23e6b-a577-5daf-9d77-ef98627a329e",
+    "canonical_key": "vocab-nouryoku",
+    "title": "能力 (capacidade, habilidade)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "能力",
+    "reading_kana": "のうりょく",
+    "meanings_pt": [
+      "capacidade, habilidade"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "31a42635-359f-5f25-ba0a-251467d46c65",
+      "d481e0bd-9531-5ae8-94fd-619395705677"
+    ],
+    "examples": []
+  },
+  {
+    "id": "61145791-7258-5e58-8e60-05149f93f39a",
+    "canonical_key": "vocab-kibou",
+    "title": "希望 (desejo, preferência)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "希望",
+    "reading_kana": "きぼう",
+    "meanings_pt": [
+      "desejo, preferência",
+      "esperança"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "62e2868e-d670-520d-873e-3a222381bffb",
+      "2eb13323-fbe9-57c8-8834-090259a92107"
+    ],
+    "examples": []
+  },
+  {
+    "id": "e87e81c3-7230-5156-8534-27f9ce2b6084",
+    "canonical_key": "vocab-takarakuji",
+    "title": "宝くじ (loteria)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "宝くじ",
+    "reading_kana": "たからくじ",
+    "meanings_pt": [
+      "loteria"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "a10137f8-a82d-598f-9e05-3098f119f68e"
+    ],
+    "examples": []
+  },
+  {
+    "id": "e54ae227-73c1-53cd-82e6-481e3fc45168",
+    "canonical_key": "vocab-ataru",
+    "title": "当たる (acertar, ser sorteado)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "当たる",
+    "reading_kana": "あたる",
+    "meanings_pt": [
+      "acertar, ser sorteado"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "0ef75417-cc08-5e1d-bf9e-36a4fc41bc8e"
+    ],
+    "examples": []
+  },
+  {
+    "id": "c9a2ac96-9173-5986-80c4-10fa1eceb0f8",
+    "canonical_key": "vocab-kanzen",
+    "title": "完全 (completo, perfeito)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "完全",
+    "reading_kana": "かんぜん",
+    "meanings_pt": [
+      "completo, perfeito"
+    ],
+    "part_of_speech": "NA_ADJECTIVE",
+    "kanji_ids": [
+      "0f878e4b-47bd-5b66-9979-96c6e3963cc0",
+      "f0c86424-94de-50d3-b93d-ec530717e473"
+    ],
+    "examples": []
+  },
+  {
+    "id": "11808536-3b46-535e-a907-6c5a2613ce08",
+    "canonical_key": "vocab-kossetsu",
+    "title": "骨折 (fratura (de osso))",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "骨折",
+    "reading_kana": "こっせつ",
+    "meanings_pt": [
+      "fratura (de osso)"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "9622b383-c357-5db4-8c5b-d2644c30c27b",
+      "ab941378-b49b-559b-9de9-70f4b1d32b83"
+    ],
+    "examples": []
+  },
+  {
+    "id": "186466be-910d-5c7e-a2e6-cb6dc5abe2ba",
+    "canonical_key": "vocab-kandou",
+    "title": "感動 (emoção, ficar comovido)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "感動",
+    "reading_kana": "かんどう",
+    "meanings_pt": [
+      "emoção, ficar comovido"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "649d4db2-18e6-5d45-b862-9e84818b12b3",
+      "ad1cd8b6-d9f4-5074-980e-983de191d272"
+    ],
+    "examples": []
+  },
+  {
+    "id": "c7b8aba9-15f5-5d5a-a24e-d1ada8e0d363",
+    "canonical_key": "vocab-muri",
+    "title": "無理 (impossível, excesso de esforço)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "無理",
+    "reading_kana": "むり",
+    "meanings_pt": [
+      "impossível, excesso de esforço"
+    ],
+    "part_of_speech": "NA_ADJECTIVE",
+    "kanji_ids": [
+      "4eaf2aaa-65c1-595e-82d0-69e7e436e94a",
+      "9cb4ce73-b370-57d4-8ff4-68d013463dd1"
+    ],
+    "examples": []
+  },
+  {
+    "id": "608e7914-8b6f-5b37-8754-507b564b0cdc",
+    "canonical_key": "vocab-doryoku",
+    "title": "努力 (esforço)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "努力",
+    "reading_kana": "どりょく",
+    "meanings_pt": [
+      "esforço"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "e1febbb6-e7e6-5634-8cee-2b5239f47ab1",
+      "d481e0bd-9531-5ae8-94fd-619395705677"
+    ],
+    "examples": []
+  },
+  {
+    "id": "5b90510b-e791-5572-98e1-296cb48d752f",
+    "canonical_key": "vocab-mokuhyou",
+    "title": "目標 (meta, objetivo)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "目標",
+    "reading_kana": "もくひょう",
+    "meanings_pt": [
+      "meta, objetivo"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "b70bd5ca-58e7-55e9-8339-86ae292c4a5a",
+      "5a0a2c21-82bd-5454-b675-8d3a5e680e2e"
+    ],
+    "examples": []
+  },
+  {
+    "id": "1f334e2b-470b-594b-94af-07190e7fac22",
+    "canonical_key": "vocab-tassei",
+    "title": "達成 (realização, conquista (de uma meta))",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "達成",
+    "reading_kana": "たっせい",
+    "meanings_pt": [
+      "realização, conquista (de uma meta)"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "bc842874-a042-583f-8965-8526625beb6e",
+      "ec4b035a-effd-5743-bfa3-5fab6696a592"
+    ],
+    "examples": []
+  },
+  {
+    "id": "a149fd06-3b48-52e6-9441-8589f5ec0c95",
+    "canonical_key": "vocab-kanou",
+    "title": "可能 (possível)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "可能",
+    "reading_kana": "かのう",
+    "meanings_pt": [
+      "possível"
+    ],
+    "part_of_speech": "NA_ADJECTIVE",
+    "kanji_ids": [
+      "ec52cbb5-3707-59a0-aeb1-e5131dd7ee93",
+      "31a42635-359f-5f25-ba0a-251467d46c65"
+    ],
+    "examples": []
+  },
+  {
     "id": "b0546429-869a-5280-89b5-8a893487a798",
     "canonical_key": "vocab-imasu",
     "title": "います (há, está (pessoas e animais))",

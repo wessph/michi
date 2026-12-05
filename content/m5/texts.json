@@ -3032,5 +3032,375 @@
         "explanation_pt": "人と話す機会を自分で作ることが大切なのだ。"
       }
     ]
+  },
+  {
+    "id": "793d5ad1-0df4-5539-bc12-ab083834b3ca",
+    "canonical_key": "text-m7-01-comeco",
+    "title": "Leitura: como tudo começou",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "高校生のとき、日本のアニメをきっかけに日本語を始めた。今は、日本の会社との契約に際して、通訳をすることもある。",
+    "reading_kana": "こうこうせいのとき、にほんのアニメをきっかけににほんごをはじめた。いまは、にほんのかいしゃとのけいやくにさいして、つうやくをすることもある。",
+    "translation_pt": "No ensino médio, comecei o japonês por causa dos animes. Hoje, às vezes faço interpretação na hora de fechar contratos com empresas japonesas.",
+    "character_count": 55,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que levou a pessoa a estudar japonês?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "os animes japoneses"
+          },
+          {
+            "id": "q1-o2",
+            "text": "o trabalho"
+          },
+          {
+            "id": "q1-o3",
+            "text": "uma viagem"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "日本のアニメをきっかけに"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Quando a pessoa faz interpretação?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "ao fechar contratos com empresas japonesas"
+          },
+          {
+            "id": "q2-o2",
+            "text": "em festas"
+          },
+          {
+            "id": "q2-o3",
+            "text": "na escola"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "契約に際して、通訳をすることもある。"
+      }
+    ]
+  },
+  {
+    "id": "ff98f2bf-7501-5889-b063-7e73735e3732",
+    "canonical_key": "text-m7-02-debate",
+    "title": "Leitura: o debate na cidade",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "駅前の公園をめぐって、町で議論が続いている。駐車場にしたい人もいれば、公園のまま残したい人もいる。町は、住民の意見に応じて計画を決めるという。",
+    "reading_kana": "えきまえのこうえんをめぐって、まちでぎろんがつづいている。ちゅうしゃじょうにしたいひともいれば、こうえんのままのこしたいひともいる。まちは、じゅうみんのいけんにおうじてけいかくをきめるという。",
+    "translation_pt": "Na cidade, continua o debate em torno do parque em frente à estação. Há quem queira transformá-lo em estacionamento e há quem queira mantê-lo como parque. A prefeitura diz que vai decidir o plano de acordo com a opinião dos moradores.",
+    "character_count": 71,
+    "difficulty_band": "NOTICE_250",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Sobre o que é o debate?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "o parque em frente à estação"
+          },
+          {
+            "id": "q1-o2",
+            "text": "o preço do trem"
+          },
+          {
+            "id": "q1-o3",
+            "text": "uma escola nova"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "駅前の公園をめぐって"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Como a cidade vai decidir?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "conforme a opinião dos moradores"
+          },
+          {
+            "id": "q2-o2",
+            "text": "por sorteio"
+          },
+          {
+            "id": "q2-o3",
+            "text": "o prefeito decide sozinho"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "住民の意見に応じて計画を決める"
+      }
+    ]
+  },
+  {
+    "id": "03ae47bc-a3cf-5e51-9592-9e96fa741e4a",
+    "canonical_key": "text-m7-03-perna",
+    "title": "Situação: a perna quebrada",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "けん：来月の旅行、楽しみだね。\nマリア：それが…きのう足を骨折して、旅行どころじゃなくなったの。\nけん：えっ、大丈夫？\nマリア：一か月で治るって言われたけど、走るどころか、歩くのも大変。",
+    "reading_kana": "けん：らいげつのりょこう、たのしみだね。\nマリア：それが…きのうあしをこっせつして、りょこうどころじゃなくなったの。\nけん：えっ、だいじょうぶ？\nマリア：いっかげつでなおるっていわれたけど、はしるどころか、あるくのもたいへん。",
+    "translation_pt": "Ken: Animada para a viagem do mês que vem?\nMaria: Então… ontem quebrei a perna, e nem dá mais para pensar em viagem.\nKen: Nossa, você está bem?\nMaria: Disseram que sara em um mês, mas, longe de correr, até andar está difícil.",
+    "character_count": 90,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Por que a Maria não pode viajar?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "quebrou a perna"
+          },
+          {
+            "id": "q1-o2",
+            "text": "não tem dinheiro"
+          },
+          {
+            "id": "q1-o3",
+            "text": "tem trabalho"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "足を骨折して、旅行どころじゃなくなったの。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Como ela está agora?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "até andar é difícil"
+          },
+          {
+            "id": "q2-o2",
+            "text": "já consegue correr"
+          },
+          {
+            "id": "q2-o3",
+            "text": "está totalmente curada"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "歩くのも大変。"
+      }
+    ]
+  },
+  {
+    "id": "05a6ace6-7ff1-51fb-938b-7f58612364d9",
+    "canonical_key": "text-m7-04-aviso",
+    "title": "Aviso: o festival foi cancelado",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "【お知らせ】台風の接近により、明日の花火大会は中止せざるを得なくなりました。楽しみにしていた皆様には、大変申し訳ございません。なお、チケットの払い戻しについては、窓口ではお答えしかねますので、ホームページをご覧ください。",
+    "reading_kana": "【おしらせ】たいふうのせっきんにより、あしたのはなびたいかいはちゅうしせざるをえなくなりました。たのしみにしていたみなさまには、たいへんもうしわけございません。なお、チケットのはらいもどしについては、まどぐちではおこたえしかねますので、ホームページをごらんください。",
+    "translation_pt": "[Aviso] Com a aproximação do tufão, não houve escolha senão cancelar o festival de fogos de amanhã. Pedimos sinceras desculpas a todos que o aguardavam. Quanto ao reembolso dos ingressos, não podemos responder no guichê; consultem o site.",
+    "character_count": 110,
+    "difficulty_band": "NOTICE_250",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Por que o festival foi cancelado?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "por causa do tufão"
+          },
+          {
+            "id": "q1-o2",
+            "text": "por falta de público"
+          },
+          {
+            "id": "q1-o3",
+            "text": "por obras"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "台風の接近により"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Onde saber do reembolso?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "no site"
+          },
+          {
+            "id": "q2-o2",
+            "text": "no guichê"
+          },
+          {
+            "id": "q2-o3",
+            "text": "por telefone"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "ホームページをご覧ください。"
+      }
+    ]
+  },
+  {
+    "id": "5b6143ba-509b-5c26-9fe2-4c30a3bfc05c",
+    "canonical_key": "text-m7-05-meta",
+    "title": "Leitura: a meta do ano",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "今年はN2に合格するという目標を立てた。毎日勉強したにもかかわらず、試験の結果はよくなかった。合格はできなかったものの、去年よりずっと読めるようになった。",
+    "reading_kana": "ことしはエヌツーにごうかくするというもくひょうをたてた。まいにちべんきょうしたにもかかわらず、しけんのけっかはよくなかった。ごうかくはできなかったものの、きょねんよりずっとよめるようになった。",
+    "translation_pt": "Este ano estabeleci a meta de passar no N2. Apesar de estudar todos os dias, o resultado da prova não foi bom. Embora não tenha passado, consigo ler muito mais do que no ano passado.",
+    "character_count": 77,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "A pessoa passou no N2?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "não"
+          },
+          {
+            "id": "q1-o2",
+            "text": "sim"
+          },
+          {
+            "id": "q1-o3",
+            "text": "ainda não fez a prova"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "合格はできなかった"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que melhorou?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "a leitura"
+          },
+          {
+            "id": "q2-o2",
+            "text": "a fala"
+          },
+          {
+            "id": "q2-o3",
+            "text": "a escrita à mão"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "去年よりずっと読めるようになった。"
+      }
+    ]
   }
 ]

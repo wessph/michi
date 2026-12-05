@@ -10415,44 +10415,6 @@
     "examples": []
   },
   {
-    "id": "edab947c-5460-556f-8936-dfbdcbf6de28",
-    "canonical_key": "vocab-kj-095b4bbdaed7",
-    "title": "出発 (partida, saída)",
-    "level_scope": [
-      "N4"
-    ],
-    "jlpt_alignment": "N4_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "出発",
-    "reading_kana": "しゅっぱつ",
-    "meanings_pt": [
-      "partida, saída"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "9975f709-8431-5b9e-89ab-aac19224f614",
-      "fc7a6162-1c69-54e1-97d5-a6136e9d8559"
-    ],
-    "examples": []
-  },
-  {
     "id": "d3ba331d-fb6a-59ec-a698-5f8163d17d1a",
     "canonical_key": "vocab-kj-83a2cd85d5b6",
     "title": "開発 (desenvolvimento)",
@@ -29251,56 +29213,6 @@
     "examples": []
   },
   {
-    "id": "e02d871e-ad08-5873-b7e2-d9ec10db13b1",
-    "canonical_key": "vocab-kj-5e6a08e4a9cc",
-    "title": "事実 (fato)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "事実",
-    "reading_kana": "じじつ",
-    "meanings_pt": [
-      "fato"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "ff5e01fd-4809-5bc9-9f02-dec71bc19877",
-      "7ecfeeee-c882-5691-8583-2ea961f7042a"
-    ],
-    "examples": [
-      {
-        "id": "7f0fbc60-b8ac-56ec-b5b0-eeaab4e15e45",
-        "ja": "あれは事実だった。",
-        "reading_kana": "あれはじじつだった。",
-        "pt": "Aquela era a realidade.",
-        "notes_pt": "Frase do Tatoeba nº 5692166 (Zetsuji); tradução nº 5694015 (Bibiaaf5c). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
     "id": "dd68a5ba-f0f5-573b-8151-e62157fe7626",
     "canonical_key": "vocab-kj-b705d40674d4",
     "title": "実験 (experimento)",
@@ -30064,44 +29976,6 @@
         ]
       }
     ]
-  },
-  {
-    "id": "548fa92f-bde0-5622-be06-8ad905f0828d",
-    "canonical_key": "vocab-kj-b9d2b417c139",
-    "title": "当たる (acertar)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "当たる",
-    "reading_kana": "あたる",
-    "meanings_pt": [
-      "acertar"
-    ],
-    "part_of_speech": "VERB",
-    "verb_class": "GODAN",
-    "kanji_ids": [
-      "0ef75417-cc08-5e1d-bf9e-36a4fc41bc8e"
-    ],
-    "examples": []
   },
   {
     "id": "fef2f040-0397-5b51-8495-dae5ec26ea36",
@@ -37310,44 +37184,6 @@
     "examples": []
   },
   {
-    "id": "670de281-151e-5392-8545-cdd8a37563e1",
-    "canonical_key": "vocab-kj-7eff03ffb8f6",
-    "title": "議論 (discussão, debate)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "議論",
-    "reading_kana": "ぎろん",
-    "meanings_pt": [
-      "discussão, debate"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "38d158f8-9305-5643-88b4-4f60a28d8bac",
-      "8265e16f-0548-557a-b20a-89950538686d"
-    ],
-    "examples": []
-  },
-  {
     "id": "6fa8297a-864a-5d1a-a142-a33ed75ebd0c",
     "canonical_key": "vocab-kj-6ed2aab9ee25",
     "title": "結論 (conclusão)",
@@ -37885,44 +37721,6 @@
     "kanji_ids": [
       "649d4db2-18e6-5d45-b862-9e84818b12b3",
       "b19fe734-d1f8-5568-b9d9-8b3b76452d6e"
-    ],
-    "examples": []
-  },
-  {
-    "id": "b9ca98f6-514a-5407-b679-7a0e44ae17ad",
-    "canonical_key": "vocab-kj-c9d2201c1d72",
-    "title": "感動 (profundamente emocionado)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "感動",
-    "reading_kana": "かんどう",
-    "meanings_pt": [
-      "profundamente emocionado"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "649d4db2-18e6-5d45-b862-9e84818b12b3",
-      "ad1cd8b6-d9f4-5074-980e-983de191d272"
     ],
     "examples": []
   },
@@ -39935,156 +39733,6 @@
       "ec913f22-de7d-554f-ab36-db0dae7d0c2b"
     ],
     "examples": []
-  },
-  {
-    "id": "b56d20b8-3890-5710-9dd4-ff14065dff44",
-    "canonical_key": "vocab-kj-86a869e7cbd8",
-    "title": "可能 (possível)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "可能",
-    "reading_kana": "かのう",
-    "meanings_pt": [
-      "possível"
-    ],
-    "part_of_speech": "NA_ADJECTIVE",
-    "kanji_ids": [
-      "ec52cbb5-3707-59a0-aeb1-e5131dd7ee93",
-      "31a42635-359f-5f25-ba0a-251467d46c65"
-    ],
-    "examples": [
-      {
-        "id": "27c0baec-5309-5f52-ab10-14870da571b3",
-        "ja": "両方とも可能です。",
-        "reading_kana": "りょうほうともかのうです。",
-        "pt": "Ambos são possíveis.",
-        "notes_pt": "Frase do Tatoeba nº 10553465 (small_snow); tradução nº 10553206 (carlosalberto). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "400188af-b3f0-5475-b761-abf2e99f4305",
-    "canonical_key": "vocab-kj-07808c042f0a",
-    "title": "能力 (capacidade)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "能力",
-    "reading_kana": "のうりょく",
-    "meanings_pt": [
-      "capacidade"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "31a42635-359f-5f25-ba0a-251467d46c65",
-      "d481e0bd-9531-5ae8-94fd-619395705677"
-    ],
-    "examples": [
-      {
-        "id": "82df9da4-b1fc-516f-ab74-f836967c84eb",
-        "ja": "せいぜい自分の能力を活用しなさい。",
-        "reading_kana": "せいぜいじぶんののうりょくをかつようしなさい。",
-        "pt": "Faça o melhor que sua habilidade permitir.",
-        "notes_pt": "Frase do Tatoeba nº 214076 (\\N); tradução nº 2674142 (vitoreiji). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2a4e3321-7dab-5454-ad0a-ca0f6ebd1336",
-    "canonical_key": "vocab-kj-05272e38ca93",
-    "title": "無理 (impossível)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "無理",
-    "reading_kana": "むり",
-    "meanings_pt": [
-      "impossível"
-    ],
-    "part_of_speech": "NA_ADJECTIVE",
-    "kanji_ids": [
-      "4eaf2aaa-65c1-595e-82d0-69e7e436e94a",
-      "9cb4ce73-b370-57d4-8ff4-68d013463dd1"
-    ],
-    "examples": [
-      {
-        "id": "607351fd-3b34-5b95-a04f-56d700072634",
-        "ja": "それはトムにとっては無理だと思う。",
-        "reading_kana": "それはトムにとってはむりだとおもう。",
-        "pt": "Eu não acho que Tom seja capaz de fazer aquilo.",
-        "notes_pt": "Frase do Tatoeba nº 5408661 (Catamenia321); tradução nº 5300750 (ToinhoAlam). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
   },
   {
     "id": "7f3b8c9a-9445-5446-a239-2ff32ba81f49",
@@ -64846,44 +64494,6 @@
     "examples": []
   },
   {
-    "id": "a9cc91ee-af37-5c4d-9e53-2a5d5b43d5af",
-    "canonical_key": "vocab-kj-4eb2e9959530",
-    "title": "完全 (perfeito, completo)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "完全",
-    "reading_kana": "かんぜん",
-    "meanings_pt": [
-      "perfeito, completo"
-    ],
-    "part_of_speech": "NA_ADJECTIVE",
-    "kanji_ids": [
-      "0f878e4b-47bd-5b66-9979-96c6e3963cc0",
-      "f0c86424-94de-50d3-b93d-ec530717e473"
-    ],
-    "examples": []
-  },
-  {
     "id": "8c0bd347-4c46-5d16-a7cd-5c8570c03156",
     "canonical_key": "vocab-kj-2e254281af8f",
     "title": "完売 (esgotado)",
@@ -69159,44 +68769,6 @@
     "examples": []
   },
   {
-    "id": "cf74cfe2-5b31-53f5-837d-a3463b1a5d23",
-    "canonical_key": "vocab-kj-0f9e5305dffa",
-    "title": "遺産 (herança)",
-    "level_scope": [
-      "N2"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "遺産",
-    "reading_kana": "いさん",
-    "meanings_pt": [
-      "herança"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "36b8f57e-3c17-582b-b52e-8b562dbd7303",
-      "d4d6ab64-a45b-5479-9e3e-a5a16e3a85b7"
-    ],
-    "examples": []
-  },
-  {
     "id": "aa9101b9-0bb2-5fc5-ae28-004ecd5020b8",
     "canonical_key": "vocab-kj-f05d7729823e",
     "title": "遺伝 (hereditariedade)",
@@ -71994,44 +71566,6 @@
     "verb_class": "GODAN",
     "kanji_ids": [
       "e5025411-03b4-53cb-b60e-a02d51a39db4"
-    ],
-    "examples": []
-  },
-  {
-    "id": "c7d3bc2f-c855-5d0a-b9bc-e4739c856d53",
-    "canonical_key": "vocab-kj-6ba761fb6783",
-    "title": "目標 (objetivo, meta)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "目標",
-    "reading_kana": "もくひょう",
-    "meanings_pt": [
-      "objetivo, meta"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "b70bd5ca-58e7-55e9-8339-86ae292c4a5a",
-      "5a0a2c21-82bd-5454-b675-8d3a5e680e2e"
     ],
     "examples": []
   },
@@ -77338,56 +76872,6 @@
       "b5861081-c7e7-52d7-94d8-a20ffcf50ee5"
     ],
     "examples": []
-  },
-  {
-    "id": "2c355a4b-c89f-5aa3-a086-b16d920a49b6",
-    "canonical_key": "vocab-kj-28be7dc41112",
-    "title": "努力 (esforço)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "努力",
-    "reading_kana": "どりょく",
-    "meanings_pt": [
-      "esforço"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "e1febbb6-e7e6-5634-8cee-2b5239f47ab1",
-      "d481e0bd-9531-5ae8-94fd-619395705677"
-    ],
-    "examples": [
-      {
-        "id": "ea97a26e-6a90-51a9-b537-6bdefb3b10c0",
-        "ja": "彼女の努力には頭が下がる。",
-        "reading_kana": "かのじょのどりょくにはあたまがさがる。",
-        "pt": "Minhas sinceras reverências pelos esforços dela.",
-        "notes_pt": "Frase do Tatoeba nº 94121 (tommy__san); tradução nº 6383575 (Tanaka). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
   },
   {
     "id": "055fe8ca-2325-5323-86c5-e1600df5880e",
@@ -91045,44 +90529,6 @@
     "examples": []
   },
   {
-    "id": "22aade13-7771-5f04-83de-ec22604030a9",
-    "canonical_key": "vocab-kj-711faa54d13b",
-    "title": "希望 (esperança)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "希望",
-    "reading_kana": "きぼう",
-    "meanings_pt": [
-      "esperança"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "62e2868e-d670-520d-873e-3a222381bffb",
-      "2eb13323-fbe9-57c8-8834-090259a92107"
-    ],
-    "examples": []
-  },
-  {
     "id": "e79667f4-4e4e-5db0-8d22-8a686751e7ea",
     "canonical_key": "vocab-kj-1fe8c687b63f",
     "title": "希少 (raro)",
@@ -91193,44 +90639,6 @@
     "kanji_ids": [
       "3f2e4358-4510-5e83-886a-0736c5854af6",
       "edc2d79e-392b-527a-b09d-8eda15251ea7"
-    ],
-    "examples": []
-  },
-  {
-    "id": "6928b6de-c3f2-54c7-9e40-74d4ff2eaf61",
-    "canonical_key": "vocab-kj-d1d48179a181",
-    "title": "契約 (contrato)",
-    "level_scope": [
-      "N2"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "契約",
-    "reading_kana": "けいやく",
-    "meanings_pt": [
-      "contrato"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "b4126732-df04-58bf-b551-26a741a38f3c",
-      "c63f6d04-f1ef-5d49-8186-91299e97a0d8"
     ],
     "examples": []
   },
@@ -93946,56 +93354,6 @@
         "reading_kana": "こっせつはありません。",
         "pt": "Não há fraturas.",
         "notes_pt": "Frase do Tatoeba nº 11056081 (small_snow); tradução nº 12304349 (MathKay). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "231fdc92-db67-552a-bd44-76c4c8340ffe",
-    "canonical_key": "vocab-kj-2adee50adfb0",
-    "title": "骨折 (fratura)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "骨折",
-    "reading_kana": "こっせつ",
-    "meanings_pt": [
-      "fratura"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "9622b383-c357-5db4-8c5b-d2644c30c27b",
-      "ab941378-b49b-559b-9de9-70f4b1d32b83"
-    ],
-    "examples": [
-      {
-        "id": "87c26522-cc0f-5079-962b-cb2ff87b3cbe",
-        "ja": "彼女は彼の骨折した足の治療をした。",
-        "reading_kana": "かのじょはかれのこっせつしたあしのちりょうをした。",
-        "pt": "Ela tratou de sua perna fraturada.",
-        "notes_pt": "Frase do Tatoeba nº 87313 (bunbuku); tradução nº 977425 (helmfer). CC BY 2.0 FR.",
         "source_ids": [
           "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
         ]
@@ -101532,6 +100890,81 @@
     "examples": []
   },
   {
+    "id": "a015f484-3716-5511-9e46-19e737ac72bd",
+    "canonical_key": "vocab-kj-e08a1a369e91",
+    "title": "宝 (tesouro)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "宝",
+    "reading_kana": "たから",
+    "meanings_pt": [
+      "tesouro"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "a10137f8-a82d-598f-9e05-3098f119f68e"
+    ],
+    "examples": []
+  },
+  {
+    "id": "1952ba91-fb14-5316-a12b-4fbfdf4d93ce",
+    "canonical_key": "vocab-kj-183f90336986",
+    "title": "宝石 (pedra preciosa)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "宝石",
+    "reading_kana": "ほうせき",
+    "meanings_pt": [
+      "pedra preciosa"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "a10137f8-a82d-598f-9e05-3098f119f68e",
+      "6cb471ee-f46d-5b67-8b60-d3e9eb1db4bb"
+    ],
+    "examples": []
+  },
+  {
     "id": "efebf76e-fced-5d48-b271-ff1aad0c18e6",
     "canonical_key": "vocab-kj-2a0979543fc8",
     "title": "娘 (filha, moça)",
@@ -102943,6 +102376,104 @@
       "9120f1cb-e3fe-5895-8d64-4c79d86b5877"
     ],
     "examples": []
+  },
+  {
+    "id": "3a105b66-17e7-551d-b19d-63cfda88332c",
+    "canonical_key": "vocab-kj-c1fd1d2b6c4a",
+    "title": "皆 (todos)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "皆",
+    "reading_kana": "みな",
+    "meanings_pt": [
+      "todos"
+    ],
+    "part_of_speech": "ADVERB",
+    "kanji_ids": [
+      "89820cb6-ce5d-5b75-91bb-10cf357e583c"
+    ],
+    "examples": [
+      {
+        "id": "00728609-1eb6-5521-822e-deb376041762",
+        "ja": "皆は幸せになりたいんだ。",
+        "reading_kana": "みなはしあわせになりたいんだ。",
+        "pt": "Todos nós queremos ser felizes.",
+        "notes_pt": "Frase do Tatoeba nº 1410992 (Sim5634); tradução nº 1412313 (alexmarcelo). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9d9b0ea9-3128-5a08-8bae-3ff0ec2b28e3",
+    "canonical_key": "vocab-kj-6696af3bdd8f",
+    "title": "皆さん (pessoal, todos)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "皆さん",
+    "reading_kana": "みなさん",
+    "meanings_pt": [
+      "pessoal, todos"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "89820cb6-ce5d-5b75-91bb-10cf357e583c"
+    ],
+    "examples": [
+      {
+        "id": "2033c1aa-b51c-54e0-8b37-3c55cc8fb2ac",
+        "ja": "皆さん全員、初心者ですか？",
+        "reading_kana": "みなさんぜんいん、しょしんしゃですか？",
+        "pt": "Vocês são todos principiantes?",
+        "notes_pt": "Frase do Tatoeba nº 8749685 (bunbuku); tradução nº 14120482 (Tonho). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
   },
   {
     "id": "0f4ba362-8f81-5d41-9682-414674fdd1ca",

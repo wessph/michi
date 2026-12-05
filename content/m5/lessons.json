@@ -2170,5 +2170,272 @@
       "2e477a79-52f7-5877-8bab-688ac0b25cdc",
       "ac00a266-532d-509d-b449-4e3da6fcb41a"
     ]
+  },
+  {
+    "id": "cff6505b-9942-5d27-9564-df6cd7e989fe",
+    "canonical_key": "lesson-m7-01",
+    "title": "をきっかけに, に基づいて, に際して",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "e15167d1-0c87-5da4-b2e6-657b3a0634cf"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M7",
+    "sequence": 1,
+    "learning_objectives_pt": [
+      "Dizer o que deu início a uma mudança, a base de algo e o momento formal."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "793d5ad1-0df4-5539-bc12-ab083834b3ca",
+      "277a49d4-836d-5d8b-a22d-cb45c1e9be00",
+      "c4ecb3a6-63a5-5e1a-ab00-ef262fa7acf5",
+      "0ddb806f-bb4e-5f08-b493-d872af899fa6",
+      "2cb4cb7d-41f3-5026-9bd0-f42a295132a8",
+      "9f3bb348-ae05-51f5-9c3c-6a13ccbf90a8",
+      "8bc015c0-a9df-549c-8ce7-74ca86139b0f"
+    ],
+    "exercise_ids": [
+      "3cd886d6-0191-5973-a1b8-324ee8d0705e",
+      "79ab80e1-e476-5423-b1b9-3889a1cb4f6f",
+      "3d948b1b-8535-5fad-8476-cb235cc46ac1",
+      "c3058330-b476-5a91-9b5a-e5f6431590f5",
+      "857324fe-f5ce-5af5-b109-9352e0df3e24",
+      "12102e6f-b898-5932-8744-c3460726b510",
+      "14aaf1b4-8102-5f77-8499-a90bacfce2f9",
+      "8a30e1a5-4d4d-5107-adb8-7e7474837a22"
+    ]
+  },
+  {
+    "id": "a3784669-42a1-5be8-853e-df6ba6adc87b",
+    "canonical_key": "lesson-m7-02",
+    "title": "をめぐって, にかけては, に応じて",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "cff6505b-9942-5d27-9564-df6cd7e989fe"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M7",
+    "sequence": 2,
+    "learning_objectives_pt": [
+      "Falar do assunto de um debate, elogiar uma habilidade e dizer \"conforme\"."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "ff98f2bf-7501-5889-b063-7e73735e3732",
+      "ffe67f71-12aa-5152-ac62-1a2cf94c18d8",
+      "34014137-5e9c-5c20-9c5d-49b0a0ff8cb2",
+      "4575caa6-ac3b-5969-a665-48f3e1ceeffc",
+      "13b23e6b-a577-5daf-9d77-ef98627a329e",
+      "5b29f33c-4872-59e1-ae09-1ce289405914",
+      "61145791-7258-5e58-8e60-05149f93f39a"
+    ],
+    "exercise_ids": [
+      "89a223db-fa34-5469-b8e8-2eba10ceedc4",
+      "87acb478-2a73-5d5e-a5a4-7ddf24d769fa",
+      "e02c5f0b-8336-5c96-9951-00dd49f39e36",
+      "ab3a5295-db10-5112-b913-f85f0fb072e2",
+      "7ef0a20a-8660-5a8d-80ba-fc3e2f87a8f3",
+      "cdeaa097-942b-51a0-b579-504e9eab6b9e",
+      "ed4f4ddc-6dbe-56d9-af22-48f764005da5",
+      "43812c02-4e3d-568d-a1d3-e572e9c77723"
+    ]
+  },
+  {
+    "id": "65360273-5c8b-545a-a763-7912513a20ea",
+    "canonical_key": "lesson-m7-03",
+    "title": "っこない, どころではない, どころか",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "a3784669-42a1-5be8-853e-df6ba6adc87b"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M7",
+    "sequence": 3,
+    "learning_objectives_pt": [
+      "Dizer que algo é impossível, que não é hora para algo e que aconteceu o oposto."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "03ae47bc-a3cf-5e51-9592-9e96fa741e4a",
+      "a81df817-5c6a-5b75-aeb6-4b098dd2712b",
+      "e87e81c3-7230-5156-8534-27f9ce2b6084",
+      "e54ae227-73c1-53cd-82e6-481e3fc45168",
+      "c9a2ac96-9173-5986-80c4-10fa1eceb0f8",
+      "11808536-3b46-535e-a907-6c5a2613ce08"
+    ],
+    "exercise_ids": [
+      "876086a3-cb81-54f1-a8ed-b745481c5283",
+      "ac0fd32d-4a93-56c1-ad3b-48ee32ddf00e",
+      "3d8cde4d-41f7-5aa2-9284-e633f7d313e8",
+      "a730135f-45e4-5dc7-a7b8-a6cd2959cd84",
+      "9f7c0305-6c11-54da-b23a-84ff675fe868",
+      "2e59a47c-5943-54e1-84e6-a0860c77a9f5",
+      "ebfea1b0-d193-5cd6-b40d-ce6475472c9f",
+      "5c42a37b-df4a-5120-9fb8-b41c466f3414"
+    ]
+  },
+  {
+    "id": "c21db70f-d6c3-543e-8b86-b9d38b574406",
+    "canonical_key": "lesson-m7-04",
+    "title": "ざるを得ない, ずにはいられない, かねない",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "65360273-5c8b-545a-a763-7912513a20ea"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M7",
+    "sequence": 4,
+    "learning_objectives_pt": [
+      "Dizer que não há escolha, que não dá para segurar um impulso, que algo ruim pode acontecer e recusar com かねる."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "05a6ace6-7ff1-51fb-938b-7f58612364d9",
+      "4dfbf52c-cc75-52df-a011-514bd66fd94d",
+      "c7c73c09-33e4-559e-b201-5d4c7ced5d99",
+      "186466be-910d-5c7e-a2e6-cb6dc5abe2ba",
+      "ada7ec1f-9162-59db-918b-07d81561b03a",
+      "c7b8aba9-15f5-5d5a-a24e-d1ada8e0d363"
+    ],
+    "exercise_ids": [
+      "196cb407-4f10-5728-a163-fa1cd768f52a",
+      "d29ffa59-8cae-5ac1-aa09-61cf3e1567f7",
+      "fa1ccd5c-4efe-5162-b63a-7d0e849955f1",
+      "2c97e6c3-340b-5244-9eff-ea25ec41b1e2",
+      "abca65f6-0b37-556c-8df0-3380b23c38b6",
+      "b462ae3f-3752-5caa-9bbd-a7174eba5ac7",
+      "d45c449e-d08b-5d7e-99d3-05c7ab8f8802",
+      "ca71af0a-a03b-5411-8845-e6abdc1b2439"
+    ]
+  },
+  {
+    "id": "f42f6135-4555-578f-970f-ed3c445b4e60",
+    "canonical_key": "lesson-m7-05",
+    "title": "にもかかわらず, ものの",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "c21db70f-d6c3-543e-8b86-b9d38b574406"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M7",
+    "sequence": 5,
+    "learning_objectives_pt": [
+      "Dizer \"apesar de\" e \"embora\" em textos e falas formais."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "5b6143ba-509b-5c26-9fe2-4c30a3bfc05c",
+      "4c8a6903-f28a-5f54-ab6d-9a39e1b5d1e7",
+      "608e7914-8b6f-5b37-8754-507b564b0cdc",
+      "5b90510b-e791-5572-98e1-296cb48d752f",
+      "1f334e2b-470b-594b-94af-07190e7fac22",
+      "a149fd06-3b48-52e6-9441-8589f5ec0c95"
+    ],
+    "exercise_ids": [
+      "cca7c2b9-0dc9-5051-934b-1fab4dbf9f59",
+      "38671895-1e44-51be-b066-cd92bf79416e",
+      "b13061d5-5d3d-5fd9-a580-151906e49f1e",
+      "19c2b52d-511d-579b-9d31-04d2a3b993d0",
+      "8243e55c-cd43-577c-af2f-e101823d2db8",
+      "33b4bedc-abe7-5e74-8de6-decd22aaa88c",
+      "38e515d9-ee14-557c-8a43-0f37a1343fb0",
+      "27295753-6be3-5165-9aa1-adc01dabe8d3"
+    ]
   }
 ]
