@@ -55,3 +55,8 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
 * JLPT-style multiple choice and ordering appear only in these exams, as decided. Lesson 1 starts after the M4 final.
 * 9 new listening clips (`src/audio-n5.ts`) generated with the existing Gemini TTS script (Japanese sentences only).
 * New kanji: 十, 円. The whole trail of the N5 level now has real content; only M5–M7 (N4 and beyond) stay planned.
+
+## Modules 5–7 roadmap (2026-12-05)
+* Topics from a Groq × Gemini discussion merged by Claude: `context/pesquisas/2026-12-05-roteiro-m5-m7.md`.
+* Trail shows them as PLANNED units ("Em preparação"); lessons will be written after refining the material.
+* Anime listening plan recorded there (official embedded clips or timestamped links only).

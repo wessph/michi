@@ -24,6 +24,9 @@ Newest first. Contract-level decisions (V1–V10, C1–C13, D1–D3) are detaile
 | 2026-12-04 | In sentences, hiragana instead of katakana is accepted (and the katakana shown); katakana drills require katakana (D1) | Learner |
 | 2026-12-04 | Lessons: typed full sentences; JLPT formats only in practice and exams | Learner |
 
+| 2026-12-05 | Modules 5–7 roadmap (22/16/15 topics) from a Groq × Gemini discussion merged by Claude; kept "em preparação" until refined (`pesquisas/2026-12-05-roteiro-m5-m7.md`) | Learner |
+| 2026-12-05 | Anime listening: only official embedded clips or links with timestamps, never hosted copies; any anime title is fine | Learner |
+
 ## Open
 
 * `APP_ENV=PRIVATE_PROTOTYPE` for personal use — proposed, awaiting confirmation.
