@@ -34,7 +34,7 @@ export const TEXTS_M5B: TextItem[] = [
   text('text-m5-10-placas', 'Leitura: placas e avisos', 'NOTICE_250',
     '【止まれ】\n【ここに車を止めるな】\n【さわるな　あぶない】\n公園のルール：花を取らないでください。',
     '【とまれ】\n【ここにくるまをとめるな】\n【さわるな　あぶない】\nこうえんのルール：はなをとらないでください。',
-    '[Pare]\n[Não estacione aqui]\n[Não toque: perigo]\nRegra do parque: por favor, não arranque as flores.',
+    '[Pare]\n[Não estacione aqui]\n[Não toque: perigo]\nRegra do parque: por favor, não colha as flores.',
     [q('q1', 'O que a segunda placa proíbe?', ['estacionar aqui', 'entrar aqui', 'correr aqui'], 'ここに車を止めるな'),
      q('q2', 'Qual aviso é educado (não é ordem direta)?', ['o das flores', 'o 止まれ', 'o さわるな'], '〜ないでください é pedido educado.')]),
   text('text-m5-11-conselho', 'Situação: um conselho', 'DIALOGUE',

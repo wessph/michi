@@ -6719,44 +6719,6 @@
     ]
   },
   {
-    "id": "824784e5-d4d2-57c3-9ff7-7c59350fbd58",
-    "canonical_key": "vocab-kj-6ea9aab670ca",
-    "title": "人口 (população)",
-    "level_scope": [
-      "N5"
-    ],
-    "jlpt_alignment": "N5_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "人口",
-    "reading_kana": "じんこう",
-    "meanings_pt": [
-      "população"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "49a385d9-c0be-52f3-b10a-d8690c0c8524",
-      "6c20ffdc-ac48-5446-96b3-6317e65a1d16"
-    ],
-    "examples": []
-  },
-  {
     "id": "550ac280-07d1-5d6a-a42a-0a7566397ffe",
     "canonical_key": "vocab-kj-32758892c822",
     "title": "少し (um pouco)",
@@ -37952,44 +37914,6 @@
     "examples": []
   },
   {
-    "id": "7aad93f9-2094-5cac-923a-d54b5dab8497",
-    "canonical_key": "vocab-kj-986d961b2590",
-    "title": "変化 (mudança)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "変化",
-    "reading_kana": "へんか",
-    "meanings_pt": [
-      "mudança"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "ad8fa73b-197c-519d-a9a8-0e9706696754",
-      "2b6c61f9-d1ab-5a18-b9ff-bb03487ff9bc"
-    ],
-    "examples": []
-  },
-  {
     "id": "d4758b3e-b289-5f2c-816c-a1be9e3a4c3e",
     "canonical_key": "vocab-kj-624b6296e0d6",
     "title": "大変 (muito)",
@@ -40358,44 +40282,6 @@
     ],
     "part_of_speech": "NOUN",
     "kanji_ids": [
-      "c96bc699-2b65-52be-bb2c-09df123fd490"
-    ],
-    "examples": []
-  },
-  {
-    "id": "ebadfee6-b3bf-5d14-a058-ca658c9b0fe9",
-    "canonical_key": "vocab-kj-7c7d40771242",
-    "title": "結局 (no fim das contas)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "結局",
-    "reading_kana": "けっきょく",
-    "meanings_pt": [
-      "no fim das contas"
-    ],
-    "part_of_speech": "ADVERB",
-    "kanji_ids": [
-      "24320877-b631-54cb-8485-a82aa0ea11fa",
       "c96bc699-2b65-52be-bb2c-09df123fd490"
     ],
     "examples": []
@@ -67829,56 +67715,6 @@
     "examples": []
   },
   {
-    "id": "8cb4e197-3d1b-5192-9e0c-1b4cec1c8560",
-    "canonical_key": "vocab-kj-83756fedf1b5",
-    "title": "原因 (causa, origem)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "原因",
-    "reading_kana": "げんいん",
-    "meanings_pt": [
-      "causa, origem"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "197c0324-6813-50a5-94c3-bfa90b4265ac",
-      "dfc67728-a7b7-5d7d-b4bf-351279ede39d"
-    ],
-    "examples": [
-      {
-        "id": "5a00c85f-11ff-56fb-a2af-02dfffd7430b",
-        "ja": "何が原因ですか。",
-        "reading_kana": "なにがげんいんですか。",
-        "pt": "Qual é a causa?",
-        "notes_pt": "Frase do Tatoeba nº 187972 (bunbuku); tradução nº 1014974 (alexmarcelo). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
     "id": "7664c267-5d1d-5f8e-a387-1c86d9fcb3fa",
     "canonical_key": "vocab-kj-42d4a71aa5c9",
     "title": "要因 (fator principal)",
@@ -78686,56 +78522,6 @@
     "examples": []
   },
   {
-    "id": "99a81c14-b92e-5536-a788-18ab2175b865",
-    "canonical_key": "vocab-kj-af433d7dd54d",
-    "title": "年齢 (idade)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "年齢",
-    "reading_kana": "ねんれい",
-    "meanings_pt": [
-      "idade"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "a6674972-b532-5cff-893a-ff7bcaa0783f",
-      "a9179e86-2fea-583c-b6e7-6a6df3b8fe81"
-    ],
-    "examples": [
-      {
-        "id": "dac28620-b286-5933-b573-937082150e16",
-        "ja": "その二人の子供は年齢が同じだった。",
-        "reading_kana": "そのふたりのこどもはねんれいがおなじだった。",
-        "pt": "Essas duas crianças tinham a mesma idade.",
-        "notes_pt": "Frase do Tatoeba nº 1034646 (bunbuku); tradução nº 1362887 (alexmarcelo). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
-  },
-  {
     "id": "fcc9ddae-0168-5c8d-a08b-38534b4c0160",
     "canonical_key": "vocab-kj-7c026cfb88f9",
     "title": "高齢 (idade avançada)",
@@ -81635,44 +81421,6 @@
       "5b27fe5e-4882-5237-a855-cb42a3a36555",
       "3db79291-1748-5ef0-9fc2-8d7fb82ecd9c",
       "eac6753f-fd5c-5414-a89d-bd83b79b7d37"
-    ],
-    "examples": []
-  },
-  {
-    "id": "8284ff2b-3175-556c-942f-b4ff67cefafd",
-    "canonical_key": "vocab-kj-7a47cad15076",
-    "title": "募集 (recrutamento, seleção)",
-    "level_scope": [
-      "N3"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "募集",
-    "reading_kana": "ぼしゅう",
-    "meanings_pt": [
-      "recrutamento, seleção"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "a1bc6845-e7be-5361-981e-102ec8151fb3",
-      "b56e66ae-aea6-59e1-bdc8-c38182ad7f1f"
     ],
     "examples": []
   },
@@ -86306,56 +86054,6 @@
       "c500fddd-644a-5ed6-a016-f888c436cca7"
     ],
     "examples": []
-  },
-  {
-    "id": "45300c16-62fb-5563-9b3c-3576ed66770b",
-    "canonical_key": "vocab-kj-57bc1f83e4ab",
-    "title": "成功 (sucesso)",
-    "level_scope": [
-      "N2"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "成功",
-    "reading_kana": "せいこう",
-    "meanings_pt": [
-      "sucesso"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "ec4b035a-effd-5743-bfa3-5fab6696a592",
-      "0efebdbf-2d08-52b8-afd5-baf428b07a8e"
-    ],
-    "examples": [
-      {
-        "id": "8f8e1ab5-0ac0-540c-b797-bacb5503bd41",
-        "ja": "彼はきっと仕事で成功するでしょう。",
-        "reading_kana": "かれはきっとしごとでせいこうするでしょう。",
-        "pt": "Creio que ele certamente terá sucesso em seu trabalho.",
-        "notes_pt": "Frase do Tatoeba nº 114019 (\\N); tradução nº 778097 (helmfer). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
   },
   {
     "id": "e6ec2bf8-7195-5db9-bc1a-0aa2005817f2",
@@ -99256,6 +98954,142 @@
     "examples": []
   },
   {
+    "id": "6c3eb518-231e-512c-8027-1cc82c9fba98",
+    "canonical_key": "vocab-kj-281186c23aed",
+    "title": "悲しい (triste)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "悲しい",
+    "reading_kana": "かなしい",
+    "meanings_pt": [
+      "triste"
+    ],
+    "part_of_speech": "I_ADJECTIVE",
+    "kanji_ids": [
+      "cec33235-83ce-5bdf-95d2-160ac997c38e"
+    ],
+    "examples": [
+      {
+        "id": "e91917ba-0872-5715-b4a2-16d80ced846d",
+        "ja": "昨日悲しい出来事があった。",
+        "reading_kana": "きのうかなしいできごとがあった。",
+        "pt": "Ontem ocorreu um triste incidente.",
+        "notes_pt": "Frase do Tatoeba nº 169818 (\\N); tradução nº 811548 (helmfer). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f765fb2d-3621-5539-a568-30c43f7a401f",
+    "canonical_key": "vocab-kj-42139993ba52",
+    "title": "悲劇 (tragédia)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "悲劇",
+    "reading_kana": "ひげき",
+    "meanings_pt": [
+      "tragédia"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "cec33235-83ce-5bdf-95d2-160ac997c38e",
+      "85bfdac2-f23f-5ad7-9f17-147f680e6811"
+    ],
+    "examples": []
+  },
+  {
+    "id": "3ea65f3f-caec-55c6-9396-3bd9b43364e3",
+    "canonical_key": "vocab-kj-745b91dba386",
+    "title": "悲しみ (tristeza)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "悲しみ",
+    "reading_kana": "かなしみ",
+    "meanings_pt": [
+      "tristeza"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "cec33235-83ce-5bdf-95d2-160ac997c38e"
+    ],
+    "examples": [
+      {
+        "id": "8a687f78-eb86-52e8-8860-8276020ae277",
+        "ja": "彼女の悲しみは顔全体に表れていた。",
+        "reading_kana": "かのじょのかなしみはかおぜんたいにあらわれていた。",
+        "pt": "A tristeza dela estava refletida em seu rosto.",
+        "notes_pt": "Frase do Tatoeba nº 1123559 (bunbuku); tradução nº 2509330 (toshymaeda). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
     "id": "840abef0-4e3d-5136-975e-ba78677f2c6a",
     "canonical_key": "vocab-kj-0c146d97ddc2",
     "title": "晴れ (tempo limpo, ensolarado)",
@@ -100055,6 +99889,132 @@
     "kanji_ids": [
       "84ed03ad-2216-5a82-a831-15f7e3c84766",
       "da18d5de-6475-53d3-a9d1-12062356d1c0"
+    ],
+    "examples": []
+  },
+  {
+    "id": "e7e831ff-c343-5513-b192-cbaa3378027c",
+    "canonical_key": "vocab-kj-e4e568dfe394",
+    "title": "歓迎 (boas-vindas)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "歓迎",
+    "reading_kana": "かんげい",
+    "meanings_pt": [
+      "boas-vindas"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "39d12f02-387e-5f8a-a840-8ccaa7faca31",
+      "d8c7d63b-868a-58a7-a50f-e353989b7fcf"
+    ],
+    "examples": [
+      {
+        "id": "91e1e283-a4d5-5314-b654-d2586941cfdb",
+        "ja": "彼らから心からの歓迎を受けた。",
+        "reading_kana": "かれらからこころからのかんげいをうけた。",
+        "pt": "Recebemos suas sinceras boas-vindas.",
+        "notes_pt": "Frase do Tatoeba nº 96810 (\\N); tradução nº 882465 (alexmarcelo). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "20d5a5e2-ddfe-56f1-8823-f282f0743a02",
+    "canonical_key": "vocab-kj-50f2db2b0321",
+    "title": "歓喜 (grande alegria)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "歓喜",
+    "reading_kana": "かんき",
+    "meanings_pt": [
+      "grande alegria"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "39d12f02-387e-5f8a-a840-8ccaa7faca31",
+      "c763657b-65ea-559b-afe2-ff40a7a4edca"
+    ],
+    "examples": []
+  },
+  {
+    "id": "ee4a75ce-e569-52ae-a2c9-a24b0e0cebf1",
+    "canonical_key": "vocab-kj-4cfc211b0290",
+    "title": "歓声 (grito de alegria)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "歓声",
+    "reading_kana": "かんせい",
+    "meanings_pt": [
+      "grito de alegria"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "39d12f02-387e-5f8a-a840-8ccaa7faca31",
+      "386d11af-d312-5c6c-ac9d-ca54e0e7554c"
     ],
     "examples": []
   },
@@ -101053,6 +101013,82 @@
     "examples": []
   },
   {
+    "id": "eb5d7506-26bd-54df-9101-f564ab4dc663",
+    "canonical_key": "vocab-kj-197552bd44b3",
+    "title": "誤る (cometer erro, errar)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "誤る",
+    "reading_kana": "あやまる",
+    "meanings_pt": [
+      "cometer erro, errar"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "bab93d3c-15c2-5c1f-88f5-822a7e37191c"
+    ],
+    "examples": []
+  },
+  {
+    "id": "5a6dfcca-4ffa-5e85-b8f8-efa61e1bbfaf",
+    "canonical_key": "vocab-kj-f0dd760ddb34",
+    "title": "誤字 (erro de digitação)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "誤字",
+    "reading_kana": "ごじ",
+    "meanings_pt": [
+      "erro de digitação"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "bab93d3c-15c2-5c1f-88f5-822a7e37191c",
+      "67277bd4-7d83-5da9-8605-fee0d23d69d7"
+    ],
+    "examples": []
+  },
+  {
     "id": "46f7ee19-d68a-5d9e-ab40-81b6d2e821db",
     "canonical_key": "vocab-kj-0a43921cbc4f",
     "title": "校舎 (prédio da escola)",
@@ -101503,11 +101539,11 @@
     ],
     "examples": [
       {
-        "id": "e5eaa1cd-1af2-5f95-8dc2-36b799df6ad7",
-        "ja": "なんで窓を開けたの？",
-        "reading_kana": "なんでまどをあけたの？",
-        "pt": "Por que você abriu as janelas?",
-        "notes_pt": "Frase do Tatoeba nº 9475744 (small_snow); tradução nº 9475726 (bill). CC BY 2.0 FR.",
+        "id": "36ab2b2b-8058-5385-9b8c-55bb008f791b",
+        "ja": "誰がその窓を壊したのですか。",
+        "reading_kana": "だれがそのまどをこわしたのですか。",
+        "pt": "Quem quebrou essa janela?",
+        "notes_pt": "Frase do Tatoeba nº 2132726 (Blanka_Meduzo); tradução nº 8271959 (JGEN). CC BY 2.0 FR.",
         "source_ids": [
           "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
         ]
@@ -101588,6 +101624,44 @@
       "b6590712-f22d-5535-ba0a-cafcb89847fb",
       "97c5daa9-54be-5602-b7e9-3a6c726d2bc3",
       "54e446a1-1024-5d72-814b-6b1874e667a4"
+    ],
+    "examples": []
+  },
+  {
+    "id": "af27951e-e5cb-5846-8609-5202dba1bba7",
+    "canonical_key": "vocab-kj-c05930c43119",
+    "title": "昔話 (conto antigo)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "昔話",
+    "reading_kana": "むかしばなし",
+    "meanings_pt": [
+      "conto antigo"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "0cb1dbb1-a1af-519f-8a26-4b237a9c13e2",
+      "e98328a1-e4bd-5d91-9586-29f53b037b0b"
     ],
     "examples": []
   },
@@ -102079,6 +102153,144 @@
     "examples": []
   },
   {
+    "id": "6c599d49-1a4e-5c58-9d6d-ab5d5b746d22",
+    "canonical_key": "vocab-kj-efaae5e64ad1",
+    "title": "文句 (reclamação)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "文句",
+    "reading_kana": "もんく",
+    "meanings_pt": [
+      "reclamação"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "5b27fe5e-4882-5237-a855-cb42a3a36555",
+      "b036e06f-21bc-5342-ba19-6714e5075576"
+    ],
+    "examples": [
+      {
+        "id": "542fc175-a957-5344-8021-796ea18dca44",
+        "ja": "文句言うなら自分でやれよ。",
+        "reading_kana": "もんくいうならじぶんでやれよ。",
+        "pt": "Se vai ficar reclamando, faça você mesmo.",
+        "notes_pt": "Frase do Tatoeba nº 8956095 (tommy_san); tradução nº 11033458 (eclair). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bcade17d-b149-513b-b648-80a1c87a24b2",
+    "canonical_key": "vocab-kj-807e081de780",
+    "title": "慣用句 (expressão idiomática)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "慣用句",
+    "reading_kana": "かんようく",
+    "meanings_pt": [
+      "expressão idiomática"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "11bfdc90-4419-5720-b9bc-996380cbad33",
+      "25609606-7c6f-509f-85b9-cbd3d453626f",
+      "b036e06f-21bc-5342-ba19-6714e5075576"
+    ],
+    "examples": []
+  },
+  {
+    "id": "93b3d46e-25d1-50ae-bf0b-d7cf39c2f64a",
+    "canonical_key": "vocab-kj-2cc88074e939",
+    "title": "句 (frase, verso)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "句",
+    "reading_kana": "く",
+    "meanings_pt": [
+      "frase, verso"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "b036e06f-21bc-5342-ba19-6714e5075576"
+    ],
+    "examples": [
+      {
+        "id": "c1325f11-b518-5fd2-9fc3-5d9a5d4769f3",
+        "ja": "おい。文句言うのはやめろよ。",
+        "reading_kana": "おい。もんくいうのはやめろよ。",
+        "pt": "Ei, pare de reclamar.",
+        "notes_pt": "Frase do Tatoeba nº 9795510 (small_snow); tradução nº 5025983 (bill). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
     "id": "ab5310d7-38ec-58a4-8589-7269d23e8de0",
     "canonical_key": "vocab-kj-5611fe555eea",
     "title": "甘い (doce, indulgente)",
@@ -102552,6 +102764,94 @@
     "examples": []
   },
   {
+    "id": "e6167622-e3dd-5918-831b-17b0e3bf63af",
+    "canonical_key": "vocab-kj-d2d260346ede",
+    "title": "記憶 (memória)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "記憶",
+    "reading_kana": "きおく",
+    "meanings_pt": [
+      "memória"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "1c3519ee-07fd-5665-83e3-82bbe72c59e5",
+      "06fb68f9-5ee4-5461-b539-a4267b0b33f4"
+    ],
+    "examples": [
+      {
+        "id": "e589c9b3-df31-5241-95c9-46afcbc4c2c6",
+        "ja": "彼は記憶を失った。",
+        "reading_kana": "かれはきおくをうしなった。",
+        "pt": "Ele perdeu sua memória.",
+        "notes_pt": "Frase do Tatoeba nº 108550 (bunbuku); tradução nº 341166 (tinacalysto). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "80a8a428-f60c-562f-9488-40b9513eb3ca",
+    "canonical_key": "vocab-kj-bed0453a526b",
+    "title": "憶測 (especulação)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "憶測",
+    "reading_kana": "おくそく",
+    "meanings_pt": [
+      "especulação"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "06fb68f9-5ee4-5461-b539-a4267b0b33f4",
+      "1165aab1-bdea-55c3-93b0-7d493642fc44"
+    ],
+    "examples": []
+  },
+  {
     "id": "ef128c17-f24a-5b60-ba9f-6038c997c248",
     "canonical_key": "vocab-kj-78d252230fb0",
     "title": "箱 (caixa)",
@@ -102710,44 +103010,6 @@
     "kanji_ids": [
       "9fb91b6b-7bc7-5c82-b540-556db6a6f6d4",
       "3473def8-995d-5f52-a8a5-330416e6878b"
-    ],
-    "examples": []
-  },
-  {
-    "id": "e37330de-644b-557c-a43b-98bf4ae32836",
-    "canonical_key": "vocab-kj-f0af97ec4903",
-    "title": "自慢 (orgulho, gabar-se)",
-    "level_scope": [
-      "N2"
-    ],
-    "jlpt_alignment": "UNCONFIRMED",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "自慢",
-    "reading_kana": "じまん",
-    "meanings_pt": [
-      "orgulho, gabar-se"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "39920cf5-551e-5fb6-8be5-3d8c1b911d70",
-      "abdcf695-19b4-532d-9281-cdf4251ae007"
     ],
     "examples": []
   },
@@ -103187,6 +103449,169 @@
     "kanji_ids": [
       "02b2dd9d-57be-5004-976b-e64521ae389c",
       "7ce117b5-c550-5d87-94c8-84cebbc2be02"
+    ],
+    "examples": []
+  },
+  {
+    "id": "7a546534-190e-540f-b73c-af1d7f60ec5b",
+    "canonical_key": "vocab-kj-d70c91152150",
+    "title": "漫画 (história em quadrinhos)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "漫画",
+    "reading_kana": "まんが",
+    "meanings_pt": [
+      "história em quadrinhos"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "e5aa8813-142e-5d77-bb32-5e5e6c644d23",
+      "523099fd-90f2-5eb0-bbbb-426f1bf5be33"
+    ],
+    "examples": [
+      {
+        "id": "ced180bd-faa7-55e3-9ce5-0be6cda784f0",
+        "ja": "この漫画は知っていますか？",
+        "reading_kana": "このまんがはしっていますか？",
+        "pt": "Você conhece este gibi?",
+        "notes_pt": "Frase do Tatoeba nº 2461810 (flavio78); tradução nº 2461811 (flavio78). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "af461cb3-df1f-5f49-87a3-aa1006d91a32",
+    "canonical_key": "vocab-kj-a9e9ced2c483",
+    "title": "散漫 (disperso, desatento)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "散漫",
+    "reading_kana": "さんまん",
+    "meanings_pt": [
+      "disperso, desatento"
+    ],
+    "part_of_speech": "NA_ADJECTIVE",
+    "kanji_ids": [
+      "46f5607c-ee6a-5d94-bedf-6e9f605d3bde",
+      "e5aa8813-142e-5d77-bb32-5e5e6c644d23"
+    ],
+    "examples": []
+  },
+  {
+    "id": "e8c1bc5e-69a8-56df-99ee-5cec51cfd044",
+    "canonical_key": "vocab-kj-94be8e882cf4",
+    "title": "悟る (perceber, compreender)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "悟る",
+    "reading_kana": "さとる",
+    "meanings_pt": [
+      "perceber, compreender"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "04789adb-3af1-5cdb-923e-382c26b9cf99"
+    ],
+    "examples": []
+  },
+  {
+    "id": "9322b660-bb75-5204-b1e4-427d238ff3fa",
+    "canonical_key": "vocab-kj-88cbb2bb19a2",
+    "title": "悟り (iluminação, compreensão)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "悟り",
+    "reading_kana": "さとり",
+    "meanings_pt": [
+      "iluminação, compreensão"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "04789adb-3af1-5cdb-923e-382c26b9cf99"
     ],
     "examples": []
   },
@@ -103958,6 +104383,121 @@
     "kanji_ids": [
       "d7ea962a-7c74-502a-84db-3da514c3dc12",
       "af0550ea-5ac5-563d-8e0a-0372b0a9e7f5"
+    ],
+    "examples": []
+  },
+  {
+    "id": "ac867abe-5bac-5d1f-b1ab-6372668c22ef",
+    "canonical_key": "vocab-kj-66215d5201c9",
+    "title": "履く (calçar, vestir)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "履く",
+    "reading_kana": "はく",
+    "meanings_pt": [
+      "calçar, vestir"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "2f343bb6-3045-55c9-bcb2-0629922f448d"
+    ],
+    "examples": []
+  },
+  {
+    "id": "5fc18c23-4fb6-5f68-97ee-114d2985787a",
+    "canonical_key": "vocab-kj-918916255b47",
+    "title": "履歴書 (currículo)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "履歴書",
+    "reading_kana": "りれきしょ",
+    "meanings_pt": [
+      "currículo"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "2f343bb6-3045-55c9-bcb2-0629922f448d",
+      "290a0a7f-cddd-595b-9d6d-7e077b80006b",
+      "706d1911-de60-5a3f-89c2-5a06462a6fed"
+    ],
+    "examples": []
+  },
+  {
+    "id": "50d05ad7-4430-552c-a99c-08da26ee25eb",
+    "canonical_key": "vocab-kj-11a6c5f90993",
+    "title": "履物 (calçado)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "履物",
+    "reading_kana": "はきもの",
+    "meanings_pt": [
+      "calçado"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "2f343bb6-3045-55c9-bcb2-0629922f448d",
+      "e44ce462-810a-5126-8c83-b43c09d6bd87"
     ],
     "examples": []
   },
@@ -104984,5 +105524,54 @@
       "e9924591-b567-5746-b675-21ca324452c3"
     ],
     "examples": []
+  },
+  {
+    "id": "2ed4d3b6-66f3-584b-a07a-089f07f8b02d",
+    "canonical_key": "vocab-kj-6a21638ead77",
+    "title": "噂 (boato, fofoca)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "噂",
+    "reading_kana": "うわさ",
+    "meanings_pt": [
+      "boato, fofoca"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "005d5cad-1b3b-54a8-9f1d-82ecc8636fb9"
+    ],
+    "examples": [
+      {
+        "id": "fc0da1c2-bd50-59fb-b079-df15b955f14b",
+        "ja": "お噂は伺っております。",
+        "reading_kana": "おうわさはうかがっております。",
+        "pt": "Já ouvi falar muito de você.",
+        "notes_pt": "Frase do Tatoeba nº 227401 (small_snow); tradução nº 4131321 (marcospcruz). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
   }
 ]

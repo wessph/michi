@@ -113,3 +113,7 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
   7.3 and the N2 mock stay PLANNED. Review log: `context/pesquisas/revisao-m7.md`. Kanji track: 1088.
 * Groq: lesson reviews run with `gpt-oss-120b`; the new kanji cards were reviewed with `qwen/qwen3.8-27b`
   (`GROQ_MODEL` in `michi-sources/scripts/llm.mjs`), since daily limits are per model.
+
+## M7 lessons 6–11 and Prova 7.2 (2026-12-05)
+* `lexicon-m7b.ts`, `lessons-m7b.ts`. Kanji track: 1099. Next: lessons 12–15, Prova 7.3 and the N2 mock.
+* Groq M5 lessons 6–11 review adjudicated (1 fix accepted, 6 rejected): `context/pesquisas/revisao-m5.md`.

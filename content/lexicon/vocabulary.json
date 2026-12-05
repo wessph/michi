@@ -20991,6 +20991,652 @@
     "examples": []
   },
   {
+    "id": "e75f57ec-e53f-5772-9765-67743c7caf27",
+    "canonical_key": "vocab-nenrei",
+    "title": "年齢 (idade)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "年齢",
+    "reading_kana": "ねんれい",
+    "meanings_pt": [
+      "idade"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "a6674972-b532-5cff-893a-ff7bcaa0783f",
+      "a9179e86-2fea-583c-b6e7-6a6df3b8fe81"
+    ],
+    "examples": []
+  },
+  {
+    "id": "6a80fcbe-2f68-5206-a581-aaa268207625",
+    "canonical_key": "vocab-seibetsu",
+    "title": "性別 (sexo, gênero)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "性別",
+    "reading_kana": "せいべつ",
+    "meanings_pt": [
+      "sexo, gênero"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "50a2596f-946b-5af4-863e-37245093dea8",
+      "2e24e570-22a5-5bca-b95f-5818fc76338d"
+    ],
+    "examples": []
+  },
+  {
+    "id": "627e54da-044c-5f69-97f3-ee3c820ede6f",
+    "canonical_key": "vocab-boshuu",
+    "title": "募集 (recrutamento, inscrições abertas)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "募集",
+    "reading_kana": "ぼしゅう",
+    "meanings_pt": [
+      "recrutamento, inscrições abertas"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "a1bc6845-e7be-5361-981e-102ec8151fb3",
+      "b56e66ae-aea6-59e1-bdc8-c38182ad7f1f"
+    ],
+    "examples": []
+  },
+  {
+    "id": "d7bb0e87-ceeb-5067-ab13-86e7c73f9833",
+    "canonical_key": "vocab-joudan",
+    "title": "冗談 (brincadeira, piada)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "冗談",
+    "reading_kana": "じょうだん",
+    "meanings_pt": [
+      "brincadeira, piada"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "0ec7cf20-d1dc-520f-b3f6-e7a1f003c871",
+      "ec913f22-de7d-554f-ab36-db0dae7d0c2b"
+    ],
+    "examples": []
+  },
+  {
+    "id": "2499e616-71e9-59a7-b7eb-c4876a5c1b37",
+    "canonical_key": "vocab-kakugo",
+    "title": "覚悟 (estar preparado (para o pior))",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "覚悟",
+    "reading_kana": "かくご",
+    "meanings_pt": [
+      "estar preparado (para o pior)"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "970be20a-5901-5ee2-8bd1-5ef1e825fc3d",
+      "04789adb-3af1-5cdb-923e-382c26b9cf99"
+    ],
+    "examples": []
+  },
+  {
+    "id": "a4422f99-b5d7-5896-8247-656775e547a5",
+    "canonical_key": "vocab-jikkou",
+    "title": "実行 (execução, pôr em prática)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "実行",
+    "reading_kana": "じっこう",
+    "meanings_pt": [
+      "execução, pôr em prática"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "7ecfeeee-c882-5691-8583-2ea961f7042a",
+      "a42c6e10-f493-5e1a-90ff-00e2c67237f9"
+    ],
+    "examples": []
+  },
+  {
+    "id": "5690629a-bc5c-5eb4-a2b0-a32acd625436",
+    "canonical_key": "vocab-kekkyoku",
+    "title": "結局 (no fim das contas)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "結局",
+    "reading_kana": "けっきょく",
+    "meanings_pt": [
+      "no fim das contas"
+    ],
+    "part_of_speech": "ADVERB",
+    "kanji_ids": [
+      "24320877-b631-54cb-8485-a82aa0ea11fa",
+      "c96bc699-2b65-52be-bb2c-09df123fd490"
+    ],
+    "examples": []
+  },
+  {
+    "id": "e24ac660-749c-5bb7-9685-ffe7fb4f001d",
+    "canonical_key": "vocab-gen-in",
+    "title": "原因 (causa)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "原因",
+    "reading_kana": "げんいん",
+    "meanings_pt": [
+      "causa"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "197c0324-6813-50a5-94c3-bfa90b4265ac",
+      "dfc67728-a7b7-5d7d-b4bf-351279ede39d"
+    ],
+    "examples": []
+  },
+  {
+    "id": "0063185e-642a-548e-ad7a-f33b109ec701",
+    "canonical_key": "vocab-gokai",
+    "title": "誤解 (mal-entendido)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "誤解",
+    "reading_kana": "ごかい",
+    "meanings_pt": [
+      "mal-entendido"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "bab93d3c-15c2-5c1f-88f5-822a7e37191c",
+      "1647beac-ce56-58e2-a75d-d249c9808679"
+    ],
+    "examples": []
+  },
+  {
+    "id": "f913f6bf-da1f-5630-bb8e-322e60239369",
+    "canonical_key": "vocab-seikou",
+    "title": "成功 (sucesso)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "成功",
+    "reading_kana": "せいこう",
+    "meanings_pt": [
+      "sucesso"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "ec4b035a-effd-5743-bfa3-5fab6696a592",
+      "0efebdbf-2d08-52b8-afd5-baf428b07a8e"
+    ],
+    "examples": []
+  },
+  {
+    "id": "5cc691df-b9e0-59e7-abf7-366746b56fd8",
+    "canonical_key": "vocab-mukashi",
+    "title": "昔 (antigamente)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "昔",
+    "reading_kana": "むかし",
+    "meanings_pt": [
+      "antigamente"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "0cb1dbb1-a1af-519f-8a26-4b237a9c13e2"
+    ],
+    "examples": []
+  },
+  {
+    "id": "44eaf200-9a32-5fa6-b72d-e1670a1c4769",
+    "canonical_key": "vocab-koureika",
+    "title": "高齢化 (envelhecimento (da população))",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "高齢化",
+    "reading_kana": "こうれいか",
+    "meanings_pt": [
+      "envelhecimento (da população)"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "45de4436-6fa0-5a35-bea7-13fb84e9e57c",
+      "a9179e86-2fea-583c-b6e7-6a6df3b8fe81",
+      "2b6c61f9-d1ab-5a18-b9ff-bb03487ff9bc"
+    ],
+    "examples": []
+  },
+  {
+    "id": "57ea2ee0-7837-5979-a696-d24c25b0323c",
+    "canonical_key": "vocab-jinkou",
+    "title": "人口 (população)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "人口",
+    "reading_kana": "じんこう",
+    "meanings_pt": [
+      "população"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "49a385d9-c0be-52f3-b10a-d8690c0c8524",
+      "6c20ffdc-ac48-5446-96b3-6317e65a1d16"
+    ],
+    "examples": []
+  },
+  {
+    "id": "01449699-3025-501f-b075-19cac22aae68",
+    "canonical_key": "vocab-hattatsu",
+    "title": "発達 (desenvolvimento)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "発達",
+    "reading_kana": "はったつ",
+    "meanings_pt": [
+      "desenvolvimento"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "fc7a6162-1c69-54e1-97d5-a6136e9d8559",
+      "bc842874-a042-583f-8965-8526625beb6e"
+    ],
+    "examples": []
+  },
+  {
+    "id": "aa8c510b-6222-5a40-aaa6-cd7108ae1933",
+    "canonical_key": "vocab-henka",
+    "title": "変化 (mudança)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "変化",
+    "reading_kana": "へんか",
+    "meanings_pt": [
+      "mudança"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "ad8fa73b-197c-519d-a9a8-0e9706696754",
+      "2b6c61f9-d1ab-5a18-b9ff-bb03487ff9bc"
+    ],
+    "examples": []
+  },
+  {
+    "id": "aa345692-9515-52a5-b772-1c76689f3d33",
+    "canonical_key": "vocab-jiman",
+    "title": "自慢 (gabar-se, orgulho)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "自慢",
+    "reading_kana": "じまん",
+    "meanings_pt": [
+      "gabar-se, orgulho"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "39920cf5-551e-5fb6-8be5-3d8c1b911d70",
+      "abdcf695-19b4-532d-9281-cdf4251ae007"
+    ],
+    "examples": []
+  },
+  {
+    "id": "8efe7c3f-dbba-5587-8a1d-508ed519a118",
+    "canonical_key": "vocab-nidoto",
+    "title": "二度と (nunca mais (com negativa))",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "二度と",
+    "reading_kana": "にどと",
+    "meanings_pt": [
+      "nunca mais (com negativa)"
+    ],
+    "part_of_speech": "ADVERB",
+    "kanji_ids": [
+      "4fa655d6-46d7-5e1d-804d-abb106da7c3b",
+      "16b1c0e6-c403-5d93-8c48-3ff543a17f58"
+    ],
+    "examples": []
+  },
+  {
     "id": "b0546429-869a-5280-89b5-8a893487a798",
     "canonical_key": "vocab-imasu",
     "title": "います (há, está (pessoas e animais))",

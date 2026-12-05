@@ -37,3 +37,11 @@ convention of the learner's books (see the top of this file).
 N4 mock: 20 questions in the 3 sections and times of the JLPT N4 (25/55/35 min), listening reported separately. Its 5
 clips were made with the same TTS voice (Kore); the last one used `gemini-3.8-flash-tts` because the daily quota of the
 usual TTS model ran out.
+
+## Groq review of M5 lessons 6–11 (compact export, `gpt-oss-120b`, 2026-12-05)
+
+7 issues, adjudicated by Claude:
+* Accepted: park rule "não arranque as flores" → "não colha as flores".
+* Rejected (misread kana or out of scope): 熱があるのではやく… (it is ので + はやく), ここではしらないで (ここで + はしらないで),
+  ははははなを… (deliberate all-kana reading exercise), 雨（だ）ので → な (the blank replaces だ, so な is right),
+  撮る "too hard for N5" (M5 is N4), 食べ過ぎました alternative (the item is multiple choice).

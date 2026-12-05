@@ -14,3 +14,13 @@ and the N2 mock. The N2 mock follows the official structure confirmed on the JEE
   as に基づいた; one Portuguese line made natural ("Animada para a viagem…?").
 * Claude: Prova 7.1 #1 had a second possible option (留学に際して); replaced.
 * Groq: not reviewed yet.
+
+## Batch 2: lessons 6–11 and Prova 7.2 (2026-12-05)
+
+* を問わず/抜きで/に限って, ものなら/ないことには/としたら/にせよ, にすぎない/にほかならない, ものだ × ことだ,
+  につれて/に伴って/つつある, くせに/げ/まい. 17 new words (all in JMdict); +11 kanji (track: 1099).
+* Gemini (`gemini-3.5-flash`): 1 issue, rejected (an artefact of the compact export: the option "にせよ / にせよ" is one
+  option, not two).
+* Claude: two items had としたら as a second grammatical option (lesson 7 #1, Prova 7.2 #3); distractors replaced. Removed
+  a garbled Portuguese phrase in the lesson 7 text.
+* Groq: not reviewed yet.

@@ -2437,5 +2437,318 @@
       "38e515d9-ee14-557c-8a43-0f37a1343fb0",
       "27295753-6be3-5165-9aa1-adc01dabe8d3"
     ]
+  },
+  {
+    "id": "4195f600-c2f0-5877-abeb-9b6fcfbdf3ca",
+    "canonical_key": "lesson-m7-06",
+    "title": "を問わず, 抜きで, に限って",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "a1ee89ae-ce09-5037-9522-f92adc4eaf74"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M7",
+    "sequence": 6,
+    "learning_objectives_pt": [
+      "Dizer \"independentemente de\", \"sem\" e \"justo quando\"."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "f28b4f59-4f03-5a95-8ee2-0229cd132ab8",
+      "521c024e-0581-58ae-906a-9d27398059e4",
+      "e75f57ec-e53f-5772-9765-67743c7caf27",
+      "6a80fcbe-2f68-5206-a581-aaa268207625",
+      "627e54da-044c-5f69-97f3-ee3c820ede6f",
+      "d7bb0e87-ceeb-5067-ab13-86e7c73f9833"
+    ],
+    "exercise_ids": [
+      "2a9ec0d9-2810-56d5-8b84-b141a5db4da1",
+      "a1efda78-8d73-5ef6-9bf6-997c696b0fb5",
+      "8f6a8fe1-b8b7-5eaa-9264-6894f373dee9",
+      "086339ad-65dd-57c1-9139-e8ded133aed8",
+      "8414ca86-b207-5b63-be86-aac5e070cae7",
+      "95436692-0d19-552f-b38b-66ae6b35c261",
+      "52a80f87-6b51-5dca-8017-c16638f0dd0e",
+      "7ec726d3-99b6-5b68-a614-743dc3e6b8a0"
+    ]
+  },
+  {
+    "id": "a9dd1c2d-af43-5fe6-862e-1a8cca7aec6b",
+    "canonical_key": "lesson-m7-07",
+    "title": "ものなら, ないことには, としたら, にせよ",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "4195f600-c2f0-5877-abeb-9b6fcfbdf3ca"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M7",
+    "sequence": 7,
+    "learning_objectives_pt": [
+      "Falar de desejos difíceis, condições indispensáveis e suposições."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "c65e51d6-35f5-57c8-8ce0-db0f41811fc4",
+      "753caaa0-ba68-58bb-99ca-266794ac3702",
+      "2499e616-71e9-59a7-b7eb-c4876a5c1b37",
+      "a4422f99-b5d7-5896-8247-656775e547a5",
+      "5690629a-bc5c-5eb4-a2b0-a32acd625436"
+    ],
+    "exercise_ids": [
+      "9435cc7c-dc28-5f41-a8ae-17320d66cdd4",
+      "c50bd9e9-be59-57ad-8c77-7ea6ec1d7703",
+      "c1721c38-779e-5a54-97f8-a7c2cbe4c911",
+      "77c97bc6-28df-574e-a10a-71f27791e594",
+      "85972840-7898-566a-bcda-a81f4b93eb09",
+      "b1cfaa5b-9678-57a4-a5d6-6c503998ae77",
+      "261c6654-00d9-5500-923c-53aac6821fd8",
+      "0e8d760a-8681-5d89-932e-735ebe987d8b"
+    ]
+  },
+  {
+    "id": "73356e67-5039-5e4e-924e-0b61c84b3c4e",
+    "canonical_key": "lesson-m7-08",
+    "title": "にすぎない, にほかならない",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "a9dd1c2d-af43-5fe6-862e-1a8cca7aec6b"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M7",
+    "sequence": 8,
+    "learning_objectives_pt": [
+      "Diminuir (にすぎない) e enfatizar (にほかならない)."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "323cb93d-eca7-5c16-ad1d-9d92abe93b2e",
+      "8c20e36b-e9d7-5927-81f8-3b599a763fd7",
+      "e24ac660-749c-5bb7-9685-ffe7fb4f001d",
+      "0063185e-642a-548e-ad7a-f33b109ec701",
+      "f913f6bf-da1f-5630-bb8e-322e60239369"
+    ],
+    "exercise_ids": [
+      "f259fc2c-e673-5098-a543-5c0ee167c2ad",
+      "ca5c3ad4-1368-5f8c-b34e-60ca0dc39953",
+      "9ccb2f88-c14b-5966-a826-dc500a402992",
+      "c5542b27-66a3-5d88-810f-15348ade46f2",
+      "74bb9000-eaa4-5517-ba8d-189fa66777d2",
+      "d418e24b-6b31-5019-8e3e-0ae900398097",
+      "825793d0-4cb8-52d5-91a0-f1110d12717d"
+    ]
+  },
+  {
+    "id": "fc4a0248-db61-5b07-8651-c9b53b156d4e",
+    "canonical_key": "lesson-m7-09",
+    "title": "ものだ × ことだ",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "73356e67-5039-5e4e-924e-0b61c84b3c4e"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M7",
+    "sequence": 9,
+    "learning_objectives_pt": [
+      "Dizer regras gerais, lembrar hábitos do passado e dar conselhos."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "3ef47a73-ffed-5783-bc5f-95e707a69faf",
+      "338fff2a-9949-531a-8155-ec468ece81db",
+      "5cc691df-b9e0-59e7-abf7-366746b56fd8",
+      "84f09f5d-235c-5ccd-9256-5f11b9fe02aa",
+      "cf8b268d-5184-5c99-8d4c-33f95c364f4c"
+    ],
+    "exercise_ids": [
+      "65f6084f-12ed-5c14-afe4-e459632f532d",
+      "eec70a8d-796d-5113-bd3c-204e080a5c84",
+      "98baaaf3-b113-5c84-a7ae-0d5b5be78d5d",
+      "63776837-876a-5da2-95c4-742b99fcc6fb",
+      "e6a67f6d-bddd-53e6-9276-da0ba4b04ff8",
+      "b1e275cf-d855-58f7-ae77-5a63de079912",
+      "079bec45-6afa-5a50-889d-c68acb3c7600",
+      "e8b99c67-6b5b-5570-80e9-a6eab73b9541"
+    ]
+  },
+  {
+    "id": "d323ff79-7b4b-56d3-8ec7-c2c404599147",
+    "canonical_key": "lesson-m7-10",
+    "title": "につれて, に伴って, つつある",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "fc4a0248-db61-5b07-8651-c9b53b156d4e"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M7",
+    "sequence": 10,
+    "learning_objectives_pt": [
+      "Descrever mudanças graduais e o que muda junto."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "1e804835-1d12-5ee7-a7f4-e594a5c2227d",
+      "d668d900-e7ff-58b1-bf41-7e9dbacca195",
+      "44eaf200-9a32-5fa6-b72d-e1670a1c4769",
+      "57ea2ee0-7837-5979-a696-d24c25b0323c",
+      "01449699-3025-501f-b075-19cac22aae68",
+      "aa8c510b-6222-5a40-aaa6-cd7108ae1933"
+    ],
+    "exercise_ids": [
+      "dc6ca559-d0d5-57a3-8827-6e584f166afb",
+      "97cb3b5b-2521-5a29-8111-871f8c000c5a",
+      "9d42c9fd-a8e7-508b-9d50-82290ee92aca",
+      "8b256ee1-6329-5268-a3c8-06907369ef6f",
+      "273df6d3-2a50-5a70-aacf-000c5b432c99",
+      "8c92d7b7-7ff4-5130-b33a-e2409dad7d97",
+      "e40c603f-87fc-5da8-81ac-e0eb22c6fb03",
+      "333d6936-78d5-57f2-a674-4ced1072a0be"
+    ]
+  },
+  {
+    "id": "3ce46adf-ae32-5232-85c4-2f7e8707d091",
+    "canonical_key": "lesson-m7-11",
+    "title": "くせに, げ, まい",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "d323ff79-7b4b-56d3-8ec7-c2c404599147"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M7",
+    "sequence": 11,
+    "learning_objectives_pt": [
+      "Criticar (くせに), descrever aparência (げ) e tomar decisões firmes (まい)."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "ae3409ce-1d21-5d5e-a8d8-e982f0f080f1",
+      "7447b3c1-3ff1-5345-84d6-22e8ee730eed",
+      "aa345692-9515-52a5-b772-1c76689f3d33",
+      "8efe7c3f-dbba-5587-8a1d-508ed519a118",
+      "694bf4ae-0f0e-5095-ba94-210907f5c590"
+    ],
+    "exercise_ids": [
+      "1c74e9f2-665b-5826-8281-11c44a5443cd",
+      "f7f3e3a7-6b15-582c-bd1f-01c267c1f8c8",
+      "79cd158b-59a6-5473-9221-ebea7b2ec383",
+      "166b3d57-53ef-579c-b98f-f71c6aa2f770",
+      "d31229ad-d324-5ccb-bfb2-a2a3dd4e290d",
+      "46858c39-6ed5-5995-966b-f4ec3a23b03d",
+      "d44cc7b3-dd08-5122-9f4e-571f624e3468",
+      "6565153f-e325-54fd-8448-3576f82adfaa"
+    ]
   }
 ]

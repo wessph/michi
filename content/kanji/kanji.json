@@ -3062,7 +3062,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "824784e5-d4d2-57c3-9ff7-7c59350fbd58",
+        "vocabulary_id": "57ea2ee0-7837-5979-a696-d24c25b0323c",
         "written_form": "人口",
         "reading_kana": "じんこう",
         "meaning_pt": "população",
@@ -22808,7 +22808,7 @@
         "reading_type": "KUN"
       },
       {
-        "vocabulary_id": "7aad93f9-2094-5cac-923a-d54b5dab8497",
+        "vocabulary_id": "aa8c510b-6222-5a40-aaa6-cd7108ae1933",
         "written_form": "変化",
         "reading_kana": "へんか",
         "meaning_pt": "mudança",
@@ -24728,7 +24728,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "ebadfee6-b3bf-5d14-a058-ca658c9b0fe9",
+        "vocabulary_id": "5690629a-bc5c-5eb4-a2b0-a32acd625436",
         "written_form": "結局",
         "reading_kana": "けっきょく",
         "meaning_pt": "no fim das contas",
@@ -40797,7 +40797,7 @@
     "stroke_count": 6,
     "word_examples": [
       {
-        "vocabulary_id": "8cb4e197-3d1b-5192-9e0c-1b4cec1c8560",
+        "vocabulary_id": "e24ac660-749c-5bb7-9685-ffe7fb4f001d",
         "written_form": "原因",
         "reading_kana": "げんいん",
         "meaning_pt": "causa, origem",
@@ -47979,7 +47979,7 @@
     "stroke_count": 17,
     "word_examples": [
       {
-        "vocabulary_id": "99a81c14-b92e-5536-a788-18ab2175b865",
+        "vocabulary_id": "e75f57ec-e53f-5772-9765-67743c7caf27",
         "written_form": "年齢",
         "reading_kana": "ねんれい",
         "meaning_pt": "idade",
@@ -50074,7 +50074,7 @@
     "stroke_count": 12,
     "word_examples": [
       {
-        "vocabulary_id": "8284ff2b-3175-556c-942f-b4ff67cefafd",
+        "vocabulary_id": "627e54da-044c-5f69-97f3-ee3c820ede6f",
         "written_form": "募集",
         "reading_kana": "ぼしゅう",
         "meaning_pt": "recrutamento, seleção",
@@ -52869,7 +52869,7 @@
     "stroke_count": 5,
     "word_examples": [
       {
-        "vocabulary_id": "45300c16-62fb-5563-9b3c-3576ed66770b",
+        "vocabulary_id": "f913f6bf-da1f-5630-bb8e-322e60239369",
         "written_form": "成功",
         "reading_kana": "せいこう",
         "meaning_pt": "sucesso",
@@ -60976,6 +60976,70 @@
     ]
   },
   {
+    "id": "cec33235-83ce-5bdf-95d2-160ac997c38e",
+    "canonical_key": "kanji-u60b2",
+    "title": "悲 (triste)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "悲",
+    "meanings_pt": [
+      "triste",
+      "lamentar",
+      "tristeza"
+    ],
+    "on_readings": [
+      "ヒ"
+    ],
+    "kun_readings": [
+      "かな.しい",
+      "かな.しむ"
+    ],
+    "stroke_count": 12,
+    "word_examples": [
+      {
+        "vocabulary_id": "6c3eb518-231e-512c-8027-1cc82c9fba98",
+        "written_form": "悲しい",
+        "reading_kana": "かなしい",
+        "meaning_pt": "triste",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "f765fb2d-3621-5539-a568-30c43f7a401f",
+        "written_form": "悲劇",
+        "reading_kana": "ひげき",
+        "meaning_pt": "tragédia",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "3ea65f3f-caec-55c6-9396-3bd9b43364e3",
+        "written_form": "悲しみ",
+        "reading_kana": "かなしみ",
+        "meaning_pt": "tristeza",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
     "id": "9bb6feff-54f1-5834-9bfe-74346f166b21",
     "canonical_key": "kanji-u6674",
     "title": "晴 (ensolarado)",
@@ -61456,6 +61520,69 @@
         "written_form": "盗難",
         "reading_kana": "とうなん",
         "meaning_pt": "roubo, furto",
+        "reading_type": "ON"
+      }
+    ]
+  },
+  {
+    "id": "39d12f02-387e-5f8a-a840-8ccaa7faca31",
+    "canonical_key": "kanji-u6b53",
+    "title": "歓 (alegria)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "歓",
+    "meanings_pt": [
+      "alegria",
+      "boas-vindas",
+      "prazer"
+    ],
+    "on_readings": [
+      "カン"
+    ],
+    "kun_readings": [
+      "よろこ.ぶ"
+    ],
+    "stroke_count": 15,
+    "word_examples": [
+      {
+        "vocabulary_id": "e7e831ff-c343-5513-b192-cbaa3378027c",
+        "written_form": "歓迎",
+        "reading_kana": "かんげい",
+        "meaning_pt": "boas-vindas",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "20d5a5e2-ddfe-56f1-8823-f282f0743a02",
+        "written_form": "歓喜",
+        "reading_kana": "かんき",
+        "meaning_pt": "grande alegria",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "ee4a75ce-e569-52ae-a2c9-a24b0e0cebf1",
+        "written_form": "歓声",
+        "reading_kana": "かんせい",
+        "meaning_pt": "grito de alegria",
         "reading_type": "ON"
       }
     ]
@@ -62139,6 +62266,70 @@
     ]
   },
   {
+    "id": "bab93d3c-15c2-5c1f-88f5-822a7e37191c",
+    "canonical_key": "kanji-u8aa4",
+    "title": "誤 (erro)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "誤",
+    "meanings_pt": [
+      "erro",
+      "errar",
+      "engano"
+    ],
+    "on_readings": [
+      "ゴ"
+    ],
+    "kun_readings": [
+      "あやま.る",
+      "-あやま.る"
+    ],
+    "stroke_count": 14,
+    "word_examples": [
+      {
+        "vocabulary_id": "0063185e-642a-548e-ad7a-f33b109ec701",
+        "written_form": "誤解",
+        "reading_kana": "ごかい",
+        "meaning_pt": "mal-entendido",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "eb5d7506-26bd-54df-9101-f564ab4dc663",
+        "written_form": "誤る",
+        "reading_kana": "あやまる",
+        "meaning_pt": "cometer erro, errar",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "5a6dfcca-4ffa-5e85-b8f8-efa61e1bbfaf",
+        "written_form": "誤字",
+        "reading_kana": "ごじ",
+        "meaning_pt": "erro de digitação",
+        "reading_type": "ON"
+      }
+    ]
+  },
+  {
     "id": "10e904bc-6e3f-5623-bcc6-2b99c5b55a31",
     "canonical_key": "kanji-u820e",
     "title": "舎 (edifício)",
@@ -62514,6 +62705,62 @@
     ]
   },
   {
+    "id": "0cb1dbb1-a1af-519f-8a26-4b237a9c13e2",
+    "canonical_key": "kanji-u6614",
+    "title": "昔 (passado)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "昔",
+    "meanings_pt": [
+      "passado",
+      "tempos antigos"
+    ],
+    "on_readings": [
+      "セキ",
+      "シャク"
+    ],
+    "kun_readings": [
+      "むかし"
+    ],
+    "stroke_count": 8,
+    "word_examples": [
+      {
+        "vocabulary_id": "5cc691df-b9e0-59e7-abf7-366746b56fd8",
+        "written_form": "昔",
+        "reading_kana": "むかし",
+        "meaning_pt": "passado, antigamente",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "af27951e-e5cb-5846-8609-5202dba1bba7",
+        "written_form": "昔話",
+        "reading_kana": "むかしばなし",
+        "meaning_pt": "conto antigo",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
     "id": "4341f510-8cdc-5452-ac0c-fc09420ddd6a",
     "canonical_key": "kanji-u5acc",
     "title": "嫌 (detestar)",
@@ -62807,6 +63054,67 @@
         "written_form": "出荷",
         "reading_kana": "しゅっか",
         "meaning_pt": "envio de mercadorias",
+        "reading_type": "ON"
+      }
+    ]
+  },
+  {
+    "id": "b036e06f-21bc-5342-ba19-6714e5075576",
+    "canonical_key": "kanji-u53e5",
+    "title": "句 (frase)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "句",
+    "meanings_pt": [
+      "frase",
+      "verso",
+      "oração"
+    ],
+    "on_readings": [
+      "ク"
+    ],
+    "kun_readings": [],
+    "stroke_count": 5,
+    "word_examples": [
+      {
+        "vocabulary_id": "6c599d49-1a4e-5c58-9d6d-ab5d5b746d22",
+        "written_form": "文句",
+        "reading_kana": "もんく",
+        "meaning_pt": "reclamação",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "bcade17d-b149-513b-b648-80a1c87a24b2",
+        "written_form": "慣用句",
+        "reading_kana": "かんようく",
+        "meaning_pt": "expressão idiomática",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "93b3d46e-25d1-50ae-bf0b-d7cf39c2f64a",
+        "written_form": "句",
+        "reading_kana": "く",
+        "meaning_pt": "frase, verso",
         "reading_type": "ON"
       }
     ]
@@ -63116,6 +63424,59 @@
     ]
   },
   {
+    "id": "06fb68f9-5ee4-5461-b539-a4267b0b33f4",
+    "canonical_key": "kanji-u61b6",
+    "title": "憶 (memória)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "憶",
+    "meanings_pt": [
+      "memória",
+      "lembrança"
+    ],
+    "on_readings": [
+      "オク"
+    ],
+    "kun_readings": [],
+    "stroke_count": 16,
+    "word_examples": [
+      {
+        "vocabulary_id": "e6167622-e3dd-5918-831b-17b0e3bf63af",
+        "written_form": "記憶",
+        "reading_kana": "きおく",
+        "meaning_pt": "memória",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "80a8a428-f60c-562f-9488-40b9513eb3ca",
+        "written_form": "憶測",
+        "reading_kana": "おくそく",
+        "meaning_pt": "especulação",
+        "reading_type": "ON"
+      }
+    ]
+  },
+  {
     "id": "229dabd4-ca18-56b3-a8fa-db6e9fb1ae82",
     "canonical_key": "kanji-u7bb1",
     "title": "箱 (caixa)",
@@ -63280,7 +63641,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "e37330de-644b-557c-a43b-98bf4ae32836",
+        "vocabulary_id": "aa345692-9515-52a5-b772-1c76689f3d33",
         "written_form": "自慢",
         "reading_kana": "じまん",
         "meaning_pt": "orgulho, gabar-se",
@@ -63529,6 +63890,126 @@
         "reading_kana": "しいく",
         "meaning_pt": "criação de animais",
         "reading_type": "ON"
+      }
+    ]
+  },
+  {
+    "id": "e5aa8813-142e-5d77-bb32-5e5e6c644d23",
+    "canonical_key": "kanji-u6f2b",
+    "title": "漫 (quadrinhos)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "漫",
+    "meanings_pt": [
+      "quadrinhos",
+      "desatento",
+      "disperso"
+    ],
+    "on_readings": [
+      "マン"
+    ],
+    "kun_readings": [
+      "みだり.に",
+      "そぞ.ろ"
+    ],
+    "stroke_count": 14,
+    "word_examples": [
+      {
+        "vocabulary_id": "7a546534-190e-540f-b73c-af1d7f60ec5b",
+        "written_form": "漫画",
+        "reading_kana": "まんが",
+        "meaning_pt": "história em quadrinhos",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "af461cb3-df1f-5f49-87a3-aa1006d91a32",
+        "written_form": "散漫",
+        "reading_kana": "さんまん",
+        "meaning_pt": "disperso, desatento",
+        "reading_type": "ON"
+      }
+    ]
+  },
+  {
+    "id": "04789adb-3af1-5cdb-923e-382c26b9cf99",
+    "canonical_key": "kanji-u609f",
+    "title": "悟 (perceber)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "悟",
+    "meanings_pt": [
+      "perceber",
+      "compreender",
+      "iluminação"
+    ],
+    "on_readings": [
+      "ゴ"
+    ],
+    "kun_readings": [
+      "さと.る"
+    ],
+    "stroke_count": 10,
+    "word_examples": [
+      {
+        "vocabulary_id": "2499e616-71e9-59a7-b7eb-c4876a5c1b37",
+        "written_form": "覚悟",
+        "reading_kana": "かくご",
+        "meaning_pt": "preparação mental, resolução",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "e8c1bc5e-69a8-56df-99ee-5cec51cfd044",
+        "written_form": "悟る",
+        "reading_kana": "さとる",
+        "meaning_pt": "perceber, compreender",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "9322b660-bb75-5204-b1e4-427d238ff3fa",
+        "written_form": "悟り",
+        "reading_kana": "さとり",
+        "meaning_pt": "iluminação, compreensão",
+        "reading_type": "KUN"
       }
     ]
   },
@@ -64076,6 +64557,69 @@
     ]
   },
   {
+    "id": "2f343bb6-3045-55c9-bcb2-0629922f448d",
+    "canonical_key": "kanji-u5c65",
+    "title": "履 (calçar)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "履",
+    "meanings_pt": [
+      "calçar",
+      "calçado",
+      "cumprir"
+    ],
+    "on_readings": [
+      "リ"
+    ],
+    "kun_readings": [
+      "は.く"
+    ],
+    "stroke_count": 15,
+    "word_examples": [
+      {
+        "vocabulary_id": "ac867abe-5bac-5d1f-b1ab-6372668c22ef",
+        "written_form": "履く",
+        "reading_kana": "はく",
+        "meaning_pt": "calçar, vestir",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "5fc18c23-4fb6-5f68-97ee-114d2985787a",
+        "written_form": "履歴書",
+        "reading_kana": "りれきしょ",
+        "meaning_pt": "currículo",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "50d05ad7-4430-552c-a99c-08da26ee25eb",
+        "written_form": "履物",
+        "reading_kana": "はきもの",
+        "meaning_pt": "calçado",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
     "id": "61b90eb9-41e1-55c3-a468-f664d8fdfb8a",
     "canonical_key": "kanji-u5098",
     "title": "傘 (guarda-chuva)",
@@ -64127,6 +64671,52 @@
         "reading_kana": "ひがさ",
         "meaning_pt": "sombrinha",
         "reading_type": "SPECIAL"
+      }
+    ]
+  },
+  {
+    "id": "0ec7cf20-d1dc-520f-b3f6-e7a1f003c871",
+    "canonical_key": "kanji-u5197",
+    "title": "冗 (superfíluo)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "冗",
+    "meanings_pt": [
+      "superfíluo",
+      "inútil"
+    ],
+    "on_readings": [
+      "ジョウ"
+    ],
+    "kun_readings": [],
+    "stroke_count": 4,
+    "word_examples": [
+      {
+        "vocabulary_id": "d7bb0e87-ceeb-5067-ab13-86e7c73f9833",
+        "written_form": "冗談",
+        "reading_kana": "じょうだん",
+        "meaning_pt": "piada, brincadeira",
+        "reading_type": "ON"
       }
     ]
   },
@@ -64756,6 +65346,55 @@
         "written_form": "叱る",
         "reading_kana": "しかる",
         "meaning_pt": "repreender, dar bronca",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
+    "id": "005d5cad-1b3b-54a8-9f1d-82ecc8636fb9",
+    "canonical_key": "kanji-u5642",
+    "title": "噂 (boato)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "噂",
+    "meanings_pt": [
+      "boato",
+      "fofoca",
+      "rumor"
+    ],
+    "on_readings": [
+      "ソン"
+    ],
+    "kun_readings": [
+      "うわさ"
+    ],
+    "stroke_count": 15,
+    "word_examples": [
+      {
+        "vocabulary_id": "2ed4d3b6-66f3-584b-a07a-089f07f8b02d",
+        "written_form": "噂",
+        "reading_kana": "うわさ",
+        "meaning_pt": "boato, fofoca",
         "reading_type": "KUN"
       }
     ]

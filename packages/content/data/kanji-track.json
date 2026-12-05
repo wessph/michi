@@ -8773,7 +8773,8 @@
 "verb_class": null,
 "fakes": [
 "地離",
-"地裏"
+"地裏",
+"地履"
 ],
 "alt_readings": []
 },
@@ -8786,7 +8787,8 @@
 "verb_class": null,
 "fakes": [
 "心利",
-"心離"
+"心離",
+"心履"
 ],
 "alt_readings": []
 },
@@ -12363,7 +12365,8 @@
 "verb_class": null,
 "fakes": [
 "存長",
-"損長"
+"損長",
+"噂長"
 ],
 "alt_readings": []
 }
@@ -16999,7 +17002,7 @@
 "fakes": [
 "石字",
 "折字",
-"夕字"
+"昔字"
 ],
 "alt_readings": []
 }
@@ -17230,7 +17233,8 @@
 "pos": "NOUN",
 "verb_class": null,
 "fakes": [
-"本億"
+"本億",
+"本憶"
 ],
 "alt_readings": [],
 "sentence": {
@@ -17251,7 +17255,8 @@
 "pos": "NOUN",
 "verb_class": null,
 "fakes": [
-"億上"
+"億上",
+"憶上"
 ],
 "alt_readings": []
 },
@@ -17263,7 +17268,8 @@
 "pos": "NOUN",
 "verb_class": null,
 "fakes": [
-"小億"
+"小億",
+"小憶"
 ],
 "alt_readings": []
 }
@@ -18534,7 +18540,8 @@
 "verb_class": null,
 "fakes": [
 "石金",
-"折金"
+"折金",
+"昔金"
 ],
 "alt_readings": []
 },
@@ -41233,7 +41240,8 @@
 "verb_class": "GODAN",
 "fakes": [
 "理す",
-"利す"
+"利す",
+"履す"
 ],
 "alt_readings": []
 },
@@ -41246,7 +41254,8 @@
 "verb_class": null,
 "fakes": [
 "分理",
-"分裏"
+"分裏",
+"分履"
 ],
 "alt_readings": []
 }
@@ -42326,7 +42335,8 @@
 "verb_class": "ICHIDAN",
 "fakes": [
 "村じる",
-"尊じる"
+"尊じる",
+"噂じる"
 ],
 "alt_readings": []
 }
@@ -49426,7 +49436,8 @@
 "pos": "NOUN",
 "verb_class": null,
 "fakes": [
-"一屋"
+"一屋",
+"一憶"
 ],
 "alt_readings": []
 },
@@ -49438,7 +49449,8 @@
 "pos": "NOUN",
 "verb_class": null,
 "fakes": [
-"十屋"
+"十屋",
+"十憶"
 ],
 "alt_readings": []
 }
@@ -63341,7 +63353,7 @@
 "fakes": [
 "赤る",
 "石る",
-"説る"
+"昔る"
 ],
 "alt_readings": []
 },
@@ -65838,8 +65850,91 @@
 ]
 },
 {
-"c": "晴",
+"c": "悲",
 "index": 1024,
+"group": 21,
+"level": "N3",
+"jlpt_old": 2,
+"freq": 1014,
+"strokes": 12,
+"on": [
+"ヒ"
+],
+"kun": [
+"かな.しい",
+"かな.しむ"
+],
+"meanings_pt": [
+"triste",
+"lamentar",
+"tristeza"
+],
+"words": [
+{
+"written": "悲しい",
+"reading": "かなしい",
+"meaning_pt": "triste",
+"reading_type": "KUN",
+"pos": "I_ADJECTIVE",
+"verb_class": null,
+"fakes": [
+"費しい",
+"比しい",
+"被しい"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 169818,
+"tatoeba_por": 811548,
+"ja": "昨日悲しい出来事があった。",
+"reading": "きのうかなしいできごとがあった。",
+"pt": "Ontem ocorreu um triste incidente.",
+"jpn_author": "\\N",
+"por_author": "helmfer"
+}
+},
+{
+"written": "悲劇",
+"reading": "ひげき",
+"meaning_pt": "tragédia",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"費劇",
+"比劇",
+"被劇"
+],
+"alt_readings": []
+},
+{
+"written": "悲しみ",
+"reading": "かなしみ",
+"meaning_pt": "tristeza",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"費しみ",
+"比しみ",
+"被しみ"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 1123559,
+"tatoeba_por": 2509330,
+"ja": "彼女の悲しみは顔全体に表れていた。",
+"reading": "かのじょのかなしみはかおぜんたいにあらわれていた。",
+"pt": "A tristeza dela estava refletida em seu rosto.",
+"jpn_author": "bunbuku",
+"por_author": "toshymaeda"
+}
+}
+]
+},
+{
+"c": "晴",
+"index": 1025,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -65915,7 +66010,7 @@
 },
 {
 "c": "撮",
-"index": 1025,
+"index": 1026,
 "group": 21,
 "level": "N2",
 "jlpt_old": 1,
@@ -65965,7 +66060,7 @@
 },
 {
 "c": "誕",
-"index": 1026,
+"index": 1027,
 "group": 21,
 "level": "N2",
 "jlpt_old": 1,
@@ -66030,7 +66125,7 @@
 },
 {
 "c": "謝",
-"index": 1027,
+"index": 1028,
 "group": 21,
 "level": "N2",
 "jlpt_old": 1,
@@ -66111,7 +66206,7 @@
 },
 {
 "c": "到",
-"index": 1028,
+"index": 1029,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -66169,7 +66264,7 @@
 },
 {
 "c": "寝",
-"index": 1029,
+"index": 1030,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -66245,7 +66340,7 @@
 },
 {
 "c": "訳",
-"index": 1030,
+"index": 1031,
 "group": 21,
 "level": "N2",
 "jlpt_old": 1,
@@ -66334,7 +66429,7 @@
 },
 {
 "c": "盗",
-"index": 1031,
+"index": 1032,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -66406,8 +66501,81 @@
 ]
 },
 {
+"c": "歓",
+"index": 1033,
+"group": 21,
+"level": "N2",
+"jlpt_old": 1,
+"freq": 1065,
+"strokes": 15,
+"on": [
+"カン"
+],
+"kun": [
+"よろこ.ぶ"
+],
+"meanings_pt": [
+"alegria",
+"boas-vindas",
+"prazer"
+],
+"words": [
+{
+"written": "歓迎",
+"reading": "かんげい",
+"meaning_pt": "boas-vindas",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"間迎",
+"館迎",
+"寒迎"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 96810,
+"tatoeba_por": 882465,
+"ja": "彼らから心からの歓迎を受けた。",
+"reading": "かれらからこころからのかんげいをうけた。",
+"pt": "Recebemos suas sinceras boas-vindas.",
+"jpn_author": "\\N",
+"por_author": "alexmarcelo"
+}
+},
+{
+"written": "歓喜",
+"reading": "かんき",
+"meaning_pt": "grande alegria",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"間喜",
+"館喜",
+"寒喜"
+],
+"alt_readings": []
+},
+{
+"written": "歓声",
+"reading": "かんせい",
+"meaning_pt": "grito de alegria",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"間声",
+"館声",
+"寒声"
+],
+"alt_readings": []
+}
+]
+},
+{
 "c": "片",
-"index": 1032,
+"index": 1034,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -66472,7 +66640,7 @@
 },
 {
 "c": "敬",
-"index": 1033,
+"index": 1035,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -66536,7 +66704,7 @@
 },
 {
 "c": "免",
-"index": 1034,
+"index": 1036,
 "group": 21,
 "level": "N2",
 "jlpt_old": 1,
@@ -66604,7 +66772,7 @@
 },
 {
 "c": "泉",
-"index": 1035,
+"index": 1037,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -66663,7 +66831,7 @@
 },
 {
 "c": "貯",
-"index": 1036,
+"index": 1038,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -66711,7 +66879,7 @@
 },
 {
 "c": "滞",
-"index": 1037,
+"index": 1039,
 "group": 21,
 "level": "N2",
 "jlpt_old": 1,
@@ -66776,7 +66944,7 @@
 },
 {
 "c": "祭",
-"index": 1038,
+"index": 1040,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -66851,7 +67019,7 @@
 },
 {
 "c": "忘",
-"index": 1039,
+"index": 1041,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -66931,7 +67099,7 @@
 },
 {
 "c": "雪",
-"index": 1040,
+"index": 1042,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -67002,7 +67170,7 @@
 },
 {
 "c": "宝",
-"index": 1041,
+"index": 1043,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -67065,7 +67233,7 @@
 },
 {
 "c": "娘",
-"index": 1042,
+"index": 1044,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -67122,8 +67290,73 @@
 ]
 },
 {
+"c": "誤",
+"index": 1045,
+"group": 21,
+"level": "N3",
+"jlpt_old": 2,
+"freq": 1150,
+"strokes": 14,
+"on": [
+"ゴ"
+],
+"kun": [
+"あやま.る",
+"-あやま.る"
+],
+"meanings_pt": [
+"erro",
+"errar",
+"engano"
+],
+"words": [
+{
+"written": "誤解",
+"reading": "ごかい",
+"meaning_pt": "mal-entendido",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"後解",
+"五解",
+"午解"
+],
+"alt_readings": []
+},
+{
+"written": "誤る",
+"reading": "あやまる",
+"meaning_pt": "cometer erro, errar",
+"reading_type": "KUN",
+"pos": "VERB",
+"verb_class": "GODAN",
+"fakes": [
+"後る",
+"五る",
+"午る"
+],
+"alt_readings": []
+},
+{
+"written": "誤字",
+"reading": "ごじ",
+"meaning_pt": "erro de digitação",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"後字",
+"五字",
+"午字"
+],
+"alt_readings": []
+}
+]
+},
+{
 "c": "舎",
-"index": 1043,
+"index": 1046,
 "group": 21,
 "level": "N2",
 "jlpt_old": 1,
@@ -67196,7 +67429,7 @@
 },
 {
 "c": "慣",
-"index": 1044,
+"index": 1047,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -67255,7 +67488,7 @@
 },
 {
 "c": "尊",
-"index": 1045,
+"index": 1048,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -67324,7 +67557,7 @@
 },
 {
 "c": "祝",
-"index": 1046,
+"index": 1049,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -67397,8 +67630,8 @@
 },
 {
 "c": "礼",
-"index": 1047,
-"group": 21,
+"index": 1050,
+"group": 22,
 "level": "N3",
 "jlpt_old": 2,
 "freq": 1185,
@@ -67469,8 +67702,8 @@
 },
 {
 "c": "窓",
-"index": 1048,
-"group": 21,
+"index": 1051,
+"group": 22,
 "level": "N3",
 "jlpt_old": 2,
 "freq": 1186,
@@ -67503,13 +67736,13 @@
 ],
 "alt_readings": [],
 "sentence": {
-"tatoeba_jpn": 9475744,
-"tatoeba_por": 9475726,
-"ja": "なんで窓を開けたの？",
-"reading": "なんでまどをあけたの？",
-"pt": "Por que você abriu as janelas?",
-"jpn_author": "small_snow",
-"por_author": "bill"
+"tatoeba_jpn": 2132726,
+"tatoeba_por": 8271959,
+"ja": "誰がその窓を壊したのですか。",
+"reading": "だれがそのまどをこわしたのですか。",
+"pt": "Quem quebrou essa janela?",
+"jpn_author": "Blanka_Meduzo",
+"por_author": "JGEN"
 }
 },
 {
@@ -67543,9 +67776,67 @@
 ]
 },
 {
+"c": "昔",
+"index": 1052,
+"group": 22,
+"level": "N3",
+"jlpt_old": 2,
+"freq": 1197,
+"strokes": 8,
+"on": [
+"セキ",
+"シャク"
+],
+"kun": [
+"むかし"
+],
+"meanings_pt": [
+"passado",
+"tempos antigos"
+],
+"words": [
+{
+"written": "昔",
+"reading": "むかし",
+"meaning_pt": "passado, antigamente",
+"reading_type": "KUN",
+"pos": "ADVERB",
+"verb_class": null,
+"fakes": [
+"借",
+"績"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 103133,
+"tatoeba_por": 813066,
+"ja": "彼は昔、やさしい人だった。",
+"reading": "かれはむかし、やさしいひとだった。",
+"pt": "Antigamente ele era um cara gentil.",
+"jpn_author": "\\N",
+"por_author": "helmfer"
+}
+},
+{
+"written": "昔話",
+"reading": "むかしばなし",
+"meaning_pt": "conto antigo",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"赤話",
+"借話",
+"石話"
+],
+"alt_readings": []
+}
+]
+},
+{
 "c": "嫌",
-"index": 1049,
-"group": 21,
+"index": 1053,
+"group": 22,
 "level": "N2",
 "jlpt_old": 1,
 "freq": 1207,
@@ -67628,7 +67919,7 @@
 },
 {
 "c": "怒",
-"index": 1050,
+"index": 1054,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -67702,7 +67993,7 @@
 },
 {
 "c": "泳",
-"index": 1051,
+"index": 1055,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -67768,7 +68059,7 @@
 },
 {
 "c": "祖",
-"index": 1052,
+"index": 1056,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -67847,7 +68138,7 @@
 },
 {
 "c": "荷",
-"index": 1053,
+"index": 1057,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -67904,8 +68195,87 @@
 ]
 },
 {
+"c": "句",
+"index": 1058,
+"group": 22,
+"level": "N2",
+"jlpt_old": 1,
+"freq": 1244,
+"strokes": 5,
+"on": [
+"ク"
+],
+"kun": [],
+"meanings_pt": [
+"frase",
+"verso",
+"oração"
+],
+"words": [
+{
+"written": "文句",
+"reading": "もんく",
+"meaning_pt": "reclamação",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"文九",
+"文口",
+"文区"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 8956095,
+"tatoeba_por": 11033458,
+"ja": "文句言うなら自分でやれよ。",
+"reading": "もんくいうならじぶんでやれよ。",
+"pt": "Se vai ficar reclamando, faça você mesmo.",
+"jpn_author": "tommy_san",
+"por_author": "eclair"
+}
+},
+{
+"written": "慣用句",
+"reading": "かんようく",
+"meaning_pt": "expressão idiomática",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"慣用九",
+"慣用口",
+"慣用区"
+],
+"alt_readings": []
+},
+{
+"written": "句",
+"reading": "く",
+"meaning_pt": "frase, verso",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"究",
+"久"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 9795510,
+"tatoeba_por": 5025983,
+"ja": "おい。文句言うのはやめろよ。",
+"reading": "おい。もんくいうのはやめろよ。",
+"pt": "Ei, pare de reclamar.",
+"jpn_author": "small_snow",
+"por_author": "bill"
+}
+}
+]
+},
+{
 "c": "甘",
-"index": 1054,
+"index": 1059,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -67980,7 +68350,7 @@
 },
 {
 "c": "雲",
-"index": 1055,
+"index": 1060,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68033,7 +68403,7 @@
 },
 {
 "c": "疲",
-"index": 1056,
+"index": 1061,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68108,7 +68478,7 @@
 },
 {
 "c": "皆",
-"index": 1057,
+"index": 1062,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68176,7 +68546,7 @@
 },
 {
 "c": "眠",
-"index": 1058,
+"index": 1063,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68243,8 +68613,62 @@
 ]
 },
 {
+"c": "憶",
+"index": 1064,
+"group": 22,
+"level": "N2",
+"jlpt_old": 1,
+"freq": 1324,
+"strokes": 16,
+"on": [
+"オク"
+],
+"kun": [],
+"meanings_pt": [
+"memória",
+"lembrança"
+],
+"words": [
+{
+"written": "記憶",
+"reading": "きおく",
+"meaning_pt": "memória",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"記屋",
+"記億"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 108550,
+"tatoeba_por": 341166,
+"ja": "彼は記憶を失った。",
+"reading": "かれはきおくをうしなった。",
+"pt": "Ele perdeu sua memória.",
+"jpn_author": "bunbuku",
+"por_author": "tinacalysto"
+}
+},
+{
+"written": "憶測",
+"reading": "おくそく",
+"meaning_pt": "especulação",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"屋測",
+"億測"
+],
+"alt_readings": []
+}
+]
+},
+{
 "c": "箱",
-"index": 1059,
+"index": 1065,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68315,7 +68739,7 @@
 },
 {
 "c": "輩",
-"index": 1060,
+"index": 1066,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68376,7 +68800,7 @@
 },
 {
 "c": "慢",
-"index": 1061,
+"index": 1067,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68401,7 +68825,8 @@
 "verb_class": null,
 "fakes": [
 "我万",
-"我満"
+"我満",
+"我漫"
 ],
 "alt_readings": [],
 "sentence": {
@@ -68423,7 +68848,8 @@
 "verb_class": null,
 "fakes": [
 "自万",
-"自満"
+"自満",
+"自漫"
 ],
 "alt_readings": []
 },
@@ -68436,7 +68862,8 @@
 "verb_class": null,
 "fakes": [
 "万性",
-"満性"
+"満性",
+"漫性"
 ],
 "alt_readings": []
 }
@@ -68444,7 +68871,7 @@
 },
 {
 "c": "丈",
-"index": 1062,
+"index": 1068,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68535,7 +68962,7 @@
 },
 {
 "c": "泣",
-"index": 1063,
+"index": 1069,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68593,7 +69020,7 @@
 },
 {
 "c": "暇",
-"index": 1064,
+"index": 1070,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68657,7 +69084,7 @@
 },
 {
 "c": "飼",
-"index": 1065,
+"index": 1071,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68719,8 +69146,141 @@
 ]
 },
 {
+"c": "漫",
+"index": 1072,
+"group": 22,
+"level": "N2",
+"jlpt_old": 1,
+"freq": 1408,
+"strokes": 14,
+"on": [
+"マン"
+],
+"kun": [
+"みだり.に",
+"そぞ.ろ"
+],
+"meanings_pt": [
+"quadrinhos",
+"desatento",
+"disperso"
+],
+"words": [
+{
+"written": "漫画",
+"reading": "まんが",
+"meaning_pt": "história em quadrinhos",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"万画",
+"満画",
+"慢画"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 2461810,
+"tatoeba_por": 2461811,
+"ja": "この漫画は知っていますか？",
+"reading": "このまんがはしっていますか？",
+"pt": "Você conhece este gibi?",
+"jpn_author": "flavio78",
+"por_author": "flavio78"
+}
+},
+{
+"written": "散漫",
+"reading": "さんまん",
+"meaning_pt": "disperso, desatento",
+"reading_type": "ON",
+"pos": "NA_ADJECTIVE",
+"verb_class": null,
+"fakes": [
+"散万",
+"散満",
+"散慢"
+],
+"alt_readings": []
+}
+]
+},
+{
+"c": "悟",
+"index": 1073,
+"group": 22,
+"level": "N2",
+"jlpt_old": 1,
+"freq": 1411,
+"strokes": 10,
+"on": [
+"ゴ"
+],
+"kun": [
+"さと.る"
+],
+"meanings_pt": [
+"perceber",
+"compreender",
+"iluminação"
+],
+"words": [
+{
+"written": "覚悟",
+"reading": "かくご",
+"meaning_pt": "preparação mental, resolução",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"覚後",
+"覚五",
+"覚午"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 1509056,
+"tatoeba_por": 794465,
+"ja": "私は最悪の事態を覚悟している。",
+"reading": "わたしはさいあくのじたいをかくごしている。",
+"pt": "Estou preparado para o pior.",
+"jpn_author": "CHNO",
+"por_author": "helmfer"
+}
+},
+{
+"written": "悟る",
+"reading": "さとる",
+"meaning_pt": "perceber, compreender",
+"reading_type": "KUN",
+"pos": "VERB",
+"verb_class": "GODAN",
+"fakes": [
+"後る",
+"五る",
+"午る"
+],
+"alt_readings": []
+},
+{
+"written": "悟り",
+"reading": "さとり",
+"meaning_pt": "iluminação, compreensão",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"後り",
+"五り",
+"午り"
+],
+"alt_readings": []
+}
+]
+},
+{
 "c": "晩",
-"index": 1066,
+"index": 1074,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68790,7 +69350,7 @@
 },
 {
 "c": "拝",
-"index": 1067,
+"index": 1075,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68864,7 +69424,7 @@
 },
 {
 "c": "忙",
-"index": 1068,
+"index": 1076,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68926,7 +69486,7 @@
 },
 {
 "c": "覧",
-"index": 1069,
+"index": 1077,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68984,7 +69544,7 @@
 },
 {
 "c": "召",
-"index": 1070,
+"index": 1078,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -69033,7 +69593,7 @@
 },
 {
 "c": "謙",
-"index": 1071,
+"index": 1079,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69082,7 +69642,7 @@
 },
 {
 "c": "寂",
-"index": 1072,
+"index": 1080,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69137,7 +69697,7 @@
 },
 {
 "c": "辛",
-"index": 1073,
+"index": 1081,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -69213,7 +69773,7 @@
 },
 {
 "c": "邪",
-"index": 1074,
+"index": 1082,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69278,8 +69838,72 @@
 ]
 },
 {
+"c": "履",
+"index": 1083,
+"group": 22,
+"level": "N2",
+"jlpt_old": 1,
+"freq": 1619,
+"strokes": 15,
+"on": [
+"リ"
+],
+"kun": [
+"は.く"
+],
+"meanings_pt": [
+"calçar",
+"calçado",
+"cumprir"
+],
+"words": [
+{
+"written": "履く",
+"reading": "はく",
+"meaning_pt": "calçar, vestir",
+"reading_type": "KUN",
+"pos": "VERB",
+"verb_class": "GODAN",
+"fakes": [
+"理く",
+"離く",
+"裏く"
+],
+"alt_readings": []
+},
+{
+"written": "履歴書",
+"reading": "りれきしょ",
+"meaning_pt": "currículo",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"理歴書",
+"利歴書",
+"離歴書"
+],
+"alt_readings": []
+},
+{
+"written": "履物",
+"reading": "はきもの",
+"meaning_pt": "calçado",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"理物",
+"利物",
+"離物"
+],
+"alt_readings": []
+}
+]
+},
+{
 "c": "傘",
-"index": 1075,
+"index": 1084,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69332,8 +69956,50 @@
 ]
 },
 {
+"c": "冗",
+"index": 1085,
+"group": 22,
+"level": "N2",
+"jlpt_old": 1,
+"freq": 1782,
+"strokes": 4,
+"on": [
+"ジョウ"
+],
+"kun": [],
+"meanings_pt": [
+"superfíluo",
+"inútil"
+],
+"words": [
+{
+"written": "冗談",
+"reading": "じょうだん",
+"meaning_pt": "piada, brincadeira",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"上談",
+"場談",
+"乗談"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 4759,
+"tatoeba_por": 1473578,
+"ja": "冗談でしょ！？",
+"reading": "じょうだんでしょ！？",
+"pt": "Mentira, não é!?",
+"jpn_author": "bunbuku",
+"por_author": "rafael8243"
+}
+}
+]
+},
+{
 "c": "符",
-"index": 1076,
+"index": 1086,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -69404,7 +70070,7 @@
 },
 {
 "c": "皿",
-"index": 1077,
+"index": 1087,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -69465,7 +70131,7 @@
 },
 {
 "c": "坊",
-"index": 1078,
+"index": 1088,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -69536,7 +70202,7 @@
 },
 {
 "c": "曇",
-"index": 1079,
+"index": 1089,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -69587,7 +70253,7 @@
 },
 {
 "c": "誰",
-"index": 1080,
+"index": 1090,
 "group": 22,
 "level": "N2",
 "jlpt_old": null,
@@ -69676,7 +70342,7 @@
 },
 {
 "c": "渇",
-"index": 1081,
+"index": 1091,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69719,7 +70385,7 @@
 },
 {
 "c": "叔",
-"index": 1082,
+"index": 1092,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69784,7 +70450,7 @@
 },
 {
 "c": "鍵",
-"index": 1083,
+"index": 1093,
 "group": 22,
 "level": "N2",
 "jlpt_old": null,
@@ -69841,7 +70507,7 @@
 },
 {
 "c": "褒",
-"index": 1084,
+"index": 1094,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -69890,7 +70556,7 @@
 },
 {
 "c": "伺",
-"index": 1085,
+"index": 1095,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -69939,7 +70605,7 @@
 },
 {
 "c": "叱",
-"index": 1086,
+"index": 1096,
 "group": 22,
 "level": "N2",
 "jlpt_old": null,
@@ -69975,8 +70641,51 @@
 ]
 },
 {
+"c": "噂",
+"index": 1097,
+"group": 22,
+"level": "N2",
+"jlpt_old": null,
+"freq": 2298,
+"strokes": 15,
+"on": [
+"ソン"
+],
+"kun": [
+"うわさ"
+],
+"meanings_pt": [
+"boato",
+"fofoca",
+"rumor"
+],
+"words": [
+{
+"written": "噂",
+"reading": "うわさ",
+"meaning_pt": "boato, fofoca",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"存"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 227401,
+"tatoeba_por": 4131321,
+"ja": "お噂は伺っております。",
+"reading": "おうわさはうかがっております。",
+"pt": "Já ouvi falar muito de você.",
+"jpn_author": "small_snow",
+"por_author": "marcospcruz"
+}
+}
+]
+},
+{
 "c": "諦",
-"index": 1087,
+"index": 1098,
 "group": 22,
 "level": "N2",
 "jlpt_old": null,

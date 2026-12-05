@@ -693,7 +693,7 @@
     "content_type": "TEXT",
     "text_ja": "【止まれ】\n【ここに車を止めるな】\n【さわるな　あぶない】\n公園のルール：花を取らないでください。",
     "reading_kana": "【とまれ】\n【ここにくるまをとめるな】\n【さわるな　あぶない】\nこうえんのルール：はなをとらないでください。",
-    "translation_pt": "[Pare]\n[Não estacione aqui]\n[Não toque: perigo]\nRegra do parque: por favor, não arranque as flores.",
+    "translation_pt": "[Pare]\n[Não estacione aqui]\n[Não toque: perigo]\nRegra do parque: por favor, não colha as flores.",
     "character_count": 45,
     "difficulty_band": "NOTICE_250",
     "questions": [
@@ -3400,6 +3400,450 @@
         ],
         "correct_option_id": "q2-o1",
         "explanation_pt": "去年よりずっと読めるようになった。"
+      }
+    ]
+  },
+  {
+    "id": "f28b4f59-4f03-5a95-8ee2-0229cd132ab8",
+    "canonical_key": "text-m7-06-vaga",
+    "title": "Aviso: vaga de trabalho",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "【スタッフ募集】年齢・性別を問わず、日本語が話せる方を募集しています。経験は問いません。土日に働ける方、大歓迎。なお、面接は履歴書抜きで行います。",
+    "reading_kana": "【スタッフぼしゅう】ねんれい・せいべつをとわず、にほんごがはなせるかたをぼしゅうしています。けいけんはといません。どにちにはたらけるかた、だいかんげい。なお、めんせつはりれきしょぬきでおこないます。",
+    "translation_pt": "[Contratamos] Procuramos pessoas que falem japonês, independentemente de idade ou sexo. Não exigimos experiência. Quem puder trabalhar aos sábados e domingos é muito bem-vindo. A entrevista é feita sem currículo.",
+    "character_count": 73,
+    "difficulty_band": "NOTICE_250",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Qual é o único requisito?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "falar japonês"
+          },
+          {
+            "id": "q1-o2",
+            "text": "ter experiência"
+          },
+          {
+            "id": "q1-o3",
+            "text": "ser jovem"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "日本語が話せる方を募集しています。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que não é preciso levar à entrevista?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "currículo"
+          },
+          {
+            "id": "q2-o2",
+            "text": "documento"
+          },
+          {
+            "id": "q2-o3",
+            "text": "foto"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "面接は履歴書抜きで行います。"
+      }
+    ]
+  },
+  {
+    "id": "c65e51d6-35f5-57c8-8ce0-db0f41811fc4",
+    "canonical_key": "text-m7-07-sonho",
+    "title": "Leitura: o sonho",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "できるものなら、一年ぐらい日本に住んでみたい。でも、実際に住んでみないことには、本当に合うかどうかわからない。いずれにせよ、まずはお金をためるつもりだ。",
+    "reading_kana": "できるものなら、いちねんぐらいにほんにすんでみたい。でも、じっさいにすんでみないことには、ほんとうにあうかどうかわからない。いずれにせよ、まずはおかねをためるつもりだ。",
+    "translation_pt": "Se fosse possível, queria morar mais ou menos um ano no Japão. Mas, sem morar de verdade, não dá para saber se combina comigo. Seja como for, primeiro pretendo juntar dinheiro.",
+    "character_count": 76,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a pessoa gostaria de fazer?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "morar um ano no Japão"
+          },
+          {
+            "id": "q1-o2",
+            "text": "trabalhar no Japão para sempre"
+          },
+          {
+            "id": "q1-o3",
+            "text": "visitar o Japão uma semana"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "一年ぐらい日本に住んでみたい。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que ela vai fazer primeiro?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "juntar dinheiro"
+          },
+          {
+            "id": "q2-o2",
+            "text": "comprar a passagem"
+          },
+          {
+            "id": "q2-o3",
+            "text": "pedir demissão"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "まずはお金をためるつもりだ。"
+      }
+    ]
+  },
+  {
+    "id": "323cb93d-eca7-5c16-ad1d-9d92abe93b2e",
+    "canonical_key": "text-m7-08-boato",
+    "title": "Leitura: o boato",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "あの会社がつぶれるという話は、噂にすぎない。社長によると、売り上げは去年より増えているそうだ。この誤解の原因は、ネットの古い記事にほかならない。",
+    "reading_kana": "あのかいしゃがつぶれるというはなしは、うわさにすぎない。しゃちょうによると、うりあげはきょねんよりふえているそうだ。このごかいのげんいんは、ネットのふるいきじにほかならない。",
+    "translation_pt": "A história de que aquela empresa vai falir não passa de boato. Segundo o presidente, as vendas aumentaram em relação ao ano passado. A causa desse mal-entendido é justamente uma matéria antiga na internet.",
+    "character_count": 72,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "A empresa vai falir?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "não, é só boato"
+          },
+          {
+            "id": "q1-o2",
+            "text": "sim, com certeza"
+          },
+          {
+            "id": "q1-o3",
+            "text": "ninguém sabe"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "噂にすぎない。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Qual é a causa do mal-entendido?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "uma matéria antiga na internet"
+          },
+          {
+            "id": "q2-o2",
+            "text": "o presidente"
+          },
+          {
+            "id": "q2-o3",
+            "text": "um funcionário"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "ネットの古い記事にほかならない。"
+      }
+    ]
+  },
+  {
+    "id": "3ef47a73-ffed-5783-bc5f-95e707a69faf",
+    "canonical_key": "text-m7-09-avo",
+    "title": "Leitura: a avó conta",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "祖母はよく「昔は、近所の人とよく野菜を分け合ったものだ」と話す。そして、「人に親切にしてもらったら、お礼を言うものだよ」と教えてくれる。",
+    "reading_kana": "そぼはよく「むかしは、きんじょのひととよくやさいをわけあったものだ」とはなす。そして、「ひとにしんせつにしてもらったら、おれいをいうものだよ」とおしえてくれる。",
+    "translation_pt": "Minha avó sempre diz: \"Antigamente, a gente dividia muito os legumes com os vizinhos\". E me ensina: \"Quando alguém é gentil com você, a gente agradece\".",
+    "character_count": 68,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a avó fazia antigamente?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "dividia legumes com os vizinhos"
+          },
+          {
+            "id": "q1-o2",
+            "text": "plantava arroz"
+          },
+          {
+            "id": "q1-o3",
+            "text": "vendia legumes"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "近所の人とよく野菜を分け合ったものだ"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Qual é a regra que ela ensina?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "agradecer quando alguém é gentil"
+          },
+          {
+            "id": "q2-o2",
+            "text": "não falar com vizinhos"
+          },
+          {
+            "id": "q2-o3",
+            "text": "sempre dar presentes"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "お礼を言うものだよ"
+      }
+    ]
+  },
+  {
+    "id": "1e804835-1d12-5ee7-a7f4-e594a5c2227d",
+    "canonical_key": "text-m7-10-cidade",
+    "title": "Leitura: a cidade muda",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "この町では、高齢化が進むにつれて、若者の数が減ってきた。それに伴って、商店街の店も少しずつ閉まりつつある。一方で、空き家を利用した新しいカフェも増えている。",
+    "reading_kana": "このまちでは、こうれいかがすすむにつれて、わかもののかずがへってきた。それにともなって、しょうてんがいのみせもすこしずつしまりつつある。いっぽうで、あきやをりようしたあたらしいカフェもふえている。",
+    "translation_pt": "Nesta cidade, à medida que a população envelhece, o número de jovens foi diminuindo. Junto com isso, as lojas da rua comercial estão fechando pouco a pouco. Por outro lado, aumentam os cafés novos em casas vazias.",
+    "character_count": 78,
+    "difficulty_band": "NOTICE_250",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que acontece com as lojas?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "estão fechando aos poucos"
+          },
+          {
+            "id": "q1-o2",
+            "text": "estão aumentando"
+          },
+          {
+            "id": "q1-o3",
+            "text": "mudaram de rua"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "店も少しずつ閉まりつつある。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que está aumentando?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "cafés novos em casas vazias"
+          },
+          {
+            "id": "q2-o2",
+            "text": "jovens"
+          },
+          {
+            "id": "q2-o3",
+            "text": "lojas da rua comercial"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "新しいカフェも増えている。"
+      }
+    ]
+  },
+  {
+    "id": "ae3409ce-1d21-5d5e-a8d8-e982f0f080f1",
+    "canonical_key": "text-m7-11-irmao",
+    "title": "Situação: o irmão mais novo",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "マリア：弟ったら、料理できないくせに、わたしの料理に文句ばかり言うの。\nゆき：うちの兄も同じ。自慢げに話すけど、何もしないんだよね。\nマリア：もう二度と作ってあげるまいって思った。\nゆき：でも、結局また作るんでしょう？",
+    "reading_kana": "マリア：おとうとったら、りょうりできないくせに、わたしのりょうりにもんくばかりいうの。\nゆき：うちのあにもおなじ。じまんげにはなすけど、なにもしないんだよね。\nマリア：もうにどとつくってあげるまいっておもった。\nゆき：でも、けっきょくまたつくるんでしょう？",
+    "translation_pt": "Maria: O meu irmão, que nem sabe cozinhar, só reclama da minha comida.\nYuki: O meu irmão mais velho é igual. Fala todo orgulhoso, mas não faz nada.\nMaria: Pensei: nunca mais cozinho para ele.\nYuki: Mas no fim você vai cozinhar de novo, né?",
+    "character_count": 106,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Do que a Maria reclama?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "o irmão critica a comida sem saber cozinhar"
+          },
+          {
+            "id": "q1-o2",
+            "text": "o irmão não come"
+          },
+          {
+            "id": "q1-o3",
+            "text": "o irmão cozinha mal"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "料理できないくせに、わたしの料理に文句ばかり言うの。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que a Maria decidiu?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "nunca mais cozinhar para ele"
+          },
+          {
+            "id": "q2-o2",
+            "text": "ensinar o irmão a cozinhar"
+          },
+          {
+            "id": "q2-o3",
+            "text": "cozinhar todo dia"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "もう二度と作ってあげるまい"
       }
     ]
   }

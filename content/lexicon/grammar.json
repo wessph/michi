@@ -7230,5 +7230,436 @@
         ]
       }
     ]
+  },
+  {
+    "id": "521c024e-0581-58ae-906a-9d27398059e4",
+    "canonical_key": "grammar-wo-towazu",
+    "title": "を問わず, 抜きで, に限って",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Substantivo + を問わず. Substantivo + 抜きで / 抜きに / 抜きの (antes de substantivo). Substantivo + に限って.",
+    "meaning_pt": "を問わず: \"independentemente de, sem importar\" (年齢を問わず = qualquer idade). 抜きで: \"sem\" — tirando algo que normalmente estaria (朝ご飯抜きで). に限って: \"justo (quando/com)…\" — reclamação de que o azar acontece exatamente na pior hora; ou \"logo ele/ela (que…)\".",
+    "usage_conditions": "を問わず vem com pares ou categorias (男女, 年齢, 経験, 昼夜). に限って tem tom de queixa: 急いでいるときに限って、電車が遅れる.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "に限って (justo quando, azar) × に限らず (não só, lição 10 do M6).",
+      "抜きで (sem algo que costuma ter) × なしで (sem, neutro)."
+    ],
+    "common_errors": [
+      "年齢に問わず: a partícula é を: 年齢を問わず.",
+      "Confundir に限って com に限らず: sentidos quase opostos."
+    ],
+    "examples": [
+      {
+        "id": "4951ba37-999a-580a-990c-53809c49357d",
+        "ja": "このクラブは年齢を問わず、だれでも参加できます。",
+        "reading_kana": "このクラブはねんれいをとわず、だれでもさんかできます。",
+        "pt": "Este clube aceita qualquer pessoa, independentemente da idade.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "57a60231-27a3-547c-9a76-a0d65142200d",
+        "ja": "冗談抜きで、この店のラーメンは日本一だと思う。",
+        "reading_kana": "じょうだんぬきで、このみせのラーメンはにほんいちだとおもう。",
+        "pt": "Sem brincadeira, acho que o lámen desta loja é o melhor do Japão.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "137286c7-ae0f-50df-80d3-34fc8cffbea1",
+        "ja": "急いでいるときに限って、電車が遅れる。",
+        "reading_kana": "いそいでいるときにかぎって、でんしゃがおくれる。",
+        "pt": "Justo quando estou com pressa, o trem atrasa.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "753caaa0-ba68-58bb-99ca-266794ac3702",
+    "canonical_key": "grammar-mono-nara",
+    "title": "ものなら, ないことには, としたら, にせよ",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Forma potencial + ものなら (行けるものなら); forma volitiva + ものなら (遅刻しようものなら). Forma ない + ことには. Forma curta + としたら / とすれば. Forma curta (substantivo direto ou である) + にせよ / にしろ.",
+    "meaning_pt": "できるものなら: \"se fosse possível…\" (desejo difícil). 〜ようものなら: \"se alguém ousar…, (algo terrível)\". ないことには: \"se não…, não dá\" (condição indispensável). としたら: \"supondo que…\". にせよ: \"seja como for, mesmo que\".",
+    "usage_conditions": "ないことには pede uma segunda parte negativa: 食べてみないことには、わからない. にせよ aparece também em pares: 行くにせよ行かないにせよ、連絡して.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "行けるものなら行きたい (desejo quase impossível) × 行けたら行きたい (desejo comum).",
+      "ないことには (condição indispensável) × なければ (condição neutra)."
+    ],
+    "common_errors": [
+      "ないことには + frase positiva: ×会わないことには、わかる. A segunda parte é negativa.",
+      "ものなら com forma de dicionário comum: use potencial ou volitiva."
+    ],
+    "examples": [
+      {
+        "id": "0bfd6ed5-901d-52e2-ae79-9d80769a571e",
+        "ja": "できるものなら、もう一度学生に戻りたい。",
+        "reading_kana": "できるものなら、もういちどがくせいにもどりたい。",
+        "pt": "Se fosse possível, queria voltar a ser estudante.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "47686a31-1263-5ff6-9731-57468160a771",
+        "ja": "あの先生の授業に遅刻しようものなら、大変なことになる。",
+        "reading_kana": "あのせんせいのじゅぎょうにちこくしようものなら、たいへんなことになる。",
+        "pt": "Se você ousar chegar atrasado na aula daquele professor, vai ser um problemão.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "f4282958-089d-53e2-8d52-bc7e54825b95",
+        "ja": "実際に会ってみないことには、どんな人かわからない。",
+        "reading_kana": "じっさいにあってみないことには、どんなひとかわからない。",
+        "pt": "Sem conhecer pessoalmente, não dá para saber como a pessoa é.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "c4917efc-031a-5e4e-92aa-6b245281dc7a",
+        "ja": "宝くじが当たったとしたら、何をしますか。",
+        "reading_kana": "たからくじがあたったとしたら、なにをしますか。",
+        "pt": "Supondo que você ganhasse na loteria, o que faria?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "09d17ea2-8deb-5ea5-b30c-68cac9354786",
+        "ja": "行くにせよ行かないにせよ、あしたまでに連絡してください。",
+        "reading_kana": "いくにせよいかないにせよ、あしたまでにれんらくしてください。",
+        "pt": "Indo ou não, avise até amanhã.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8c20e36b-e9d7-5927-81f8-3b599a763fd7",
+    "canonical_key": "grammar-ni-suginai",
+    "title": "にすぎない, にほかならない",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Substantivo ou forma curta + にすぎない. Substantivo + にほかならない; também 〜から + にほかならない.",
+    "meaning_pt": "にすぎない: \"não passa de, é apenas\" (diminui a importância). にほかならない: \"não é outra coisa senão, é exatamente\" (afirma com força). 成功したのは努力したからにほかならない = o sucesso veio justamente do esforço.",
+    "usage_conditions": "Ambos são de texto escrito e discursos. にすぎない costuma vir com números pequenos ou papéis modestos: わたしは一社員にすぎない.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "にすぎない (é só isso, pouco) × にほかならない (é exatamente isso, muito)."
+    ],
+    "common_errors": [
+      "Usar にほかならない para diminuir algo: o sentido é de ênfase, não de pouco caso."
+    ],
+    "examples": [
+      {
+        "id": "7ad6a351-8c69-59e5-8495-89b5e2dcb0da",
+        "ja": "それは噂にすぎない。本当かどうかわからない。",
+        "reading_kana": "それはうわさにすぎない。ほんとうかどうかわからない。",
+        "pt": "Isso não passa de boato. Não se sabe se é verdade.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "110b4e3e-1402-5cd9-8f22-85754fdf9cc2",
+        "ja": "参加者は十人にすぎなかった。",
+        "reading_kana": "さんかしゃはじゅうにんにすぎなかった。",
+        "pt": "Os participantes eram apenas dez.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "9e4dd7c2-80e4-5506-9c92-06b6b34181c4",
+        "ja": "彼が成功したのは、毎日努力したからにほかならない。",
+        "reading_kana": "かれがせいこうしたのは、まいにちどりょくしたからにほかならない。",
+        "pt": "Ele teve sucesso justamente porque se esforçou todos os dias.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "338fff2a-9949-531a-8155-ec468ece81db",
+    "canonical_key": "grammar-mono-da-koto-da",
+    "title": "ものだ × ことだ",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "ものだ: forma de dicionário (regra geral) ou forma た (lembrança: よく〜たものだ). ことだ: forma de dicionário ou ない + ことだ (conselho).",
+    "meaning_pt": "ものだ: (1) \"é natural que, é assim que as coisas são\" — 時間を守るものだ; (2) com た, saudade de um hábito do passado — 昔はよく川で遊んだものだ; (3) admiração — 時間がたつのは早いものだ. ことだ: conselho direto a alguém — 上手になりたければ、毎日練習することだ.",
+    "usage_conditions": "ことだ é conselho de quem tem autoridade (professor, pais); com superiores soa arrogante. ものではない: \"não se deve\" (regra social): 人の悪口を言うものではない.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "約束は守るものだ (é a regra geral, todos devem) × 早く寝ることだ (meu conselho para você)."
+    ],
+    "common_errors": [
+      "Dar conselho ao chefe com ことだ: soa como ordem.",
+      "Esquecer que よく〜たものだ fala de hábito passado: ×きのうよく遊んだものだ."
+    ],
+    "examples": [
+      {
+        "id": "4e855c65-4168-502c-b629-cfbfacf57b54",
+        "ja": "約束は守るものだ。",
+        "reading_kana": "やくそくはまもるものだ。",
+        "pt": "Promessa é para ser cumprida.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "0c1303a6-90a2-5f4f-bdc2-e2341cc62ef6",
+        "ja": "子どものころは、よく川で遊んだものだ。",
+        "reading_kana": "こどものころは、よくかわであそんだものだ。",
+        "pt": "Quando criança, eu brincava muito no rio.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "4eaf0301-2a78-598b-af77-992854f18a7f",
+        "ja": "日本語が上手になりたければ、毎日少しでも話すことだ。",
+        "reading_kana": "にほんごがじょうずになりたければ、まいにちすこしでもはなすことだ。",
+        "pt": "Se quer melhorar no japonês, o melhor é falar todo dia, nem que seja um pouco.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "499e0745-8958-5830-9a6b-7ca74f685624",
+        "ja": "人の悪口を言うものではない。",
+        "reading_kana": "ひとのわるぐちをいうものではない。",
+        "pt": "Não se fala mal dos outros.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d668d900-e7ff-58b1-bf41-7e9dbacca195",
+    "canonical_key": "grammar-ni-tsurete",
+    "title": "につれて, に伴って, つつある",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Forma de dicionário ou substantivo + につれて / に伴って (antes de substantivo: に伴う). Radical + つつある.",
+    "meaning_pt": "につれて: \"à medida que\" — uma mudança acompanha a outra. に伴って: \"acompanhando, junto com\" — mais formal, comum em notícias. つつある: \"está em processo de\" — mudança gradual em andamento (escrito).",
+    "usage_conditions": "Os dois lados de につれて mudam aos poucos (年をとるにつれて、体力が落ちる). つつある não vale para ações momentâneas: ×電気がつきつつある.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "につれて (mudança proporcional, fala e escrita) × に伴って (formal, notícias).",
+      "つつある (processo gradual, escrito) × ている (estado ou ação em curso, geral)."
+    ],
+    "common_errors": [
+      "Usar につれて com algo que não muda: ×日本に来るにつれて (uma vez só). Use たびに ou とき."
+    ],
+    "examples": [
+      {
+        "id": "f5c3f9e3-fdfb-56de-848a-9e9d213f591f",
+        "ja": "日本語が上手になるにつれて、日本の生活が楽しくなった。",
+        "reading_kana": "にほんごがじょうずになるにつれて、にほんのせいかつがたのしくなった。",
+        "pt": "À medida que meu japonês melhorou, a vida no Japão ficou mais divertida.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "7c411457-7368-59c8-9ca7-e2b96df1609c",
+        "ja": "高齢化に伴って、医療の問題が増えている。",
+        "reading_kana": "こうれいかにともなって、いりょうのもんだいがふえている。",
+        "pt": "Com o envelhecimento da população, os problemas na saúde aumentam.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "5f2d6b2e-abf6-5ceb-aae2-177cd62561ef",
+        "ja": "この町の人口は少しずつ減りつつある。",
+        "reading_kana": "このまちのじんこうはすこしずつへりつつある。",
+        "pt": "A população desta cidade está diminuindo pouco a pouco.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7447b3c1-3ff1-5345-84d6-22e8ee730eed",
+    "canonical_key": "grammar-kuse-ni",
+    "title": "くせに, げ, まい",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "N2_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Forma curta (substantivo + の, adjetivo な + な) + くせに. Adjetivo sem い / な + げ (さびしげ, 不安げ); たい → たげ. Forma de dicionário + まい (grupo 1 e する/くる também: しまい / すまい, こまい / くるまい).",
+    "meaning_pt": "くせに: \"apesar de… (e isso me irrita)\" — crítica a alguém. げ: \"com ar de\" (楽しげ = com ar alegre), escrito. まい: (1) \"não vou mais… (decisão firme)\" — 二度と行くまい; (2) \"provavelmente não\" — 雨は降るまい.",
+    "usage_conditions": "くせに é sempre crítica, muitas vezes casual e irritada; não use com superiores. まい é escrito ou solene; na fala, もう〜ない / 〜ないだろう.",
+    "register": "CONTEXTUAL",
+    "contrast_points": [
+      "知っているくせに教えてくれない (crítica) × 知っているのに教えてくれない (queixa mais leve).",
+      "二度と行くまい (decisão) × 行かないだろう (suposição comum)."
+    ],
+    "common_errors": [
+      "子どもくせに: substantivo + の: 子どものくせに.",
+      "くせに sobre si mesmo: soa estranho; é para criticar outra pessoa."
+    ],
+    "examples": [
+      {
+        "id": "2d19df84-c0e4-5efa-800e-8115f8d44b19",
+        "ja": "彼は知っているくせに、何も教えてくれない。",
+        "reading_kana": "かれはしっているくせに、なにもおしえてくれない。",
+        "pt": "Ele sabe, mas (que coisa) não me conta nada.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "fdc20f23-b664-52a0-828a-f0625472a977",
+        "ja": "彼女は楽しげに昔の話をしていた。",
+        "reading_kana": "かのじょはたのしげにむかしのはなしをしていた。",
+        "pt": "Ela falava do passado com um ar alegre.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "286424e0-b667-5813-859e-0a23cc347133",
+        "ja": "あんなひどい店には、二度と行くまい。",
+        "reading_kana": "あんなひどいみせには、にどといくまい。",
+        "pt": "Naquela loja horrível, nunca mais vou.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
   }
 ]
