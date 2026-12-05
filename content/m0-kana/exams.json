@@ -1,0 +1,138 @@
+[
+  {
+    "id": "bc1c3458-0d12-5dc2-ab12-0e6fcd194036",
+    "canonical_key": "exam-m0-hiragana",
+    "title": "Prova de hiragana",
+    "level_scope": [
+      "BASIC_SUPPORT"
+    ],
+    "jlpt_alignment": "BASIC_NOT_CLASSIFIED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [
+      "a7ec5909-32c5-5115-89bd-ee6971a20dab"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXAM",
+    "exam_kind": "BLOCK_REVIEW",
+    "module_code": "M0",
+    "internal_pass_threshold": 0.7,
+    "sections": [
+      {
+        "section_id": "hiragana",
+        "section_kind": "KANA",
+        "title_pt": "Leitura de hiragana (20 palavras digitadas)",
+        "time_limit_minutes": 10,
+        "exercise_ids": [
+          "c2162400-9cdc-5ae3-858a-d3205efcde2e",
+          "771d1283-3893-5baa-8d5e-22997aba04bb",
+          "eee4f829-0de6-54ef-8e86-17f87092725f",
+          "c447deae-d000-5196-a33c-59fd31618a6c",
+          "c5a1b2e8-1fb5-5a69-aaf9-8d880aa0b8a7",
+          "7749a5b3-64ff-5409-b5b8-521dd0ce2f2b",
+          "263fc22e-e836-53b2-a56c-5bc2c6128e13",
+          "51fb2705-8c01-5795-98a4-b10866a19abb",
+          "3a512216-774e-5fa9-8d03-726696382820",
+          "6fcbbe59-e71f-52da-8df7-9fd2adfcf3b1",
+          "3ccad02a-045b-52bd-8c58-7f0d65bcbf70",
+          "8114caf5-e276-5fa5-869a-17e6b8e8e62a",
+          "ad3c097b-f556-5d00-b429-ed761979a01b",
+          "7d002841-facb-5537-a8fd-83fcd0d553a9",
+          "05e97659-b01f-57c1-8b29-6665c0ecae1b",
+          "55a65e6a-b297-58cc-ad91-7d5bd5e3f949",
+          "d750c066-4d0e-5ae2-acef-6f526f3cfbbf",
+          "128dabf6-ac0f-5af3-8c56-f9d136a63a83",
+          "01b0edb1-1b1f-5fee-8da7-9088057005ff",
+          "1d66e5ee-4cf9-5bbf-b70d-f54053151bd7"
+        ],
+        "reported_separately": false
+      }
+    ],
+    "official_score_disclaimer_pt": "Prova interna do Michi. O mínimo de 70% é uma regra do curso, não uma nota do JLPT."
+  },
+  {
+    "id": "ebd75d02-c885-5870-980f-b838839c5733",
+    "canonical_key": "exam-m0-katakana",
+    "title": "Prova de katakana e sons",
+    "level_scope": [
+      "BASIC_SUPPORT"
+    ],
+    "jlpt_alignment": "BASIC_NOT_CLASSIFIED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [
+      "e7a19029-f83c-5bd4-a836-2e86e66886af"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXAM",
+    "exam_kind": "BLOCK_REVIEW",
+    "module_code": "M0",
+    "internal_pass_threshold": 0.7,
+    "sections": [
+      {
+        "section_id": "katakana",
+        "section_kind": "KANA",
+        "title_pt": "Leitura de katakana e sons (30 palavras digitadas)",
+        "time_limit_minutes": 15,
+        "exercise_ids": [
+          "1e574fe1-39b1-5506-9e42-783dcc749a52",
+          "b0001615-217b-5918-bbb1-b60d78aceb0f",
+          "f3b3e991-69b3-55eb-86b8-5d1853d2671b",
+          "984cbf4a-de6f-5c64-9b8b-129f2d5e3eec",
+          "e612166a-f7c3-5c2b-a514-ff2f8f51065d",
+          "64de2dd4-2907-5a32-b67f-3671409de41a",
+          "a546dc37-9145-583c-bc50-395ef6c4fdd3",
+          "f024b42d-17ae-5a22-b1ac-113db889492c",
+          "02e42070-854a-5150-8cab-1c70e8d691f0",
+          "52e8ee39-3be4-5ccb-92a7-6cec42b7994e",
+          "ab4db173-580d-5f4a-ba97-9f45cfcfe7c6",
+          "55de7214-8179-5a86-9f02-eab5484728af",
+          "b8699e2d-c0e2-5160-b647-79ae207aaf18",
+          "adf3bc2d-d127-58b5-b699-1ab9a6f61a00",
+          "fa00a333-ae72-5456-8d74-d2083ebcda0f",
+          "9320c2e7-2348-5c82-a535-e762c4d4291f",
+          "722de43d-4f7f-5a7c-88c9-90247d0fb115",
+          "19acff7d-b29c-596c-a324-9575423fa563",
+          "b5b490b2-4fc3-5d1a-b124-5d4faea463fe",
+          "2f55210a-2c89-5d05-b9f8-795dbbb65ea4",
+          "f5aa6c77-6f6c-594b-8a41-b8f3b921ea3f",
+          "761cb061-615c-51d1-b0af-a293b434fb31",
+          "8604c5c2-8e47-515d-93e3-d34088cfb67f",
+          "fe8dbad9-71b7-5b4a-b0b5-f0ad1f739644",
+          "b635dfa3-264c-58c4-a487-47453ac6aadc",
+          "64a305ac-6886-5f1c-a908-224d32545f1a",
+          "5aaf0130-9d2c-5e87-b26e-c44a33e855c3",
+          "90d95b66-efc1-586f-b7f9-3dbfb424977f",
+          "7b80e510-feed-5eef-83c7-a84657e284f2",
+          "f7a8408c-2bb7-598d-bcaa-32d66092f3c2"
+        ],
+        "reported_separately": false
+      }
+    ],
+    "official_score_disclaimer_pt": "Prova interna do Michi. O mínimo de 70% é uma regra do curso, não uma nota do JLPT."
+  }
+]

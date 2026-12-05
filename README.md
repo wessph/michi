@@ -3,13 +3,17 @@
 A personal web application for studying Japanese as a trail (JLPT N5 first).
 The learner-facing interface is in Brazilian Portuguese.
 
+Maintained with Claude Code: see [`CLAUDE.md`](CLAUDE.md) and the agentic workflows in [`context/workflows.md`](context/workflows.md).
+
 | Folder | What it is |
 |---|---|
 | `packages/contract` | Data contract v1.2.1: JSON Schemas, generated types, reference corrector and tests. See `packages/contract/CONTRATO.md` (pt-BR). |
 | `apps/api` | NestJS back end (Postgres 17 + Drizzle, kuromoji analyzer, content importer) |
 | `apps/web` | React + Vite front end |
 | `content/` | Versioned course content (JSON validated by the contract), imported with `pnpm content:import` |
-| `docs/` | MVP plan (`PLANO_MVP.md`) and the source-material inventory (`fontes-lidas.md`), in pt-BR |
+| `packages/content` | Content authored in TypeScript; `build` validates it and writes `content/` |
+| `context/` | Product, architecture, policies, design system, stage docs, agents and skills — start at `context/README.md` |
+| `docs/` | Generated reports (`conteudo-mvp.md`) |
 
 ## Running locally
 

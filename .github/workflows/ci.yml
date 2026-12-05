@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_DB: michi
+          POSTGRES_USER: michi
+          POSTGRES_PASSWORD: michi_dev
+        ports: ["5434:5432"]
+        options: >-
+          --health-cmd "pg_isready -U michi -d michi"
+          --health-interval 5s --health-timeout 3s --health-retries 20
+    env:
+      TEST_DATABASE_URL: postgres://michi:michi_dev@127.0.0.1:5434/michi_test
+      DATABASE_URL: postgres://michi:michi_dev@127.0.0.1:5434/michi
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Contract
+        run: pnpm --filter @michi/contract build && pnpm --filter @michi/contract test
+      - name: Content (build + corrector cases)
+        run: pnpm --filter @michi/content build && pnpm --filter @michi/content test && git diff --exit-code content
+      - name: API
+        run: pnpm --filter @michi/api build && pnpm --filter @michi/api test
+      - name: Web
+        run: pnpm --filter @michi/web build

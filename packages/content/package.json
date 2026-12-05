@@ -1,0 +1,20 @@
+{
+  "name": "@michi/content",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Authoring source for the Michi course content; builds the JSON in /content",
+  "scripts": {
+    "build": "tsx src/build.ts",
+    "tts": "tsx src/tts.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@michi/contract": "workspace:*",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

@@ -194,7 +194,7 @@ Cada letra vira cartão de revisão na habilidade `KANA`. No treino de katakana,
 
 Os áudios são gerados por voz sintética (TTS, ex.: o modelo de voz do Gemini) e permitidos só no protótipo privado (V8). Na lição, são marcados como voz provisória.
 
-**Base: `docs/fontes-lidas.md`.** Os exercícios atacam os erros reais registrados nas suas anotações e na Prova 1:
+**Base: `context/fontes-lidas.md`.** Os exercícios atacam os erros reais registrados nas suas anotações e na Prova 1:
 * katakana em hiragana;
 * kana pequeno;
 * っ;

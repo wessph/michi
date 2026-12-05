@@ -1,0 +1,16 @@
+# Construction stages
+
+The detailed plan (pt-BR) is in [`../plano-mvp.md`](../plano-mvp.md). Each stage file here tracks goal, tasks, done criteria and the **Result** (filled when the stage is finished, before its commit).
+
+| Stage | Name | Status |
+|---|---|---|
+| [0](etapa-0.md) | End-to-end skeleton | Done (2026-12-04) |
+| [1](etapa-1.md) | Database and content import | Done (2026-12-04) |
+| [2](etapa-2.md) | MVP content | In progress |
+| [3](etapa-3.md) | API | Pending |
+| [4](etapa-4.md) | Web application | Pending |
+| [5](etapa-5.md) | Tutor | Pending |
+| [6](etapa-6.md) | Local wrap-up (backup, export, limitations) | Pending |
+| [7](etapa-7.md) | Server (files only; deploy needs a go-ahead) | Pending |
+
+Teacher approval of the MVP content is a separate milestone (see `plano-mvp.md` §5).

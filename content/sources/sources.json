@@ -1,0 +1,106 @@
+[
+  {
+    "id": "46d989d6-26b6-50b1-836a-503744b6e5ea",
+    "name": "Conteúdo escrito para o Michi (gerado com IA, revisão pendente)",
+    "source_type": "ORIGINAL_AI",
+    "creator_or_owner": "Michi",
+    "url_or_reference": "packages/content",
+    "license_name": "Uso privado",
+    "usage_scope": "PRIVATE_ONLY",
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "checked_at": "2026-12-04T12:00:00.000Z"
+  },
+  {
+    "id": "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c",
+    "name": "Apostilas Nihongo Easy 1 a 4 (sequência dos tópicos)",
+    "source_type": "BOOK",
+    "creator_or_owner": "Nihongo Easy",
+    "url_or_reference": "Material do aluno (Desktop/JAPONES)",
+    "license_name": "Material do curso, uso pessoal",
+    "usage_scope": "PRIVATE_ONLY",
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "checked_at": "2026-12-04T12:00:00.000Z"
+  },
+  {
+    "id": "ad0eeada-72bd-579b-9ca4-9ecc070f991e",
+    "name": "NHK WORLD-JAPAN: tabelas de hiragana e katakana (referência de ordem)",
+    "source_type": "WEBSITE",
+    "creator_or_owner": "NHK WORLD-JAPAN",
+    "url_or_reference": "https://www.nhk.or.jp/lesson/",
+    "license_name": "Uso pessoal; nada copiado",
+    "usage_scope": "PRIVATE_ONLY",
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "checked_at": "2026-12-04T12:00:00.000Z"
+  },
+  {
+    "id": "7d0267f0-bd07-5984-9956-366aa53fc267",
+    "name": "Voz sintética Gemini TTS (voz provisória)",
+    "source_type": "AUDIO",
+    "creator_or_owner": "Google Gemini API",
+    "url_or_reference": "gemini-2.5-flash-preview-tts",
+    "license_name": "Termos da Gemini API",
+    "usage_scope": "PRIVATE_ONLY",
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "checked_at": "2026-12-04T12:00:00.000Z"
+  },
+  {
+    "id": "28957a93-28e0-5049-9e4c-d38bfa1982cb",
+    "name": "Jisho (dados JMdict/EDICT e KANJIDIC do EDRDG)",
+    "source_type": "WEBSITE",
+    "creator_or_owner": "EDRDG / Jisho.org",
+    "url_or_reference": "https://jisho.org",
+    "license_name": "CC BY-SA 4.0",
+    "usage_scope": "ATTRIBUTION_REQUIRED",
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "checked_at": "2026-12-04T12:00:00.000Z"
+  },
+  {
+    "id": "59acfb2c-14d8-58df-897d-14f079d61471",
+    "name": "JapanesePod101 (palavra do dia e listas; só referência)",
+    "source_type": "WEBSITE",
+    "creator_or_owner": "Innovative Language Learning",
+    "url_or_reference": "https://www.japanesepod101.com",
+    "license_name": "Comercial; nada copiado",
+    "usage_scope": "PRIVATE_ONLY",
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "checked_at": "2026-12-04T12:00:00.000Z"
+  },
+  {
+    "id": "76a9fb7f-9a07-56e9-94de-9945bdede921",
+    "name": "Marugoto / Japan Foundation (temas e vocabulário; só referência)",
+    "source_type": "WEBSITE",
+    "creator_or_owner": "The Japan Foundation",
+    "url_or_reference": "https://www.marugoto.org",
+    "license_name": "Uso pessoal; nada copiado",
+    "usage_scope": "PRIVATE_ONLY",
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "checked_at": "2026-12-04T12:00:00.000Z"
+  },
+  {
+    "id": "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+    "name": "Tatoeba (frases com atribuição)",
+    "source_type": "WEBSITE",
+    "creator_or_owner": "Tatoeba",
+    "url_or_reference": "https://tatoeba.org",
+    "license_name": "CC BY 2.0 FR",
+    "usage_scope": "ATTRIBUTION_REQUIRED",
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "checked_at": "2026-12-04T12:00:00.000Z"
+  }
+]
