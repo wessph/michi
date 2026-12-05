@@ -18,6 +18,8 @@ test('screens', async ({ page, isMobile }) => {
   await page.getByLabel('Senha').fill(E2E_USER.password);
   await page.getByRole('button', { name: 'Entrar' }).click();
   await expect(page.locator('main#conteudo')).toBeVisible();
+  // Some progress so screens show real states: the first two kana lessons done.
+  for (const l of read('m0-kana/lessons.json').slice(0, 2)) await page.request.put(`/v1/lessons/${l.id}/progress`, { data: { step: 8, completed: true } });
   const pals = (process.env.SCREENS_PALS ?? 'sumi').split(',');
   const routes: [string, string][] = (process.env.SCREENS_ROUTES?.split(',').map((r) => [r.replaceAll('/', '_') || 'hoje', r] as [string, string])) ?? [
     ['hoje', '/'], ['trilha', '/trilha'], ['m0', '/trilha/m0'], ['m1', '/trilha/m1'], ['m3', '/trilha/m3'], ['n5c', '/trilha/n5-complement'],

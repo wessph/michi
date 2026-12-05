@@ -5,9 +5,12 @@ O que o app ainda não faz bem, ou faz de um jeito simplificado. Vale ler antes 
 ## Conteúdo
 
 * **Tudo ainda é "não revisado".** O conteúdo foi escrito com IA. Ele passou pelo validador do contrato e por 219 casos de teste do corretor, mas ainda não pelo professor. O app mostra a etiqueta "não revisado" até a aprovação.
-* **O MVP tem pouco conteúdo:** o módulo 0 completo (kana), duas lições do módulo 1, uma lição do Complemento N5 e a miniprova. Os módulos 1 a 4 completos, o Complemento N5 inteiro, as provas A/B/C e o simulado N5 ainda vão ser escritos.
+* **A trilha mostra a estrutura inteira do design, mas pouco conteúdo existe:** o módulo 0 completo (kana), duas lições do módulo 1, uma lição do Completar o N5 e a miniprova. Os outros tópicos e provas aparecem como "Em preparação" e vão ser escritos em lotes, módulo por módulo.
+* **Treino JLPT, Exercícios e Biblioteca** usam só o conteúdo das lições que você já abriu ou liberou; com pouco conteúdo, algumas seções ficam vazias.
 * **A palavra do dia** está preenchida até 8/12/2026 com 4 palavras verificadas em duas fontes. As próximas dependem da skill `palavra-do-dia`.
-* **O traçado das letras na tela não existe.** O app mostra como treinar no papel (método "Letras").
+* **O traçado das letras na tela é só treino:** o app não confere o desenho nem anima a ordem dos traços. A contagem de 10 vezes fica no aparelho.
+* **"Ouvir" usa a voz do navegador** quando não há áudio gravado (quase sempre). A qualidade depende do aparelho; em alguns navegadores a voz é gerada num serviço do fabricante, que recebe só o texto japonês.
+* **A gravação da sua voz (Prática)** fica no aparelho e some ao sair da tela; não há comparação automática.
 
 ## Correção
 

@@ -118,7 +118,7 @@ export class StudyService {
     const tries = s.examAttempts.filter((a) => a.examId === e.id);
     const best = tries.map((t) => t.result as ExamResult).sort((a, b) => b.overall_internal_percent - a.overall_internal_percent)[0];
     const status: UnitStatus = s.passedExams.has(e.id) ? 'COMPLETED' : this.satisfied(e.prerequisite_ids, s) ? (tries.length ? 'IN_PROGRESS' : 'AVAILABLE') : 'LOCKED';
-    return { kind: 'EXAM', id: e.id, title: e.title, module_code: e.module_code ?? 'M1', status, prerequisite_ids: e.prerequisite_ids, attempts: tries.length, best_percent: best?.overall_internal_percent ?? null, review_badge: this.content.visible(e).badge };
+    return { kind: 'EXAM', id: e.id, title: e.title, module_code: e.module_code ?? 'M1', status, prerequisite_ids: e.prerequisite_ids, time_limit_minutes: e.sections.reduce((t, x) => t + (x.time_limit_minutes ?? 0), 0), question_count: e.sections.reduce((t, x) => t + x.exercise_ids.length, 0), attempts: tries.length, best_percent: best?.overall_internal_percent ?? null, review_badge: this.content.visible(e).badge };
   }
 
   // ---------- Lesson ----------
@@ -263,7 +263,79 @@ export class StudyService {
       const retention = rs.length ? Math.round((rs.reduce((a, b) => a + b, 0) / rs.length) * 1000) / 1000 : null;
       return { ...computeMastery(userId, skill, graded, retention, now), cards: cards.filter((c) => c.skill_type === skill).length };
     });
-    return { skills, kana: this.kanaBoard(cards) };
+    // Last 7 days of practice (exercises answered per local day), oldest first.
+    const week = Array.from({ length: 7 }, (_, i) => {
+      const d = new Date(now.getTime() - (6 - i) * 86_400_000);
+      const day = localDate(d);
+      return { date: day, weekday: d.toLocaleDateString('pt-BR', { weekday: 'short', timeZone: process.env.APP_TZ ?? 'America/Sao_Paulo' }).replace('.', ''), attempts: rows.filter((r) => localDate(r.at) === day).length };
+    });
+    const [user] = await this.db.select().from(users).where(eq(users.id, userId));
+    return { skills, kana: this.kanaBoard(cards), week, daily_goal_minutes: user?.dailyGoalMinutes ?? 15 };
+  }
+
+  /** Daily goal in minutes (Progresso e ajustes). */
+  async setGoal(userId: string, body: { daily_goal_minutes?: unknown }) {
+    const m = Number(body?.daily_goal_minutes);
+    if (!Number.isInteger(m) || m < 5 || m > 240) throw new BadRequestException({ code: 'INVALID_BODY', errors: ['daily_goal_minutes deve ser um inteiro de 5 a 240'] });
+    await this.db.update(users).set({ dailyGoalMinutes: m }).where(eq(users.id, userId));
+    return { daily_goal_minutes: m };
+  }
+
+  // ---------- Free practice: Exercícios, Treino JLPT, Biblioteca ----------
+
+  private async openLessons(userId: string) {
+    const units = (await this.trail(userId)).modules.flatMap((m) => m.units).filter((u: any) => u.kind === 'LESSON' && !u.planned);
+    const lesson = (u: any) => this.content.find(u.id) as unknown as LessonItem;
+    return {
+      completed: units.filter((u: any) => u.status === 'COMPLETED').map(lesson),
+      started: units.filter((u: any) => u.status === 'COMPLETED' || u.status === 'IN_PROGRESS').map(lesson),
+      unlocked: units.filter((u: any) => u.status !== 'LOCKED').map(lesson),
+    };
+  }
+
+  /** Exercícios: up to 10 typed-sentence exercises from finished lessons (else from the current lesson), shuffled per day. */
+  async practice(userId: string) {
+    const { completed, unlocked } = await this.openLessons(userId);
+    const typed = (l: LessonItem) => this.content.exercisesOf(l).filter((e) => stageOf(e.canonical_key) !== 'prova' && e.input_modes.some((m) => m === 'IME_JAPANESE' || m === 'TEXT_LATIN_ALLOWED'));
+    let source: 'COMPLETED' | 'CURRENT' | 'NONE' = 'COMPLETED';
+    let pool = completed.flatMap(typed);
+    if (!pool.length) {
+      source = unlocked.length ? 'CURRENT' : 'NONE';
+      pool = unlocked.slice(0, 1).flatMap(typed);
+    }
+    const seed = Number(localDate().replaceAll('-', ''));
+    const ids = pool.map((e) => e.id).sort((a, b) => hash(a + seed) - hash(b + seed)).slice(0, 10);
+    return { source, exercise_ids: ids };
+  }
+
+  /** Treino JLPT: choice and ordering questions (not kana drills, not exam questions) from unlocked lessons, by JLPT section. */
+  async jlptPractice(userId: string) {
+    const { unlocked } = await this.openLessons(userId);
+    const all = unlocked.flatMap((l) => this.content.exercisesOf(l)).filter((e) => stageOf(e.canonical_key) !== 'prova' && e.target_skill !== 'KANA' && e.input_modes.some((m) => m === 'MULTIPLE_CHOICE' || m === 'TOKEN_ORDER'));
+    const section = (e: (typeof all)[number]) => (e.target_skill === 'LISTENING' ? 'esc' : e.target_skill === 'GRAMMAR' ? 'gra' : 'voc');
+    return { sections: (['voc', 'gra', 'esc'] as const).map((k) => ({ key: k, exercise_ids: all.filter((e) => section(e) === k).map((e) => e.id) })) };
+  }
+
+  /** Biblioteca: words, kanji, grammar and texts of the lessons the learner has opened. */
+  async library(userId: string) {
+    const { started } = await this.openLessons(userId);
+    const seen = new Set<string>();
+    const items: any[] = [];
+    for (const l of started) {
+      for (const id of l.content_item_ids) {
+        const it = this.content.find(id);
+        if (!it || seen.has(id)) continue;
+        seen.add(id);
+        if (it.content_type === 'VOCABULARY') items.push({ id, type: 'Palavra', jp: it.written_form, reading: it.reading_kana, pt: it.meanings_pt.join('; ') });
+        else if (it.content_type === 'KANJI') items.push({ id, type: 'Kanji', jp: it.character, reading: [...it.kun_readings, ...it.on_readings].join('、'), pt: it.meanings_pt.join(', ') });
+        else if (it.content_type === 'GRAMMAR') items.push({ id, type: 'Gramática', jp: it.formation_rule, reading: null, pt: `${it.title}: ${it.meaning_pt}` });
+        else if (it.content_type === 'TEXT') {
+          const audio = it.audio_asset_id ? (this.content.find(it.audio_asset_id) as unknown as AudioAsset | undefined) : undefined;
+          items.push({ id, type: 'Frase', jp: it.text_ja, reading: it.reading_kana, pt: it.translation_pt, ...(audio ? { audio_url: this.content.audioUrl(audio) } : {}) });
+        }
+      }
+    }
+    return { lessons_seen: started.length, items };
   }
 
   /** Letters the learner got wrong after learning them (FSRS lapses), most lapses first. */
@@ -340,4 +412,11 @@ export class StudyService {
       tutor_messages: await by(tutorMessages),
     };
   }
+}
+
+/** Small stable string hash for a daily shuffle. */
+function hash(s: string) {
+  let h = 2166136261;
+  for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619);
+  return h >>> 0;
 }

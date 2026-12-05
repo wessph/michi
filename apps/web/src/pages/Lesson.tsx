@@ -100,7 +100,7 @@ const Empty = ({ title }: { title: string }) => (
 );
 
 function StepBody({ s, place, objectives, onExercise }: { s: any; place: any; objectives: string[]; onExercise: (ok: boolean) => void }) {
-  const [romaji, setRomaji] = useState(false);
+  const [romaji, setRomaji] = useState(() => localStorage.getItem('michi-pref-romaji') === '1');
   switch (s.key) {
     case 'revisao':
       return (

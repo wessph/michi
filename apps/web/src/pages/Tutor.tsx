@@ -38,42 +38,87 @@ export function Tutor() {
 
   return (
     <>
-      <h1>Tutor IA</h1>
-      <p className="mut">Pergunte sobre o que você estudou. O tutor explica; quem corrige os exercícios é sempre o app.</p>
-      {!status.data.enabled && <p className="card">O tutor está desligado nesta instalação. O resto do app funciona normalmente.</p>}
-      <div className="stack" aria-live="polite">
-        {turns.map((t, i) =>
-          t.role === 'user' ? (
-            <p key={i} className="card" style={{ alignSelf: 'flex-end', background: 'var(--soft)', maxWidth: '85%' }}>{t.text}</p>
-          ) : t.role === 'off' ? (
-            <p key={i} className="card mut">{t.text}</p>
-          ) : (
-            <Answer key={i} r={t.response} />
-          ),
-        )}
-        <div ref={end} />
+      <div>
+        <h1>Tutor IA</h1>
+        <p className="mut">Dúvidas sobre o que você estudou e comentários sobre as frases que você inventa. O tutor explica com base nas lições; quem corrige os exercícios é sempre o app.</p>
       </div>
-      {err && <p className="err" role="alert">{err}</p>}
-      {status.data.enabled && (
-        <form className="stack" onSubmit={(e) => { e.preventDefault(); void send(); }}>
-          <label className="f">
-            Sua pergunta
-            <textarea
-              className="inp"
-              rows={3}
-              maxLength={800}
-              value={q}
-              onChange={(e) => setQ(e.target.value)}
-              onKeyDown={(e) => {
-                if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing && e.keyCode !== 229) { e.preventDefault(); void send(); }
-              }}
-              style={{ fontSize: 18, fontFamily: 'inherit' }}
-            />
-          </label>
-          <div><button className="btn pri" disabled={busy || !q.trim()}>{busy ? 'Pensando…' : 'Perguntar'}</button></div>
-        </form>
-      )}
+      {!status.data.enabled && <p className="card">O tutor está desligado nesta instalação. O resto do app funciona normalmente.</p>}
+      <div className="row">
+        <section className="card col" style={{ flex: '1 1 420px' }}>
+          <h2>Pergunte ao tutor</h2>
+          <div className="col" aria-live="polite">
+            {turns.length === 0 && <p className="mut">Exemplos: “Quando uso は e quando uso が?”, “Qual a diferença entre あります e います?”</p>}
+            {turns.map((t, i) =>
+              t.role === 'user' ? (
+                <p key={i} className="card" style={{ alignSelf: 'flex-end', background: 'var(--soft)', maxWidth: '85%' }}>{t.text}</p>
+              ) : t.role === 'off' ? (
+                <p key={i} className="card mut" style={{ background: 'var(--bg)' }}>{t.text}</p>
+              ) : (
+                <Answer key={i} r={t.response} />
+              ),
+            )}
+            <div ref={end} />
+          </div>
+          {err && <p className="err" role="alert">{err}</p>}
+          {status.data.enabled && (
+            <form className="col" onSubmit={(e) => { e.preventDefault(); void send(); }}>
+              <textarea
+                className="inp"
+                aria-label="Sua pergunta"
+                placeholder="Escreva sua pergunta"
+                rows={2}
+                maxLength={800}
+                value={q}
+                onChange={(e) => setQ(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing && e.keyCode !== 229) { e.preventDefault(); void send(); }
+                }}
+                style={{ fontFamily: 'inherit' }}
+              />
+              <button className="btn pri" disabled={busy || !q.trim()} style={{ alignSelf: 'flex-start' }}>{busy ? 'Pensando…' : 'Enviar'}</button>
+            </form>
+          )}
+        </section>
+        {status.data.enabled && <Sentence />}
+      </div>
     </>
+  );
+}
+
+/** "Comentar minha frase": the tutor comments a sentence the learner wrote. Its version is a suggestion, never a grade. */
+function Sentence() {
+  const [s, setS] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [out, setOut] = useState<any>(null);
+  async function ask() {
+    if (!s.trim() || busy) return;
+    setBusy(true);
+    setOut(null);
+    try {
+      const r = await api.post('/v1/tutor/ask', { question: `Comente esta frase que eu escrevi em japonês: 「${s.trim()}」. Ela está natural? Como ficaria melhor?` });
+      setOut(r.available ? r.response : { off: r.message });
+    } catch (e) {
+      setOut({ off: e instanceof ApiError ? e.message : 'Não foi possível pedir o comentário.' });
+    } finally {
+      setBusy(false);
+    }
+  }
+  return (
+    <section className="card col" style={{ flex: '1 1 300px' }}>
+      <h2>Comentar minha frase</h2>
+      <textarea className="inp jp" lang="ja" aria-label="Sua frase em japonês" placeholder="きのう すしを たべます。" rows={2} maxLength={200} value={s}
+        onChange={(e) => setS(e.target.value)} style={{ background: 'var(--bg)', fontSize: 24 }} />
+      <button type="button" className="btn pri" disabled={busy || !s.trim()} onClick={ask}>{busy ? 'Pensando…' : 'Pedir comentário'}</button>
+      {out?.off && <p className="mut">{out.off}</p>}
+      {out && !out.off && (
+        <>
+          {out.corrected_japanese && <div className="card" style={{ background: 'var(--oks)' }}><span className="small mut">Sugestão do tutor</span><div className="jp" lang="ja">{out.corrected_japanese}</div></div>}
+          <p><b>Por quê:</b> {out.explanation_pt || out.answer_pt}</p>
+          {out.grammar_status === 'INSUFFICIENT_EVIDENCE' && <p className="small"><span className="tag">sem base</span> O tutor não achou isso no conteúdo do curso. Confirme com o professor.</p>}
+        </>
+      )}
+      <p className="small mut">É um comentário, não a correção oficial. Se a frase usar algo que você ainda não estudou, o tutor avisa; quando não tiver certeza, diz isso em vez de inventar uma regra.</p>
+    </section>
   );
 }
 

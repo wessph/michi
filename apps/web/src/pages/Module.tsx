@@ -129,7 +129,7 @@ function Step({ u, current, last }: { u: any; current: boolean; last: boolean })
             {done ? (exam ? 'Refazer' : 'Revisar') : exam ? 'Abrir prova' : 'Abrir'}
           </Link>
         )}
-        {!open && !done && u.videos?.map((v: any) => (
+        {u.planned && u.videos?.map((v: any) => (
           <a key={v.url} className="btn" href={v.url} target="_blank" rel="noopener noreferrer">{v.action}</a>
         ))}
       </div>

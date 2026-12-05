@@ -43,6 +43,11 @@ export class StudyController {
   @Get('reviews') reviews(@Req() r: AuthedRequest) { return this.srs.queue(r.user.id); }
   @Post('reviews/self') @HttpCode(200) selfReview(@Req() r: AuthedRequest, @Body() b: Record<string, unknown>) { return this.srs.selfReview(r.user.id, b); }
 
+  @Get('practice') practice(@Req() r: AuthedRequest) { return this.study.practice(r.user.id); }
+  @Get('jlpt-practice') jlpt(@Req() r: AuthedRequest) { return this.study.jlptPractice(r.user.id); }
+  @Get('library') library(@Req() r: AuthedRequest) { return this.study.library(r.user.id); }
+
+  @Put('settings/goal') goal(@Req() r: AuthedRequest, @Body() b: { daily_goal_minutes?: unknown }) { return this.study.setGoal(r.user.id, b); }
   @Get('progress') progressView(@Req() r: AuthedRequest) { return this.study.progress(r.user.id); }
   @Get('review-queue') reviewQueue(@Req() r: AuthedRequest) { return this.study.reviewQueue(r.user.id); }
   @Get('export') export(@Req() r: AuthedRequest) { return this.study.export(r.user.id); }

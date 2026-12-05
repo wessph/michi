@@ -48,11 +48,12 @@ interface Props {
   examAttemptId?: string;
   onDone?: (r: { correct: boolean; code: string }) => void;
   nextLabel?: string;
+  onResult?: (r: { correct: boolean; code: string }) => void; // fires as soon as the correction arrives
   hero?: boolean; // Today: big prompt, squared writing grid, no card
   actions?: React.ReactNode;
 }
 
-export function Exercise({ id, dto: given, examAttemptId, onDone, nextLabel = 'Próximo', hero, actions }: Props) {
+export function Exercise({ id, dto: given, examAttemptId, onDone, nextLabel = 'Próximo', hero, actions, onResult }: Props) {
   const [dto, setDto] = useState<ExerciseDTO | null>(given ?? null);
   const [loadErr, setLoadErr] = useState<string | null>(null);
   const session = useMemo(newSessionId, [id, given?.exercise_id]);
@@ -87,6 +88,7 @@ export function Exercise({ id, dto: given, examAttemptId, onDone, nextLabel = 'P
         ...extra, ...(examAttemptId ? { exam_attempt_id: examAttemptId } : {}),
       });
       setOut(r);
+      if (r.result) onResult?.({ correct: !!r.result.is_correct, code: r.result.result_code });
       if (r.saved) onDone?.({ correct: false, code: 'SAVED' });
     } catch (e) {
       setErr(e instanceof ApiError ? e.message : 'Não foi possível enviar.');
@@ -123,12 +125,12 @@ export function Exercise({ id, dto: given, examAttemptId, onDone, nextLabel = 'P
       )}
       {dto.context_pt && <p className="mut">{dto.context_pt}</p>}
       {dto.prompt_pt && (hero ? <h1>{dto.prompt_pt}</h1> : <h2>{dto.prompt_pt}</h2>)}
+      {dto.prompt_ja && <Ja>{dto.prompt_ja}</Ja>}
       {hero && (mode === 'IME_JAPANESE') && (
         <div className="genko" aria-hidden="true">
-          {[...value].concat(Array(Math.max(0, 16 - [...value].length)).fill('')).map((c, i) => <span key={i}>{c}</span>)}
+          {[...value].concat(Array(Math.max(0, 12 - [...value].length)).fill('')).map((c, i) => <span key={i}>{c}</span>)}
         </div>
       )}
-      {dto.prompt_ja && <Ja>{dto.prompt_ja}</Ja>}
       {dto.text && (
         <div className="stack">
           <Ja>{dto.text.text_ja}</Ja>

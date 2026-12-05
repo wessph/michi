@@ -30,3 +30,16 @@ side by side with a screenshot (`SCREENS=<dir> pnpm --filter @michi/web e2e scre
   writing grid, today's plan, where you are, letters you confuse); Lição one step at a time with step buttons,
   progress bar and Voltar / Próximo passo; romaji toggle (`kanaToRomaji`); browser speech for "Ouvir".
 * Tests: API 41, web unit 13, Playwright 8 (+ screenshot spec, skipped unless `SCREENS` is set).
+
+### Batch 2 (the five missing screens, plus Kana, Revisão, Progresso and Tutor ported)
+* API: `/v1/practice` (typed exercises from finished lessons, daily shuffle), `/v1/jlpt-practice` (choice/ordering
+  questions by JLPT section), `/v1/library` (words, kanji, grammar, texts of opened lessons), `PUT /v1/settings/goal`,
+  `/v1/progress` adds the 7-day activity and the daily goal; exam units carry question count and time limit.
+* Web: Exercícios (session with progress, skip, おつかれさまでした end card), Provas (every exam of the trail with its
+  state), Treino JLPT (tabs per section, separate score), Prática (shadowing with local recording, graded reading with
+  furigana toggle, conjugator, particles, counters), Biblioteca (search, filters, materials), Kana (5-column table with
+  mastery, optional tracing canvas counted to 10, ear training with minimal pairs), Revisão (write from memory, rate),
+  Progresso e ajustes (week chart, mastery bars, language, daily goal, preferences), Tutor (question chat + "Comentar
+  minha frase").
+* Production CSP allows `blob:` media and the microphone for the same origin (local recording only).
+* Screens checked side by side with the prototype on desktop and phone (Carvão, Menta, Sakura).

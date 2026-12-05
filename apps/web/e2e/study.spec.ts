@@ -139,7 +139,7 @@ test('review: due cards can be studied', async ({ page }) => {
   const ids = trackExercises(page);
   await login(page);
   await page.getByRole('link', { name: 'Revisão' }).click();
-  await expect(page.getByText(/restantes/)).toBeVisible();
+  await expect(page.getByText(/vencem? hoje/)).toBeVisible();
   const card = page.getByRole('region', { name: 'Exercício' });
   if (await card.isVisible()) {
     await expect.poll(() => ids.length).toBeGreaterThan(0);
@@ -147,7 +147,7 @@ test('review: due cards can be studied', async ({ page }) => {
     await expect(card.getByRole('status')).toContainText('✓');
     await card.getByRole('button', { name: 'Próximo' }).click();
   } else {
-    await page.getByRole('button', { name: 'Mostrar resposta' }).click();
+    await page.getByRole('button', { name: 'Ver resposta' }).click();
     await page.getByRole('button', { name: 'Bom' }).click();
   }
 });

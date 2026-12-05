@@ -14,6 +14,11 @@ import { Review } from './pages/Review';
 import { Progress } from './pages/Progress';
 import { Exam } from './pages/Exam';
 import { Tutor } from './pages/Tutor';
+import { Practice } from './pages/Practice';
+import { Exams } from './pages/Exams';
+import { JlptPractice } from './pages/JlptPractice';
+import { Tools } from './pages/Tools';
+import { Library } from './pages/Library';
 
 function Routes() {
   const { path } = useRouter();
@@ -27,6 +32,11 @@ function Routes() {
     case '/revisao': return <Review />;
     case '/progresso': return <Progress />;
     case '/tutor': return <Tutor />;
+    case '/exercicios': return <Practice />;
+    case '/provas': return <Exams />;
+    case '/treino-jlpt': return <JlptPractice />;
+    case '/pratica': return <Tools />;
+    case '/biblioteca': return <Library />;
     default: return <Today />;
   }
 }
