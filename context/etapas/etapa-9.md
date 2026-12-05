@@ -130,3 +130,6 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
 * App logo from the learner's file (background removed by color unmixing); new app icons and favicon; service worker
   cache bumped to `michi-shell-v2`. Desktop sidebar now sticky at screen height. Details: `context/design-system.md`.
 * The learner approved the Kanji screen.
+* Desktop launcher: `scripts/start-local.sh` starts Docker Desktop, db + API and the Vite UI if they are off, then opens
+  the browser (log `~/.cache/michi/`). Windows shortcut `Desktop\Michi.lnk` runs `scripts/windows/michi.vbs` (copied
+  with `michi.ico` to `%LOCALAPPDATA%\Michi`) without a console window. Data lives in the `michi_michi_db` volume.

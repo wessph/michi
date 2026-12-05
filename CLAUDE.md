@@ -20,6 +20,7 @@ pnpm --filter @michi/api user:create <email>  # the single account (password pro
 pnpm --filter @michi/web e2e            # Playwright: own michi_e2e db, API 3101, Vite 5174 (needs the compose db)
 pnpm --filter @michi/web dev:lan        # Vite on the local network (phone testing)
 pnpm -r test
+scripts/start-local.sh                   # start whatever is off (Docker, db, API, UI) and open the browser; Windows shortcut: scripts/windows/
 scripts/backup.sh                       # pg_dump + 14-day rotation + restore check (backups/ is git-ignored)
 scripts/restore.sh <file> --yes         # DESTRUCTIVE: replaces the database
 docker compose -f docker-compose.prod.yml up -d --build   # production (server only, after go-ahead; deploy/DEPLOY.md)
