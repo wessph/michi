@@ -320,13 +320,14 @@ const L9_EX: AuthoredExercise[] = [
   ]),
   typed(L9, 'producao', 2, {
     prompt_pt: 'Escreva em japonês: "Viajei para o Japão."', answer: '日本にりょこうしました。', reading: 'にほんにりょこうしました。',
-    slots: [dest(['日本', 'にほん'])], variants: [V.kanaForKanji(['日', '本'])],
-    forbidden: ['日本にりょこうします。', 'にほんにりょこうします。'], targets: [grammarId('suru'), grammarId('ni-dest-time'), v('ryokou')],
+    variants: [V.kanaForKanji(['日', '本']), V.alias('v-wo', '日本をりょこうしました。', 'Com を (viajar pelo Japão) também está certo.'), V.alias('v-wo-k', 'にほんをりょこうしました。', 'Com を (viajar pelo Japão) também está certo.')],
+    forbidden: ['日本にりょこうします。', 'にほんにりょこうします。', '日本でりょこうしました。', 'にほんでりょこうしました。'], targets: [grammarId('suru'), grammarId('ni-dest-time'), v('ryokou')],
     hints: ['Destino + に.', 'りょこうしました.'],
   }, [
     { input: '日本にりょこうしました。', expect: 'EXACT_MATCH' },
     { input: 'にほんにりょこうしました', expect: 'VALID_VARIANT' },
-    { input: 'にほんをりょこうしました', expect: 'PARTICLE_ERROR' },
+    { input: 'にほんをりょこうしました', expect: 'VALID_VARIANT', note: 'viajar pelo Japão' },
+    { input: 'にほんでりょこうしました', expect: 'CONTEXT_MISMATCH' },
   ]),
   typed(L9, 'producao', 3, {
     prompt_pt: 'Escreva em japonês: "Faço exercício de manhã."', answer: 'あさうんどうをします。', reading: 'あさうんどうをします。',

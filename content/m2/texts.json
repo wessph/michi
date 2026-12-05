@@ -368,5 +368,375 @@
         "explanation_pt": "わたしはつかれています。"
       }
     ]
+  },
+  {
+    "id": "3c0663c8-050e-5aee-a59d-0e7803ade178",
+    "canonical_key": "text-m2-16-convite",
+    "title": "Situação: um convite",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "たなか：あした、いっしょにうみに行きましょう。\nマリア：いいですね。わたしもうみに行きたいです。\nたなか：それから、レストランですしを食べましょう。\nマリア：はい。あ、わたしはあたらしいかばんがほしいです。",
+    "reading_kana": "たなか：あした、いっしょにうみにいきましょう。\nマリア：いいですね。わたしもうみにいきたいです。\nたなか：それから、レストランですしをたべましょう。\nマリア：はい。あ、わたしはあたらしいかばんがほしいです。",
+    "translation_pt": "Tanaka: Amanhã, vamos juntos à praia.\nMaria: Boa! Eu também quero ir à praia.\nTanaka: Depois, vamos comer sushi num restaurante.\nMaria: Vamos. Ah, eu quero uma bolsa nova.",
+    "character_count": 100,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que o Tanaka sugere depois da praia?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "comer sushi num restaurante"
+          },
+          {
+            "id": "q1-o2",
+            "text": "comprar uma bolsa"
+          },
+          {
+            "id": "q1-o3",
+            "text": "ir ao parque"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "レストランですしを食べましょう。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que a Maria quer ter?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "uma bolsa nova"
+          },
+          {
+            "id": "q2-o2",
+            "text": "um celular novo"
+          },
+          {
+            "id": "q2-o3",
+            "text": "um carro"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "あたらしいかばんがほしいです。"
+      }
+    ]
+  },
+  {
+    "id": "a9bfbe16-ac0c-59b1-bdf9-6d47ae4f21d0",
+    "canonical_key": "text-m2-17-amigos",
+    "title": "Situação: conversa entre amigos (forma curta)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "マリア：きのう、えいが見た？\nたなか：うん、見た。たのしかった。\nマリア：わたしは見なかった。しごとした。\nたなか：そうか。あした、いっしょに行かない？",
+    "reading_kana": "マリア：きのう、えいがみた？\nたなか：うん、みた。たのしかった。\nマリア：わたしはみなかった。しごとした。\nたなか：そうか。あした、いっしょにいかない？",
+    "translation_pt": "Maria: Ontem você viu o filme?\nTanaka: Vi. Foi divertido.\nMaria: Eu não vi. Trabalhei.\nTanaka: Ah, é? Amanhã, não quer ir comigo?",
+    "character_count": 73,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "A Maria viu o filme?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "não, ela trabalhou"
+          },
+          {
+            "id": "q1-o2",
+            "text": "sim"
+          },
+          {
+            "id": "q1-o3",
+            "text": "não diz"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "わたしは見なかった。しごとした。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Como o Tanaka achou o filme?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "divertido"
+          },
+          {
+            "id": "q2-o2",
+            "text": "chato"
+          },
+          {
+            "id": "q2-o3",
+            "text": "caro"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "たのしかった。"
+      }
+    ]
+  },
+  {
+    "id": "2b1e2f04-ea4c-5b3a-853a-7c3953fc8084",
+    "canonical_key": "text-m2-18-motivo",
+    "title": "Situação: por quê?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "たなか：マリアさんは、なぜ日本ごをべんきょうしていますか。\nマリア：アニメがすきだからです。\nたなか：そうですか。きょうはさむいけど、こうえんに行きますか。\nマリア：いいえ、さむいから、いえでべんきょうします。",
+    "reading_kana": "たなか：マリアさんは、なぜにほんごをべんきょうしていますか。\nマリア：アニメがすきだからです。\nたなか：そうですか。きょうはさむいけど、こうえんにいきますか。\nマリア：いいえ、さむいから、いえでべんきょうします。",
+    "translation_pt": "Tanaka: Maria, por que você estuda japonês?\nMaria: Porque gosto de anime.\nTanaka: Ah, é? Hoje está frio, mas você vai ao parque?\nMaria: Não, como está frio, vou estudar em casa.",
+    "character_count": 102,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Por que a Maria estuda japonês?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "porque gosta de anime"
+          },
+          {
+            "id": "q1-o2",
+            "text": "por causa do trabalho"
+          },
+          {
+            "id": "q1-o3",
+            "text": "porque vai ao Japão"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "アニメがすきだからです。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que ela vai fazer hoje?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "estudar em casa"
+          },
+          {
+            "id": "q2-o2",
+            "text": "ir ao parque"
+          },
+          {
+            "id": "q2-o3",
+            "text": "trabalhar"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "さむいから、いえでべんきょうします。"
+      }
+    ]
+  },
+  {
+    "id": "8096a148-efeb-5bd8-82a1-ae39f159a807",
+    "canonical_key": "text-m2-19-sonho",
+    "title": "Leitura: o sonho da Maria",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "わたしのゆめは日本に行くことです。日本ごをはなすことがすきです。かんじをかくことはたいへんですけど、たのしいです。",
+    "reading_kana": "わたしのゆめはにほんにいくことです。にほんごをはなすことがすきです。かんじをかくことはたいへんですけど、たのしいです。",
+    "translation_pt": "O meu sonho é ir ao Japão. Gosto de falar japonês. Escrever kanji é trabalhoso, mas é divertido.",
+    "character_count": 57,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Qual é o sonho da Maria?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "ir ao Japão"
+          },
+          {
+            "id": "q1-o2",
+            "text": "escrever kanji"
+          },
+          {
+            "id": "q1-o3",
+            "text": "trabalhar"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "わたしのゆめは日本に行くことです。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Como ela acha escrever kanji?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "trabalhoso, mas divertido"
+          },
+          {
+            "id": "q2-o2",
+            "text": "fácil"
+          },
+          {
+            "id": "q2-o3",
+            "text": "chato"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "たいへんですけど、たのしいです。"
+      }
+    ]
+  },
+  {
+    "id": "1372a5fd-ee2f-5dad-96b8-bdec27ca8181",
+    "canonical_key": "text-m2-20-compras",
+    "title": "Situação: qual é melhor?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "マリア：えきとスーパーと、どちらがちかいですか。\nたなか：スーパーのほうがちかいです。\nマリア：じてんしゃで行きますか。\nたなか：いいえ、くるまはじてんしゃよりはやいですから、くるまで行きましょう。",
+    "reading_kana": "マリア：えきとスーパーと、どちらがちかいですか。\nたなか：スーパーのほうがちかいです。\nマリア：じてんしゃでいきますか。\nたなか：いいえ、くるまはじてんしゃよりはやいですから、くるまでいきましょう。",
+    "translation_pt": "Maria: Qual é mais perto, a estação ou o supermercado?\nTanaka: O supermercado é mais perto.\nMaria: Vamos de bicicleta?\nTanaka: Não, o carro é mais rápido que a bicicleta, então vamos de carro.",
+    "character_count": 96,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que é mais perto?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "o supermercado"
+          },
+          {
+            "id": "q1-o2",
+            "text": "a estação"
+          },
+          {
+            "id": "q1-o3",
+            "text": "os dois"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "スーパーのほうがちかいです。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Como eles vão?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "de carro"
+          },
+          {
+            "id": "q2-o2",
+            "text": "de bicicleta"
+          },
+          {
+            "id": "q2-o3",
+            "text": "a pé"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "くるまで行きましょう。"
+      }
+    ]
   }
 ]

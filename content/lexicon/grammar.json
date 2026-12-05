@@ -1366,5 +1366,366 @@
         ]
       }
     ]
+  },
+  {
+    "id": "68eb5800-36b3-573e-bfb0-acbbe425ab0d",
+    "canonical_key": "grammar-mashou-tai-hoshii",
+    "title": "Vamos (ましょう), quero fazer (たい), quero ter (ほしい)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Vamos: [radical]ましょう (食べましょう). Quero fazer: [radical]たいです (食べたいです). Quero ter: [coisa] が ほしいです.",
+    "meaning_pt": "ましょう convida: \"vamos comer\". たい é querer fazer algo. ほしい é querer uma coisa. Radical = a forma ます sem ます (食べ, 行き).",
+    "usage_conditions": "たい e ほしい funcionam como adjetivos い: 行きたかったです (queria ir), ほしくないです (não quero). Com たい, を ou が antes do verbo; na lição use を.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "スマホがほしいです (quero um celular) × スマホをかいたいです (quero comprar um celular).",
+      "ましょう é convite ou sugestão, não desejo."
+    ],
+    "common_errors": [
+      "スマホをほしいです: com ほしい a coisa leva が.",
+      "食べるたいです: たい vai no radical (食べ).",
+      "行きたいでした: o passado vai no たい: 行きたかったです."
+    ],
+    "examples": [
+      {
+        "id": "8a21da2e-3877-5e4c-8182-47615268652f",
+        "ja": "こうえんに行きましょう。",
+        "reading_kana": "こうえんにいきましょう。",
+        "pt": "Vamos ao parque.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "574c1b8b-2efe-5c68-81a1-cdcb069a06f2",
+        "ja": "日本に行きたいです。",
+        "reading_kana": "にほんにいきたいです。",
+        "pt": "Quero ir ao Japão.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "2263d64a-5985-571e-b777-f98cd097f7ba",
+        "ja": "あたらしいスマホがほしいです。",
+        "reading_kana": "あたらしいスマホがほしいです。",
+        "pt": "Quero um celular novo.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "71cccb82-a027-5238-9288-d47df6ecb175",
+        "ja": "ともだちとうみに行きたかったです。",
+        "reading_kana": "ともだちとうみにいきたかったです。",
+        "pt": "Eu queria ir à praia com amigos.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c331f291-f241-5366-aa4b-9b01116fffae",
+    "canonical_key": "grammar-plain-form",
+    "title": "Forma curta (dicionário, た, ない)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Presente: 食べる. Passado (forma た): forma て com た no lugar de て: 食べた, のんだ. Negativo (forma ない): grupo 1 tira る + ない (食べない); grupo 5 troca \"u\" por \"a\" + ない (行かない, のまない); う vira わ (あう → あわない). Irregulares: する → しない; ある → ない. Passado negativo: ない → なかった.",
+    "meaning_pt": "É a forma das conversas informais e a base de muitas estruturas (けど, から, こと). Adjetivo い na forma curta é só tirar o です.",
+    "usage_conditions": "Com amigos e família: 食べた? (comeu?). Nas frases educadas das lições, a forma curta aparece dentro da frase, antes de けど, から e こと.",
+    "register": "PLAIN",
+    "contrast_points": [
+      "食べました (educado) = 食べた (curto).",
+      "あう → あわない (não あない).",
+      "ある → ない (sem あ)."
+    ],
+    "common_errors": [
+      "行きない: no grupo 5 o \"u\" vira \"a\": 行かない.",
+      "のみた: a forma た segue a forma て: のんだ."
+    ],
+    "examples": [
+      {
+        "id": "d113b7c7-a0b4-53be-8d55-387e2cb4250c",
+        "ja": "食べる・食べた・食べない・食べなかった",
+        "reading_kana": "たべる・たべた・たべない・たべなかった",
+        "pt": "comer: presente, passado, negativo, passado negativo",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "bee1fbd5-3d1b-540e-bd0d-f95526a5bfc8",
+        "ja": "のむ・のんだ・のまない・のまなかった",
+        "reading_kana": "のむ・のんだ・のまない・のまなかった",
+        "pt": "beber",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "25ecc1f7-cd92-5576-bc0b-dd09a6ad7615",
+        "ja": "する・した・しない・しなかった",
+        "reading_kana": "する・した・しない・しなかった",
+        "pt": "fazer",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "7c2a75b6-cd90-55fc-8735-bd597d192aff",
+        "ja": "たのしい・たのしかった・たのしくない・たのしくなかった",
+        "reading_kana": "たのしい・たのしかった・たのしくない・たのしくなかった",
+        "pt": "divertido",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "765a85fc-0313-53ef-a917-2aa51ba229b7",
+    "canonical_key": "grammar-kedo-kara",
+    "title": "けど (mas) e から (porque, então)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[frase em forma curta] けど、[contraste]。 · [causa em forma curta] から、[consequência]。",
+    "meaning_pt": "けど liga duas ideias que se contrapõem: \"está frio, mas vou\". から dá o motivo: \"está frio, então vou tomar algo quente\".",
+    "usage_conditions": "No começo de uma frase nova: でも / だけど (mas) e だから (por isso). Para responder \"por quê?\" (なぜ / なんで): …からです。",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "あついけど、ラーメンを食べました (mesmo quente, comi lámen).",
+      "あついから、みずをのみます (como está quente, bebo água).",
+      "A causa vem antes de から; em português, \"porque\" costuma vir depois."
+    ],
+    "common_errors": [
+      "Pôr です antes de けど/から nas frases da lição: use a forma curta (さむいけど).",
+      "Trocar a ordem: ラーメンを食べたから、あつい."
+    ],
+    "examples": [
+      {
+        "id": "e1ee7988-a7fd-5f92-86d1-d5e211e0194c",
+        "ja": "きょうはさむいけど、こうえんに行きます。",
+        "reading_kana": "きょうはさむいけど、こうえんにいきます。",
+        "pt": "Hoje está frio, mas vou ao parque.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "f6000e50-bf2f-5f3a-8554-71bf627509c0",
+        "ja": "あしたしごとするから、きょうははやくねます。",
+        "reading_kana": "あしたしごとするから、きょうははやくねます。",
+        "pt": "Como amanhã vou trabalhar, hoje durmo cedo.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "381566f3-8cb6-516e-b664-e9520d7478ba",
+        "ja": "なぜすしがすきですか。おいしいからです。",
+        "reading_kana": "なぜすしがすきですか。おいしいからです。",
+        "pt": "Por que você gosta de sushi? Porque é gostoso.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "32432fd1-6ea2-5da5-9fdc-8d4fd64a2793",
+    "canonical_key": "grammar-koto-no",
+    "title": "Transformar uma ação em substantivo: こと e の",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[frase em forma curta] こと / の. Usos: …ことはたのしいです; …ことがすきです; …ことができます.",
+    "meaning_pt": "こと transforma uma ação em \"coisa\": 日本ごをべんきょうすること = (o ato de) estudar japonês. Assim ela pode ser o assunto ou o objeto da frase.",
+    "usage_conditions": "すき e できる levam が: えいがを見ることがすきです. Com すき, の também é comum (見るのがすきです). Com できる, use こと.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "かんじをかくことができます = consigo escrever kanji.",
+      "わたしのゆめは日本に行くことです = meu sonho é ir ao Japão."
+    ],
+    "common_errors": [
+      "Usar a forma ます antes de こと: 見ますこと → 見ること.",
+      "Usar を antes de すき/できる: ことをすきです → ことがすきです."
+    ],
+    "examples": [
+      {
+        "id": "902cfc84-8d94-5f76-9bdc-cd2c9509aae1",
+        "ja": "えいがを見ることはたのしいです。",
+        "reading_kana": "えいがをみることはたのしいです。",
+        "pt": "Assistir a filmes é divertido.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "2d3db7a3-3907-519b-a933-b059f5f930c3",
+        "ja": "ともだちにあうのがすきです。",
+        "reading_kana": "ともだちにあうのがすきです。",
+        "pt": "Gosto de encontrar os amigos.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "83574aa9-bbbb-58c6-8642-22248ce8393e",
+        "ja": "かんじをかくことができます。",
+        "reading_kana": "かんじをかくことができます。",
+        "pt": "Consigo escrever kanji.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4bb5a154-6f2e-57e0-af80-73bb345ef457",
+    "canonical_key": "grammar-comparison",
+    "title": "Comparação: のほうが e より",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[A] のほうが [adjetivo] です (A é mais…). [A] は [B] より [adjetivo] です (A é mais… que B). [A] のほうが [B] より [adjetivo] です.",
+    "meaning_pt": "より = \"do que\". のほうが = \"o lado de A\", isto é, A é mais. O adjetivo não muda: não existe uma palavra para \"mais\".",
+    "usage_conditions": "Com のほうが, a ordem pode inverter: やきそばよりすしのほうがおいしいです.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "すしはやきそばよりおいしいです = すしのほうがやきそばよりおいしいです.",
+      "より fica colado no item que é menos."
+    ],
+    "common_errors": [
+      "Pôr より depois do item que é mais: やきそばはすしよりおいしい (diz o contrário).",
+      "Usar から no lugar de より."
+    ],
+    "examples": [
+      {
+        "id": "8b6de60b-2cde-588c-b0f2-7ee62698d660",
+        "ja": "すしのほうがおいしいです。",
+        "reading_kana": "すしのほうがおいしいです。",
+        "pt": "O sushi é mais gostoso.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "0bf919c6-a3ae-5ab6-b6d0-d6b088445f24",
+        "ja": "くるまはじてんしゃよりはやいです。",
+        "reading_kana": "くるまはじてんしゃよりはやいです。",
+        "pt": "O carro é mais rápido que a bicicleta.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "a64939af-37f9-5b12-9d3d-523445af894e",
+        "ja": "きのうよりきょうのほうがあついです。",
+        "reading_kana": "きのうよりきょうのほうがあついです。",
+        "pt": "Hoje está mais quente que ontem.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
   }
 ]

@@ -6941,31 +6941,10 @@
     "canonical_reading_kana": "にほんにりょこうしました。",
     "answer_policy": {
       "answer_policy_version": "1.0.0",
-      "target_feature_ids": [
-        "dest"
-      ],
-      "required_feature_ids": [
-        "dest"
-      ],
+      "target_feature_ids": [],
+      "required_feature_ids": [],
       "optional_feature_ids": [],
-      "target_slots": [
-        {
-          "slot_id": "dest",
-          "role": "DESTINATION_PARTICLE",
-          "expected": [
-            "に"
-          ],
-          "required": true,
-          "validation_mode": "MORPHOLOGICAL",
-          "ambiguity_policy": "NEEDS_REVIEW",
-          "preceding_anchor": "日本",
-          "preceding_anchor_kana": "にほん",
-          "forbidden": [
-            "を",
-            "で"
-          ]
-        }
-      ],
+      "target_slots": [],
       "accepted_variants": [
         {
           "variant_id": "v-kana",
@@ -6979,11 +6958,33 @@
           },
           "target_score_effect": "FULL",
           "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-wo",
+          "text": "日本をりょこうしました。",
+          "condition_pt": "Com を (viajar pelo Japão) também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-wo-k",
+          "text": "にほんをりょこうしました。",
+          "condition_pt": "Com を (viajar pelo Japão) também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
         }
       ],
       "forbidden_variants": [
         "日本にりょこうします。",
-        "にほんにりょこうします。"
+        "にほんにりょこうします。",
+        "日本でりょこうしました。",
+        "にほんでりょこうしました。"
       ],
       "orthography_mode": "TEACHING_FLEXIBLE",
       "punctuation_mode": "OPTIONAL",

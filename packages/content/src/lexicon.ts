@@ -4,6 +4,7 @@ import { SRC, base, ex, uid } from './lib.ts';
 import { GRAMMAR_M1B, WORDS_M1B } from './lexicon-m1b.ts';
 import { GRAMMAR_M1C, WORDS_M1C } from './lexicon-m1c.ts';
 import { GRAMMAR_M2A, WORDS_M2A } from './lexicon-m2a.ts';
+import { GRAMMAR_M2B, WORDS_M2B } from './lexicon-m2b.ts';
 
 const SOURCES = [SRC.michi, SRC.nihongoEasy];
 
@@ -59,6 +60,7 @@ export const WORDS: W[] = [
   ...WORDS_M1B,
   ...WORDS_M1C,
   ...WORDS_M2A,
+  ...WORDS_M2B,
   { key: 'imasu', w: 'います', r: 'います', pt: ['há, está (pessoas e animais)'], pos: 'VERB', verb: 'ICHIDAN', note: 'Forma de dicionário: いる. Para seres vivos que se mexem.' },
 ];
 
@@ -208,5 +210,6 @@ export const GRAMMAR: GrammarPoint[] = [
   ...GRAMMAR_M1B.map(([key, title, p]) => g(key, title, p)),
   ...GRAMMAR_M1C.map(([key, title, p]) => g(key, title, p)),
   ...GRAMMAR_M2A.map(([key, title, p]) => g(key, title, p)),
+  ...GRAMMAR_M2B.map(([key, title, p]) => g(key, title, p)),
 ];
 export const grammarId = (k: string) => uid('grammar-' + k);

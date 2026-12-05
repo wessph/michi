@@ -276,5 +276,278 @@
       "bb778447-594e-5b1f-be5f-a17dbd74af03",
       "0fe6ba3a-9c7b-5ef3-9c4f-9735ef02b81f"
     ]
+  },
+  {
+    "id": "b6801f04-e100-5453-a2fb-35901ebf02c1",
+    "canonical_key": "lesson-m2-16",
+    "title": "ましょう e desejos",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "00585889-5c96-5ffb-8ac8-4c2ee0baac19"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M2",
+    "sequence": 16,
+    "learning_objectives_pt": [
+      "Convidar com ましょう.",
+      "Dizer o que quer fazer com たい.",
+      "Dizer o que quer ter com ほしい."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "3c0663c8-050e-5aee-a59d-0e7803ade178",
+      "68eb5800-36b3-573e-bfb0-acbbe425ab0d",
+      "f1338291-1288-5bdb-8909-e16b2952e0e7",
+      "c1ef335d-ecc3-5bae-9f6b-610457b0a714",
+      "afafed04-9770-5009-9f8f-f7e6229a3a73",
+      "548e2a80-d8fb-51ef-ad76-54cb61f03363"
+    ],
+    "exercise_ids": [
+      "79815c24-01bd-5136-90e0-7030dfa52dce",
+      "3bec19e0-48cb-523f-9c6f-75cd7b90290b",
+      "0b238704-0cc2-5e55-9085-300cf76e5ab0",
+      "1b231e2c-4081-511c-b457-d7d471bbca9f",
+      "7c8cecc8-3b5b-5c5b-a48c-eaa4f1d10a39",
+      "9d3077be-128f-5733-92b7-cd5937326fdc",
+      "638f4059-efad-5a6b-897c-8feaad670101",
+      "f993c83b-def8-5414-8cac-f6dfe921ddf8",
+      "5afe59ce-1ce3-5515-abc7-64f76d824f15"
+    ]
+  },
+  {
+    "id": "f34c848f-7927-505e-9f7a-ef32e7364b92",
+    "canonical_key": "lesson-m2-17",
+    "title": "Forma curta",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "b6801f04-e100-5453-a2fb-35901ebf02c1"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M2",
+    "sequence": 17,
+    "learning_objectives_pt": [
+      "Formar o presente, passado e negativo curtos de verbos e adjetivos.",
+      "Entender conversas informais."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "a9bfbe16-ac0c-59b1-bdf9-6d47ae4f21d0",
+      "c331f291-f241-5366-aa4b-9b01116fffae"
+    ],
+    "exercise_ids": [
+      "2708f791-8d89-559d-bab4-64cff3b687ee",
+      "97cc7b3e-c46e-59a2-b5f6-5f2c22441f20",
+      "f90bca83-91fa-5fb0-8b76-2c1bdce66e46",
+      "0c99607e-153d-5a89-bebf-f04dd25b17ab",
+      "b41a486e-662a-5aa2-976b-15045d387e9a",
+      "1b979a2c-1195-57e1-a5aa-eed523abe650",
+      "f67a1335-91d5-5a27-99c2-b142e19ff8b8",
+      "5c3dceec-c995-5ed4-96f4-10ae2671a31c",
+      "d7053580-3007-5e6d-841f-72481f7ef45c"
+    ]
+  },
+  {
+    "id": "dbf96358-424b-5ad6-b0af-6aad10c314c3",
+    "canonical_key": "lesson-m2-18",
+    "title": "けど e から",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "f34c848f-7927-505e-9f7a-ef32e7364b92"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M2",
+    "sequence": 18,
+    "learning_objectives_pt": [
+      "Contrastar ideias com けど.",
+      "Dar motivos com から.",
+      "Responder \"por quê\" com からです."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "2b1e2f04-ea4c-5b3a-853a-7c3953fc8084",
+      "765a85fc-0313-53ef-a917-2aa51ba229b7",
+      "45eb8275-4a63-5bde-973a-c519b2ea134c",
+      "ef140571-4091-596e-bd2e-b44517fa3e73",
+      "744b4aae-045b-5c78-9229-284ca389a048",
+      "8d95ff3b-54c5-509b-a6b4-c03873f07620",
+      "e8c76c6e-cd57-52d2-9db8-667186ceb2cc"
+    ],
+    "exercise_ids": [
+      "2e9cfedb-7484-5594-b59a-a05786703149",
+      "994560af-f353-5430-8d78-579d18b2df56",
+      "ecb62546-86c9-502a-a572-19e1e0a3c6ae",
+      "7df94a3b-e59d-51ef-802b-9242df2f5e04",
+      "89991e4f-d4e3-5152-af68-dd63bf6586f8",
+      "5f322cfa-7862-55e8-acfb-71a04f6691a1",
+      "ec787115-904f-5b69-95ef-31756f40f9c2",
+      "c034f67f-64b3-59c8-872d-2bedc0c564e9"
+    ]
+  },
+  {
+    "id": "5c57c2c6-0e09-536e-8907-b26d099346a6",
+    "canonical_key": "lesson-m2-19",
+    "title": "Substantivação (こと, の)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "dbf96358-424b-5ad6-b0af-6aad10c314c3"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M2",
+    "sequence": 19,
+    "learning_objectives_pt": [
+      "Transformar ações em substantivos com こと e の.",
+      "Dizer do que gosta (ことがすき) e o que consegue fazer (ことができる)."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "8096a148-efeb-5bd8-82a1-ae39f159a807",
+      "32432fd1-6ea2-5da5-9fdc-8d4fd64a2793",
+      "53a9b0c7-653b-5683-bfda-37ad39173e8e",
+      "0356af86-12b6-5787-8daa-a879018f88e3",
+      "72319c1a-7026-5523-9622-865c69965a4b",
+      "155da3a4-8eb9-53c8-86ee-b9149bb63689",
+      "40b70ad6-da28-5e9b-8891-04ba425214fe",
+      "8da9bcbd-ef84-59e6-ba54-025c144acc75"
+    ],
+    "exercise_ids": [
+      "c99acf6d-2e12-5ee8-8369-df734bb00264",
+      "03b4c527-b640-5196-b950-293f97e518aa",
+      "827874b8-caa5-5475-8850-624f265bca65",
+      "c9f34360-5414-5ab9-9172-317e5e83361b",
+      "97d679be-40b6-58c4-9555-47892f87a3f2",
+      "bbd3d342-5921-5615-9a49-4811a78732a8",
+      "58ac7a13-c55d-5bec-ad47-f70b998aca2b",
+      "c94517a5-8990-53cd-871a-c402247c930d"
+    ]
+  },
+  {
+    "id": "571a4d70-ee3c-5e1a-a127-8d05a1a4ce80",
+    "canonical_key": "lesson-m2-20",
+    "title": "Comparação",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "5c57c2c6-0e09-536e-8907-b26d099346a6"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M2",
+    "sequence": 20,
+    "learning_objectives_pt": [
+      "Dizer o que é mais com のほうが.",
+      "Comparar dois itens com より."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "1372a5fd-ee2f-5dad-96b8-bdec27ca8181",
+      "4bb5a154-6f2e-57e0-af80-73bb345ef457",
+      "93598961-b389-5036-a566-425672ef5d5b",
+      "ce16a66e-f9cf-509e-b94d-fdca6308a1a2",
+      "37383379-95ca-52aa-9533-55256ac18678",
+      "aaac3ca4-0a2c-599c-b910-a787928f6e70",
+      "84c14f8b-a269-5c6f-9119-053969e8c8ba"
+    ],
+    "exercise_ids": [
+      "05139917-75fc-5511-9610-5a52fa30e9c2",
+      "372b0637-558d-5d80-ad9c-086cc4fe7b44",
+      "0dced650-8e2d-52dd-8cbf-37b51ca8ff04",
+      "82fa007e-cdfb-5856-b177-678b6346b711",
+      "ce5b2f05-04a9-53b7-944c-aee240a7f243",
+      "3933d85b-c890-5e7a-837d-6e99f1c226a7",
+      "42b84bdc-29f0-54c5-b09e-996d5e84dd55"
+    ]
   }
 ]

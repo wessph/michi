@@ -16,8 +16,8 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
 | 1 | M1 topics 3–5 (の, い adjectives past, verb + を), Prova 1.1, kanji 山 | Done (2026-12-05) |
 | 2 | M1 topics 6–10 and the M1 final exam (modelled on Prova de Revisão 1), kanji 食 見 行 花 大 | Done (2026-12-05) |
 | 3 | M2 topics 11–15 (と, で, て form, joining actions, ています) and Prova 2.1 | Done (2026-12-05) |
-| 4 | M2 topics 16–20 and the M2 final (Prova de Revisão 2) | Next |
-| 5–6 | M3 topics 21–30, Provas 3.1/3.2 (Provas de Revisão 3.1/3.2) | Planned |
+| 4 | M2 topics 16–20 and the M2 final (format of Prova de Revisão 2) | Done (2026-12-05) |
+| 5–6 | M3 topics 21–30, Provas 3.1/3.2 (Provas de Revisão 3.1/3.2) | Next |
 | 7–8 | M4 topics 31–40 and final (no review exam in the books: original) | Planned |
 | 9+ | Completar o N5: remaining lessons, Provas A/B/C, Simulado | Planned |
 
@@ -32,3 +32,8 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
   every part is graded separately with the internal 70% minimum.
 * Corrector limits: kuromoji reads 9じ as きゅうじ and 日本 as にっぽん, so those answers need explicit aliases. An
   alias written with kanji does not cover its all-kana form: add both, or the kana answer goes to NEEDS_REVIEW.
+
+## Batch 3–4 notes
+* Correctness fix: 日本をりょこうする ("travel around Japan") is valid Japanese, so を is accepted next to りょこう
+  (M1 topic 9, M2 topic 16 and the M2 final); an earlier case marked it as a particle error.
+* When an answer has a natural alternative particle, prefer an explicit alias over a particle slot.
