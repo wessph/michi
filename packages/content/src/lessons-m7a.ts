@@ -23,7 +23,7 @@ export const TEXTS_M7A: TextItem[] = [
   text('text-m7-03-perna', 'Situação: a perna quebrada', 'DIALOGUE',
     'けん：来月の旅行、楽しみだね。\nマリア：それが…きのう足を骨折して、旅行どころじゃなくなったの。\nけん：えっ、大丈夫？\nマリア：一か月で治るって言われたけど、走るどころか、歩くのも大変。',
     'けん：らいげつのりょこう、たのしみだね。\nマリア：それが…きのうあしをこっせつして、りょこうどころじゃなくなったの。\nけん：えっ、だいじょうぶ？\nマリア：いっかげつでなおるっていわれたけど、はしるどころか、あるくのもたいへん。',
-    'Ken: Animada para a viagem do mês que vem?\nMaria: Então… ontem quebrei a perna, e nem dá mais para pensar em viagem.\nKen: Nossa, você está bem?\nMaria: Disseram que sara em um mês, mas, longe de correr, até andar está difícil.',
+    'Ken: Animada para a viagem do mês que vem?\nMaria: É que… ontem quebrei a perna, e nem dá mais para pensar em viagem.\nKen: Nossa, você está bem?\nMaria: Disseram que sara em um mês, mas, longe de correr, até andar está difícil.',
     [q('q1', 'Por que a Maria não pode viajar?', ['quebrou a perna', 'não tem dinheiro', 'tem trabalho'], '足を骨折して、旅行どころじゃなくなったの。'),
      q('q2', 'Como ela está agora?', ['até andar é difícil', 'já consegue correr', 'está totalmente curada'], '歩くのも大変。')]),
   text('text-m7-04-aviso', 'Aviso: o festival foi cancelado', 'NOTICE_250',
@@ -79,7 +79,7 @@ const L2_EX: AuthoredExercise[] = [
     wrong: ['数学をめぐって、彼女はだれにも負けません。', 'すうがくをめぐって、かのじょはだれにもまけません。'], targets: T2, hints: ['Habilidade: にかけては.'],
   }),
   S(L2, 'producao', 1, 'Escreva em japonês: "Mudamos a quantidade de comida conforme o pedido do cliente."', 'お客様の希望に応じて、料理の量を変えます。', 'おきゃくさまのきぼうにおうじて、りょうりのりょうをかえます。', {
-    alts: ['お客さんの希望に応じて、料理の量を変えます。', 'おきゃくさんのきぼうにおうじて、りょうりのりょうをかえます。', 'お客様の希望に応じて料理の量を変えます。', 'お客様のご希望に応じて、料理の量を変えます。'],
+    alts: ['お客様の注文に応じて、料理の量を変えます。', 'おきゃくさまのちゅうもんにおうじて、りょうりのりょうをかえます。', 'お客さんの注文に応じて、料理の量を変えます。', 'お客さんの希望に応じて、料理の量を変えます。', 'おきゃくさんのきぼうにおうじて、りょうりのりょうをかえます。', 'お客様の希望に応じて料理の量を変えます。', 'お客様のご希望に応じて、料理の量を変えます。'],
     wrong: ['お客様の希望をめぐって、料理の量を変えます。'], targets: T2, hints: ['De acordo com: に応じて.'],
   }),
   S(L2, 'producao', 2, 'Escreva em japonês: "O debate em torno do parque continua."', '公園をめぐる議論が続いています。', 'こうえんをめぐるぎろんがつづいています。', {
@@ -109,7 +109,7 @@ const L3_EX: AuthoredExercise[] = [
     alts: ['節約するどころか、もっとお金を使った。', 'せつやくするどころか、もっとおかねをつかった。', '節約どころか、もっとお金を使ってしまった。', 'せつやくどころか、もっとおかねをつかってしまった。', '節約するどころか、もっとお金を使ってしまいました。'],
     wrong: ['節約するどころではない、もっとお金を使ってしまった。'], targets: T3, hints: ['O oposto aconteceu: どころか.'],
   }),
-  read(L3, 'avaliacao', 1, 'text-m7-03-perna', 'Leia o diálogo. O que significa 走るどころか、歩くのも大変?', ['nem andar direito ela consegue, quanto mais correr', 'ela prefere correr a andar', 'ela corre melhor do que anda', 'ela vai voltar a correr logo'], ['どころか = longe de….']),
+  read(L3, 'avaliacao', 1, 'text-m7-03-perna', 'Leia o diálogo. O que significa 走るどころか、歩くのも大変?', ['até andar é difícil, quanto mais correr', 'ela prefere correr a andar', 'ela corre melhor do que anda', 'ela vai voltar a correr logo'], ['どころか = longe de….']),
 ];
 
 // ---------- Lesson 4 ----------
@@ -120,7 +120,7 @@ const L4_EX: AuthoredExercise[] = [
   pick(L4, 'guiado', 2, 'Impulso: "Não consegui segurar o choro." 泣か（　）。', ['ずにはいられなかった', 'ざるを得なかった', 'ないかねた', 'っこなかった'], T4, ['Impulso: ずにはいられない.']),
   pick(L4, 'guiado', 3, 'Atendimento: "Não podemos responder a essa pergunta." その質問にはお答え（　）。', ['しかねます', 'しかねません', 'せざるを得ません', 'しっこないです'], T4, ['Recusa educada: かねる.']),
   pick(L4, 'guiado', 4, 'Risco: "Desse jeito, é capaz de causar um acidente." このままでは事故を起こし（　）。', ['かねない', 'かねる', 'っこない', 'ざるを得る'], T4, ['Algo ruim pode acontecer: かねない.']),
-  S(L4, 'livre', 1, 'Escreva em japonês: "O trem parou, então não tive escolha senão ir de táxi."', '電車が止まったので、タクシーで行かざるを得ませんでした。', 'でんしゃがとまったので、タクシーでいかざるをえませんでした。', {
+  S(L4, 'livre', 1, 'Escreva em japonês, usando ざるを得ない: "O trem parou, então não tive escolha senão ir de táxi."', '電車が止まったので、タクシーで行かざるを得ませんでした。', 'でんしゃがとまったので、タクシーでいかざるをえませんでした。', {
     alts: ['電車が止まったので、タクシーで行かざるを得なかった。', 'でんしゃがとまったので、タクシーでいかざるをえなかった。', '電車が止まったから、タクシーで行かざるを得なかった。', '電車が止まって、タクシーで行かざるを得ませんでした。'],
     wrong: ['電車が止まったので、タクシーで行かずにはいられませんでした。', 'でんしゃがとまったので、タクシーでいかずにはいられませんでした。'], targets: T4, hints: ['Sem escolha: 行かざるを得ない.'],
   }),
@@ -128,7 +128,7 @@ const L4_EX: AuthoredExercise[] = [
     alts: ['無理をすると、病気になりかねない。', 'むりをすると、びょうきになりかねない。', 'そんなに無理をすると、病気になりかねません。', '無理をしたら、病気になりかねません。', '無理をすると病気になりかねない。'],
     wrong: ['無理をすると、病気になりかねます。', 'むりをすると、びょうきになりかねます。'], targets: T4, hints: ['Algo ruim pode acontecer: かねない (forma negativa).'],
   }),
-  S(L4, 'producao', 2, 'Escreva em japonês: "Vendo a notícia, não consegui deixar de chorar." (notícia = ニュース)', 'そのニュースを見て、泣かずにはいられませんでした。', 'そのニュースをみて、なかずにはいられませんでした。', {
+  S(L4, 'producao', 2, 'Escreva em japonês, usando ずにはいられない: "Vendo a notícia, não consegui deixar de chorar." (notícia = ニュース)', 'そのニュースを見て、泣かずにはいられませんでした。', 'そのニュースをみて、なかずにはいられませんでした。', {
     alts: ['ニュースを見て、泣かずにはいられませんでした。', 'ニュースをみて、なかずにはいられませんでした。', 'そのニュースを見て、泣かずにはいられなかった。', 'ニュースを見て泣かずにはいられなかった。'],
     wrong: ['そのニュースを見て、泣かざるを得ませんでした。'], targets: T4, hints: ['Impulso: 泣かずにはいられない.'],
   }),

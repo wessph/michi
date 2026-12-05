@@ -37,3 +37,18 @@ and the N2 mock. The N2 mock follows the official structure confirmed on the JEE
   lite model is a weaker reviewer; the Groq review matters more for this batch.
 * Claude: fixed a duplicated accepted answer, a blank option (—) in lesson 13, and the meanings of 紅葉 and 恥ずかしい.
 * Groq: not reviewed yet.
+
+## Groq review of batch 1 with `qwen/qwen3.8-27b` (2026-12-05)
+
+A weak review: most of its 70 "issues" say the item is correct, one claim is repeated ~40 times (日曜日 "should be"
+にちようび, which is what the text has), and several are wrong (お答えしかねます is standard keigo; 便利なものの is
+correct). It also reviewed the export from before the Gemini fixes. Accepted: 注文 accepted for "pedido do cliente";
+lesson 4 prompts now name the target form (ざるを得ない, ずにはいられない), since しかなかった / 泣いてしまった are valid
+translations; two Portuguese lines ("É que…", "até andar é difícil, quanto mais correr"). The qwen queue was stopped
+(too-large requests and low quality); M7 and the N2 mock are queued for `gpt-oss-120b` after the M5/M6 queue.
+
+## Reading check (2026-12-05)
+
+`michi-sources/scripts/check-readings.mjs` compares each sentence with its kana using kuromoji, over texts, grammar
+examples and audio clips of M6 lessons 6–16, the N3 mock and all of M7 and the N2 mock: 130 items, 24 differences, all
+kuromoji mistakes (日本 にっぽん, 一人 いちにん, 九時 きゅうじ, 行った おこなった, 方 ほう, 三千 さんせん…). No fix needed.

@@ -17,7 +17,7 @@ Todo o conteúdo abaixo foi escrito com IA e está **não revisado** (`AI_GENERA
 | GRAMMAR | 113 |
 | TEXT | 116 |
 | AUDIO | 27 |
-| Casos de teste do corretor | 5376 |
+| Casos de teste do corretor | 5379 |
 
 ## Módulo 0: kana
 
@@ -19381,6 +19381,12 @@ Também aceito:
 * お客様の希望に応じて料理の量を変えます。 — Também está certo.
 * おきゃくさまのきぼうにおうじて、りょうりのりょうをかえます。 — Também está certo.
 * おきゃくさまのきぼうにおうじてりょうりのりょうをかえます。 — Também está certo.
+* お客様の注文に応じて、料理の量を変えます。 — Também está certo.
+* お客様の注文に応じて料理の量を変えます。 — Também está certo.
+* おきゃくさまのちゅうもんにおうじて、りょうりのりょうをかえます。 — Também está certo.
+* おきゃくさまのちゅうもんにおうじてりょうりのりょうをかえます。 — Também está certo.
+* お客さんの注文に応じて、料理の量を変えます。 — Também está certo.
+* お客さんの注文に応じて料理の量を変えます。 — Também está certo.
 * お客さんの希望に応じて、料理の量を変えます。 — Também está certo.
 * お客さんの希望に応じて料理の量を変えます。 — Também está certo.
 * おきゃくさんのきぼうにおうじて、りょうりのりょうをかえます。 — Também está certo.
@@ -19398,6 +19404,9 @@ Dicas: (1) De acordo com: に応じて.
 |---|---|
 | お客様の希望に応じて、料理の量を変えます。 | EXACT_MATCH |
 | おきゃくさまのきぼうにおうじて、りょうりのりょうをかえます | VALID_VARIANT |
+| お客様の注文に応じて、料理の量を変えます | VALID_VARIANT |
+| おきゃくさまのちゅうもんにおうじて、りょうりのりょうをかえます | VALID_VARIANT |
+| お客さんの注文に応じて、料理の量を変えます | VALID_VARIANT |
 | お客さんの希望に応じて、料理の量を変えます | VALID_VARIANT |
 | おきゃくさんのきぼうにおうじて、りょうりのりょうをかえます | VALID_VARIANT |
 | お客様の希望に応じて料理の量を変えます | VALID_VARIANT |
@@ -19458,7 +19467,7 @@ Dicas: (1) もいれば…もいる = há quem… e há quem….
 マリア：一か月で治るって言われたけど、走るどころか、歩くのも大変。
 ```
 
-*Ken: Animada para a viagem do mês que vem?<br>Maria: Então… ontem quebrei a perna, e nem dá mais para pensar em viagem.<br>Ken: Nossa, você está bem?<br>Maria: Disseram que sara em um mês, mas, longe de correr, até andar está difícil.*
+*Ken: Animada para a viagem do mês que vem?<br>Maria: É que… ontem quebrei a perna, e nem dá mais para pensar em viagem.<br>Ken: Nossa, você está bem?<br>Maria: Disseram que sara em um mês, mas, longe de correr, até andar está difícil.*
 
 ### Gramática: っこない, どころではない, どころか
 
@@ -19644,7 +19653,7 @@ Dicas: (1) O oposto aconteceu: どころか.
 
 `ex-lesson-m7-03-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
 
-Opções: **nem andar direito ela consegue, quanto mais correr** · ela prefere correr a andar · ela corre melhor do que anda · ela vai voltar a correr logo
+Opções: **até andar é difícil, quanto mais correr** · ela prefere correr a andar · ela corre melhor do que anda · ela vai voltar a correr logo
 
 Dicas: (1) どころか = longe de….
 
@@ -19728,7 +19737,7 @@ Opções: **かねない** · かねる · っこない · ざるを得る
 Dicas: (1) Algo ruim pode acontecer: かねない.
 
 
-#### Sem apoio: Escreva em japonês: "O trem parou, então não tive escolha senão ir de táxi."
+#### Sem apoio: Escreva em japonês, usando ざるを得ない: "O trem parou, então não tive escolha senão ir de táxi."
 
 `ex-lesson-m7-04-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
 
@@ -19802,7 +19811,7 @@ Dicas: (1) Algo ruim pode acontecer: かねない (forma negativa).
 | 無理をすると病気になりかねない | VALID_VARIANT |
 | 無理をすると、病気になりかねます。 | CONTEXT_MISMATCH |
 
-#### Produção: Escreva em japonês: "Vendo a notícia, não consegui deixar de chorar." (notícia = ニュース)
+#### Produção: Escreva em japonês, usando ずにはいられない: "Vendo a notícia, não consegui deixar de chorar." (notícia = ニュース)
 
 `ex-lesson-m7-04-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
 

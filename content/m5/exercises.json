@@ -50095,7 +50095,7 @@
         },
         {
           "variant_id": "v-4",
-          "text": "お客さんの希望に応じて、料理の量を変えます。",
+          "text": "お客様の注文に応じて、料理の量を変えます。",
           "condition_pt": "Também está certo.",
           "acceptance_condition": {
             "rule_type": "EXPLICIT_ALIAS"
@@ -50105,7 +50105,7 @@
         },
         {
           "variant_id": "v-5",
-          "text": "お客さんの希望に応じて料理の量を変えます。",
+          "text": "お客様の注文に応じて料理の量を変えます。",
           "condition_pt": "Também está certo.",
           "acceptance_condition": {
             "rule_type": "EXPLICIT_ALIAS"
@@ -50115,7 +50115,7 @@
         },
         {
           "variant_id": "v-6",
-          "text": "おきゃくさんのきぼうにおうじて、りょうりのりょうをかえます。",
+          "text": "おきゃくさまのちゅうもんにおうじて、りょうりのりょうをかえます。",
           "condition_pt": "Também está certo.",
           "acceptance_condition": {
             "rule_type": "EXPLICIT_ALIAS"
@@ -50125,7 +50125,7 @@
         },
         {
           "variant_id": "v-7",
-          "text": "おきゃくさんのきぼうにおうじてりょうりのりょうをかえます。",
+          "text": "おきゃくさまのちゅうもんにおうじてりょうりのりょうをかえます。",
           "condition_pt": "Também está certo.",
           "acceptance_condition": {
             "rule_type": "EXPLICIT_ALIAS"
@@ -50135,7 +50135,7 @@
         },
         {
           "variant_id": "v-8",
-          "text": "お客様のご希望に応じて、料理の量を変えます。",
+          "text": "お客さんの注文に応じて、料理の量を変えます。",
           "condition_pt": "Também está certo.",
           "acceptance_condition": {
             "rule_type": "EXPLICIT_ALIAS"
@@ -50145,6 +50145,66 @@
         },
         {
           "variant_id": "v-9",
+          "text": "お客さんの注文に応じて料理の量を変えます。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-10",
+          "text": "お客さんの希望に応じて、料理の量を変えます。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-11",
+          "text": "お客さんの希望に応じて料理の量を変えます。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-12",
+          "text": "おきゃくさんのきぼうにおうじて、りょうりのりょうをかえます。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-13",
+          "text": "おきゃくさんのきぼうにおうじてりょうりのりょうをかえます。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-14",
+          "text": "お客様のご希望に応じて、料理の量を変えます。",
+          "condition_pt": "Também está certo.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-15",
           "text": "お客様のご希望に応じて料理の量を変えます。",
           "condition_pt": "Também está certo.",
           "acceptance_condition": {
@@ -50167,7 +50227,9 @@
               "料",
               "理",
               "量",
-              "変"
+              "変",
+              "注",
+              "文"
             ]
           },
           "target_score_effect": "FULL",
@@ -51313,11 +51375,11 @@
     "input_modes": [
       "MULTIPLE_CHOICE"
     ],
-    "canonical_answer": "nem andar direito ela consegue, quanto mais correr",
+    "canonical_answer": "até andar é difícil, quanto mais correr",
     "options": [
       {
         "id": "o1",
-        "text": "nem andar direito ela consegue, quanto mais correr",
+        "text": "até andar é difícil, quanto mais correr",
         "is_correct": true
       },
       {
@@ -51600,7 +51662,7 @@
   {
     "id": "abca65f6-0b37-556c-8df0-3380b23c38b6",
     "canonical_key": "ex-lesson-m7-04-livre-01",
-    "title": "Escreva em japonês: \"O trem parou, então não tive escolha senão ir de táxi.\"",
+    "title": "Escreva em japonês, usando ざるを得ない: \"O trem parou, então não tive escolha senão ir de táxi.\"",
     "level_scope": [
       "N2"
     ],
@@ -51626,7 +51688,7 @@
     "lesson_id": "c21db70f-d6c3-543e-8b86-b9d38b574406",
     "exercise_type": "JP_PRODUCTION",
     "prompt_direction": "MEANING_TO_JP",
-    "prompt_pt": "Escreva em japonês: \"O trem parou, então não tive escolha senão ir de táxi.\"",
+    "prompt_pt": "Escreva em japonês, usando ざるを得ない: \"O trem parou, então não tive escolha senão ir de táxi.\"",
     "target_skill": "PRODUCTION",
     "target_content_ids": [
       "4dfbf52c-cc75-52df-a011-514bd66fd94d"
@@ -52022,7 +52084,7 @@
   {
     "id": "d45c449e-d08b-5d7e-99d3-05c7ab8f8802",
     "canonical_key": "ex-lesson-m7-04-producao-02",
-    "title": "Escreva em japonês: \"Vendo a notícia, não consegui deixar de chorar.\" (notícia = ニュース)",
+    "title": "Escreva em japonês, usando ずにはいられない: \"Vendo a notícia, não consegui deixar de chorar.\" (notícia = ニュース)",
     "level_scope": [
       "N2"
     ],
@@ -52048,7 +52110,7 @@
     "lesson_id": "c21db70f-d6c3-543e-8b86-b9d38b574406",
     "exercise_type": "JP_PRODUCTION",
     "prompt_direction": "MEANING_TO_JP",
-    "prompt_pt": "Escreva em japonês: \"Vendo a notícia, não consegui deixar de chorar.\" (notícia = ニュース)",
+    "prompt_pt": "Escreva em japonês, usando ずにはいられない: \"Vendo a notícia, não consegui deixar de chorar.\" (notícia = ニュース)",
     "target_skill": "PRODUCTION",
     "target_content_ids": [
       "4dfbf52c-cc75-52df-a011-514bd66fd94d"

@@ -122,3 +122,6 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
 * `lexicon-m7c.ts`, `lessons-m7c.ts`, `mock-n2.ts`, `audio-n2.ts`. M5, M6 and M7 have no PLANNED units left.
 * Kanji track: 1103 kanji in 23 groups (the last group has 3). The API test now derives the group count from the data;
   the design copy (`michi-design/v8.py`) says 23.
+* Reading check script added (`michi-sources/scripts/check-readings.mjs`); M6b–M7 and both mocks: no real errors.
+* Groq reviews: done for M5 lessons 1–11 (gpt-oss) and M7 lessons 1–5 (qwen, weak); M5 lessons 12–22, M6, M7 and both
+  mocks queued on gpt-oss-120b (daily limit).
