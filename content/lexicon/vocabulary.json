@@ -1508,6 +1508,720 @@
     "examples": []
   },
   {
+    "id": "a6e6ca49-5f66-5dc2-81d4-05101b641963",
+    "canonical_key": "vocab-yama",
+    "title": "山 (montanha)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "山",
+    "reading_kana": "やま",
+    "meanings_pt": [
+      "montanha"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "6b7d22fc-e497-53d7-9841-f6318178044c"
+    ],
+    "examples": [
+      {
+        "id": "308d2b16-ff7e-51da-a98e-304053ed92e9",
+        "ja": "日本の山はおおきいです。",
+        "reading_kana": "にほんのやまはおおきいです。",
+        "pt": "As montanhas do Japão são grandes.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aaf5b7f6-36b1-59f1-9ab1-7bea57401ddb",
+    "canonical_key": "vocab-umi",
+    "title": "うみ (mar)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "うみ",
+    "reading_kana": "うみ",
+    "meanings_pt": [
+      "mar",
+      "praia"
+    ],
+    "part_of_speech": "NOUN",
+    "usage_notes": "O kanji é 海; por enquanto, escreva em hiragana.",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "8ce60058-38c9-51eb-9748-d85220b9e954",
+    "canonical_key": "vocab-anata",
+    "title": "あなた (você)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "あなた",
+    "reading_kana": "あなた",
+    "meanings_pt": [
+      "você"
+    ],
+    "part_of_speech": "PRONOUN",
+    "usage_notes": "Existe, mas os japoneses evitam: é mais natural usar o nome da pessoa + さん.",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "9c42b1b6-5b12-5656-b3b1-2ff11b2b9194",
+    "canonical_key": "vocab-kyou",
+    "title": "きょう (hoje)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "きょう",
+    "reading_kana": "きょう",
+    "meanings_pt": [
+      "hoje"
+    ],
+    "part_of_speech": "NOUN",
+    "usage_notes": "O kanji é 今日 (leitura especial). Por enquanto, em hiragana.",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "48b46205-5985-54d2-b163-18f226741e79",
+    "canonical_key": "vocab-tanoshii",
+    "title": "たのしい (divertido)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "たのしい",
+    "reading_kana": "たのしい",
+    "meanings_pt": [
+      "divertido",
+      "agradável"
+    ],
+    "part_of_speech": "I_ADJECTIVE",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "207ab098-98be-515d-beaa-461f9338f9fa",
+    "canonical_key": "vocab-anime",
+    "title": "アニメ (anime)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "アニメ",
+    "reading_kana": "アニメ",
+    "meanings_pt": [
+      "anime",
+      "desenho animado"
+    ],
+    "part_of_speech": "NOUN",
+    "usage_notes": "Palavra estrangeira: katakana.",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "3d166e2a-8078-5af9-8a1b-2a6fe40a8837",
+    "canonical_key": "vocab-kinou",
+    "title": "きのう (ontem)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "きのう",
+    "reading_kana": "きのう",
+    "meanings_pt": [
+      "ontem"
+    ],
+    "part_of_speech": "NOUN",
+    "usage_notes": "O kanji é 昨日 (leitura especial).",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "9ed6d4a3-dbe0-59d7-ae30-7b306d854c48",
+    "canonical_key": "vocab-asagohan",
+    "title": "あさごはん (café da manhã)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "あさごはん",
+    "reading_kana": "あさごはん",
+    "meanings_pt": [
+      "café da manhã"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "8d766b77-add1-5876-959a-cb36c299f17d",
+    "canonical_key": "vocab-hirugohan",
+    "title": "ひるごはん (almoço)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "ひるごはん",
+    "reading_kana": "ひるごはん",
+    "meanings_pt": [
+      "almoço"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "76ddbede-5e8d-577f-9ab0-44a52547a564",
+    "canonical_key": "vocab-bangohan",
+    "title": "ばんごはん (jantar)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "ばんごはん",
+    "reading_kana": "ばんごはん",
+    "meanings_pt": [
+      "jantar"
+    ],
+    "part_of_speech": "NOUN",
+    "usage_notes": "よるごはん também se usa, mais informal.",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "c4ba6bdd-8dd4-5542-9ace-8643ef81b50a",
+    "canonical_key": "vocab-eiga",
+    "title": "えいが (filme)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "えいが",
+    "reading_kana": "えいが",
+    "meanings_pt": [
+      "filme"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "a246a2df-fe7d-5363-b182-b5f9616108cd",
+    "canonical_key": "vocab-atsui",
+    "title": "あつい (quente (clima))",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "あつい",
+    "reading_kana": "あつい",
+    "meanings_pt": [
+      "quente (clima)"
+    ],
+    "part_of_speech": "I_ADJECTIVE",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "db5d6f86-ffba-5ef7-84bd-62740ba96b4c",
+    "canonical_key": "vocab-samui",
+    "title": "さむい (frio (clima))",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "さむい",
+    "reading_kana": "さむい",
+    "meanings_pt": [
+      "frio (clima)"
+    ],
+    "part_of_speech": "I_ADJECTIVE",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "99935333-774e-5e40-8d66-1bf5f171e5eb",
+    "canonical_key": "vocab-ii",
+    "title": "いい (bom)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "いい",
+    "reading_kana": "いい",
+    "meanings_pt": [
+      "bom"
+    ],
+    "part_of_speech": "I_ADJECTIVE",
+    "usage_notes": "Irregular: o passado é よかったです (não いかった).",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "027a761e-cdd7-5ed5-940a-d3089b796cb0",
+    "canonical_key": "vocab-tabemasu",
+    "title": "たべます (comer)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "たべます",
+    "reading_kana": "たべます",
+    "meanings_pt": [
+      "comer"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "ICHIDAN",
+    "usage_notes": "Forma de dicionário: たべる.",
+    "kanji_ids": [],
+    "examples": [
+      {
+        "id": "c06c4bc8-4bbc-53d9-b6fc-93fa93db4bdc",
+        "ja": "わたしはすしをたべます。",
+        "reading_kana": "わたしはすしをたべます。",
+        "pt": "Eu como sushi.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bdca71f6-d712-53c1-aa7d-09a6ab4804cb",
+    "canonical_key": "vocab-mimasu",
+    "title": "みます (ver)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "みます",
+    "reading_kana": "みます",
+    "meanings_pt": [
+      "ver",
+      "assistir"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "ICHIDAN",
+    "usage_notes": "Forma de dicionário: みる.",
+    "kanji_ids": [],
+    "examples": [
+      {
+        "id": "2c9282b4-7a7f-5565-b7d3-a3c943e7ae51",
+        "ja": "マリアさんはアニメをみます。",
+        "reading_kana": "マリアさんはアニメをみます。",
+        "pt": "A Maria assiste anime.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "42f2ac7a-e4d9-5dfb-8a3e-0c1b5dfdaa38",
+    "canonical_key": "vocab-raamen",
+    "title": "ラーメン (lámen)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "ラーメン",
+    "reading_kana": "ラーメン",
+    "meanings_pt": [
+      "lámen"
+    ],
+    "part_of_speech": "NOUN",
+    "usage_notes": "Katakana, com ー na vogal longa.",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "409e0721-1398-5569-a164-f9b4d10582c9",
+    "canonical_key": "vocab-yakisoba",
+    "title": "やきそば (yakisoba)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "やきそば",
+    "reading_kana": "やきそば",
+    "meanings_pt": [
+      "yakisoba"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
+    "id": "542d984f-ea87-5683-8143-fd224d95c93c",
+    "canonical_key": "vocab-dorama",
+    "title": "ドラマ (novela)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "ドラマ",
+    "reading_kana": "ドラマ",
+    "meanings_pt": [
+      "novela",
+      "série (dorama)"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [],
+    "examples": []
+  },
+  {
     "id": "b0546429-869a-5280-89b5-8a893487a798",
     "canonical_key": "vocab-imasu",
     "title": "います (há, está (pessoas e animais))",

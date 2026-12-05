@@ -1,0 +1,66 @@
+[
+  {
+    "id": "d7fb6070-6a77-5b1d-aea6-c3747ca1a8f0",
+    "canonical_key": "exam-m1-1",
+    "title": "Prova 1.1: tópicos 1 a 5",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "0bd878f1-7cfa-5847-9b90-455feb0183e4"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXAM",
+    "exam_kind": "MODULE_TEST",
+    "module_code": "M1",
+    "internal_pass_threshold": 0.7,
+    "sections": [
+      {
+        "section_id": "vocab",
+        "section_kind": "VOCABULARY",
+        "title_pt": "Vocabulário e kanji",
+        "time_limit_minutes": 5,
+        "exercise_ids": [
+          "06df612b-d664-5d44-90f1-e860afcb47d1",
+          "ce2a9491-7459-54a2-9f21-220da0dc6407",
+          "c13c2cbd-e660-5412-a881-72a8a310264e",
+          "8d383560-fb1f-5d3c-b057-54936216d248"
+        ],
+        "reported_separately": false
+      },
+      {
+        "section_id": "grammar",
+        "section_kind": "GRAMMAR_READING",
+        "title_pt": "Gramática e leitura",
+        "time_limit_minutes": 15,
+        "exercise_ids": [
+          "7e7a69d4-9b4c-5a4b-b537-1a789a1b99a4",
+          "e44f8039-87ff-5788-b2d0-c7f97dee91d5",
+          "0fab42b5-5f95-5cb2-8e5d-4531fd4f3171",
+          "24721375-e7a7-554c-9a63-da76bd2ca5ab",
+          "0ebf4c4f-6ca5-542a-90b8-de7a0aba9599",
+          "c1fc83e4-5001-5eb4-af76-a448dcc1a13e",
+          "92442d57-8f81-5ba3-823e-d963af7896e3"
+        ],
+        "reported_separately": false
+      }
+    ],
+    "official_score_disclaimer_pt": "Prova interna do Michi. O mínimo de 70% por seção é uma regra do curso, não uma nota do JLPT."
+  }
+]

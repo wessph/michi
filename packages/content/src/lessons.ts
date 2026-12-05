@@ -11,14 +11,14 @@ const SOURCES = [SRC.michi, SRC.nihongoEasy];
 
 // ---------- Texts ----------
 
-function text(key: string, title: string, band: TextItem['difficulty_band'], ja: string, kana: string, pt: string, questions: TextItem['questions'], audioKey?: string): TextItem {
+export function text(key: string, title: string, band: TextItem['difficulty_band'], ja: string, kana: string, pt: string, questions: TextItem['questions'], audioKey?: string): TextItem {
   return {
     ...base(key, title, SOURCES), content_type: 'TEXT', text_ja: ja, reading_kana: kana, translation_pt: pt,
     character_count: countVisibleCharacters(ja), difficulty_band: band, ...(audioKey ? { audio_asset_id: uid(audioKey) } : {}), questions,
   };
 }
 
-const q = (id: string, question_pt: string, options: string[], explanation_pt: string) => ({
+export const q = (id: string, question_pt: string, options: string[], explanation_pt: string) => ({
   id, question_pt, options: options.map((t, i) => ({ id: `${id}-o${i + 1}`, text: t })), correct_option_id: `${id}-o1`, explanation_pt,
 });
 
@@ -92,7 +92,7 @@ interface Typed {
   prompt_ja?: string;
 }
 
-function typed(lessonKey: string, stage: Stage, n: number, t: Typed, cases: Case[]): AuthoredExercise {
+export function typed(lessonKey: string, stage: Stage, n: number, t: Typed, cases: Case[]): AuthoredExercise {
   const type = t.type ?? 'JP_PRODUCTION';
   return exercise(lessonKey, stage, n, {
     exercise_type: type,
@@ -109,7 +109,7 @@ function typed(lessonKey: string, stage: Stage, n: number, t: Typed, cases: Case
   }, cases, SOURCES);
 }
 
-function choice(lessonKey: string, stage: Stage, n: number, e: {
+export function choice(lessonKey: string, stage: Stage, n: number, e: {
   type: 'VOCABULARY_CONTEXT' | 'GRAMMAR_SELECTION' | 'TEXT_INFORMATION_RETRIEVAL' | 'LISTENING_CHOICE';
   prompt_pt: string; prompt_ja?: string; options: [string, ...string[]]; targets: string[]; hints: string[];
   skill: 'MEANING' | 'GRAMMAR' | 'READING' | 'LISTENING'; text?: string; audio?: string;

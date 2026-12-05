@@ -1,6 +1,7 @@
 // Vocabulary, kanji and grammar points of the MVP lessons (M1 topics 1–2 and the あります/います complement).
 import type { GrammarPoint, KanjiItem, VocabularyItem } from '@michi/contract';
 import { SRC, base, ex, uid } from './lib.ts';
+import { GRAMMAR_M1B, WORDS_M1B } from './lexicon-m1b.ts';
 
 const SOURCES = [SRC.michi, SRC.nihongoEasy];
 
@@ -53,6 +54,7 @@ export const WORDS: W[] = [
   { key: 'mae', w: 'まえ', r: 'まえ', pt: ['na frente'], pos: 'NOUN' },
   { key: 'ushiro', w: 'うしろ', r: 'うしろ', pt: ['atrás'], pos: 'NOUN' },
   { key: 'arimasu', w: 'あります', r: 'あります', pt: ['há, existe (coisas e plantas)'], pos: 'VERB', verb: 'GODAN', note: 'Forma de dicionário: ある. Para coisas que não se mexem sozinhas.' },
+  ...WORDS_M1B,
   { key: 'imasu', w: 'います', r: 'います', pt: ['há, está (pessoas e animais)'], pos: 'VERB', verb: 'ICHIDAN', note: 'Forma de dicionário: いる. Para seres vivos que se mexem.' },
 ];
 
@@ -71,8 +73,9 @@ const KANJI_DATA: K[] = [
   { c: '上', pt: ['em cima', 'subir'], on: ['ジョウ'], kun: ['うえ', 'あ(げる)', 'のぼ(る)'], strokes: 3, words: [['ue', 'KUN']] },
   { c: '下', pt: ['embaixo', 'descer'], on: ['カ', 'ゲ'], kun: ['した', 'さ(げる)', 'くだ(さい)'], strokes: 3, words: [['shita', 'KUN']] },
   { c: '中', pt: ['dentro', 'meio'], on: ['チュウ'], kun: ['なか'], strokes: 4, words: [['naka', 'KUN']] },
+  { c: '山', pt: ['montanha'], on: ['サン'], kun: ['やま'], strokes: 3, words: [['yama', 'KUN']] },
 ];
-const KANJI_SLUG: Record<string, string> = { 日: 'nichi', 本: 'hon', 人: 'hito', 学: 'gaku', 生: 'sei', 先: 'sen', 上: 'ue', 下: 'shita', 中: 'naka' };
+const KANJI_SLUG: Record<string, string> = { 日: 'nichi', 本: 'hon', 人: 'hito', 学: 'gaku', 生: 'sei', 先: 'sen', 上: 'ue', 下: 'shita', 中: 'naka', 山: 'yama' };
 export const kanjiKey = (c: string) => 'kanji-' + KANJI_SLUG[c]!;
 export const kanjiId = (c: string) => uid(kanjiKey(c));
 
@@ -193,5 +196,6 @@ export const GRAMMAR: GrammarPoint[] = [
       ex('g-pos-2', 'へやのまえにいぬがいます。', 'へやのまえにいぬがいます。', 'Tem um cachorro na frente do quarto.'),
     ],
   }),
+  ...GRAMMAR_M1B.map(([key, title, p]) => g(key, title, p)),
 ];
 export const grammarId = (k: string) => uid('grammar-' + k);

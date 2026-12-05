@@ -475,5 +475,52 @@
         "reading_type": "KUN"
       }
     ]
+  },
+  {
+    "id": "6b7d22fc-e497-53d7-9841-f6318178044c",
+    "canonical_key": "kanji-yama",
+    "title": "山 (montanha)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "山",
+    "meanings_pt": [
+      "montanha"
+    ],
+    "on_readings": [
+      "サン"
+    ],
+    "kun_readings": [
+      "やま"
+    ],
+    "stroke_count": 3,
+    "word_examples": [
+      {
+        "vocabulary_id": "a6e6ca49-5f66-5dc2-81d4-05101b641963",
+        "written_form": "山",
+        "reading_kana": "やま",
+        "meaning_pt": "montanha",
+        "reading_type": "KUN"
+      }
+    ]
   }
 ]

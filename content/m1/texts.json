@@ -1,0 +1,224 @@
+[
+  {
+    "id": "08f8e6a1-311b-5d5a-99fd-5da33c18233a",
+    "canonical_key": "text-m1-03-fotos",
+    "title": "Situação: de quem é?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "マリア：これはたなかさんの本ですか。\nたなか：はい、わたしの本です。日本の山の本です。\nマリア：おおきいですね。これはだれのかばんですか。\nたなか：やまだ先生のかばんです。",
+    "reading_kana": "マリア：これはたなかさんのほんですか。\nたなか：はい、わたしのほんです。にほんのやまのほんです。\nマリア：おおきいですね。これはだれのかばんですか。\nたなか：やまだせんせいのかばんです。",
+    "translation_pt": "Maria: Este é o livro do Tanaka?\nTanaka: Sim, é o meu livro. É um livro sobre as montanhas do Japão.\nMaria: Que grande! De quem é esta bolsa?\nTanaka: É a bolsa do professor Yamada.",
+    "character_count": 83,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "De quem é o livro?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "do Tanaka"
+          },
+          {
+            "id": "q1-o2",
+            "text": "da Maria"
+          },
+          {
+            "id": "q1-o3",
+            "text": "do professor Yamada"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "たなか：はい、わたしの本です。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "De quem é a bolsa?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "do professor Yamada"
+          },
+          {
+            "id": "q2-o2",
+            "text": "do Tanaka"
+          },
+          {
+            "id": "q2-o3",
+            "text": "da Maria"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "やまだ先生のかばんです。"
+      }
+    ]
+  },
+  {
+    "id": "dc8450a0-9ce2-5715-9db4-4039200168e9",
+    "canonical_key": "text-m1-04-fimdesemana",
+    "title": "Situação: como foi ontem",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "たなか：きのうのえいがはたのしかったですか。\nマリア：はい、たのしかったです。\nたなか：ばんごはんはおいしかったですか。\nマリア：はい、おいしかったです。でも、きのうはさむかったです。",
+    "reading_kana": "たなか：きのうのえいがはたのしかったですか。\nマリア：はい、たのしかったです。\nたなか：ばんごはんはおいしかったですか。\nマリア：はい、おいしかったです。でも、きのうはさむかったです。",
+    "translation_pt": "Tanaka: O filme de ontem foi divertido?\nMaria: Sim, foi divertido.\nTanaka: O jantar estava gostoso?\nMaria: Sim, estava gostoso. Mas ontem estava frio.",
+    "character_count": 89,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Como foi o filme?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "divertido"
+          },
+          {
+            "id": "q1-o2",
+            "text": "chato"
+          },
+          {
+            "id": "q1-o3",
+            "text": "caro"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "はい、たのしかったです。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Como estava o tempo ontem?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "frio"
+          },
+          {
+            "id": "q2-o2",
+            "text": "quente"
+          },
+          {
+            "id": "q2-o3",
+            "text": "bom"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "きのうはさむかったです。（でも = mas）"
+      }
+    ]
+  },
+  {
+    "id": "5e640ad8-8aaa-5039-9110-f03bc182cafe",
+    "canonical_key": "text-m1-05-domingo",
+    "title": "Situação: o que você faz no domingo",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "マリア：たなかさんはアニメをみますか。\nたなか：はい、みます。マリアさんは。\nマリア：わたしはドラマをみます。\nたなか：ひるごはんはなにをたべますか。\nマリア：やきそばをたべます。",
+    "reading_kana": "マリア：たなかさんはアニメをみますか。\nたなか：はい、みます。マリアさんは。\nマリア：わたしはドラマをみます。\nたなか：ひるごはんはなにをたべますか。\nマリア：やきそばをたべます。",
+    "translation_pt": "Maria: Você (Tanaka) assiste anime?\nTanaka: Sim, assisto. E você, Maria?\nMaria: Eu assisto doramas.\nTanaka: O que você come no almoço?\nMaria: Como yakisoba.",
+    "character_count": 86,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a Maria assiste?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "doramas"
+          },
+          {
+            "id": "q1-o2",
+            "text": "anime"
+          },
+          {
+            "id": "q1-o3",
+            "text": "filmes"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "わたしはドラマをみます。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que a Maria come no almoço?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "yakisoba"
+          },
+          {
+            "id": "q2-o2",
+            "text": "lámen"
+          },
+          {
+            "id": "q2-o3",
+            "text": "sushi"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "やきそばをたべます。"
+      }
+    ]
+  }
+]

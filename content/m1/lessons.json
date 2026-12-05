@@ -1,0 +1,178 @@
+[
+  {
+    "id": "b31c14b9-77a2-59bc-b4ac-fbbdd2567955",
+    "canonical_key": "lesson-m1-03",
+    "title": "Partícula の",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "14f9df3b-42d9-5990-accb-0a11e3810fc1"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M1",
+    "sequence": 3,
+    "learning_objectives_pt": [
+      "Dizer de quem é uma coisa: わたしの本.",
+      "Ligar dois substantivos: 日本の山, きょうのすし.",
+      "Ler o kanji 山."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "08f8e6a1-311b-5d5a-99fd-5da33c18233a",
+      "f2de74ec-3514-5cd9-a8a6-6011595e8049",
+      "a6e6ca49-5f66-5dc2-81d4-05101b641963",
+      "aaf5b7f6-36b1-59f1-9ab1-7bea57401ddb",
+      "8ce60058-38c9-51eb-9748-d85220b9e954",
+      "9c42b1b6-5b12-5656-b3b1-2ff11b2b9194",
+      "48b46205-5985-54d2-b163-18f226741e79",
+      "207ab098-98be-515d-beaa-461f9338f9fa",
+      "6b7d22fc-e497-53d7-9841-f6318178044c"
+    ],
+    "exercise_ids": [
+      "c7d8ab46-2e04-59e9-bc77-910be709272a",
+      "250138a2-3a5c-51d0-946f-06e83fe9f37a",
+      "3359dc67-535f-55d6-a370-5867295e15bb",
+      "7a1f5ac6-c69f-559f-a3e0-42dbec2576fc",
+      "16649bd9-cc9c-529a-b472-cfde5fe465be",
+      "c05be685-db9f-5ca3-99f9-de77c0e954e6",
+      "6622fa60-96ca-5c8d-be47-c4cd862b2c08",
+      "d9782e4b-b3ba-56f3-ab9c-44cb40e608c9",
+      "dcb75b2f-e0c9-58fc-9be0-189c27956366"
+    ]
+  },
+  {
+    "id": "5d308e9d-a550-5211-9bdf-9d5cf15fbd4e",
+    "canonical_key": "lesson-m1-04",
+    "title": "Adjetivos い no passado",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "b31c14b9-77a2-59bc-b4ac-fbbdd2567955"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M1",
+    "sequence": 4,
+    "learning_objectives_pt": [
+      "Dizer como algo estava: おいしかったです.",
+      "Usar o irregular いい → よかったです.",
+      "Falar das refeições e de ontem."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "dc8450a0-9ce2-5715-9db4-4039200168e9",
+      "2d7e8eaa-3cd0-5e5a-b860-8c171c689816",
+      "3d166e2a-8078-5af9-8a1b-2a6fe40a8837",
+      "9ed6d4a3-dbe0-59d7-ae30-7b306d854c48",
+      "8d766b77-add1-5876-959a-cb36c299f17d",
+      "76ddbede-5e8d-577f-9ab0-44a52547a564",
+      "c4ba6bdd-8dd4-5542-9ace-8643ef81b50a",
+      "a246a2df-fe7d-5363-b182-b5f9616108cd",
+      "db5d6f86-ffba-5ef7-84bd-62740ba96b4c",
+      "99935333-774e-5e40-8d66-1bf5f171e5eb"
+    ],
+    "exercise_ids": [
+      "333b99a5-cb7f-5e89-b0b1-fb770ded61ed",
+      "5939616c-39e6-5adc-8c8d-acc54a22cd02",
+      "0d0dbaa4-2185-548c-b8c2-db034bb01ab8",
+      "9517f39f-bb83-5904-9739-f0868c592bd8",
+      "208653f6-9eab-5d0f-9e60-6da0874be108",
+      "60e17bef-15af-5133-8d86-1c4d48097861",
+      "f708af68-015e-5d30-a4b6-0cfedccbb5c1",
+      "ddfab050-fdf2-53bd-8dc0-90fa3afa3852",
+      "9af3d480-6db6-5ce8-b657-29a8f95a0a93"
+    ]
+  },
+  {
+    "id": "0bd878f1-7cfa-5847-9b90-455feb0183e4",
+    "canonical_key": "lesson-m1-05",
+    "title": "Estrutura verbal e を",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "5d308e9d-a550-5211-9bdf-9d5cf15fbd4e"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M1",
+    "sequence": 5,
+    "learning_objectives_pt": [
+      "Montar frases com o verbo no fim.",
+      "Marcar o objeto com を.",
+      "Usar たべます e みます."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "5e640ad8-8aaa-5039-9110-f03bc182cafe",
+      "ac4e96af-04ee-5eb4-9700-dfaab1e0272c",
+      "027a761e-cdd7-5ed5-940a-d3089b796cb0",
+      "bdca71f6-d712-53c1-aa7d-09a6ab4804cb",
+      "42f2ac7a-e4d9-5dfb-8a3e-0c1b5dfdaa38",
+      "409e0721-1398-5569-a164-f9b4d10582c9",
+      "542d984f-ea87-5683-8143-fd224d95c93c"
+    ],
+    "exercise_ids": [
+      "58ac8906-e905-5608-b750-a433dc2183f3",
+      "7812c338-6148-50c7-abb9-124ef37bedad",
+      "932cc9ab-8e73-54a5-8b6d-7dc737baae71",
+      "aa940f6a-9730-59ee-bc8c-ee9b8d149fd3",
+      "f8b612f9-de4f-5c11-a2aa-0656893c8ffc",
+      "05c391f9-438e-5224-a907-66422cd76c9a",
+      "33ae627b-2deb-57e8-8c15-f4f55070fcea",
+      "0d358b1b-2180-54e8-8685-5251f6c5e935",
+      "cdcdc0d1-b4f1-5443-8fdc-80ef1d608f2f"
+    ]
+  }
+]

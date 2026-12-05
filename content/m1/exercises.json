@@ -1,0 +1,3660 @@
+[
+  {
+    "id": "c7d8ab46-2e04-59e9-bc77-910be709272a",
+    "canonical_key": "ex-lesson-m1-03-guiado-01",
+    "title": "Como se lê?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "b31c14b9-77a2-59bc-b4ac-fbbdd2567955",
+    "exercise_type": "KANJI_READING",
+    "prompt_direction": "KANJI_TO_READING",
+    "prompt_pt": "Como se lê?",
+    "prompt_ja": "山",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "6b7d22fc-e497-53d7-9841-f6318178044c",
+      "a6e6ca49-5f66-5dc2-81d4-05101b641963"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "やま",
+    "canonical_reading_kana": "やま",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [],
+      "forbidden_variants": [],
+      "orthography_mode": "READING_ONLY",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Significa \"montanha\".",
+      "Leitura japonesa (kun), sozinho."
+    ]
+  },
+  {
+    "id": "250138a2-3a5c-51d0-946f-06e83fe9f37a",
+    "canonical_key": "ex-lesson-m1-03-guiado-02",
+    "title": "Complete: \"Este é o livro do Tanaka.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "b31c14b9-77a2-59bc-b4ac-fbbdd2567955",
+    "exercise_type": "PARTICLE_CLOZE",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete: \"Este é o livro do Tanaka.\"",
+    "prompt_ja": "これはたなかさん（　）本です。",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "f2de74ec-3514-5cd9-a8a6-6011595e8049"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "の",
+    "canonical_reading_kana": "の",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "poss"
+      ],
+      "required_feature_ids": [
+        "poss"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "poss",
+          "role": "POSSESSIVE_PARTICLE",
+          "expected": [
+            "の"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "forbidden": [
+            "は",
+            "が",
+            "を"
+          ]
+        }
+      ],
+      "accepted_variants": [],
+      "forbidden_variants": [],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "É a partícula que liga o dono à coisa.",
+      "Funciona como \"de\": livro DO Tanaka.",
+      "É の."
+    ]
+  },
+  {
+    "id": "3359dc67-535f-55d6-a370-5867295e15bb",
+    "canonical_key": "ex-lesson-m1-03-guiado-03",
+    "title": "Qual destas quer dizer \"o meu livro\"?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "b31c14b9-77a2-59bc-b4ac-fbbdd2567955",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Qual destas quer dizer \"o meu livro\"?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "f2de74ec-3514-5cd9-a8a6-6011595e8049"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "わたしの本",
+    "options": [
+      {
+        "id": "o1",
+        "text": "わたしの本",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "本のわたし",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "わたし本",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "わたしは本",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "O dono vem primeiro, depois の, depois a coisa."
+    ]
+  },
+  {
+    "id": "7a1f5ac6-c69f-559f-a3e0-42dbec2576fc",
+    "canonical_key": "ex-lesson-m1-03-livre-01",
+    "title": "Escreva em japonês: \"A montanha do Japão é grande.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "b31c14b9-77a2-59bc-b4ac-fbbdd2567955",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"A montanha do Japão é grande.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "f2de74ec-3514-5cd9-a8a6-6011595e8049",
+      "a6e6ca49-5f66-5dc2-81d4-05101b641963",
+      "45eea55c-0c17-5a46-9458-ddce798f9e62"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "日本の山はおおきいです。",
+    "canonical_reading_kana": "にほんのやまはおおきいです。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "poss",
+        "topic"
+      ],
+      "required_feature_ids": [
+        "poss",
+        "topic"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "poss",
+          "role": "POSSESSIVE_PARTICLE",
+          "expected": [
+            "の"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "日本",
+          "preceding_anchor_kana": "にほん",
+          "forbidden": [
+            "は",
+            "が"
+          ]
+        },
+        {
+          "slot_id": "topic",
+          "role": "TOPIC_PARTICLE",
+          "expected": [
+            "は"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "山",
+          "preceding_anchor_kana": "やま",
+          "following_anchor": "おおきい",
+          "forbidden": [
+            "が",
+            "を"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "日",
+              "本",
+              "山"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-misto",
+          "text": "日本のやまはおおきいです。",
+          "condition_pt": "Em kana também está certo enquanto você aprende o kanji 山.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "日本の山はおおきい。",
+        "にほんのやまはおおきい。",
+        "山の日本はおおきいです。",
+        "やまのにほんはおおきいです。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "\"Do Japão\" vem antes: 日本の.",
+      "日本の山 + は + adjetivo + です.",
+      "日本の山は…です。"
+    ]
+  },
+  {
+    "id": "16649bd9-cc9c-529a-b472-cfde5fe465be",
+    "canonical_key": "ex-lesson-m1-03-livre-02",
+    "title": "Escreva em japonês: \"O carro do Tanaka é caro.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "b31c14b9-77a2-59bc-b4ac-fbbdd2567955",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"O carro do Tanaka é caro.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "f2de74ec-3514-5cd9-a8a6-6011595e8049",
+      "9fb25f6e-1801-5d64-818e-341d18a968eb",
+      "9d14a472-9eb5-587c-ae29-84848ab3f9ac"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "たなかさんのくるまはたかいです。",
+    "canonical_reading_kana": "たなかさんのくるまはたかいです。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "poss",
+        "topic"
+      ],
+      "required_feature_ids": [
+        "poss",
+        "topic"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "poss",
+          "role": "POSSESSIVE_PARTICLE",
+          "expected": [
+            "の"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "たなかさん",
+          "forbidden": [
+            "は",
+            "が"
+          ]
+        },
+        {
+          "slot_id": "topic",
+          "role": "TOPIC_PARTICLE",
+          "expected": [
+            "は"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "くるま",
+          "following_anchor": "たかい",
+          "forbidden": [
+            "が",
+            "を"
+          ]
+        }
+      ],
+      "accepted_variants": [],
+      "forbidden_variants": [
+        "たなかさんのくるまはたかい。",
+        "くるまのたなかさんはたかいです。",
+        "たなかさんのくるまはやすいです。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "\"Do Tanaka\" = たなかさんの.",
+      "たなかさんのくるま + は + たかい + です."
+    ]
+  },
+  {
+    "id": "c05be685-db9f-5ca3-99f9-de77c0e954e6",
+    "canonical_key": "ex-lesson-m1-03-producao-01",
+    "title": "Escreva em japonês: \"O meu livro é grande.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "b31c14b9-77a2-59bc-b4ac-fbbdd2567955",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"O meu livro é grande.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "f2de74ec-3514-5cd9-a8a6-6011595e8049",
+      "a09d01f8-5d5c-58ae-a798-b9559474be74",
+      "f4b45cdb-e5ef-5188-a9ad-29ff226fecda"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "わたしの本はおおきいです。",
+    "canonical_reading_kana": "わたしのほんはおおきいです。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "poss",
+        "topic"
+      ],
+      "required_feature_ids": [
+        "poss",
+        "topic"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "poss",
+          "role": "POSSESSIVE_PARTICLE",
+          "expected": [
+            "の"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "わたし",
+          "forbidden": [
+            "は",
+            "が"
+          ]
+        },
+        {
+          "slot_id": "topic",
+          "role": "TOPIC_PARTICLE",
+          "expected": [
+            "は"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "本",
+          "preceding_anchor_kana": "ほん",
+          "following_anchor": "おおきい",
+          "forbidden": [
+            "が",
+            "を"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "本"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "わたしの本はおおきい。",
+        "わたしのほんはおおきい。",
+        "わたしは本はおおきいです。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "\"Meu\" = \"de mim\": わたしの.",
+      "わたしの本 + は + おおきい + です."
+    ]
+  },
+  {
+    "id": "6622fa60-96ca-5c8d-be47-c4cd862b2c08",
+    "canonical_key": "ex-lesson-m1-03-producao-02",
+    "title": "Escreva em japonês: \"O sushi de hoje está gostoso.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "b31c14b9-77a2-59bc-b4ac-fbbdd2567955",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"O sushi de hoje está gostoso.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "f2de74ec-3514-5cd9-a8a6-6011595e8049",
+      "9c42b1b6-5b12-5656-b3b1-2ff11b2b9194",
+      "06de9dfa-b3a4-58d8-8abc-ed59280f0957"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "きょうのすしはおいしいです。",
+    "canonical_reading_kana": "きょうのすしはおいしいです。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "poss",
+        "topic"
+      ],
+      "required_feature_ids": [
+        "poss",
+        "topic"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "poss",
+          "role": "POSSESSIVE_PARTICLE",
+          "expected": [
+            "の"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "きょう",
+          "forbidden": [
+            "は",
+            "が"
+          ]
+        },
+        {
+          "slot_id": "topic",
+          "role": "TOPIC_PARTICLE",
+          "expected": [
+            "は"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "すし",
+          "following_anchor": "おいしい",
+          "forbidden": [
+            "が",
+            "を"
+          ]
+        }
+      ],
+      "accepted_variants": [],
+      "forbidden_variants": [
+        "きょうのすしはおいしい。",
+        "すしのきょうはおいしいです。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "\"De hoje\" = きょうの, e vem antes de すし.",
+      "きょうのすし + は + おいしい + です."
+    ]
+  },
+  {
+    "id": "d9782e4b-b3ba-56f3-ab9c-44cb40e608c9",
+    "canonical_key": "ex-lesson-m1-03-producao-03",
+    "title": "Escreva em japonês: \"Esta é a bolsa da Maria.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "b31c14b9-77a2-59bc-b4ac-fbbdd2567955",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Esta é a bolsa da Maria.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "f2de74ec-3514-5cd9-a8a6-6011595e8049",
+      "e59e9c27-1e71-5473-9bf8-68e941a2617b",
+      "dcb8ff28-ec0d-5e44-8b9a-4fbe00aa5568"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "これはマリアさんのかばんです。",
+    "canonical_reading_kana": "これはマリアさんのかばんです。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "topic",
+        "poss"
+      ],
+      "required_feature_ids": [
+        "topic",
+        "poss"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "topic",
+          "role": "TOPIC_PARTICLE",
+          "expected": [
+            "は"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "これ",
+          "following_anchor": "マリアさん",
+          "following_anchor_kana": "まりあさん",
+          "forbidden": [
+            "が",
+            "を"
+          ]
+        },
+        {
+          "slot_id": "poss",
+          "role": "POSSESSIVE_PARTICLE",
+          "expected": [
+            "の"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "マリアさん",
+          "preceding_anchor_kana": "まりあさん",
+          "forbidden": [
+            "は",
+            "が"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-katakana",
+          "condition_pt": "Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.",
+          "acceptance_condition": {
+            "rule_type": "KATAKANA_AS_HIRAGANA",
+            "allowed_for_skills": [
+              "PRODUCTION",
+              "GRAMMAR",
+              "MEANING",
+              "READING"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "これはマリアさんのかばん。",
+        "これはかばんのマリアさんです。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "\"Esta\" = これ.",
+      "Bolsa da Maria = マリアさんのかばん.",
+      "これは…です。"
+    ]
+  },
+  {
+    "id": "dcb75b2f-e0c9-58fc-9be0-189c27956366",
+    "canonical_key": "ex-lesson-m1-03-avaliacao-01",
+    "title": "Leia o diálogo. De quem é a bolsa?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "b31c14b9-77a2-59bc-b4ac-fbbdd2567955",
+    "exercise_type": "TEXT_INFORMATION_RETRIEVAL",
+    "prompt_direction": "JP_TO_PT",
+    "prompt_pt": "Leia o diálogo. De quem é a bolsa?",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "08f8e6a1-311b-5d5a-99fd-5da33c18233a"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "do professor Yamada",
+    "options": [
+      {
+        "id": "o1",
+        "text": "do professor Yamada",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "do Tanaka",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "da Maria",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "de ninguém",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Veja a última fala do Tanaka."
+    ],
+    "text_id": "08f8e6a1-311b-5d5a-99fd-5da33c18233a"
+  },
+  {
+    "id": "333b99a5-cb7f-5e89-b0b1-fb770ded61ed",
+    "canonical_key": "ex-lesson-m1-04-guiado-01",
+    "title": "Qual é o passado educado de おいしいです?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "5d308e9d-a550-5211-9bdf-9d5cf15fbd4e",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Qual é o passado educado de おいしいです?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "2d7e8eaa-3cd0-5e5a-b860-8c171c689816"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "おいしかったです",
+    "options": [
+      {
+        "id": "o1",
+        "text": "おいしかったです",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "おいしいでした",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "おいしくたです",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "おいしだったです",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Tire o い final e ponha かった."
+    ]
+  },
+  {
+    "id": "5939616c-39e6-5adc-8c8d-acc54a22cd02",
+    "canonical_key": "ex-lesson-m1-04-guiado-02",
+    "title": "Qual é o passado de いいです (é bom)?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "5d308e9d-a550-5211-9bdf-9d5cf15fbd4e",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Qual é o passado de いいです (é bom)?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "2d7e8eaa-3cd0-5e5a-b860-8c171c689816",
+      "99935333-774e-5e40-8d66-1bf5f171e5eb"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "よかったです",
+    "options": [
+      {
+        "id": "o1",
+        "text": "よかったです",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "いかったです",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "いいでした",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "よいでした",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "いい é irregular: o passado vem de よい."
+    ]
+  },
+  {
+    "id": "0d0dbaa4-2185-548c-b8c2-db034bb01ab8",
+    "canonical_key": "ex-lesson-m1-04-guiado-03",
+    "title": "Passe para o passado: たのしいです (é divertido).",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "5d308e9d-a550-5211-9bdf-9d5cf15fbd4e",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Passe para o passado: たのしいです (é divertido).",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "2d7e8eaa-3cd0-5e5a-b860-8c171c689816",
+      "48b46205-5985-54d2-b163-18f226741e79"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "たのしかったです。",
+    "canonical_reading_kana": "たのしかったです。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [],
+      "forbidden_variants": [
+        "たのしいでした。",
+        "たのしかった。",
+        "たのしいです。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Tire o い: たのし.",
+      "Ponha かった e depois です.",
+      "たのし + かったです."
+    ]
+  },
+  {
+    "id": "9517f39f-bb83-5904-9739-f0868c592bd8",
+    "canonical_key": "ex-lesson-m1-04-livre-01",
+    "title": "Escreva em japonês: \"O almoço estava gostoso.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "5d308e9d-a550-5211-9bdf-9d5cf15fbd4e",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"O almoço estava gostoso.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "2d7e8eaa-3cd0-5e5a-b860-8c171c689816",
+      "8d766b77-add1-5876-959a-cb36c299f17d",
+      "b355c1b6-defd-544a-a0db-8b4324067bc1"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "ひるごはんはおいしかったです。",
+    "canonical_reading_kana": "ひるごはんはおいしかったです。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "topic"
+      ],
+      "required_feature_ids": [
+        "topic"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "topic",
+          "role": "TOPIC_PARTICLE",
+          "expected": [
+            "は"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "ひるごはん",
+          "forbidden": [
+            "が",
+            "を"
+          ]
+        }
+      ],
+      "accepted_variants": [],
+      "forbidden_variants": [
+        "ひるごはんはおいしいです。",
+        "ひるごはんはおいしいでした。",
+        "ひるごはんはおいしかった。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Almoço = ひるごはん.",
+      "おいしい no passado: おいしかった.",
+      "ひるごはんは…です。"
+    ]
+  },
+  {
+    "id": "208653f6-9eab-5d0f-9e60-6da0874be108",
+    "canonical_key": "ex-lesson-m1-04-livre-02",
+    "title": "Escreva em japonês: \"Ontem estava frio.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "5d308e9d-a550-5211-9bdf-9d5cf15fbd4e",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Ontem estava frio.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "2d7e8eaa-3cd0-5e5a-b860-8c171c689816",
+      "3d166e2a-8078-5af9-8a1b-2a6fe40a8837",
+      "db5d6f86-ffba-5ef7-84bd-62740ba96b4c"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "きのうはさむかったです。",
+    "canonical_reading_kana": "きのうはさむかったです。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "topic"
+      ],
+      "required_feature_ids": [
+        "topic"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "topic",
+          "role": "TOPIC_PARTICLE",
+          "expected": [
+            "は"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "きのう",
+          "forbidden": [
+            "が",
+            "を"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-sem-topico",
+          "text": "きのうさむかったです。",
+          "condition_pt": "Com palavras de tempo, は pode ficar de fora na conversa.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "きのうはさむいです。",
+        "きのうはさむいでした。",
+        "きのうはあつかったです。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Ontem = きのう.",
+      "さむい no passado: さむかった."
+    ]
+  },
+  {
+    "id": "60e17bef-15af-5133-8d86-1c4d48097861",
+    "canonical_key": "ex-lesson-m1-04-producao-01",
+    "title": "Escreva em japonês: \"O filme de ontem foi divertido.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "5d308e9d-a550-5211-9bdf-9d5cf15fbd4e",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"O filme de ontem foi divertido.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "2d7e8eaa-3cd0-5e5a-b860-8c171c689816",
+      "f2de74ec-3514-5cd9-a8a6-6011595e8049",
+      "c4ba6bdd-8dd4-5542-9ace-8643ef81b50a",
+      "48b46205-5985-54d2-b163-18f226741e79"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "きのうのえいがはたのしかったです。",
+    "canonical_reading_kana": "きのうのえいがはたのしかったです。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "poss",
+        "topic"
+      ],
+      "required_feature_ids": [
+        "poss",
+        "topic"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "poss",
+          "role": "POSSESSIVE_PARTICLE",
+          "expected": [
+            "の"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "きのう",
+          "forbidden": [
+            "は",
+            "が"
+          ]
+        },
+        {
+          "slot_id": "topic",
+          "role": "TOPIC_PARTICLE",
+          "expected": [
+            "は"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "えいが",
+          "forbidden": [
+            "が",
+            "を"
+          ]
+        }
+      ],
+      "accepted_variants": [],
+      "forbidden_variants": [
+        "きのうのえいがはたのしいでした。",
+        "きのうのえいがはたのしいです。",
+        "きのうのえいがはたのしかった。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "\"De ontem\" vem antes: きのうの.",
+      "たのしい → たのしかった.",
+      "きのうのえいがは…です。"
+    ]
+  },
+  {
+    "id": "f708af68-015e-5d30-a4b6-0cfedccbb5c1",
+    "canonical_key": "ex-lesson-m1-04-producao-02",
+    "title": "Escreva em japonês: \"O carro do Tanaka estava barato.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "5d308e9d-a550-5211-9bdf-9d5cf15fbd4e",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"O carro do Tanaka estava barato.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "2d7e8eaa-3cd0-5e5a-b860-8c171c689816",
+      "f60d82e3-0016-5a0f-a58f-934682130f52",
+      "9fb25f6e-1801-5d64-818e-341d18a968eb"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "たなかさんのくるまはやすかったです。",
+    "canonical_reading_kana": "たなかさんのくるまはやすかったです。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "poss",
+        "topic"
+      ],
+      "required_feature_ids": [
+        "poss",
+        "topic"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "poss",
+          "role": "POSSESSIVE_PARTICLE",
+          "expected": [
+            "の"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "たなかさん",
+          "forbidden": [
+            "は",
+            "が"
+          ]
+        },
+        {
+          "slot_id": "topic",
+          "role": "TOPIC_PARTICLE",
+          "expected": [
+            "は"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "くるま",
+          "forbidden": [
+            "が",
+            "を"
+          ]
+        }
+      ],
+      "accepted_variants": [],
+      "forbidden_variants": [
+        "たなかさんのくるまはやすいでした。",
+        "たなかさんのくるまはやすいです。",
+        "たなかさんのくるまはたかかったです。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Barato = やすい.",
+      "やすい → やすかった."
+    ]
+  },
+  {
+    "id": "ddfab050-fdf2-53bd-8dc0-90fa3afa3852",
+    "canonical_key": "ex-lesson-m1-04-producao-03",
+    "title": "Escreva em japonês: \"O jantar de hoje estava gostoso.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "5d308e9d-a550-5211-9bdf-9d5cf15fbd4e",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"O jantar de hoje estava gostoso.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "2d7e8eaa-3cd0-5e5a-b860-8c171c689816",
+      "76ddbede-5e8d-577f-9ab0-44a52547a564",
+      "9c42b1b6-5b12-5656-b3b1-2ff11b2b9194"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "きょうのばんごはんはおいしかったです。",
+    "canonical_reading_kana": "きょうのばんごはんはおいしかったです。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "poss",
+        "topic"
+      ],
+      "required_feature_ids": [
+        "poss",
+        "topic"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "poss",
+          "role": "POSSESSIVE_PARTICLE",
+          "expected": [
+            "の"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "きょう",
+          "forbidden": [
+            "は",
+            "が"
+          ]
+        },
+        {
+          "slot_id": "topic",
+          "role": "TOPIC_PARTICLE",
+          "expected": [
+            "は"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "ばんごはん",
+          "preceding_anchor_kana": "ばんごはん",
+          "forbidden": [
+            "が",
+            "を"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-yorugohan",
+          "text": "きょうのよるごはんはおいしかったです。",
+          "condition_pt": "よるごはん também quer dizer jantar.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "きょうのばんごはんはおいしいでした。",
+        "きょうのばんごはんはおいしいです。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Jantar = ばんごはん.",
+      "きょうのばんごはん + は + おいしかった + です."
+    ]
+  },
+  {
+    "id": "9af3d480-6db6-5ce8-b657-29a8f95a0a93",
+    "canonical_key": "ex-lesson-m1-04-avaliacao-01",
+    "title": "Leia o diálogo. Como estava o tempo ontem?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "5d308e9d-a550-5211-9bdf-9d5cf15fbd4e",
+    "exercise_type": "TEXT_INFORMATION_RETRIEVAL",
+    "prompt_direction": "JP_TO_PT",
+    "prompt_pt": "Leia o diálogo. Como estava o tempo ontem?",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "dc8450a0-9ce2-5715-9db4-4039200168e9"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "frio",
+    "options": [
+      {
+        "id": "o1",
+        "text": "frio",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "quente",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "bom",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "não diz",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Procure さむい ou あつい."
+    ],
+    "text_id": "dc8450a0-9ce2-5715-9db4-4039200168e9"
+  },
+  {
+    "id": "58ac8906-e905-5608-b750-a433dc2183f3",
+    "canonical_key": "ex-lesson-m1-05-guiado-01",
+    "title": "Complete com a partícula do objeto.",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "0bd878f1-7cfa-5847-9b90-455feb0183e4",
+    "exercise_type": "PARTICLE_CLOZE",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete com a partícula do objeto.",
+    "prompt_ja": "わたしはすし（　）たべます。",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "ac4e96af-04ee-5eb4-9700-dfaab1e0272c"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "を",
+    "canonical_reading_kana": "を",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "obj"
+      ],
+      "required_feature_ids": [
+        "obj"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "obj",
+          "role": "OBJECT_PARTICLE",
+          "expected": [
+            "を"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "forbidden": [
+            "は",
+            "が",
+            "お"
+          ]
+        }
+      ],
+      "accepted_variants": [],
+      "forbidden_variants": [],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Aquilo que se come é o objeto.",
+      "Lê-se \"o\", mas é outra letra.",
+      "É を."
+    ]
+  },
+  {
+    "id": "7812c338-6148-50c7-abb9-124ef37bedad",
+    "canonical_key": "ex-lesson-m1-05-guiado-02",
+    "title": "Monte a frase \"Eu como lámen.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "0bd878f1-7cfa-5847-9b90-455feb0183e4",
+    "exercise_type": "SENTENCE_ORDERING",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Monte a frase \"Eu como lámen.\"",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "ac4e96af-04ee-5eb4-9700-dfaab1e0272c"
+    ],
+    "input_modes": [
+      "TOKEN_ORDER"
+    ],
+    "canonical_answer": "わたしはラーメンをたべます。",
+    "order_tokens": [
+      "わたし",
+      "は",
+      "ラーメン",
+      "を",
+      "たべます"
+    ],
+    "hints_pt": [
+      "Assunto primeiro.",
+      "O verbo vai no fim."
+    ]
+  },
+  {
+    "id": "932cc9ab-8e73-54a5-8b6d-7dc737baae71",
+    "canonical_key": "ex-lesson-m1-05-guiado-03",
+    "title": "Onde fica o verbo na frase japonesa?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "0bd878f1-7cfa-5847-9b90-455feb0183e4",
+    "exercise_type": "GRAMMAR_SELECTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Onde fica o verbo na frase japonesa?",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "ac4e96af-04ee-5eb4-9700-dfaab1e0272c"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "no fim",
+    "options": [
+      {
+        "id": "o1",
+        "text": "no fim",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "no começo",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "depois do assunto",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "em qualquer lugar",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "わたしはすしを…"
+    ]
+  },
+  {
+    "id": "aa940f6a-9730-59ee-bc8c-ee9b8d149fd3",
+    "canonical_key": "ex-lesson-m1-05-livre-01",
+    "title": "Escreva em japonês: \"Eu como lámen.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "0bd878f1-7cfa-5847-9b90-455feb0183e4",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Eu como lámen.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "ac4e96af-04ee-5eb4-9700-dfaab1e0272c",
+      "42f2ac7a-e4d9-5dfb-8a3e-0c1b5dfdaa38",
+      "027a761e-cdd7-5ed5-940a-d3089b796cb0"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "わたしはラーメンをたべます。",
+    "canonical_reading_kana": "わたしはラーメンをたべます。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "topic",
+        "obj"
+      ],
+      "required_feature_ids": [
+        "topic",
+        "obj"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "topic",
+          "role": "TOPIC_PARTICLE",
+          "expected": [
+            "は"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "わたし",
+          "following_anchor": "ラーメン",
+          "following_anchor_kana": "らーめん",
+          "forbidden": [
+            "が",
+            "を"
+          ]
+        },
+        {
+          "slot_id": "obj",
+          "role": "OBJECT_PARTICLE",
+          "expected": [
+            "を"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "ラーメン",
+          "preceding_anchor_kana": "らーめん",
+          "forbidden": [
+            "は",
+            "が"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-omit-topic",
+          "text": "ラーメンをたべます。",
+          "condition_pt": "Quando já se sabe de quem se fala, o tópico (わたしは…) pode ser omitido.",
+          "acceptance_condition": {
+            "rule_type": "OPTIONAL_TOPIC_OMISSION"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-katakana",
+          "condition_pt": "Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.",
+          "acceptance_condition": {
+            "rule_type": "KATAKANA_AS_HIRAGANA",
+            "allowed_for_skills": [
+              "PRODUCTION",
+              "GRAMMAR",
+              "MEANING",
+              "READING"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "わたしはラーメンをたべる。",
+        "わたしはラーメンをみます。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Assunto: わたしは.",
+      "Objeto + を: ラーメンを.",
+      "O verbo たべます no fim."
+    ]
+  },
+  {
+    "id": "f8b612f9-de4f-5c11-a2aa-0656893c8ffc",
+    "canonical_key": "ex-lesson-m1-05-livre-02",
+    "title": "Escreva em japonês: \"Eu assisto anime.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "0bd878f1-7cfa-5847-9b90-455feb0183e4",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Eu assisto anime.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "ac4e96af-04ee-5eb4-9700-dfaab1e0272c",
+      "207ab098-98be-515d-beaa-461f9338f9fa",
+      "bdca71f6-d712-53c1-aa7d-09a6ab4804cb"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "わたしはアニメをみます。",
+    "canonical_reading_kana": "わたしはアニメをみます。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "topic",
+        "obj"
+      ],
+      "required_feature_ids": [
+        "topic",
+        "obj"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "topic",
+          "role": "TOPIC_PARTICLE",
+          "expected": [
+            "は"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "わたし",
+          "following_anchor": "アニメ",
+          "following_anchor_kana": "あにめ",
+          "forbidden": [
+            "が",
+            "を"
+          ]
+        },
+        {
+          "slot_id": "obj",
+          "role": "OBJECT_PARTICLE",
+          "expected": [
+            "を"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "アニメ",
+          "preceding_anchor_kana": "あにめ",
+          "forbidden": [
+            "は",
+            "が"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-omit-topic",
+          "text": "アニメをみます。",
+          "condition_pt": "Quando já se sabe de quem se fala, o tópico (わたしは…) pode ser omitido.",
+          "acceptance_condition": {
+            "rule_type": "OPTIONAL_TOPIC_OMISSION"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-katakana",
+          "condition_pt": "Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.",
+          "acceptance_condition": {
+            "rule_type": "KATAKANA_AS_HIRAGANA",
+            "allowed_for_skills": [
+              "PRODUCTION",
+              "GRAMMAR",
+              "MEANING",
+              "READING"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "わたしはアニメをみる。",
+        "わたしはアニメをたべます。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Anime = アニメ (katakana).",
+      "Assistir = みます.",
+      "わたしは…をみます。"
+    ]
+  },
+  {
+    "id": "05c391f9-438e-5224-a907-66422cd76c9a",
+    "canonical_key": "ex-lesson-m1-05-producao-01",
+    "title": "Escreva em japonês: \"O Tanaka come yakisoba.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "0bd878f1-7cfa-5847-9b90-455feb0183e4",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"O Tanaka come yakisoba.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "ac4e96af-04ee-5eb4-9700-dfaab1e0272c",
+      "409e0721-1398-5569-a164-f9b4d10582c9",
+      "027a761e-cdd7-5ed5-940a-d3089b796cb0"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "たなかさんはやきそばをたべます。",
+    "canonical_reading_kana": "たなかさんはやきそばをたべます。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "topic",
+        "obj"
+      ],
+      "required_feature_ids": [
+        "topic",
+        "obj"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "topic",
+          "role": "TOPIC_PARTICLE",
+          "expected": [
+            "は"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "たなかさん",
+          "following_anchor": "やきそば",
+          "forbidden": [
+            "が",
+            "を"
+          ]
+        },
+        {
+          "slot_id": "obj",
+          "role": "OBJECT_PARTICLE",
+          "expected": [
+            "を"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "やきそば",
+          "forbidden": [
+            "は",
+            "が"
+          ]
+        }
+      ],
+      "accepted_variants": [],
+      "forbidden_variants": [
+        "たなかさんはやきそばをたべる。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "たなかさんは no começo.",
+      "やきそばを + たべます."
+    ]
+  },
+  {
+    "id": "33ae627b-2deb-57e8-8c15-f4f55070fcea",
+    "canonical_key": "ex-lesson-m1-05-producao-02",
+    "title": "Escreva em japonês: \"A Maria assiste dorama.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "0bd878f1-7cfa-5847-9b90-455feb0183e4",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"A Maria assiste dorama.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "ac4e96af-04ee-5eb4-9700-dfaab1e0272c",
+      "542d984f-ea87-5683-8143-fd224d95c93c",
+      "bdca71f6-d712-53c1-aa7d-09a6ab4804cb"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "マリアさんはドラマをみます。",
+    "canonical_reading_kana": "マリアさんはドラマをみます。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "topic",
+        "obj"
+      ],
+      "required_feature_ids": [
+        "topic",
+        "obj"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "topic",
+          "role": "TOPIC_PARTICLE",
+          "expected": [
+            "は"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "マリアさん",
+          "preceding_anchor_kana": "まりあさん",
+          "following_anchor": "ドラマ",
+          "following_anchor_kana": "どらま",
+          "forbidden": [
+            "が",
+            "を"
+          ]
+        },
+        {
+          "slot_id": "obj",
+          "role": "OBJECT_PARTICLE",
+          "expected": [
+            "を"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "ドラマ",
+          "preceding_anchor_kana": "どらま",
+          "forbidden": [
+            "は",
+            "が"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-katakana",
+          "condition_pt": "Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.",
+          "acceptance_condition": {
+            "rule_type": "KATAKANA_AS_HIRAGANA",
+            "allowed_for_skills": [
+              "PRODUCTION",
+              "GRAMMAR",
+              "MEANING",
+              "READING"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "マリアさんはドラマをみる。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Dorama = ドラマ (katakana).",
+      "マリアさんは…をみます。"
+    ]
+  },
+  {
+    "id": "0d358b1b-2180-54e8-8685-5251f6c5e935",
+    "canonical_key": "ex-lesson-m1-05-producao-03",
+    "title": "Responda à pergunta: ひるごはんはなにをたべますか。 Diga que come sushi.",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "0bd878f1-7cfa-5847-9b90-455feb0183e4",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Responda à pergunta: ひるごはんはなにをたべますか。 Diga que come sushi.",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "ac4e96af-04ee-5eb4-9700-dfaab1e0272c",
+      "06de9dfa-b3a4-58d8-8abc-ed59280f0957",
+      "027a761e-cdd7-5ed5-940a-d3089b796cb0"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "すしをたべます。",
+    "canonical_reading_kana": "すしをたべます。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "obj"
+      ],
+      "required_feature_ids": [
+        "obj"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "obj",
+          "role": "OBJECT_PARTICLE",
+          "expected": [
+            "を"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "すし",
+          "forbidden": [
+            "は",
+            "が"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-watashi",
+          "text": "わたしはすしをたべます。",
+          "condition_pt": "Também está certo com o assunto.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        },
+        {
+          "variant_id": "v-osushi",
+          "text": "おすしをたべます。",
+          "condition_pt": "おすし é a forma mais delicada.",
+          "acceptance_condition": {
+            "rule_type": "EXPLICIT_ALIAS"
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "すしをたべる。",
+        "すしをみます。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": [
+      "Na resposta, o assunto pode ficar de fora.",
+      "すしを + たべます."
+    ]
+  },
+  {
+    "id": "cdcdc0d1-b4f1-5443-8fdc-80ef1d608f2f",
+    "canonical_key": "ex-lesson-m1-05-avaliacao-01",
+    "title": "Leia o diálogo. O que a Maria assiste?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "0bd878f1-7cfa-5847-9b90-455feb0183e4",
+    "exercise_type": "TEXT_INFORMATION_RETRIEVAL",
+    "prompt_direction": "JP_TO_PT",
+    "prompt_pt": "Leia o diálogo. O que a Maria assiste?",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "5e640ad8-8aaa-5039-9110-f03bc182cafe"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "doramas",
+    "options": [
+      {
+        "id": "o1",
+        "text": "doramas",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "anime",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "filmes",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "nada",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [
+      "Veja a frase com みます da Maria."
+    ],
+    "text_id": "5e640ad8-8aaa-5039-9110-f03bc182cafe"
+  },
+  {
+    "id": "06df612b-d664-5d44-90f1-e860afcb47d1",
+    "canonical_key": "ex-exam-m1-1-prova-01",
+    "title": "Como se lê?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "d7fb6070-6a77-5b1d-aea6-c3747ca1a8f0",
+    "exercise_type": "KANJI_READING",
+    "prompt_direction": "KANJI_TO_READING",
+    "prompt_pt": "Como se lê?",
+    "prompt_ja": "山",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "a6e6ca49-5f66-5dc2-81d4-05101b641963"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "やま",
+    "canonical_reading_kana": "やま",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [],
+      "forbidden_variants": [],
+      "orthography_mode": "READING_ONLY",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": []
+  },
+  {
+    "id": "ce2a9491-7459-54a2-9f21-220da0dc6407",
+    "canonical_key": "ex-exam-m1-1-prova-02",
+    "title": "Como se lê?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "d7fb6070-6a77-5b1d-aea6-c3747ca1a8f0",
+    "exercise_type": "KANJI_READING",
+    "prompt_direction": "KANJI_TO_READING",
+    "prompt_pt": "Como se lê?",
+    "prompt_ja": "学生",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "0121cef2-cb19-52ec-a769-7cc9a44ee783"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "がくせい",
+    "canonical_reading_kana": "がくせい",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [],
+      "required_feature_ids": [],
+      "optional_feature_ids": [],
+      "target_slots": [],
+      "accepted_variants": [],
+      "forbidden_variants": [],
+      "orthography_mode": "READING_ONLY",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": []
+  },
+  {
+    "id": "c13c2cbd-e660-5412-a881-72a8a310264e",
+    "canonical_key": "ex-exam-m1-1-prova-03",
+    "title": "Qual palavra quer dizer \"ontem\"?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "d7fb6070-6a77-5b1d-aea6-c3747ca1a8f0",
+    "exercise_type": "VOCABULARY_CONTEXT",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Qual palavra quer dizer \"ontem\"?",
+    "target_skill": "MEANING",
+    "target_content_ids": [
+      "3d166e2a-8078-5af9-8a1b-2a6fe40a8837"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "きのう",
+    "options": [
+      {
+        "id": "o1",
+        "text": "きのう",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "きょう",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "あさ",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "ばん",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "8d383560-fb1f-5d3c-b057-54936216d248",
+    "canonical_key": "ex-exam-m1-1-prova-04",
+    "title": "Complete: えいがを（　）。",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "d7fb6070-6a77-5b1d-aea6-c3747ca1a8f0",
+    "exercise_type": "VOCABULARY_CONTEXT",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete: えいがを（　）。",
+    "target_skill": "MEANING",
+    "target_content_ids": [
+      "bdca71f6-d712-53c1-aa7d-09a6ab4804cb"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "みます",
+    "options": [
+      {
+        "id": "o1",
+        "text": "みます",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "たべます",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "あります",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "です",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": []
+  },
+  {
+    "id": "7e7a69d4-9b4c-5a4b-b537-1a789a1b99a4",
+    "canonical_key": "ex-exam-m1-1-prova-05",
+    "title": "Complete com a partícula.",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "d7fb6070-6a77-5b1d-aea6-c3747ca1a8f0",
+    "exercise_type": "PARTICLE_CLOZE",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete com a partícula.",
+    "prompt_ja": "これはわたし（　）ペンです。",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "f2de74ec-3514-5cd9-a8a6-6011595e8049"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "の",
+    "canonical_reading_kana": "の",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "poss"
+      ],
+      "required_feature_ids": [
+        "poss"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "poss",
+          "role": "POSSESSIVE_PARTICLE",
+          "expected": [
+            "の"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "forbidden": [
+            "は",
+            "が",
+            "を"
+          ]
+        }
+      ],
+      "accepted_variants": [],
+      "forbidden_variants": [],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": []
+  },
+  {
+    "id": "e44f8039-87ff-5788-b2d0-c7f97dee91d5",
+    "canonical_key": "ex-exam-m1-1-prova-06",
+    "title": "Complete com a partícula.",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "d7fb6070-6a77-5b1d-aea6-c3747ca1a8f0",
+    "exercise_type": "PARTICLE_CLOZE",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Complete com a partícula.",
+    "prompt_ja": "マリアさんはアニメ（　）みます。",
+    "target_skill": "GRAMMAR",
+    "target_content_ids": [
+      "ac4e96af-04ee-5eb4-9700-dfaab1e0272c"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "を",
+    "canonical_reading_kana": "を",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "obj"
+      ],
+      "required_feature_ids": [
+        "obj"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "obj",
+          "role": "OBJECT_PARTICLE",
+          "expected": [
+            "を"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "forbidden": [
+            "は",
+            "が",
+            "お"
+          ]
+        }
+      ],
+      "accepted_variants": [],
+      "forbidden_variants": [],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": []
+  },
+  {
+    "id": "0fab42b5-5f95-5cb2-8e5d-4531fd4f3171",
+    "canonical_key": "ex-exam-m1-1-prova-07",
+    "title": "Escreva em japonês: \"Isto é chá?\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "d7fb6070-6a77-5b1d-aea6-c3747ca1a8f0",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"Isto é chá?\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "8602d9e3-3d36-5ac2-86a7-dd208b58b257",
+      "dbb3336c-f243-5adc-b098-a3cad5522800"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "これはおちゃですか。",
+    "canonical_reading_kana": "これはおちゃですか。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "topic"
+      ],
+      "required_feature_ids": [
+        "topic"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "topic",
+          "role": "TOPIC_PARTICLE",
+          "expected": [
+            "は"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "これ",
+          "following_anchor": "おちゃ",
+          "forbidden": [
+            "が",
+            "を"
+          ]
+        }
+      ],
+      "accepted_variants": [],
+      "forbidden_variants": [
+        "これはおちゃです。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": []
+  },
+  {
+    "id": "24721375-e7a7-554c-9a63-da76bd2ca5ab",
+    "canonical_key": "ex-exam-m1-1-prova-08",
+    "title": "Escreva em japonês: \"O café da manhã estava gostoso.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "d7fb6070-6a77-5b1d-aea6-c3747ca1a8f0",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"O café da manhã estava gostoso.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "2d7e8eaa-3cd0-5e5a-b860-8c171c689816",
+      "9ed6d4a3-dbe0-59d7-ae30-7b306d854c48"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "あさごはんはおいしかったです。",
+    "canonical_reading_kana": "あさごはんはおいしかったです。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "topic"
+      ],
+      "required_feature_ids": [
+        "topic"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "topic",
+          "role": "TOPIC_PARTICLE",
+          "expected": [
+            "は"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "あさごはん",
+          "forbidden": [
+            "が",
+            "を"
+          ]
+        }
+      ],
+      "accepted_variants": [],
+      "forbidden_variants": [
+        "あさごはんはおいしいでした。",
+        "あさごはんはおいしいです。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": []
+  },
+  {
+    "id": "0ebf4c4f-6ca5-542a-90b8-de7a0aba9599",
+    "canonical_key": "ex-exam-m1-1-prova-09",
+    "title": "Escreva em japonês: \"O professor come sushi.\"",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "d7fb6070-6a77-5b1d-aea6-c3747ca1a8f0",
+    "exercise_type": "JP_PRODUCTION",
+    "prompt_direction": "MEANING_TO_JP",
+    "prompt_pt": "Escreva em japonês: \"O professor come sushi.\"",
+    "target_skill": "PRODUCTION",
+    "target_content_ids": [
+      "ac4e96af-04ee-5eb4-9700-dfaab1e0272c",
+      "8da2fcf3-5364-57d5-96bb-58bc33ad5ad5"
+    ],
+    "input_modes": [
+      "IME_JAPANESE"
+    ],
+    "canonical_answer": "先生はすしをたべます。",
+    "canonical_reading_kana": "せんせいはすしをたべます。",
+    "answer_policy": {
+      "answer_policy_version": "1.0.0",
+      "target_feature_ids": [
+        "topic",
+        "obj"
+      ],
+      "required_feature_ids": [
+        "topic",
+        "obj"
+      ],
+      "optional_feature_ids": [],
+      "target_slots": [
+        {
+          "slot_id": "topic",
+          "role": "TOPIC_PARTICLE",
+          "expected": [
+            "は"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "先生",
+          "preceding_anchor_kana": "せんせい",
+          "following_anchor": "すし",
+          "forbidden": [
+            "が",
+            "を"
+          ]
+        },
+        {
+          "slot_id": "obj",
+          "role": "OBJECT_PARTICLE",
+          "expected": [
+            "を"
+          ],
+          "required": true,
+          "validation_mode": "MORPHOLOGICAL",
+          "ambiguity_policy": "NEEDS_REVIEW",
+          "preceding_anchor": "すし",
+          "forbidden": [
+            "は",
+            "が"
+          ]
+        }
+      ],
+      "accepted_variants": [
+        {
+          "variant_id": "v-kana",
+          "condition_pt": "Em kana também está certo enquanto você ainda aprende estes kanji.",
+          "acceptance_condition": {
+            "rule_type": "KANA_BEFORE_KANJI_TAUGHT",
+            "requires_kanji_not_yet_taught": [
+              "先",
+              "生"
+            ]
+          },
+          "target_score_effect": "FULL",
+          "authored_by": "claude"
+        }
+      ],
+      "forbidden_variants": [
+        "先生はすしをたべる。",
+        "せんせいはすしをたべる。"
+      ],
+      "orthography_mode": "TEACHING_FLEXIBLE",
+      "punctuation_mode": "OPTIONAL",
+      "allowed_terminal_punctuation": [
+        "。",
+        "？"
+      ],
+      "spacing_mode": "IGNORE",
+      "allowed_scripts": [
+        "HIRAGANA",
+        "KATAKANA",
+        "KANJI",
+        "DIGITS"
+      ],
+      "register": "STANDARD_POLITE",
+      "allow_llm_semantic_fallback": false,
+      "rubric": {
+        "rubric_type": "PRODUCTION_RUBRIC",
+        "meaning_weight": 0.4,
+        "target_grammar_weight": 0.4,
+        "general_grammar_weight": 0.1,
+        "orthography_weight": 0.1
+      }
+    },
+    "hints_pt": []
+  },
+  {
+    "id": "c1fc83e4-5001-5eb4-af76-a448dcc1a13e",
+    "canonical_key": "ex-exam-m1-1-prova-10",
+    "title": "Leia o diálogo. Como foi o filme?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "d7fb6070-6a77-5b1d-aea6-c3747ca1a8f0",
+    "exercise_type": "TEXT_INFORMATION_RETRIEVAL",
+    "prompt_direction": "JP_TO_PT",
+    "prompt_pt": "Leia o diálogo. Como foi o filme?",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "dc8450a0-9ce2-5715-9db4-4039200168e9"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "divertido",
+    "options": [
+      {
+        "id": "o1",
+        "text": "divertido",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "chato",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "caro",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "frio",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [],
+    "text_id": "dc8450a0-9ce2-5715-9db4-4039200168e9"
+  },
+  {
+    "id": "92442d57-8f81-5ba3-823e-d963af7896e3",
+    "canonical_key": "ex-exam-m1-1-prova-11",
+    "title": "Leia o diálogo. De quem é o livro?",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXERCISE",
+    "lesson_id": "d7fb6070-6a77-5b1d-aea6-c3747ca1a8f0",
+    "exercise_type": "TEXT_INFORMATION_RETRIEVAL",
+    "prompt_direction": "JP_TO_PT",
+    "prompt_pt": "Leia o diálogo. De quem é o livro?",
+    "target_skill": "READING",
+    "target_content_ids": [
+      "08f8e6a1-311b-5d5a-99fd-5da33c18233a"
+    ],
+    "input_modes": [
+      "MULTIPLE_CHOICE"
+    ],
+    "canonical_answer": "do Tanaka",
+    "options": [
+      {
+        "id": "o1",
+        "text": "do Tanaka",
+        "is_correct": true
+      },
+      {
+        "id": "o2",
+        "text": "da Maria",
+        "is_correct": false
+      },
+      {
+        "id": "o3",
+        "text": "do professor Yamada",
+        "is_correct": false
+      },
+      {
+        "id": "o4",
+        "text": "de ninguém",
+        "is_correct": false
+      }
+    ],
+    "hints_pt": [],
+    "text_id": "08f8e6a1-311b-5d5a-99fd-5da33c18233a"
+  }
+]

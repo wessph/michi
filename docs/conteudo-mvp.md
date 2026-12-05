@@ -9,15 +9,15 @@ Todo o conteúdo abaixo foi escrito com IA e está **não revisado** (`AI_GENERA
 | Tipo | Quantidade |
 |---|---|
 | KANA | 228 |
-| EXERCISE | 407 |
-| LESSON | 14 |
-| EXAM | 3 |
-| VOCABULARY | 45 |
-| KANJI | 9 |
-| GRAMMAR | 6 |
-| TEXT | 3 |
+| EXERCISE | 445 |
+| LESSON | 17 |
+| EXAM | 4 |
+| VOCABULARY | 64 |
+| KANJI | 10 |
+| GRAMMAR | 9 |
+| TEXT | 6 |
 | AUDIO | 3 |
-| Casos de teste do corretor | 219 |
+| Casos de teste do corretor | 303 |
 
 ## Módulo 0: kana
 
@@ -1015,6 +1015,611 @@ Opções: **uma televisão** · um cachorro · uma cadeira · um livro
 Dicas: (1) É uma palavra em katakana.
 
 
+## M1 · lição 3: Partícula の
+
+* Dizer de quem é uma coisa: わたしの本.
+* Ligar dois substantivos: 日本の山, きょうのすし.
+* Ler o kanji 山.
+
+### Situação: de quem é?
+
+```text
+マリア：これはたなかさんの本ですか。
+たなか：はい、わたしの本です。日本の山の本です。
+マリア：おおきいですね。これはだれのかばんですか。
+たなか：やまだ先生のかばんです。
+```
+
+*Maria: Este é o livro do Tanaka?<br>Tanaka: Sim, é o meu livro. É um livro sobre as montanhas do Japão.<br>Maria: Que grande! De quem é esta bolsa?<br>Tanaka: É a bolsa do professor Yamada.*
+
+### Gramática: Partícula の (de, do, da)
+
+**Forma:** [A] の [B] → "B de A".
+
+の liga dois substantivos: o primeiro diz de quem é, de onde é ou de quando é o segundo. わたしの本 = o meu livro.
+
+**Quando usar:** Posse (わたしの本), origem (日本の山), tempo (きょうのすし). A ordem é a inversa do português: o dono vem antes.
+
+* わたしの = meu, minha; あなたの = seu, sua; たなかさんの = do Tanaka.
+* Em japonês não muda com gênero nem número: わたしの本 serve para "meu livro" e "meus livros".
+* Erro comum: Inverter a ordem: 本のわたし ("eu do livro").
+* Erro comum: Esquecer o の: わたし本.
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| これはわたしの本です。 | これはわたしのほんです。 | Este é o meu livro. |
+| 日本の山はおおきいです。 | にほんのやまはおおきいです。 | As montanhas do Japão são grandes. |
+| きょうのすしはおいしいです。 | きょうのすしはおいしいです。 | O sushi de hoje está gostoso. |
+| マリアさんのかばんはちいさいです。 | マリアさんのかばんはちいさいです。 | A bolsa da Maria é pequena. |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+| 山 | やま | montanha |  |
+| うみ | うみ | mar; praia | O kanji é 海; por enquanto, escreva em hiragana. |
+| あなた | あなた | você | Existe, mas os japoneses evitam: é mais natural usar o nome da pessoa + さん. |
+| きょう | きょう | hoje | O kanji é 今日 (leitura especial). Por enquanto, em hiragana. |
+| たのしい | たのしい | divertido; agradável |  |
+| アニメ | アニメ | anime; desenho animado | Palavra estrangeira: katakana. |
+
+### Kanji
+
+| Kanji | Significado | On | Kun | Palavras |
+|---|---|---|---|---|
+| 山 | montanha | サン | やま | 山 (やま) |
+
+### Exercícios
+
+#### Guiado: Como se lê?
+
+`ex-lesson-m1-03-guiado-01` · KANJI_READING · habilidade READING
+
+Enunciado: 山
+
+Resposta de referência: **やま** (やま)
+
+Dicas: (1) Significa "montanha". (2) Leitura japonesa (kun), sozinho.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| やま | EXACT_MATCH |
+| さん | READING_ERROR (leitura chinesa, usada em nomes como ふじさん) |
+
+#### Guiado: Complete: "Este é o livro do Tanaka."
+
+`ex-lesson-m1-03-guiado-02` · PARTICLE_CLOZE · habilidade GRAMMAR
+
+Enunciado: これはたなかさん（　）本です。
+
+Resposta de referência: **の** (の)
+
+Dicas: (1) É a partícula que liga o dono à coisa. (2) Funciona como "de": livro DO Tanaka. (3) É の.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| の | EXACT_MATCH |
+| は | PARTICLE_ERROR |
+
+#### Guiado: Qual destas quer dizer "o meu livro"?
+
+`ex-lesson-m1-03-guiado-03` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **わたしの本** · 本のわたし · わたし本 · わたしは本
+
+Dicas: (1) O dono vem primeiro, depois の, depois a coisa.
+
+
+#### Sem apoio: Escreva em japonês: "A montanha do Japão é grande."
+
+`ex-lesson-m1-03-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **日本の山はおおきいです。** (にほんのやまはおおきいです。)
+
+Também aceito:
+
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+* 日本のやまはおおきいです。 — Em kana também está certo enquanto você aprende o kanji 山.
+
+Formas que não servem aqui: 日本の山はおおきい。 · にほんのやまはおおきい。 · 山の日本はおおきいです。 · やまのにほんはおおきいです。
+
+Dicas: (1) "Do Japão" vem antes: 日本の. (2) 日本の山 + は + adjetivo + です. (3) 日本の山は…です。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 日本の山はおおきいです。 | EXACT_MATCH |
+| にほんのやまはおおきいです | VALID_VARIANT (tudo em kana) |
+| 日本のやまはおおきいです。 | VALID_VARIANT (kanji e kana misturados) |
+| やまのにほんはおおきいです | CONTEXT_MISMATCH (ordem invertida (cadastrada)) |
+| にほんのやまはおおきい | CONTEXT_MISMATCH (faltou です) |
+| 日本の山がおおきいです | PARTICLE_ERROR |
+
+#### Sem apoio: Escreva em japonês: "O carro do Tanaka é caro."
+
+`ex-lesson-m1-03-livre-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **たなかさんのくるまはたかいです。** (たなかさんのくるまはたかいです。)
+
+Formas que não servem aqui: たなかさんのくるまはたかい。 · くるまのたなかさんはたかいです。 · たなかさんのくるまはやすいです。
+
+Dicas: (1) "Do Tanaka" = たなかさんの. (2) たなかさんのくるま + は + たかい + です.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| たなかさんのくるまはたかいです。 | EXACT_MATCH |
+| たなかさんのくるまはたかいです | EXACT_MATCH (sem 。) |
+| たなかさんくるまはたかいです | NEEDS_REVIEW (faltou の: sem âncora seguinte vai para revisão humana (limitação)) |
+| たなかさんのくるまはやすいです | CONTEXT_MISMATCH (antônimo) |
+| たなかさんのくるまはたかい | CONTEXT_MISMATCH (faltou です) |
+
+#### Produção: Escreva em japonês: "O meu livro é grande."
+
+`ex-lesson-m1-03-producao-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **わたしの本はおおきいです。** (わたしのほんはおおきいです。)
+
+Também aceito:
+
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: わたしの本はおおきい。 · わたしのほんはおおきい。 · わたしは本はおおきいです。
+
+Dicas: (1) "Meu" = "de mim": わたしの. (2) わたしの本 + は + おおきい + です.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| わたしの本はおおきいです。 | EXACT_MATCH |
+| わたしのほんはおおきいです | VALID_VARIANT (kana no lugar do kanji) |
+| わたしのほんはおおきい | CONTEXT_MISMATCH (faltou です) |
+| わたしのほんがおおきいです | PARTICLE_ERROR |
+
+#### Produção: Escreva em japonês: "O sushi de hoje está gostoso."
+
+`ex-lesson-m1-03-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **きょうのすしはおいしいです。** (きょうのすしはおいしいです。)
+
+Formas que não servem aqui: きょうのすしはおいしい。 · すしのきょうはおいしいです。
+
+Dicas: (1) "De hoje" = きょうの, e vem antes de すし. (2) きょうのすし + は + おいしい + です.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| きょうのすしはおいしいです。 | EXACT_MATCH |
+| すしのきょうはおいしいです | CONTEXT_MISMATCH (ordem invertida) |
+| きょうのすしはおいしい | CONTEXT_MISMATCH (faltou です) |
+| きょうのすしをおいしいです | PARTICLE_ERROR |
+
+#### Produção: Escreva em japonês: "Esta é a bolsa da Maria."
+
+`ex-lesson-m1-03-producao-03` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **これはマリアさんのかばんです。** (これはマリアさんのかばんです。)
+
+Também aceito:
+
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: これはマリアさんのかばん。 · これはかばんのマリアさんです。
+
+Dicas: (1) "Esta" = これ. (2) Bolsa da Maria = マリアさんのかばん. (3) これは…です。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| これはマリアさんのかばんです。 | EXACT_MATCH |
+| これはまりあさんのかばんです | VALID_VARIANT (nome em hiragana) |
+| これはマリアさんかばんです | PARTICLE_ERROR (faltou の (o analisador lê か como partícula)) |
+| これはマリアさんのかばん | CONTEXT_MISMATCH (faltou です) |
+
+#### Avaliação: Leia o diálogo. De quem é a bolsa?
+
+`ex-lesson-m1-03-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **do professor Yamada** · do Tanaka · da Maria · de ninguém
+
+Dicas: (1) Veja a última fala do Tanaka.
+
+
+## M1 · lição 4: Adjetivos い no passado
+
+* Dizer como algo estava: おいしかったです.
+* Usar o irregular いい → よかったです.
+* Falar das refeições e de ontem.
+
+### Situação: como foi ontem
+
+```text
+たなか：きのうのえいがはたのしかったですか。
+マリア：はい、たのしかったです。
+たなか：ばんごはんはおいしかったですか。
+マリア：はい、おいしかったです。でも、きのうはさむかったです。
+```
+
+*Tanaka: O filme de ontem foi divertido?<br>Maria: Sim, foi divertido.<br>Tanaka: O jantar estava gostoso?<br>Maria: Sim, estava gostoso. Mas ontem estava frio.*
+
+### Gramática: Adjetivo い no passado: 〜かったです
+
+**Forma:** Tire o い final e ponha かった: おいしい → おいしかったです。
+
+Descreve como algo era ou estava: "estava gostoso", "foi divertido", "estava frio".
+
+**Quando usar:** O passado fica no adjetivo, não no です: おいしかったです (e não おいしいでした). いい é irregular: よかったです.
+
+* おいしいです (está gostoso) × おいしかったです (estava gostoso).
+* いい → よかったです, porque o passado vem da forma antiga よい.
+* Erro comum: おいしいでした: o passado não vai no です.
+* Erro comum: いかったです no lugar de よかったです.
+* Erro comum: Esquecer o っ: おいしかたです.
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| きのうはさむかったです。 | きのうはさむかったです。 | Ontem estava frio. |
+| あさごはんはおいしかったです。 | あさごはんはおいしかったです。 | O café da manhã estava gostoso. |
+| きのうのえいがはたのしかったです。 | きのうのえいがはたのしかったです。 | O filme de ontem foi divertido. |
+| きのうのえいがはよかったです。 | きのうのえいがはよかったです。 | O filme de ontem foi bom. |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+| きのう | きのう | ontem | O kanji é 昨日 (leitura especial). |
+| あさごはん | あさごはん | café da manhã |  |
+| ひるごはん | ひるごはん | almoço |  |
+| ばんごはん | ばんごはん | jantar | よるごはん também se usa, mais informal. |
+| えいが | えいが | filme |  |
+| あつい | あつい | quente (clima) |  |
+| さむい | さむい | frio (clima) |  |
+| いい | いい | bom | Irregular: o passado é よかったです (não いかった). |
+
+### Exercícios
+
+#### Guiado: Qual é o passado educado de おいしいです?
+
+`ex-lesson-m1-04-guiado-01` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **おいしかったです** · おいしいでした · おいしくたです · おいしだったです
+
+Dicas: (1) Tire o い final e ponha かった.
+
+
+#### Guiado: Qual é o passado de いいです (é bom)?
+
+`ex-lesson-m1-04-guiado-02` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **よかったです** · いかったです · いいでした · よいでした
+
+Dicas: (1) いい é irregular: o passado vem de よい.
+
+
+#### Guiado: Passe para o passado: たのしいです (é divertido).
+
+`ex-lesson-m1-04-guiado-03` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **たのしかったです。** (たのしかったです。)
+
+Formas que não servem aqui: たのしいでした。 · たのしかった。 · たのしいです。
+
+Dicas: (1) Tire o い: たのし. (2) Ponha かった e depois です. (3) たのし + かったです.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| たのしかったです。 | EXACT_MATCH |
+| たのしいでした | CONTEXT_MISMATCH (passado no です (erro comum)) |
+| たのしいです | CONTEXT_MISMATCH (continuou no presente) |
+
+#### Sem apoio: Escreva em japonês: "O almoço estava gostoso."
+
+`ex-lesson-m1-04-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **ひるごはんはおいしかったです。** (ひるごはんはおいしかったです。)
+
+Formas que não servem aqui: ひるごはんはおいしいです。 · ひるごはんはおいしいでした。 · ひるごはんはおいしかった。
+
+Dicas: (1) Almoço = ひるごはん. (2) おいしい no passado: おいしかった. (3) ひるごはんは…です。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| ひるごはんはおいしかったです。 | EXACT_MATCH |
+| ひるごはんはおいしいでした | CONTEXT_MISMATCH (passado no です) |
+| ひるごはんはおいしいです | CONTEXT_MISMATCH (presente) |
+| ひるごはんがおいしかったです | PARTICLE_ERROR |
+
+#### Sem apoio: Escreva em japonês: "Ontem estava frio."
+
+`ex-lesson-m1-04-livre-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **きのうはさむかったです。** (きのうはさむかったです。)
+
+Também aceito:
+
+* きのうさむかったです。 — Com palavras de tempo, は pode ficar de fora na conversa.
+
+Formas que não servem aqui: きのうはさむいです。 · きのうはさむいでした。 · きのうはあつかったです。
+
+Dicas: (1) Ontem = きのう. (2) さむい no passado: さむかった.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| きのうはさむかったです。 | EXACT_MATCH |
+| きのうさむかったです | VALID_VARIANT (sem は) |
+| きのうはさむいでした | CONTEXT_MISMATCH |
+| きのうはあつかったです | CONTEXT_MISMATCH (quente, não frio) |
+
+#### Produção: Escreva em japonês: "O filme de ontem foi divertido."
+
+`ex-lesson-m1-04-producao-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **きのうのえいがはたのしかったです。** (きのうのえいがはたのしかったです。)
+
+Formas que não servem aqui: きのうのえいがはたのしいでした。 · きのうのえいがはたのしいです。 · きのうのえいがはたのしかった。
+
+Dicas: (1) "De ontem" vem antes: きのうの. (2) たのしい → たのしかった. (3) きのうのえいがは…です。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| きのうのえいがはたのしかったです。 | EXACT_MATCH |
+| きのうのえいがはたのしいでした | CONTEXT_MISMATCH |
+| きのうえいがはたのしかったです | NEEDS_REVIEW (faltou の: revisão humana (limitação)) |
+
+#### Produção: Escreva em japonês: "O carro do Tanaka estava barato."
+
+`ex-lesson-m1-04-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **たなかさんのくるまはやすかったです。** (たなかさんのくるまはやすかったです。)
+
+Formas que não servem aqui: たなかさんのくるまはやすいでした。 · たなかさんのくるまはやすいです。 · たなかさんのくるまはたかかったです。
+
+Dicas: (1) Barato = やすい. (2) やすい → やすかった.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| たなかさんのくるまはやすかったです。 | EXACT_MATCH |
+| たなかさんのくるまはやすいでした | CONTEXT_MISMATCH |
+| たなかさんのくるまはたかかったです | CONTEXT_MISMATCH (caro, não barato) |
+
+#### Produção: Escreva em japonês: "O jantar de hoje estava gostoso."
+
+`ex-lesson-m1-04-producao-03` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **きょうのばんごはんはおいしかったです。** (きょうのばんごはんはおいしかったです。)
+
+Também aceito:
+
+* きょうのよるごはんはおいしかったです。 — よるごはん também quer dizer jantar.
+
+Formas que não servem aqui: きょうのばんごはんはおいしいでした。 · きょうのばんごはんはおいしいです。
+
+Dicas: (1) Jantar = ばんごはん. (2) きょうのばんごはん + は + おいしかった + です.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| きょうのばんごはんはおいしかったです。 | EXACT_MATCH |
+| きょうのよるごはんはおいしかったです | VALID_VARIANT (よるごはん) |
+| きょうのばんごはんはおいしいでした | CONTEXT_MISMATCH |
+
+#### Avaliação: Leia o diálogo. Como estava o tempo ontem?
+
+`ex-lesson-m1-04-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **frio** · quente · bom · não diz
+
+Dicas: (1) Procure さむい ou あつい.
+
+
+## M1 · lição 5: Estrutura verbal e を
+
+* Montar frases com o verbo no fim.
+* Marcar o objeto com を.
+* Usar たべます e みます.
+
+### Situação: o que você faz no domingo
+
+```text
+マリア：たなかさんはアニメをみますか。
+たなか：はい、みます。マリアさんは。
+マリア：わたしはドラマをみます。
+たなか：ひるごはんはなにをたべますか。
+マリア：やきそばをたべます。
+```
+
+*Maria: Você (Tanaka) assiste anime?<br>Tanaka: Sim, assisto. E você, Maria?<br>Maria: Eu assisto doramas.<br>Tanaka: O que você come no almoço?<br>Maria: Como yakisoba.*
+
+### Gramática: Frase com verbo e partícula を
+
+**Forma:** [assunto] は [objeto] を [verbo]ます。
+
+O verbo fica sempre no fim da frase. を marca o objeto: aquilo que se come, se assiste, se bebe.
+
+**Quando usar:** を se escreve を mas se lê "o". A forma 〜ます é educada e vale para o presente e o futuro.
+
+* すしをたべます (como sushi): すし é o objeto.
+* A ordem é assunto, objeto, verbo: o verbo não vai no meio como em português.
+* Erro comum: Escrever お no lugar de を.
+* Erro comum: Pôr o verbo no meio: わたしはたべますすしを.
+* Erro comum: Usar は no lugar de を: すしはたべます (muda o sentido).
+
+| Japonês | Leitura | Português |
+|---|---|---|
+| わたしはラーメンをたべます。 | わたしはラーメンをたべます。 | Eu como lámen. |
+| たなかさんはアニメをみます。 | たなかさんはアニメをみます。 | O Tanaka assiste anime. |
+| マリアさんはやきそばをたべます。 | マリアさんはやきそばをたべます。 | A Maria come yakisoba. |
+
+### Vocabulário
+
+| Palavra | Leitura | Significado | Observação |
+|---|---|---|---|
+| たべます | たべます | comer | Forma de dicionário: たべる. |
+| みます | みます | ver; assistir | Forma de dicionário: みる. |
+| ラーメン | ラーメン | lámen | Katakana, com ー na vogal longa. |
+| やきそば | やきそば | yakisoba |  |
+| ドラマ | ドラマ | novela; série (dorama) |  |
+
+### Exercícios
+
+#### Guiado: Complete com a partícula do objeto.
+
+`ex-lesson-m1-05-guiado-01` · PARTICLE_CLOZE · habilidade GRAMMAR
+
+Enunciado: わたしはすし（　）たべます。
+
+Resposta de referência: **を** (を)
+
+Dicas: (1) Aquilo que se come é o objeto. (2) Lê-se "o", mas é outra letra. (3) É を.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| を | EXACT_MATCH |
+| は | PARTICLE_ERROR |
+
+#### Guiado: Monte a frase "Eu como lámen."
+
+`ex-lesson-m1-05-guiado-02` · SENTENCE_ORDERING · habilidade GRAMMAR
+
+Blocos: わたし / は / ラーメン / を / たべます → **わたしはラーメンをたべます。**
+
+Dicas: (1) Assunto primeiro. (2) O verbo vai no fim.
+
+
+#### Guiado: Onde fica o verbo na frase japonesa?
+
+`ex-lesson-m1-05-guiado-03` · GRAMMAR_SELECTION · habilidade GRAMMAR
+
+Opções: **no fim** · no começo · depois do assunto · em qualquer lugar
+
+Dicas: (1) わたしはすしを…
+
+
+#### Sem apoio: Escreva em japonês: "Eu como lámen."
+
+`ex-lesson-m1-05-livre-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **わたしはラーメンをたべます。** (わたしはラーメンをたべます。)
+
+Também aceito:
+
+* ラーメンをたべます。 — Quando já se sabe de quem se fala, o tópico (わたしは…) pode ser omitido.
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: わたしはラーメンをたべる。 · わたしはラーメンをみます。
+
+Dicas: (1) Assunto: わたしは. (2) Objeto + を: ラーメンを. (3) O verbo たべます no fim.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| わたしはラーメンをたべます。 | EXACT_MATCH |
+| ラーメンをたべます | VALID_VARIANT (tópico omitido) |
+| わたしはらーめんをたべます | VALID_VARIANT (katakana em hiragana) |
+| わたしはラーメンがたべます | PARTICLE_ERROR |
+| わたしはラーメンをみます | CONTEXT_MISMATCH (verbo trocado) |
+
+#### Sem apoio: Escreva em japonês: "Eu assisto anime."
+
+`ex-lesson-m1-05-livre-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **わたしはアニメをみます。** (わたしはアニメをみます。)
+
+Também aceito:
+
+* アニメをみます。 — Quando já se sabe de quem se fala, o tópico (わたしは…) pode ser omitido.
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: わたしはアニメをみる。 · わたしはアニメをたべます。
+
+Dicas: (1) Anime = アニメ (katakana). (2) Assistir = みます. (3) わたしは…をみます。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| わたしはアニメをみます。 | EXACT_MATCH |
+| わたしはあにめをみます | VALID_VARIANT (katakana em hiragana (padrão do aluno)) |
+| アニメをみます | VALID_VARIANT |
+| わたしはアニメはみます | PARTICLE_ERROR |
+
+#### Produção: Escreva em japonês: "O Tanaka come yakisoba."
+
+`ex-lesson-m1-05-producao-01` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **たなかさんはやきそばをたべます。** (たなかさんはやきそばをたべます。)
+
+Formas que não servem aqui: たなかさんはやきそばをたべる。
+
+Dicas: (1) たなかさんは no começo. (2) やきそばを + たべます.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| たなかさんはやきそばをたべます。 | EXACT_MATCH |
+| たなかさんはやきそばたべます | NEEDS_REVIEW (faltou を: revisão humana (limitação)) |
+| たなかさんはやきそばをたべる | CONTEXT_MISMATCH (forma de dicionário numa frase educada) |
+
+#### Produção: Escreva em japonês: "A Maria assiste dorama."
+
+`ex-lesson-m1-05-producao-02` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **マリアさんはドラマをみます。** (マリアさんはドラマをみます。)
+
+Também aceito:
+
+* KATAKANA_AS_HIRAGANA — Nas frases, hiragana no lugar do katakana é aceito, mas palavras estrangeiras se escrevem em katakana.
+
+Formas que não servem aqui: マリアさんはドラマをみる。
+
+Dicas: (1) Dorama = ドラマ (katakana). (2) マリアさんは…をみます。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| マリアさんはドラマをみます。 | EXACT_MATCH |
+| まりあさんはどらまをみます | VALID_VARIANT (katakana em hiragana) |
+| マリアさんはドラマがみます | PARTICLE_ERROR |
+
+#### Produção: Responda à pergunta: ひるごはんはなにをたべますか。 Diga que come sushi.
+
+`ex-lesson-m1-05-producao-03` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **すしをたべます。** (すしをたべます。)
+
+Também aceito:
+
+* わたしはすしをたべます。 — Também está certo com o assunto.
+* おすしをたべます。 — おすし é a forma mais delicada.
+
+Formas que não servem aqui: すしをたべる。 · すしをみます。
+
+Dicas: (1) Na resposta, o assunto pode ficar de fora. (2) すしを + たべます.
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| すしをたべます。 | EXACT_MATCH |
+| わたしはすしをたべます | VALID_VARIANT |
+| すしたべます | NEEDS_REVIEW (faltou を: revisão humana (limitação)) |
+| すしをみます | CONTEXT_MISMATCH |
+
+#### Avaliação: Leia o diálogo. O que a Maria assiste?
+
+`ex-lesson-m1-05-avaliacao-01` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **doramas** · anime · filmes · nada
+
+Dicas: (1) Veja a frase com みます da Maria.
+
+
 ## Miniprova: lições 1, 2 e あります/います
 
 Mínimo interno: 70% por seção. Miniprova interna do Michi. O mínimo de 70% por seção é uma regra do curso, não uma nota do JLPT.
@@ -1160,5 +1765,145 @@ Opções: **existência: tem uma televisão** · localização de uma pessoa · 
 `ex-lesson-n5c-06-prova-07` · LISTENING_CHOICE · habilidade LISTENING
 
 Opções: **um gato** · um cachorro · uma pessoa · ninguém
+
+
+## Prova 1.1: tópicos 1 a 5
+
+Mínimo interno: 70% por seção. Prova interna do Michi. O mínimo de 70% por seção é uma regra do curso, não uma nota do JLPT.
+
+### Vocabulário e kanji (5 min)
+
+#### Prova: Como se lê?
+
+`ex-exam-m1-1-prova-01` · KANJI_READING · habilidade READING
+
+Enunciado: 山
+
+Resposta de referência: **やま** (やま)
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| やま | EXACT_MATCH |
+| さん | READING_ERROR |
+
+#### Prova: Como se lê?
+
+`ex-exam-m1-1-prova-02` · KANJI_READING · habilidade READING
+
+Enunciado: 学生
+
+Resposta de referência: **がくせい** (がくせい)
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| がくせい | EXACT_MATCH |
+| がくせ | READING_ERROR |
+
+#### Prova: Qual palavra quer dizer "ontem"?
+
+`ex-exam-m1-1-prova-03` · VOCABULARY_CONTEXT · habilidade MEANING
+
+Opções: **きのう** · きょう · あさ · ばん
+
+
+#### Prova: Complete: えいがを（　）。
+
+`ex-exam-m1-1-prova-04` · VOCABULARY_CONTEXT · habilidade MEANING
+
+Opções: **みます** · たべます · あります · です
+
+
+### Gramática e leitura (15 min)
+
+#### Prova: Complete com a partícula.
+
+`ex-exam-m1-1-prova-05` · PARTICLE_CLOZE · habilidade GRAMMAR
+
+Enunciado: これはわたし（　）ペンです。
+
+Resposta de referência: **の** (の)
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| の | EXACT_MATCH |
+| は | PARTICLE_ERROR |
+
+#### Prova: Complete com a partícula.
+
+`ex-exam-m1-1-prova-06` · PARTICLE_CLOZE · habilidade GRAMMAR
+
+Enunciado: マリアさんはアニメ（　）みます。
+
+Resposta de referência: **を** (を)
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| を | EXACT_MATCH |
+| が | PARTICLE_ERROR |
+
+#### Prova: Escreva em japonês: "Isto é chá?"
+
+`ex-exam-m1-1-prova-07` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **これはおちゃですか。** (これはおちゃですか。)
+
+Formas que não servem aqui: これはおちゃです。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| これはおちゃですか。 | EXACT_MATCH |
+| これはおちゃです | CONTEXT_MISMATCH |
+| これはおちやですか | NEEDS_REVIEW (erro depois da âncora: revisão humana) |
+
+#### Prova: Escreva em japonês: "O café da manhã estava gostoso."
+
+`ex-exam-m1-1-prova-08` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **あさごはんはおいしかったです。** (あさごはんはおいしかったです。)
+
+Formas que não servem aqui: あさごはんはおいしいでした。 · あさごはんはおいしいです。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| あさごはんはおいしかったです。 | EXACT_MATCH |
+| あさごはんはおいしいでした | CONTEXT_MISMATCH |
+
+#### Prova: Escreva em japonês: "O professor come sushi."
+
+`ex-exam-m1-1-prova-09` · JP_PRODUCTION · habilidade PRODUCTION
+
+Resposta de referência: **先生はすしをたべます。** (せんせいはすしをたべます。)
+
+Também aceito:
+
+* KANA_BEFORE_KANJI_TAUGHT — Em kana também está certo enquanto você ainda aprende estes kanji.
+
+Formas que não servem aqui: 先生はすしをたべる。 · せんせいはすしをたべる。
+
+
+| Se o aluno escrever | Resultado |
+|---|---|
+| 先生はすしをたべます。 | EXACT_MATCH |
+| せんせいはすしをたべます | VALID_VARIANT |
+| せんせいはすしがたべます | PARTICLE_ERROR |
+
+#### Prova: Leia o diálogo. Como foi o filme?
+
+`ex-exam-m1-1-prova-10` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **divertido** · chato · caro · frio
+
+
+#### Prova: Leia o diálogo. De quem é o livro?
+
+`ex-exam-m1-1-prova-11` · TEXT_INFORMATION_RETRIEVAL · habilidade READING
+
+Opções: **do Tanaka** · da Maria · do professor Yamada · de ninguém
 
 

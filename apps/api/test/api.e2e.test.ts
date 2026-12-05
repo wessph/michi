@@ -77,7 +77,9 @@ describe('study API', () => {
     const m1 = r.body.modules.find((m: any) => m.code === 'M1');
     expect(m1.lessons_total).toBe(10);
     expect(m1.sections[0].units[0].id).toBe(LESSON_M1.id);
-    expect(m1.sections[0].units[2]).toMatchObject({ status: 'PLANNED', title: 'Partícula の', marker: '3' });
+    expect(m1.sections[0].units[2]).toMatchObject({ kind: 'LESSON', status: 'LOCKED', title: 'Partícula の', marker: '3' });
+    expect(m1.sections[0].units[5]).toMatchObject({ kind: 'EXAM', status: 'LOCKED', title: expect.stringContaining('Prova 1.1') });
+    expect(m1.sections[1].units[0]).toMatchObject({ status: 'PLANNED', title: 'Grupos verbais', marker: '6' });
     expect(r.body.modules.find((m: any) => m.code === 'M2').status).toBe('PLANNED');
     const l = await get(`/v1/lessons/${LESSON_M1.id}`).expect(200);
     expect(l.body.place).toMatchObject({ module_code: 'M1', marker: '1' });

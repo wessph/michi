@@ -4,6 +4,7 @@ import { buildDaily } from './daily.ts';
 import { buildKana } from './kana.ts';
 import { buildLessons, buildAudio } from './lessons.ts';
 import { buildLexicon } from './lexicon.ts';
+import { buildM1b } from './lessons-m1b.ts';
 import type { AuthoredExercise } from './lib.ts';
 
 export interface OutFile { path: string; items: (BaseContentProperties & Record<string, any>)[] }
@@ -13,8 +14,9 @@ export function collect() {
   const katakanaExam = kana.exams.find((e) => e.canonical_key === 'exam-m0-katakana')!;
   const lex = buildLexicon();
   const mvp = buildLessons(katakanaExam.id);
+  const m1b = buildM1b();
   const audio = buildAudio();
-  const exercises: AuthoredExercise[] = [...kana.exercises, ...mvp.exercises];
+  const exercises: AuthoredExercise[] = [...kana.exercises, ...mvp.exercises, ...m1b.exercises];
   const files: OutFile[] = [
     { path: 'm0-kana/kana.json', items: kana.items },
     { path: 'm0-kana/exercises.json', items: kana.exercises.map((e) => e.def) },
@@ -28,6 +30,10 @@ export function collect() {
     { path: 'mvp/exercises.json', items: mvp.exercises.map((e) => e.def) },
     { path: 'mvp/lessons.json', items: mvp.lessons },
     { path: 'mvp/exams.json', items: [mvp.exam] },
+    { path: 'm1/texts.json', items: m1b.texts },
+    { path: 'm1/exercises.json', items: m1b.exercises.map((e) => e.def) },
+    { path: 'm1/lessons.json', items: m1b.lessons },
+    { path: 'm1/exams.json', items: [m1b.exam] },
     { path: 'daily/palavras-do-dia.json', items: buildDaily() },
   ];
   return { files, exercises, audioProblems: audio.problems };

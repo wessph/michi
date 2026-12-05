@@ -415,5 +415,229 @@
         ]
       }
     ]
+  },
+  {
+    "id": "f2de74ec-3514-5cd9-a8a6-6011595e8049",
+    "canonical_key": "grammar-no-possessive",
+    "title": "Partícula の (de, do, da)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[A] の [B] → \"B de A\".",
+    "meaning_pt": "の liga dois substantivos: o primeiro diz de quem é, de onde é ou de quando é o segundo. わたしの本 = o meu livro.",
+    "usage_conditions": "Posse (わたしの本), origem (日本の山), tempo (きょうのすし). A ordem é a inversa do português: o dono vem antes.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "わたしの = meu, minha; あなたの = seu, sua; たなかさんの = do Tanaka.",
+      "Em japonês não muda com gênero nem número: わたしの本 serve para \"meu livro\" e \"meus livros\"."
+    ],
+    "common_errors": [
+      "Inverter a ordem: 本のわたし (\"eu do livro\").",
+      "Esquecer o の: わたし本."
+    ],
+    "examples": [
+      {
+        "id": "443c5541-79c7-5c0f-bdaf-f536fc5216e5",
+        "ja": "これはわたしの本です。",
+        "reading_kana": "これはわたしのほんです。",
+        "pt": "Este é o meu livro.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "6f8b8c76-f44e-578d-8619-7f55d6db7e22",
+        "ja": "日本の山はおおきいです。",
+        "reading_kana": "にほんのやまはおおきいです。",
+        "pt": "As montanhas do Japão são grandes.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "fe9aff0b-91db-55bd-9c2d-69f7a6dd6e77",
+        "ja": "きょうのすしはおいしいです。",
+        "reading_kana": "きょうのすしはおいしいです。",
+        "pt": "O sushi de hoje está gostoso.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "508eeab7-d76e-5be7-bbf9-f578b293bff2",
+        "ja": "マリアさんのかばんはちいさいです。",
+        "reading_kana": "マリアさんのかばんはちいさいです。",
+        "pt": "A bolsa da Maria é pequena.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2d7e8eaa-3cd0-5e5a-b860-8c171c689816",
+    "canonical_key": "grammar-i-adj-past",
+    "title": "Adjetivo い no passado: 〜かったです",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Tire o い final e ponha かった: おいしい → おいしかったです。",
+    "meaning_pt": "Descreve como algo era ou estava: \"estava gostoso\", \"foi divertido\", \"estava frio\".",
+    "usage_conditions": "O passado fica no adjetivo, não no です: おいしかったです (e não おいしいでした). いい é irregular: よかったです.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "おいしいです (está gostoso) × おいしかったです (estava gostoso).",
+      "いい → よかったです, porque o passado vem da forma antiga よい."
+    ],
+    "common_errors": [
+      "おいしいでした: o passado não vai no です.",
+      "いかったです no lugar de よかったです.",
+      "Esquecer o っ: おいしかたです."
+    ],
+    "examples": [
+      {
+        "id": "bf1b4e97-bd54-5bf9-97a1-bb9f9719ffaa",
+        "ja": "きのうはさむかったです。",
+        "reading_kana": "きのうはさむかったです。",
+        "pt": "Ontem estava frio.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "21d3d9d2-50ed-58a3-8ca3-ecded0c026f6",
+        "ja": "あさごはんはおいしかったです。",
+        "reading_kana": "あさごはんはおいしかったです。",
+        "pt": "O café da manhã estava gostoso.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "c85a1431-9dd9-54a4-9259-e3356f824c2d",
+        "ja": "きのうのえいがはたのしかったです。",
+        "reading_kana": "きのうのえいがはたのしかったです。",
+        "pt": "O filme de ontem foi divertido.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "1a2d9246-1e50-5c53-a790-b6df3daae1e6",
+        "ja": "きのうのえいがはよかったです。",
+        "reading_kana": "きのうのえいがはよかったです。",
+        "pt": "O filme de ontem foi bom.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ac4e96af-04ee-5eb4-9700-dfaab1e0272c",
+    "canonical_key": "grammar-wo-verb",
+    "title": "Frase com verbo e partícula を",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[assunto] は [objeto] を [verbo]ます。",
+    "meaning_pt": "O verbo fica sempre no fim da frase. を marca o objeto: aquilo que se come, se assiste, se bebe.",
+    "usage_conditions": "を se escreve を mas se lê \"o\". A forma 〜ます é educada e vale para o presente e o futuro.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "すしをたべます (como sushi): すし é o objeto.",
+      "A ordem é assunto, objeto, verbo: o verbo não vai no meio como em português."
+    ],
+    "common_errors": [
+      "Escrever お no lugar de を.",
+      "Pôr o verbo no meio: わたしはたべますすしを.",
+      "Usar は no lugar de を: すしはたべます (muda o sentido)."
+    ],
+    "examples": [
+      {
+        "id": "dd32b4f9-a6ea-5a17-b851-0aef6389f163",
+        "ja": "わたしはラーメンをたべます。",
+        "reading_kana": "わたしはラーメンをたべます。",
+        "pt": "Eu como lámen.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "821c21eb-375d-5645-88a3-a1b0311066fb",
+        "ja": "たなかさんはアニメをみます。",
+        "reading_kana": "たなかさんはアニメをみます。",
+        "pt": "O Tanaka assiste anime.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "18b2ff10-2b82-53aa-a029-e535b16e2bdc",
+        "ja": "マリアさんはやきそばをたべます。",
+        "reading_kana": "マリアさんはやきそばをたべます。",
+        "pt": "A Maria come yakisoba.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
   }
 ]
