@@ -217,7 +217,7 @@ describe('study API', () => {
 
   it('kanji: 21 groups of the track, each group with kanji, example words and exercises', async () => {
     const r = await get('/v1/kanji').expect(200);
-    expect(r.body.groups.length).toBe(21);
+    expect(r.body.groups.length).toBe(22);
     expect(r.body.groups[0]).toMatchObject({ n: 1, total: 50 });
     const g = await get(`/v1/kanji/groups/${r.body.groups[0].id}`).expect(200);
     const one = g.body.kanji.find((k: any) => k.character === '一');

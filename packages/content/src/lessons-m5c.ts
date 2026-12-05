@@ -213,7 +213,7 @@ const fill = (n: number, sentence: string, pt: string, answer: string, wrong: st
 const P_FILL: AuthoredExercise[] = [
   fill(13, '（わすれる）ように、メモします。', 'Anoto para não esquecer.', 'わすれない', ['わすれる', 'わすれて'], 'tameni-youni', '忘れない'),
   fill(14, 'あの人は（先生）そうです。', 'Dizem que aquela pessoa é professora.', 'せんせいだ', ['せんせい', 'せんせいな'], 'souda-hearsay', '先生だ'),
-  fill(15, 'じゅぎょうが何時に（はじまる）か、知っていますか。', 'Sabe a que horas começa a aula?', 'はじまる', ['はじまります', 'はじまって'], 'embedded-question', '始まる'),
+  fill(15, 'じゅぎょうが何時に（はじまります）か、知っていますか。', 'Sabe a que horas começa a aula? Dentro da frase, use a forma curta.', 'はじまる', ['はじまります', 'はじまって'], 'embedded-question', '始まる'),
   fill(16, '今、ごはんを（たべる）ところです。', 'Estou comendo agora (no meio).', 'たべている', ['たべた', 'たべて'], 'tokoro-bakari', '食べている'),
 ];
 const P_TRAD: AuthoredExercise[] = [

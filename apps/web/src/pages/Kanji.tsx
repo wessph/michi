@@ -40,7 +40,7 @@ function KanjiGroup({ groups, gid, onGroup }: { groups: any[]; gid: string; onGr
     <>
       <div>
         <h1>Kanji</h1>
-        <p className="mut">Os 1000 kanji mais usados, em {groups.length} grupos de 50: primeiro os do N5 e do N4, depois por frequência. Cada kanji traz significados, leituras, palavras do dia a dia e, quando há, uma frase de exemplo.</p>
+        <p className="mut">Os 1000 kanji mais usados e os que aparecem nas lições, em {groups.length} grupos de até 50: primeiro os do N5 e do N4, depois por frequência. Cada kanji traz significados, leituras, palavras do dia a dia e, quando há, uma frase de exemplo.</p>
       </div>
       <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>
         <label className="small mut" htmlFor="grupo">Grupo</label>

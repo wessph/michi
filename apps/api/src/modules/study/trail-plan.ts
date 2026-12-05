@@ -247,7 +247,7 @@ export const PLAN: PlanModule[] = [
     ],
   },
   {
-    code: 'M5', number: '5', title: 'Rumo ao N4', subtitle: 'N4 completo: 22 lições, 4 provas e o simulado (temas do Marugoto A2)', level: 'N4', color: 'var(--pri)',
+    code: 'M5', number: '5', title: 'Rumo ao N4', subtitle: 'N4 completo: 22 lições, 4 provas e o simulado', level: 'N4', color: 'var(--pri)',
     sections: [
       { title: 'Lições 1 a 5', units: [...topics(1, [
         { title: 'Transitivos e intransitivos; てある × ている', key: 'lesson-m5-01', marker: '' },

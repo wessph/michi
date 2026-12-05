@@ -179,10 +179,10 @@ const P_TF: AuthoredExercise[] = [
 const fill = (n: number, sentence: string, pt: string, answer: string, wrong: string[], gram: string, kanji?: string) =>
   form(P, 'prova', n, `Complete com a forma certa: ${sentence} (${pt})`, answer, wrong, [g(gram)], [], kanji ? { kanji } : {});
 const P_FILL: AuthoredExercise[] = [
-  fill(13, 'この町は駅から遠いから、家賃が（やすい）わけだ。', 'É longe da estação; é natural que o aluguel seja barato.', 'やすい', ['やすいな', 'やすく'], 'wake', '安い'),
+  fill(13, 'この町は駅から遠いから、（しずかです）わけだ。', 'Esta cidade é longe da estação; é natural que seja tranquila.', 'しずかな', ['しずか', 'しずかだ'], 'wake', '静かな'),
   fill(14, 'あしたは祝日だから、学校は（休み）はずだ。', 'Amanhã é feriado; a escola deve estar fechada.', 'やすみの', ['やすみ', 'やすみな'], 'hazu-beki', '休みの'),
   fill(15, '台風の（せい）、電車が止まりました。', 'Por causa do tufão, o trem parou.', 'せいで', ['おかげで', 'せいに'], 'okage-sei'),
-  fill(16, '（あかるい）うちに、帰りましょう。', 'Vamos voltar enquanto está claro.', 'あかるい', ['あかるいの', 'あかるく'], 'uchi-ni-aida-ni', '明るい'),
+  fill(16, '暗く（なる）うちに、帰りましょう。', 'Vamos voltar antes que escureça.', 'ならない', ['なる', 'なって'], 'uchi-ni-aida-ni'),
 ];
 const P_TRAD: AuthoredExercise[] = [
   S(P, 'prova', 17, 'Traduza: "Não é que eu não queira ir."', '行きたくないわけではありません。', 'いきたくないわけではありません。', {

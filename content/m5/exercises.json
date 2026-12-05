@@ -19485,7 +19485,7 @@
   {
     "id": "6a20c6e7-4142-5862-8979-ae816496b8af",
     "canonical_key": "ex-exam-m5-3-prova-15",
-    "title": "Complete com a forma certa: じゅぎょうが何時に（はじまる）か、知っていますか。 (Sabe a que horas começa a aula?)",
+    "title": "Complete com a forma certa: じゅぎょうが何時に（はじまります）か、知っていますか。 (Sabe a que horas começa a aula? Dentro da frase, use a forma curta.)",
     "level_scope": [
       "N4"
     ],
@@ -19511,7 +19511,7 @@
     "lesson_id": "3a285371-cd18-55d9-93c8-b587b221cac9",
     "exercise_type": "JP_PRODUCTION",
     "prompt_direction": "MEANING_TO_JP",
-    "prompt_pt": "Complete com a forma certa: じゅぎょうが何時に（はじまる）か、知っていますか。 (Sabe a que horas começa a aula?)",
+    "prompt_pt": "Complete com a forma certa: じゅぎょうが何時に（はじまります）か、知っていますか。 (Sabe a que horas começa a aula? Dentro da frase, use a forma curta.)",
     "target_skill": "PRODUCTION",
     "target_content_ids": [
       "162bb63a-73de-56eb-8c1b-46e49488a0a2"
@@ -32759,7 +32759,7 @@
   {
     "id": "4fd018b3-9e6d-5632-9289-44c617105ed6",
     "canonical_key": "ex-exam-m6-1-prova-13",
-    "title": "Complete com a forma certa: この町は駅から遠いから、家賃が（やすい）わけだ。 (É longe da estação; é natural que o aluguel seja barato.)",
+    "title": "Complete com a forma certa: この町は駅から遠いから、（しずかです）わけだ。 (Esta cidade é longe da estação; é natural que seja tranquila.)",
     "level_scope": [
       "N3"
     ],
@@ -32785,7 +32785,7 @@
     "lesson_id": "c5d80b3b-ab8f-559b-ad55-7807ffb5689c",
     "exercise_type": "JP_PRODUCTION",
     "prompt_direction": "MEANING_TO_JP",
-    "prompt_pt": "Complete com a forma certa: この町は駅から遠いから、家賃が（やすい）わけだ。 (É longe da estação; é natural que o aluguel seja barato.)",
+    "prompt_pt": "Complete com a forma certa: この町は駅から遠いから、（しずかです）わけだ。 (Esta cidade é longe da estação; é natural que seja tranquila.)",
     "target_skill": "PRODUCTION",
     "target_content_ids": [
       "89ee60a4-e512-527f-b975-8803402e2681"
@@ -32793,8 +32793,8 @@
     "input_modes": [
       "IME_JAPANESE"
     ],
-    "canonical_answer": "やすい",
-    "canonical_reading_kana": "やすい",
+    "canonical_answer": "しずかな",
+    "canonical_reading_kana": "しずかな",
     "answer_policy": {
       "answer_policy_version": "1.0.0",
       "target_feature_ids": [],
@@ -32804,7 +32804,7 @@
       "accepted_variants": [
         {
           "variant_id": "v-kanji",
-          "text": "安い",
+          "text": "静かな",
           "condition_pt": "Com kanji também está certo.",
           "acceptance_condition": {
             "rule_type": "EXPLICIT_ALIAS"
@@ -32814,8 +32814,8 @@
         }
       ],
       "forbidden_variants": [
-        "やすいな",
-        "やすく"
+        "しずか",
+        "しずかだ"
       ],
       "orthography_mode": "TEACHING_FLEXIBLE",
       "punctuation_mode": "OPTIONAL",
@@ -33006,7 +33006,7 @@
   {
     "id": "4acac23e-8f0e-5e4d-b16a-fe387892a973",
     "canonical_key": "ex-exam-m6-1-prova-16",
-    "title": "Complete com a forma certa: （あかるい）うちに、帰りましょう。 (Vamos voltar enquanto está claro.)",
+    "title": "Complete com a forma certa: 暗く（なる）うちに、帰りましょう。 (Vamos voltar antes que escureça.)",
     "level_scope": [
       "N3"
     ],
@@ -33032,7 +33032,7 @@
     "lesson_id": "c5d80b3b-ab8f-559b-ad55-7807ffb5689c",
     "exercise_type": "JP_PRODUCTION",
     "prompt_direction": "MEANING_TO_JP",
-    "prompt_pt": "Complete com a forma certa: （あかるい）うちに、帰りましょう。 (Vamos voltar enquanto está claro.)",
+    "prompt_pt": "Complete com a forma certa: 暗く（なる）うちに、帰りましょう。 (Vamos voltar antes que escureça.)",
     "target_skill": "PRODUCTION",
     "target_content_ids": [
       "bd468109-288f-58e5-9e8d-84c6e85aa8a9"
@@ -33040,29 +33040,18 @@
     "input_modes": [
       "IME_JAPANESE"
     ],
-    "canonical_answer": "あかるい",
-    "canonical_reading_kana": "あかるい",
+    "canonical_answer": "ならない",
+    "canonical_reading_kana": "ならない",
     "answer_policy": {
       "answer_policy_version": "1.0.0",
       "target_feature_ids": [],
       "required_feature_ids": [],
       "optional_feature_ids": [],
       "target_slots": [],
-      "accepted_variants": [
-        {
-          "variant_id": "v-kanji",
-          "text": "明るい",
-          "condition_pt": "Com kanji também está certo.",
-          "acceptance_condition": {
-            "rule_type": "EXPLICIT_ALIAS"
-          },
-          "target_score_effect": "FULL",
-          "authored_by": "claude"
-        }
-      ],
+      "accepted_variants": [],
       "forbidden_variants": [
-        "あかるいの",
-        "あかるく"
+        "なる",
+        "なって"
       ],
       "orthography_mode": "TEACHING_FLEXIBLE",
       "punctuation_mode": "OPTIONAL",

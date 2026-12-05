@@ -28,3 +28,14 @@ Rejected (36): readings flagged as wrong are the KANJIDIC2 and JMdict readings (
 "do not contain" their kanji (they do); 問題, 難民, 部屋, 引っ越し, 官僚, 舞台 are good everyday examples.
 Known limit: KANJIDIC2 lists some rare kun readings (百 もも, 肉 しし). They are shown as data; the exercises use only the
 readings of the example words.
+
+## Second pass (2026-12-05)
+
+* Claude cross-checked every written form that has more than one reading in JMdict (64 words) against the meaning Gemini
+  wrote. 13 kept the wrong reading for the meaning and were fixed in `kanji-overrides.json` (`readings` and
+  `word_meanings`): 下 した, 空 そら, 空く あく, 文 ぶん, 字 じ, 石 いし, 象 ぞう, 額 ひたい, 他 ほか, 得る える, 抱く だく,
+  札 さつ, 金 きん (ouro).
+* Typed readings now accept the other common readings of the same JMdict entry (20 words, e.g. 日本 にっぽん, 明日 あす).
+* +37 kanji: the 33 used in M5–M6 lessons that were missing (伺, 召, 覧, 拝, 盗, 鍵…) and 4 from Marugoto A2 (雲, 到, 泳,
+  誕). Their cards were adjudicated by Claude; 12 had the most useful word moved first (忘れる before 忘年会, 慣れる before
+  習慣…) and 嫌い got a correct meaning. Groq's review of these cards is pending (daily limit).

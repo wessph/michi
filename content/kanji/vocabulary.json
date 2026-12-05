@@ -2951,8 +2951,8 @@
     ]
   },
   {
-    "id": "8239b5e8-8601-5b9b-9cea-a956517321e9",
-    "canonical_key": "vocab-kj-c95e671bcd32",
+    "id": "16fe8855-9504-58eb-b7f7-582670a4b46b",
+    "canonical_key": "vocab-kj-53e2aafb1b1e",
     "title": "金 (ouro)",
     "level_scope": [
       "N5"
@@ -2978,7 +2978,7 @@
     "created_by": "claude",
     "content_type": "VOCABULARY",
     "written_form": "金",
-    "reading_kana": "かね",
+    "reading_kana": "きん",
     "meanings_pt": [
       "ouro"
     ],
@@ -4248,55 +4248,6 @@
       "1708b8e8-742c-53e0-b2fa-9ed3912191a9"
     ],
     "examples": []
-  },
-  {
-    "id": "7ec4d6d8-5f8f-51ef-bb1b-448a29101034",
-    "canonical_key": "vocab-kj-84b195adfccb",
-    "title": "下 (embaixo, baixo)",
-    "level_scope": [
-      "N5"
-    ],
-    "jlpt_alignment": "N5_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "下",
-    "reading_kana": "もと",
-    "meanings_pt": [
-      "embaixo, baixo"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "e10732f6-b987-5997-98ec-4bf9740ba395"
-    ],
-    "examples": [
-      {
-        "id": "23562562-7c91-57f6-b61b-b373dc933ef6",
-        "ja": "ページをめくって下さい。",
-        "reading_kana": "ページをめくってください。",
-        "pt": "Por favor vire a página.",
-        "notes_pt": "Frase do Tatoeba nº 196850 (bunbuku); tradução nº 797096 (helmfer). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
   },
   {
     "id": "cd6349c3-c865-514a-a0b4-0c6b1d624f69",
@@ -7273,8 +7224,8 @@
     "examples": []
   },
   {
-    "id": "7216e4f0-7fcf-5919-a50f-6aec1ec658ae",
-    "canonical_key": "vocab-kj-41403b411720",
+    "id": "ac4256bf-d7c7-5c10-9957-43f4aec46ff1",
+    "canonical_key": "vocab-kj-678b43a67ed0",
     "title": "空 (céu)",
     "level_scope": [
       "N5"
@@ -7300,7 +7251,7 @@
     "created_by": "claude",
     "content_type": "VOCABULARY",
     "written_form": "空",
-    "reading_kana": "から",
+    "reading_kana": "そら",
     "meanings_pt": [
       "céu"
     ],
@@ -7360,9 +7311,9 @@
     "examples": []
   },
   {
-    "id": "c407cdbd-af9d-5b0f-9af2-5ee5c08fbaff",
-    "canonical_key": "vocab-kj-7bd08fdaffff",
-    "title": "空く (ficar vago)",
+    "id": "2bd3b04d-0c86-54d6-8596-19667e564089",
+    "canonical_key": "vocab-kj-e3e662f7d928",
+    "title": "空く (ficar vago, desocupar)",
     "level_scope": [
       "N5"
     ],
@@ -7386,9 +7337,9 @@
     "created_by": "claude",
     "content_type": "VOCABULARY",
     "written_form": "空く",
-    "reading_kana": "すく",
+    "reading_kana": "あく",
     "meanings_pt": [
-      "ficar vago"
+      "ficar vago, desocupar"
     ],
     "part_of_speech": "VERB",
     "verb_class": "GODAN",
@@ -15335,8 +15286,8 @@
     "examples": []
   },
   {
-    "id": "11ef98f3-dc31-5ff7-9610-a29c4ef15102",
-    "canonical_key": "vocab-kj-43a56ddf89c8",
+    "id": "c0c42479-f2a7-5553-bb9d-26de3e960352",
+    "canonical_key": "vocab-kj-0872520f03bd",
     "title": "文 (frase, texto)",
     "level_scope": [
       "N4"
@@ -15361,7 +15312,7 @@
     "created_by": "claude",
     "content_type": "VOCABULARY",
     "written_form": "文",
-    "reading_kana": "ふみ",
+    "reading_kana": "ぶん",
     "meanings_pt": [
       "frase, texto"
     ],
@@ -22449,55 +22400,6 @@
       "3c6b6014-cdd6-556a-a8be-fedff863f070"
     ],
     "examples": []
-  },
-  {
-    "id": "1680d830-227f-5dca-8024-0d2a6fa82ff2",
-    "canonical_key": "vocab-kj-3eaa11be1d07",
-    "title": "字 (letra, caractere)",
-    "level_scope": [
-      "N4"
-    ],
-    "jlpt_alignment": "N4_REFERENCE",
-    "workflow_status": "AI_GENERATED",
-    "linguistic_review_status": "NOT_REVIEWED",
-    "pedagogical_review_status": "NOT_REVIEWED",
-    "publication_authorized": false,
-    "allowed_environments": [
-      "PRIVATE_PROTOTYPE"
-    ],
-    "content_version": 1,
-    "contract_version": "1.3.0",
-    "source_ids": [
-      "666290cd-2841-59cf-855f-c716ad8b6dc1",
-      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
-      "46d989d6-26b6-50b1-836a-503744b6e5ea"
-    ],
-    "prerequisite_ids": [],
-    "created_at": "2026-12-04T12:00:00.000Z",
-    "updated_at": "2026-12-04T12:00:00.000Z",
-    "created_by": "claude",
-    "content_type": "VOCABULARY",
-    "written_form": "字",
-    "reading_kana": "あざ",
-    "meanings_pt": [
-      "letra, caractere"
-    ],
-    "part_of_speech": "NOUN",
-    "kanji_ids": [
-      "67277bd4-7d83-5da9-8605-fee0d23d69d7"
-    ],
-    "examples": [
-      {
-        "id": "a6c7c822-59b6-5c64-a8a9-9cac7786b85b",
-        "ja": "トムは字が読めない。",
-        "reading_kana": "トムはじがよめない。",
-        "pt": "Tom não sabe ler.",
-        "notes_pt": "Frase do Tatoeba nº 5076121 (wat); tradução nº 5077378 (Luigi). CC BY 2.0 FR.",
-        "source_ids": [
-          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
-        ]
-      }
-    ]
   },
   {
     "id": "d41ba6da-3057-5b87-b808-43a02526259d",
@@ -34542,8 +34444,8 @@
     "examples": []
   },
   {
-    "id": "6f7f7493-9f3e-5e13-844b-cfedc0960938",
-    "canonical_key": "vocab-kj-1dacad146ae0",
+    "id": "f49f2e69-8f4a-57d7-ba82-98d949dc12f0",
+    "canonical_key": "vocab-kj-f906ac1f6152",
     "title": "得る (obter, conseguir)",
     "level_scope": [
       "N3"
@@ -34568,11 +34470,12 @@
     "created_by": "claude",
     "content_type": "VOCABULARY",
     "written_form": "得る",
-    "reading_kana": "うる",
+    "reading_kana": "える",
     "meanings_pt": [
       "obter, conseguir"
     ],
-    "part_of_speech": "NOUN",
+    "part_of_speech": "VERB",
+    "verb_class": "ICHIDAN",
     "kanji_ids": [
       "62681408-e669-5114-8660-b69340432033"
     ],
@@ -44474,8 +44377,8 @@
     "examples": []
   },
   {
-    "id": "f8838d39-9795-56bd-ac15-79d028097c0c",
-    "canonical_key": "vocab-kj-b0c7fb988f1d",
+    "id": "12fe6382-b58d-5554-a2f6-fb4201d4b8ac",
+    "canonical_key": "vocab-kj-5b1b9f9d72a4",
     "title": "石 (pedra)",
     "level_scope": [
       "N3"
@@ -44501,7 +44404,7 @@
     "created_by": "claude",
     "content_type": "VOCABULARY",
     "written_form": "石",
-    "reading_kana": "こく",
+    "reading_kana": "いし",
     "meanings_pt": [
       "pedra"
     ],
@@ -48824,8 +48727,8 @@
     "examples": []
   },
   {
-    "id": "fa76d0e0-5799-5137-a633-ed8be80ee564",
-    "canonical_key": "vocab-kj-18e22843292c",
+    "id": "116fcf68-83a1-56b1-bc0f-d91e66dddbd8",
+    "canonical_key": "vocab-kj-a53b9e2ff738",
     "title": "象 (elefante)",
     "level_scope": [
       "N3"
@@ -48851,7 +48754,7 @@
     "created_by": "claude",
     "content_type": "VOCABULARY",
     "written_form": "象",
-    "reading_kana": "しょう",
+    "reading_kana": "ぞう",
     "meanings_pt": [
       "elefante"
     ],
@@ -49854,8 +49757,8 @@
     "examples": []
   },
   {
-    "id": "435a0fb8-62e8-50a3-931c-e6f164310ce7",
-    "canonical_key": "vocab-kj-805375d278bc",
+    "id": "85aa79c2-b9a9-5628-a867-4698f137636e",
+    "canonical_key": "vocab-kj-6241a370aa55",
     "title": "額 (testa)",
     "level_scope": [
       "N3"
@@ -49881,7 +49784,7 @@
     "created_by": "claude",
     "content_type": "VOCABULARY",
     "written_form": "額",
-    "reading_kana": "がく",
+    "reading_kana": "ひたい",
     "meanings_pt": [
       "testa"
     ],
@@ -61379,8 +61282,8 @@
     "examples": []
   },
   {
-    "id": "2833be52-c594-523d-b397-04a5775442da",
-    "canonical_key": "vocab-kj-6b7b438eef96",
+    "id": "61ae33ba-a881-50dd-9e17-aca7fee36fe0",
+    "canonical_key": "vocab-kj-68023e1d7afe",
     "title": "他 (outro)",
     "level_scope": [
       "N3"
@@ -61406,11 +61309,11 @@
     "created_by": "claude",
     "content_type": "VOCABULARY",
     "written_form": "他",
-    "reading_kana": "た",
+    "reading_kana": "ほか",
     "meanings_pt": [
       "outro"
     ],
-    "part_of_speech": "ADVERB",
+    "part_of_speech": "NOUN",
     "kanji_ids": [
       "69c53dea-a47f-5531-ba8f-3843306085a5"
     ],
@@ -89564,8 +89467,8 @@
     "examples": []
   },
   {
-    "id": "b602e351-42a4-591c-8d8e-14c81ce927e5",
-    "canonical_key": "vocab-kj-8d1341e74e73",
+    "id": "787fa88e-cf71-51ff-8373-562587ca6b8d",
+    "canonical_key": "vocab-kj-4c9dcaa69f35",
     "title": "抱く (abraçar ou carregar)",
     "level_scope": [
       "N3"
@@ -89590,7 +89493,7 @@
     "created_by": "claude",
     "content_type": "VOCABULARY",
     "written_form": "抱く",
-    "reading_kana": "いだく",
+    "reading_kana": "だく",
     "meanings_pt": [
       "abraçar ou carregar"
     ],
@@ -94178,8 +94081,8 @@
     "examples": []
   },
   {
-    "id": "44f823c0-3909-5839-a28f-3bb6bbacd2ed",
-    "canonical_key": "vocab-kj-d4dabbfa5665",
+    "id": "7d8e0781-5d32-52ab-82fd-2714c348c795",
+    "canonical_key": "vocab-kj-a5fa37a6fb69",
     "title": "札 (nota de dinheiro)",
     "level_scope": [
       "N3"
@@ -94205,7 +94108,7 @@
     "created_by": "claude",
     "content_type": "VOCABULARY",
     "written_form": "札",
-    "reading_kana": "ふだ",
+    "reading_kana": "さつ",
     "meanings_pt": [
       "nota de dinheiro"
     ],
@@ -100900,6 +100803,295 @@
     "examples": []
   },
   {
+    "id": "79025aba-02bf-595f-9f88-9a3630627cc0",
+    "canonical_key": "vocab-kj-bfc6c2324c70",
+    "title": "贈る (presentear)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "贈る",
+    "reading_kana": "おくる",
+    "meanings_pt": [
+      "presentear"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "a12561db-3d16-57da-a31b-85210329c70a"
+    ],
+    "examples": []
+  },
+  {
+    "id": "72a40aba-15e2-52ca-b249-af4d6c293f0e",
+    "canonical_key": "vocab-kj-4e8917651811",
+    "title": "贈り物 (presente)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "贈り物",
+    "reading_kana": "おくりもの",
+    "meanings_pt": [
+      "presente"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "a12561db-3d16-57da-a31b-85210329c70a",
+      "e44ce462-810a-5126-8c83-b43c09d6bd87"
+    ],
+    "examples": []
+  },
+  {
+    "id": "0e849312-e68f-5fbe-8a8c-fd93a7641d42",
+    "canonical_key": "vocab-kj-a0c75284af8d",
+    "title": "酒 (bebida alcoólica, saquê)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "酒",
+    "reading_kana": "さけ",
+    "meanings_pt": [
+      "bebida alcoólica, saquê"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "0066cfeb-044d-555a-a700-b0836e82a283"
+    ],
+    "examples": [
+      {
+        "id": "ee4910d1-009a-5812-a77b-169a531d861a",
+        "ja": "彼はよく酒を飲む。",
+        "reading_kana": "かれはよくさけをのむ。",
+        "pt": "Ele bebe pra caramba",
+        "notes_pt": "Frase do Tatoeba nº 110396 (roeschter); tradução nº 11478797 (lucasrochahq1). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fe1a3452-d2c5-5870-9e33-a913b3850a78",
+    "canonical_key": "vocab-kj-b3cbb04ad5c8",
+    "title": "居酒屋 (bar estilo japonês)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "居酒屋",
+    "reading_kana": "いざかや",
+    "meanings_pt": [
+      "bar estilo japonês"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "82dc9e66-2fce-572f-a853-9b4e74162ec2",
+      "0066cfeb-044d-555a-a700-b0836e82a283",
+      "a549db45-595a-531e-99db-454233655e73"
+    ],
+    "examples": [
+      {
+        "id": "637da0b5-b39b-5c78-a536-325757ffacdd",
+        "ja": "カナダのお客様に居酒屋料理をサーブしています。",
+        "reading_kana": "カナダのおきゃくさまにいざかやりょうりをサーブしています。",
+        "pt": "Eu sirvo comida de bar para clientes canadenses.",
+        "notes_pt": "Frase do Tatoeba nº 75100 (fcbond); tradução nº 7923873 (JGGG). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4b676275-8740-57c4-bcfd-419fc8a7243b",
+    "canonical_key": "vocab-kj-1b0a55a48b56",
+    "title": "酒屋 (loja de bebidas)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "酒屋",
+    "reading_kana": "さかや",
+    "meanings_pt": [
+      "loja de bebidas"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "0066cfeb-044d-555a-a700-b0836e82a283",
+      "a549db45-595a-531e-99db-454233655e73"
+    ],
+    "examples": []
+  },
+  {
+    "id": "81e0a84b-c020-5a45-8fcb-b71e523257c6",
+    "canonical_key": "vocab-kj-ad18d1a80ee8",
+    "title": "渋い (adstringente, de gosto amargo)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "渋い",
+    "reading_kana": "しぶい",
+    "meanings_pt": [
+      "adstringente, de gosto amargo"
+    ],
+    "part_of_speech": "I_ADJECTIVE",
+    "kanji_ids": [
+      "b93e8a3e-1d00-5770-856a-be6902fd0ba0"
+    ],
+    "examples": []
+  },
+  {
+    "id": "ff312d6f-d47e-56ff-b521-59402ad221e6",
+    "canonical_key": "vocab-kj-90b2429274f8",
+    "title": "渋る (hesitar, relutar)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "渋る",
+    "reading_kana": "しぶる",
+    "meanings_pt": [
+      "hesitar, relutar"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "b93e8a3e-1d00-5770-856a-be6902fd0ba0"
+    ],
+    "examples": []
+  },
+  {
     "id": "840abef0-4e3d-5136-975e-ba78677f2c6a",
     "canonical_key": "vocab-kj-0c146d97ddc2",
     "title": "晴れ (tempo limpo, ensolarado)",
@@ -101063,6 +101255,497 @@
     "examples": []
   },
   {
+    "id": "99de99bf-ecac-5178-9df0-620df962bce9",
+    "canonical_key": "vocab-kj-663c5f2ba7c0",
+    "title": "誕生日 (aniversário)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "誕生日",
+    "reading_kana": "たんじょうび",
+    "meanings_pt": [
+      "aniversário"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "ab15bb83-3432-5925-a514-48c2ee63c56e",
+      "055dadec-8c09-5fc9-bc6d-f74d2a722c1c",
+      "1708b8e8-742c-53e0-b2fa-9ed3912191a9"
+    ],
+    "examples": [
+      {
+        "id": "a256ccde-f0df-5625-92d2-85780f04f0ca",
+        "ja": "友達が私の誕生日を祝ってくれた。",
+        "reading_kana": "ともだちがわたしのたんじょうびをいわってくれた。",
+        "pt": "Meus amigos celebraram meu aniversário.",
+        "notes_pt": "Frase do Tatoeba nº 79325 (bunbuku); tradução nº 7877416 (JGGG). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ee35cd96-6767-559d-a861-9041bcef969d",
+    "canonical_key": "vocab-kj-023efcc087b2",
+    "title": "誕生 (nascimento)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "誕生",
+    "reading_kana": "たんじょう",
+    "meanings_pt": [
+      "nascimento"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "ab15bb83-3432-5925-a514-48c2ee63c56e",
+      "055dadec-8c09-5fc9-bc6d-f74d2a722c1c"
+    ],
+    "examples": [
+      {
+        "id": "f85b5647-b7c8-508e-a815-97864c927647",
+        "ja": "今日は私の友達の一人の誕生日です。",
+        "reading_kana": "きょうはわたしのともだちのいちにんのたんじょうびです。",
+        "pt": "Hoje é o aniversário de um de meus amigos.",
+        "notes_pt": "Frase do Tatoeba nº 1995607 (marcelostockle); tradução nº 1995618 (marcelostockle). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ae7aa4e7-13c5-5322-b1af-eb92bed4cb01",
+    "canonical_key": "vocab-kj-6863afd2298e",
+    "title": "感謝 (gratidão)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "感謝",
+    "reading_kana": "かんしゃ",
+    "meanings_pt": [
+      "gratidão"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "649d4db2-18e6-5d45-b862-9e84818b12b3",
+      "776dba3a-7e8c-5e4a-95c4-041dfe6080cf"
+    ],
+    "examples": [
+      {
+        "id": "25d81b59-e614-54ff-9213-7c4c7388ee1a",
+        "ja": "ご支援に感謝いたします。",
+        "reading_kana": "ごしえんにかんしゃいたします。",
+        "pt": "Agradeço o apoio.",
+        "notes_pt": "Frase do Tatoeba nº 11753090 (bunbuku); tradução nº 11753126 (psykomies). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "52ffa451-dcb0-5a69-a9d2-5348cfa65bac",
+    "canonical_key": "vocab-kj-df25317aab55",
+    "title": "謝罪 (pedido formal de desculpas)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "謝罪",
+    "reading_kana": "しゃざい",
+    "meanings_pt": [
+      "pedido formal de desculpas"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "776dba3a-7e8c-5e4a-95c4-041dfe6080cf",
+      "151ea1b4-9b6f-586a-b942-a06a4ead8c06"
+    ],
+    "examples": []
+  },
+  {
+    "id": "e0c4268d-f31a-5955-a6bd-b9bdc743b83b",
+    "canonical_key": "vocab-kj-15327ac969d7",
+    "title": "到着 (chegada)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "到着",
+    "reading_kana": "とうちゃく",
+    "meanings_pt": [
+      "chegada"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "00c7e36f-668f-5c7d-984a-ea84e3a9bb81",
+      "a0b394d5-88ea-5520-9870-06bcc17ba4b2"
+    ],
+    "examples": [
+      {
+        "id": "d78ea4f0-194a-577f-a3e5-3f2781039143",
+        "ja": "遅れて到着した学生は講堂に入れません。",
+        "reading_kana": "おくれてとうちゃくしたがくせいはこうどうにいれません。",
+        "pt": "Estudantes que chegarem atrasados não poderão entrar no auditório.",
+        "notes_pt": "Frase do Tatoeba nº 126704 (\\N); tradução nº 7858971 (JGGG). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "88709284-6f9c-592e-99a6-bd12919fbd66",
+    "canonical_key": "vocab-kj-5b5f32cecd4a",
+    "title": "到達 (alcançar)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "到達",
+    "reading_kana": "とうたつ",
+    "meanings_pt": [
+      "alcançar"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "00c7e36f-668f-5c7d-984a-ea84e3a9bb81",
+      "bc842874-a042-583f-8965-8526625beb6e"
+    ],
+    "examples": []
+  },
+  {
+    "id": "3b6cdc66-5f01-57ac-b7fd-813d0b083378",
+    "canonical_key": "vocab-kj-4a7000d6bee6",
+    "title": "寝る (dormir, deitar-se)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "寝る",
+    "reading_kana": "ねる",
+    "meanings_pt": [
+      "dormir, deitar-se"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "ICHIDAN",
+    "kanji_ids": [
+      "d89245b8-d23e-5371-9488-fe5f167e4d93"
+    ],
+    "examples": [
+      {
+        "id": "47d41689-1413-550f-961f-72e5406974c8",
+        "ja": "寝る前には電気を消してくださいね。",
+        "reading_kana": "ねるまえにはでんきをけしてくださいね。",
+        "pt": "Apague a luz antes de dormir, por favor!",
+        "notes_pt": "Frase do Tatoeba nº 9073686 (small_snow); tradução nº 12291067 (Covered). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d50f488e-f108-54e3-8552-48662973c5e4",
+    "canonical_key": "vocab-kj-798e2465dee6",
+    "title": "寝室 (quarto de dormir)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "寝室",
+    "reading_kana": "しんしつ",
+    "meanings_pt": [
+      "quarto de dormir"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "d89245b8-d23e-5371-9488-fe5f167e4d93",
+      "59c96a67-ea52-5167-a499-82621a6d7838"
+    ],
+    "examples": []
+  },
+  {
+    "id": "4554d935-2e64-5c7f-9ab9-2c2f24a0846b",
+    "canonical_key": "vocab-kj-325914e12dbb",
+    "title": "昼寝 (cochilo da tarde)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "昼寝",
+    "reading_kana": "ひるね",
+    "meanings_pt": [
+      "cochilo da tarde"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "53b20196-2b66-5911-9340-6ef48a09683b",
+      "d89245b8-d23e-5371-9488-fe5f167e4d93"
+    ],
+    "examples": []
+  },
+  {
+    "id": "c9ab5178-f833-53ce-b191-80400c69cb4d",
+    "canonical_key": "vocab-kj-0d1ff8910b99",
+    "title": "強盗 (assalto, assaltante)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "強盗",
+    "reading_kana": "ごうとう",
+    "meanings_pt": [
+      "assalto, assaltante"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "c3bc0a94-7a10-5caa-801e-9b7609935a26",
+      "84ed03ad-2216-5a82-a831-15f7e3c84766"
+    ],
+    "examples": [
+      {
+        "id": "b557e69e-5e93-599f-b996-13aac80558de",
+        "ja": "トムは私を強盗した。",
+        "reading_kana": "トムはわたしをごうとうした。",
+        "pt": "Tom roubou de mim.",
+        "notes_pt": "Frase do Tatoeba nº 12601420 (urro); tradução nº 5621533 (bill). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6b0811e9-1dc0-5b4c-9099-bd3a766b41ed",
+    "canonical_key": "vocab-kj-7c3165be9596",
+    "title": "盗難 (roubo, furto)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "盗難",
+    "reading_kana": "とうなん",
+    "meanings_pt": [
+      "roubo, furto"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "84ed03ad-2216-5a82-a831-15f7e3c84766",
+      "da18d5de-6475-53d3-a9d1-12062356d1c0"
+    ],
+    "examples": []
+  },
+  {
     "id": "6986db3a-72a6-592b-9ac6-b3d343b22317",
     "canonical_key": "vocab-kj-9d9f923e6b1a",
     "title": "片方 (um dos lados)",
@@ -101177,6 +101860,196 @@
     "examples": []
   },
   {
+    "id": "2736f1a0-40c9-5afc-93d8-32538c693ebe",
+    "canonical_key": "vocab-kj-58f64ed9ee7c",
+    "title": "敬語 (linguagem de respeito)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "敬語",
+    "reading_kana": "けいご",
+    "meanings_pt": [
+      "linguagem de respeito"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "7a5d736b-e6a5-59d8-9bf6-5e23823eb9ba",
+      "1e3abdd4-319f-598a-b998-8b76b150845a"
+    ],
+    "examples": []
+  },
+  {
+    "id": "1549ef5e-e2e8-5448-bd9f-8bff3339dee3",
+    "canonical_key": "vocab-kj-57d9fd0390aa",
+    "title": "尊敬 (respeito, admiração)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "尊敬",
+    "reading_kana": "そんけい",
+    "meanings_pt": [
+      "respeito, admiração"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "9b0d3cd0-ba0e-53fd-a904-af9d13de3113",
+      "7a5d736b-e6a5-59d8-9bf6-5e23823eb9ba"
+    ],
+    "examples": []
+  },
+  {
+    "id": "37fa6ecc-98de-5e5f-97e1-1ef77b143333",
+    "canonical_key": "vocab-kj-7e5708ddae74",
+    "title": "敬う (respeitar, reverenciar)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "敬う",
+    "reading_kana": "うやまう",
+    "meanings_pt": [
+      "respeitar, reverenciar"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "7a5d736b-e6a5-59d8-9bf6-5e23823eb9ba"
+    ],
+    "examples": []
+  },
+  {
+    "id": "09f74f51-2f76-5103-92c6-4c9d20ae9429",
+    "canonical_key": "vocab-kj-faadeb60c8c5",
+    "title": "免税 (isenção de impostos)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "免税",
+    "reading_kana": "めんぜい",
+    "meanings_pt": [
+      "isenção de impostos"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "4a6598bf-fc8f-5618-bf61-8740cf9006da",
+      "8a0fc281-f403-5a52-8eab-4a3a729cfc97"
+    ],
+    "examples": []
+  },
+  {
+    "id": "d9da0b0c-9bed-591e-a07c-7aa85bf09dec",
+    "canonical_key": "vocab-kj-ec97354c3234",
+    "title": "免れる (escapar, livrar-se)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "免れる",
+    "reading_kana": "まぬがれる",
+    "meanings_pt": [
+      "escapar, livrar-se"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "ICHIDAN",
+    "kanji_ids": [
+      "4a6598bf-fc8f-5618-bf61-8740cf9006da"
+    ],
+    "examples": []
+  },
+  {
     "id": "0a59f658-24ad-58c1-ada2-2dfa1f939d80",
     "canonical_key": "vocab-kj-c9d818753dad",
     "title": "泉 (nascente, fonte)",
@@ -101248,6 +102121,533 @@
     "kanji_ids": [
       "96339a76-4bae-5a55-b86d-d10adfbe2357",
       "588cf589-57e2-507d-8a8d-d7577886e1a7"
+    ],
+    "examples": []
+  },
+  {
+    "id": "2a101e8d-1b0d-59dd-aa9a-966c6a0bd3cb",
+    "canonical_key": "vocab-kj-a406b23b839e",
+    "title": "貯蔵 (armazenamento, conservação)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "貯蔵",
+    "reading_kana": "ちょぞう",
+    "meanings_pt": [
+      "armazenamento, conservação"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "e6b59fec-9762-5236-9ec6-2f186031022a",
+      "6a9977b1-eac0-5fcb-8c98-c3bd8230fa65"
+    ],
+    "examples": []
+  },
+  {
+    "id": "8c7d917b-d83f-5654-8eae-21cce97b178b",
+    "canonical_key": "vocab-kj-d6f7d1da4a8e",
+    "title": "滞在 (estadia, permanência)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "滞在",
+    "reading_kana": "たいざい",
+    "meanings_pt": [
+      "estadia, permanência"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "8785cb37-a5d2-5078-9705-7888716484bf",
+      "17b6c613-ecf6-5a8b-97ef-bfa53ee1888c"
+    ],
+    "examples": []
+  },
+  {
+    "id": "90abf559-6c2e-5181-a7f1-6a05a1ee7ed1",
+    "canonical_key": "vocab-kj-9550bcb8aaf3",
+    "title": "滞る (atrasar-se, estagnar)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "滞る",
+    "reading_kana": "とどこおる",
+    "meanings_pt": [
+      "atrasar-se, estagnar"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "8785cb37-a5d2-5078-9705-7888716484bf"
+    ],
+    "examples": []
+  },
+  {
+    "id": "0828cdb9-5fe4-5e0f-80da-757c092970b0",
+    "canonical_key": "vocab-kj-d1fa99d1f190",
+    "title": "忘れ物 (objeto esquecido)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "忘れ物",
+    "reading_kana": "わすれもの",
+    "meanings_pt": [
+      "objeto esquecido"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "93e06d25-8433-5bee-aea4-a9344107ad34",
+      "e44ce462-810a-5126-8c83-b43c09d6bd87"
+    ],
+    "examples": [
+      {
+        "id": "264429cc-30d7-57a2-a384-675abc9a71d3",
+        "ja": "部屋に忘れ物をしてしまいました。",
+        "reading_kana": "へやにわすれものをしてしまいました。",
+        "pt": "Acabei esquecendo uma coisa no quarto.",
+        "notes_pt": "Frase do Tatoeba nº 84195 (tommy__san); tradução nº 8339068 (Edy_Wolf). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0739d907-f317-5a46-83f3-a143d2c99dde",
+    "canonical_key": "vocab-kj-699ccd8e7cc3",
+    "title": "忘年会 (festa de fim de ano)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "忘年会",
+    "reading_kana": "ぼうねんかい",
+    "meanings_pt": [
+      "festa de fim de ano"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "93e06d25-8433-5bee-aea4-a9344107ad34",
+      "a6674972-b532-5cff-893a-ff7bcaa0783f",
+      "54e446a1-1024-5d72-814b-6b1874e667a4"
+    ],
+    "examples": []
+  },
+  {
+    "id": "bdc24453-1015-596e-87e8-85dd8f6a1c99",
+    "canonical_key": "vocab-kj-6f6f03c40459",
+    "title": "雪 (neve)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "雪",
+    "reading_kana": "ゆき",
+    "meanings_pt": [
+      "neve"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "f7527553-c45f-5901-aa04-dc7c77878750"
+    ],
+    "examples": [
+      {
+        "id": "87435e5b-9b30-5f33-bdbb-3ff49d32bdab",
+        "ja": "明日の夜は多分雪だろう。",
+        "reading_kana": "あしたのよるはたぶんゆきだろう。",
+        "pt": "Provavelmente, amanhã a noite vai nevar.",
+        "notes_pt": "Frase do Tatoeba nº 80489 (\\N); tradução nº 7919408 (JGGG). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "db81eb2e-980f-5a0b-96d4-7a219517eb0f",
+    "canonical_key": "vocab-kj-fc3e6ad282aa",
+    "title": "大雪 (nevasca, neve pesada)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "大雪",
+    "reading_kana": "おおゆき",
+    "meanings_pt": [
+      "nevasca, neve pesada"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "3507156b-59b8-57e1-b2d2-39509121ccff",
+      "f7527553-c45f-5901-aa04-dc7c77878750"
+    ],
+    "examples": []
+  },
+  {
+    "id": "7324b405-5aaa-5ea8-843b-476bf6879e1c",
+    "canonical_key": "vocab-kj-5ed15f0ef2e4",
+    "title": "雪だるま (boneco de neve)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "雪だるま",
+    "reading_kana": "ゆきだるま",
+    "meanings_pt": [
+      "boneco de neve"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "f7527553-c45f-5901-aa04-dc7c77878750"
+    ],
+    "examples": []
+  },
+  {
+    "id": "12509b00-834b-5f57-970c-21b91dbc3b6c",
+    "canonical_key": "vocab-kj-61a01865c9f0",
+    "title": "尊重 (respeito, consideração)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "尊重",
+    "reading_kana": "そんちょう",
+    "meanings_pt": [
+      "respeito, consideração"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "9b0d3cd0-ba0e-53fd-a904-af9d13de3113",
+      "67c9c6d3-ec31-5fdf-819e-d58343d50d70"
+    ],
+    "examples": []
+  },
+  {
+    "id": "d2f4a760-4c9c-5fb8-bbcd-e9a1a6fcea07",
+    "canonical_key": "vocab-kj-e4c573ca5da2",
+    "title": "尊い (precioso, valioso)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "尊い",
+    "reading_kana": "とうとい",
+    "meanings_pt": [
+      "precioso, valioso"
+    ],
+    "part_of_speech": "I_ADJECTIVE",
+    "kanji_ids": [
+      "9b0d3cd0-ba0e-53fd-a904-af9d13de3113"
+    ],
+    "examples": []
+  },
+  {
+    "id": "75d27f84-74c0-5d75-a6d2-426ee04e9b50",
+    "canonical_key": "vocab-kj-f02da1f14603",
+    "title": "祝日 (feriado nacional)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "祝日",
+    "reading_kana": "しゅくじつ",
+    "meanings_pt": [
+      "feriado nacional"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "d7b7ad27-c305-5620-a572-22c6c7caf6da",
+      "1708b8e8-742c-53e0-b2fa-9ed3912191a9"
+    ],
+    "examples": [
+      {
+        "id": "4d655016-bbc6-5b11-a590-014a86400608",
+        "ja": "九月七日はブラジルの祝日です。",
+        "reading_kana": "くがつなのかはブラジルのしゅくじつです。",
+        "pt": "7 de Setembro é feriado nacional no Brasil.",
+        "notes_pt": "Frase do Tatoeba nº 11375541 (cavichonti); tradução nº 11375538 (cavichonti). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bf9e8ed6-c50b-557a-97e2-da22513b7f8c",
+    "canonical_key": "vocab-kj-fcf4ae0a5c59",
+    "title": "祝う (comemorar, felicitar)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "祝う",
+    "reading_kana": "いわう",
+    "meanings_pt": [
+      "comemorar, felicitar"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "d7b7ad27-c305-5620-a572-22c6c7caf6da"
+    ],
+    "examples": []
+  },
+  {
+    "id": "fe45e89e-e922-50d8-b2bf-d54714bbd830",
+    "canonical_key": "vocab-kj-b918d52e4127",
+    "title": "祝い (comemoração)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "祝い",
+    "reading_kana": "いわい",
+    "meanings_pt": [
+      "comemoração"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "d7b7ad27-c305-5620-a572-22c6c7caf6da"
     ],
     "examples": []
   },
@@ -101378,6 +102778,630 @@
     "examples": []
   },
   {
+    "id": "e1618534-cb21-5d91-b2e8-7355abf8713f",
+    "canonical_key": "vocab-kj-bfc31649c664",
+    "title": "嫌い (não gostar de, detestar)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "嫌い",
+    "reading_kana": "きらい",
+    "meanings_pt": [
+      "não gostar de, detestar"
+    ],
+    "part_of_speech": "NA_ADJECTIVE",
+    "kanji_ids": [
+      "4341f510-8cdc-5452-ac0c-fc09420ddd6a"
+    ],
+    "examples": [
+      {
+        "id": "40a94b0a-637c-5f06-9a84-7f1e3350c085",
+        "ja": "私も彼女のこと大っ嫌い。",
+        "reading_kana": "わたしもかのじょのことだいっきらい。",
+        "pt": "Eu também a odeio.",
+        "notes_pt": "Frase do Tatoeba nº 11049441 (small_snow); tradução nº 4349494 (kewne). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "97fd4119-4cf8-5298-a86d-fdb99a240644",
+    "canonical_key": "vocab-kj-1c227035e6a1",
+    "title": "嫌 (desagradável, chato)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "嫌",
+    "reading_kana": "いや",
+    "meanings_pt": [
+      "desagradável, chato"
+    ],
+    "part_of_speech": "NA_ADJECTIVE",
+    "kanji_ids": [
+      "4341f510-8cdc-5452-ac0c-fc09420ddd6a"
+    ],
+    "examples": [
+      {
+        "id": "f580580b-5c24-59c2-ad75-1bdbd7832039",
+        "ja": "彼女はニンジンが大嫌いだ。",
+        "reading_kana": "かのじょはニンジンがだいきらいだ。",
+        "pt": "Ela odeia cenouras.",
+        "notes_pt": "Frase do Tatoeba nº 91807 (bunbuku); tradução nº 10623308 (MrJuice). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b9f810ae-e833-591b-9491-e8d65bd2d4b7",
+    "canonical_key": "vocab-kj-8262c0e6560b",
+    "title": "嫌う (odiar, detestar)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "嫌う",
+    "reading_kana": "きらう",
+    "meanings_pt": [
+      "odiar, detestar"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "4341f510-8cdc-5452-ac0c-fc09420ddd6a"
+    ],
+    "examples": []
+  },
+  {
+    "id": "faf740b8-d696-5b73-a240-084ccb41f244",
+    "canonical_key": "vocab-kj-d10d24329e14",
+    "title": "泳ぐ (nadar)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "泳ぐ",
+    "reading_kana": "およぐ",
+    "meanings_pt": [
+      "nadar"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "7d6ca7cd-ec41-598a-b5f5-6dd640059846"
+    ],
+    "examples": [
+      {
+        "id": "f09d2744-ad59-532f-8a0e-1ed0d745cbe9",
+        "ja": "彼は泳ぐのがとても速い。",
+        "reading_kana": "かれはおよぐのがとてもはやい。",
+        "pt": "Ele nada super rápido.",
+        "notes_pt": "Frase do Tatoeba nº 109758 (\\N); tradução nº 1576202 (elencw). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aaaa746b-39a9-5d2e-a616-48e7655d7fac",
+    "canonical_key": "vocab-kj-11a3ae1c056b",
+    "title": "水泳 (natação)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "水泳",
+    "reading_kana": "すいえい",
+    "meanings_pt": [
+      "natação"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "c001ac53-73ff-5965-9009-d049991f502d",
+      "7d6ca7cd-ec41-598a-b5f5-6dd640059846"
+    ],
+    "examples": [
+      {
+        "id": "20465241-0156-58ec-bee8-78318fe5f7e6",
+        "ja": "私は夏には水泳をする。",
+        "reading_kana": "わたしはなつにはすいえいをする。",
+        "pt": "Eu nado no verão.",
+        "notes_pt": "Frase do Tatoeba nº 158072 (\\N); tradução nº 784782 (alvren). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0340f721-02a4-57d2-ac9b-e637f72dc247",
+    "canonical_key": "vocab-kj-e1382dfcc6fc",
+    "title": "祖父 (avô)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "祖父",
+    "reading_kana": "そふ",
+    "meanings_pt": [
+      "avô"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "43e88641-05f2-5486-92fb-110f1f7267ed",
+      "52c8be74-84ad-5c27-9170-dfc2d3a6a2bd"
+    ],
+    "examples": [
+      {
+        "id": "2506782b-93e1-5b40-85c6-7ed76523e231",
+        "ja": "祖父は大阪の出身です。",
+        "reading_kana": "そふはおおさかのしゅっしんです。",
+        "pt": "O meu avô vem de Osaca.",
+        "notes_pt": "Frase do Tatoeba nº 140692 (bunbuku); tradução nº 2626852 (alexmarcelo). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1dda0fe7-25c5-5aa8-9307-adc979ae0f92",
+    "canonical_key": "vocab-kj-38b346ee2f35",
+    "title": "祖母 (avó)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "祖母",
+    "reading_kana": "そぼ",
+    "meanings_pt": [
+      "avó"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "43e88641-05f2-5486-92fb-110f1f7267ed",
+      "bfc61999-1315-5490-af92-60121d4736d4"
+    ],
+    "examples": [
+      {
+        "id": "fd1ba6eb-9968-57e0-beee-ab5077ab2091",
+        "ja": "父方の祖母は百歳になった。",
+        "reading_kana": "ちちかたのそぼはひゃくさいになった。",
+        "pt": "A avó por parte de pai completou cem anos.",
+        "notes_pt": "Frase do Tatoeba nº 3601788 (arnab); tradução nº 3605423 (Ophir). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "89948ef3-95cb-5a27-bc9b-8fe89e2d2bb5",
+    "canonical_key": "vocab-kj-790535da2085",
+    "title": "先祖 (antepassado, ancestral)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "先祖",
+    "reading_kana": "せんぞ",
+    "meanings_pt": [
+      "antepassado, ancestral"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "ec50206f-1b05-5eaf-9be5-f7eb62534ccc",
+      "43e88641-05f2-5486-92fb-110f1f7267ed"
+    ],
+    "examples": []
+  },
+  {
+    "id": "7da8c99d-d7ed-5fca-a91d-6d6465e7e76e",
+    "canonical_key": "vocab-kj-6ccef0927e84",
+    "title": "出荷 (envio de mercadorias)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "出荷",
+    "reading_kana": "しゅっか",
+    "meanings_pt": [
+      "envio de mercadorias"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "9975f709-8431-5b9e-89ab-aac19224f614",
+      "31e600a2-1856-52a6-a5ba-a8fa66ef722c"
+    ],
+    "examples": []
+  },
+  {
+    "id": "ab5310d7-38ec-58a4-8589-7269d23e8de0",
+    "canonical_key": "vocab-kj-5611fe555eea",
+    "title": "甘い (doce, indulgente)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "甘い",
+    "reading_kana": "あまい",
+    "meanings_pt": [
+      "doce, indulgente"
+    ],
+    "part_of_speech": "I_ADJECTIVE",
+    "kanji_ids": [
+      "c92a38d6-f7d5-50a1-802a-e0eb26461e76"
+    ],
+    "examples": [
+      {
+        "id": "545bd0fa-8ea4-53c7-8980-52883967f348",
+        "ja": "このりんごは甘い。",
+        "reading_kana": "このりんごはあまい。",
+        "pt": "Esta maçã é doce.",
+        "notes_pt": "Frase do Tatoeba nº 223018 (bunbuku); tradução nº 1292704 (alexmarcelo). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dce30ea6-2627-5a04-a983-c57f5f99c48c",
+    "canonical_key": "vocab-kj-3f0e9a623ca0",
+    "title": "甘える (mimar-se, fazer manha)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "甘える",
+    "reading_kana": "あまえる",
+    "meanings_pt": [
+      "mimar-se, fazer manha"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "ICHIDAN",
+    "kanji_ids": [
+      "c92a38d6-f7d5-50a1-802a-e0eb26461e76"
+    ],
+    "examples": []
+  },
+  {
+    "id": "11420270-8eda-57a7-a8fd-1cfe88077b78",
+    "canonical_key": "vocab-kj-ea44ac77b8a7",
+    "title": "甘やかす (mimar demais)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "甘やかす",
+    "reading_kana": "あまやかす",
+    "meanings_pt": [
+      "mimar demais"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "c92a38d6-f7d5-50a1-802a-e0eb26461e76"
+    ],
+    "examples": []
+  },
+  {
+    "id": "cdeb8cca-24e5-5a79-ae26-b326e579f3b0",
+    "canonical_key": "vocab-kj-95078a98e4c8",
+    "title": "雲 (nuvem)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "雲",
+    "reading_kana": "くも",
+    "meanings_pt": [
+      "nuvem"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "d8a6fa0b-3053-5128-a0b2-f63db184dcb9"
+    ],
+    "examples": [
+      {
+        "id": "7627fc6b-c856-5e3f-af4e-15d07de3bee6",
+        "ja": "あの雲は魚の形をしている。",
+        "reading_kana": "あのくもはさかなのかたちをしている。",
+        "pt": "Aquela nuvem tem a forma de um peixe.",
+        "notes_pt": "Frase do Tatoeba nº 231213 (\\N); tradução nº 1635993 (alexmarcelo). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "659ae4cd-0899-591e-9ec0-5e99b47bb8dc",
+    "canonical_key": "vocab-kj-e6093f47cb2f",
+    "title": "雨雲 (nuvem de chuva)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "雨雲",
+    "reading_kana": "あまぐも",
+    "meanings_pt": [
+      "nuvem de chuva"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "a8d247e8-5d76-58e3-be3f-d3d1f41606ad",
+      "d8a6fa0b-3053-5128-a0b2-f63db184dcb9"
+    ],
+    "examples": []
+  },
+  {
     "id": "8685357b-7cc4-5551-ba7b-8cbe42f7a9c2",
     "canonical_key": "vocab-kj-8146d1d46918",
     "title": "疲れ (cansaço, fadiga)",
@@ -101461,6 +103485,282 @@
     "kanji_ids": [
       "00726db0-4da7-59ce-a199-e8291af1bc02",
       "9120f1cb-e3fe-5895-8d64-4c79d86b5877"
+    ],
+    "examples": []
+  },
+  {
+    "id": "ef128c17-f24a-5b60-ba9f-6038c997c248",
+    "canonical_key": "vocab-kj-78d252230fb0",
+    "title": "箱 (caixa)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "箱",
+    "reading_kana": "はこ",
+    "meanings_pt": [
+      "caixa"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "229dabd4-ca18-56b3-a8fa-db6e9fb1ae82"
+    ],
+    "examples": [
+      {
+        "id": "8bcc0192-04ef-5925-b52c-0748d530c942",
+        "ja": "私は箱を持っていません。",
+        "reading_kana": "わたしははこをもっていません。",
+        "pt": "Eu não tenho uma caixa.",
+        "notes_pt": "Frase do Tatoeba nº 154614 (\\N); tradução nº 1305962 (alexmarcelo). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ef48f582-e30f-5628-a7bc-7a2c94c67a5f",
+    "canonical_key": "vocab-kj-b94eba33dcfc",
+    "title": "ゴミ箱 (lixeira)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "ゴミ箱",
+    "reading_kana": "ごみばこ",
+    "meanings_pt": [
+      "lixeira"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "229dabd4-ca18-56b3-a8fa-db6e9fb1ae82"
+    ],
+    "examples": []
+  },
+  {
+    "id": "5332d70e-b092-56dc-acba-f6ba4538ca94",
+    "canonical_key": "vocab-kj-6b9fdf27f1e5",
+    "title": "本箱 (estante de livros)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "本箱",
+    "reading_kana": "ほんばこ",
+    "meanings_pt": [
+      "estante de livros"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "af519a3e-f674-51d5-a8c8-77e0f51fbaa5",
+      "229dabd4-ca18-56b3-a8fa-db6e9fb1ae82"
+    ],
+    "examples": []
+  },
+  {
+    "id": "88d3b5ad-8461-5805-a9c3-a61504d9f9be",
+    "canonical_key": "vocab-kj-d6e494e9a097",
+    "title": "後輩 (júnior, novato)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "後輩",
+    "reading_kana": "こうはい",
+    "meanings_pt": [
+      "júnior, novato"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "9fb91b6b-7bc7-5c82-b540-556db6a6f6d4",
+      "3473def8-995d-5f52-a8a5-330416e6878b"
+    ],
+    "examples": []
+  },
+  {
+    "id": "5ae1fb22-608a-5eab-992c-de56494313ed",
+    "canonical_key": "vocab-kj-5f4aa03d6fc9",
+    "title": "飼う (criar (animal))",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "飼う",
+    "reading_kana": "かう",
+    "meanings_pt": [
+      "criar (animal)"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "02b2dd9d-57be-5004-976b-e64521ae389c"
+    ],
+    "examples": []
+  },
+  {
+    "id": "ce782ae4-7467-57c6-b6bc-b0b2e38bb374",
+    "canonical_key": "vocab-kj-19db479a5903",
+    "title": "飼い主 (dono do animal)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "飼い主",
+    "reading_kana": "かいぬし",
+    "meanings_pt": [
+      "dono do animal"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "02b2dd9d-57be-5004-976b-e64521ae389c",
+      "16729b4b-19a1-54bd-8528-09b0c296abb3"
+    ],
+    "examples": []
+  },
+  {
+    "id": "ff827cf6-bca9-5337-94e3-39298f2894d7",
+    "canonical_key": "vocab-kj-2ee93235b59e",
+    "title": "飼育 (criação de animais)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "飼育",
+    "reading_kana": "しいく",
+    "meanings_pt": [
+      "criação de animais"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "02b2dd9d-57be-5004-976b-e64521ae389c",
+      "7ce117b5-c550-5d87-94c8-84cebbc2be02"
     ],
     "examples": []
   },
@@ -101591,6 +103891,322 @@
     "examples": []
   },
   {
+    "id": "83b503a1-20f7-5392-9703-4351d4630c56",
+    "canonical_key": "vocab-kj-0f8b97e5c0ed",
+    "title": "拝見 (ver (humilde))",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "拝見",
+    "reading_kana": "はいけん",
+    "meanings_pt": [
+      "ver (humilde)"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "ec0ccf7a-f4ae-5eb6-9430-e1b094762082",
+      "9b86515c-ed22-5fb9-8a4f-94f33d67ee97"
+    ],
+    "examples": [
+      {
+        "id": "1cf6f223-f428-5ea8-8f5e-6fac00ef7dac",
+        "ja": "免許証を拝見できますか。",
+        "reading_kana": "めんきょしょうをはいけんできますか。",
+        "pt": "Posso ver sua licença?",
+        "notes_pt": "Frase do Tatoeba nº 80218 (bunbuku); tradução nº 2836965 (MisteryoLH). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5d704566-84ac-547b-a4fc-1aa2910b7865",
+    "canonical_key": "vocab-kj-ae52c83760e1",
+    "title": "参拝 (visita a templo)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "参拝",
+    "reading_kana": "さんぱい",
+    "meanings_pt": [
+      "visita a templo"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "ae68640e-e5df-5417-893a-8019ffaafe78",
+      "ec0ccf7a-f4ae-5eb6-9430-e1b094762082"
+    ],
+    "examples": []
+  },
+  {
+    "id": "31b7da07-b847-5281-8b9f-958ad7a20ea4",
+    "canonical_key": "vocab-kj-ee65b45f565e",
+    "title": "拝む (rezar, reverenciar)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "拝む",
+    "reading_kana": "おがむ",
+    "meanings_pt": [
+      "rezar, reverenciar"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "GODAN",
+    "kanji_ids": [
+      "ec0ccf7a-f4ae-5eb6-9430-e1b094762082"
+    ],
+    "examples": []
+  },
+  {
+    "id": "4ad96627-a01c-5834-8ded-50801ff6376f",
+    "canonical_key": "vocab-kj-30f4eb68b8ba",
+    "title": "展覧会 (exposição)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "展覧会",
+    "reading_kana": "てんらんかい",
+    "meanings_pt": [
+      "exposição"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "605cf30c-d8c4-5d00-aa6b-9d03c19e8691",
+      "6bd44e49-f191-53e8-8d07-ad545db6518c",
+      "54e446a1-1024-5d72-814b-6b1874e667a4"
+    ],
+    "examples": []
+  },
+  {
+    "id": "e76492fb-73ab-5eda-8946-1cc403974912",
+    "canonical_key": "vocab-kj-015cb661f7fb",
+    "title": "一覧表 (lista, tabela)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "一覧表",
+    "reading_kana": "いちらんひょう",
+    "meanings_pt": [
+      "lista, tabela"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "894afd79-e8bd-5159-a383-a5e2c580ab36",
+      "6bd44e49-f191-53e8-8d07-ad545db6518c",
+      "7307f18e-d4aa-52b3-a81f-6e9b260d5546"
+    ],
+    "examples": []
+  },
+  {
+    "id": "ebaacc53-a594-5abe-97e7-9c4a67af01ce",
+    "canonical_key": "vocab-kj-6e0a4a00b2c7",
+    "title": "召集 (convocação)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "召集",
+    "reading_kana": "しょうしゅう",
+    "meanings_pt": [
+      "convocação"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "2a6adc73-047e-56eb-be20-83fdd5b0d405",
+      "b56e66ae-aea6-59e1-bdc8-c38182ad7f1f"
+    ],
+    "examples": []
+  },
+  {
+    "id": "c420b835-e250-5cdf-b58a-868c032c65e6",
+    "canonical_key": "vocab-kj-fc2c3d7cfe7a",
+    "title": "謙虚 (modesto, humilde)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "謙虚",
+    "reading_kana": "けんきょ",
+    "meanings_pt": [
+      "modesto, humilde"
+    ],
+    "part_of_speech": "NA_ADJECTIVE",
+    "kanji_ids": [
+      "83760e49-74ac-5450-8c74-f4cca20c8d50"
+    ],
+    "examples": []
+  },
+  {
+    "id": "0df3600b-0d2f-5ba1-b0eb-68c40029a5f5",
+    "canonical_key": "vocab-kj-41fd0bea7fd0",
+    "title": "謙遜 (modéstia, humildade)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "謙遜",
+    "reading_kana": "けんそん",
+    "meanings_pt": [
+      "modéstia, humildade"
+    ],
+    "part_of_speech": "NA_ADJECTIVE",
+    "kanji_ids": [
+      "83760e49-74ac-5450-8c74-f4cca20c8d50"
+    ],
+    "examples": []
+  },
+  {
     "id": "840bc168-3afb-5bb6-92a0-2638794e1814",
     "canonical_key": "vocab-kj-2c9d212608c1",
     "title": "香辛料 (especiaria, tempero)",
@@ -101664,6 +104280,133 @@
     "kanji_ids": [
       "8977a1d2-676c-5622-9ace-b85b54d420f4",
       "bf841cb1-e8fd-54c0-9699-0fa035dcd5cf"
+    ],
+    "examples": []
+  },
+  {
+    "id": "37e971fe-6369-5a06-8e5b-51e7b4aef7a0",
+    "canonical_key": "vocab-kj-2e68ca03c3ee",
+    "title": "風邪 (resfriado, gripe)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "風邪",
+    "reading_kana": "かぜ",
+    "meanings_pt": [
+      "resfriado, gripe"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "4e08dcfd-59fb-55a5-bd94-39f153b8ea2e",
+      "d7ea962a-7c74-502a-84db-3da514c3dc12"
+    ],
+    "examples": [
+      {
+        "id": "c48ff1c3-888f-5f9e-8f9e-c96396156ac7",
+        "ja": "服着ないと風邪引くよ。",
+        "reading_kana": "ふくきないとかぜひくよ。",
+        "pt": "Se não colocar uma roupa, vai pegar um resfriado.",
+        "notes_pt": "Frase do Tatoeba nº 6817866 (tommy_san); tradução nº 11033542 (eclair). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "10ae3664-d9a0-5e64-bf70-71f280342455",
+    "canonical_key": "vocab-kj-efadb1321eec",
+    "title": "無邪気 (inocente, puro)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "無邪気",
+    "reading_kana": "むじゃき",
+    "meanings_pt": [
+      "inocente, puro"
+    ],
+    "part_of_speech": "NA_ADJECTIVE",
+    "kanji_ids": [
+      "4eaf2aaa-65c1-595e-82d0-69e7e436e94a",
+      "d7ea962a-7c74-502a-84db-3da514c3dc12",
+      "2701dd6e-5dfe-556d-8a97-2982efbe5e28"
+    ],
+    "examples": []
+  },
+  {
+    "id": "fe122e46-a529-51a8-b8aa-e83b88d69dc9",
+    "canonical_key": "vocab-kj-65c8621ab7ef",
+    "title": "邪悪 (perverso, maldoso)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "邪悪",
+    "reading_kana": "じゃあく",
+    "meanings_pt": [
+      "perverso, maldoso"
+    ],
+    "part_of_speech": "NA_ADJECTIVE",
+    "kanji_ids": [
+      "d7ea962a-7c74-502a-84db-3da514c3dc12",
+      "af0550ea-5ac5-563d-8e0a-0372b0a9e7f5"
     ],
     "examples": []
   },
@@ -101790,6 +104533,419 @@
     "kanji_ids": [
       "3aa6ead2-1ed0-5db1-bb83-b4234dd61d36",
       "dc7f4a0e-80c7-538d-931e-672933d8a87e"
+    ],
+    "examples": []
+  },
+  {
+    "id": "29135a38-3587-5a7c-8d44-521144cecf37",
+    "canonical_key": "vocab-kj-b96ba41632ca",
+    "title": "皿 (prato)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "皿",
+    "reading_kana": "さら",
+    "meanings_pt": [
+      "prato"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "3a597d30-a09a-5bd8-a397-cab9c5646ce5"
+    ],
+    "examples": [
+      {
+        "id": "fd28b2d2-9f92-5d61-bcf5-6be07d8869fd",
+        "ja": "彼女は皿から肉を取った。",
+        "reading_kana": "かのじょはさらからにくをとった。",
+        "pt": "Ela pegou a carne do prato.",
+        "notes_pt": "Frase do Tatoeba nº 89851 (mookeee); tradução nº 838563 (helmfer). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "27a2c945-5a04-5fc6-a2a6-d109a9317906",
+    "canonical_key": "vocab-kj-8170650dd357",
+    "title": "皿洗い (lavar louça)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "皿洗い",
+    "reading_kana": "さらあらい",
+    "meanings_pt": [
+      "lavar louça"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "3a597d30-a09a-5bd8-a397-cab9c5646ce5",
+      "c377ccd0-1adf-5326-8ed5-05141464569c"
+    ],
+    "examples": []
+  },
+  {
+    "id": "fff5d202-d688-5d42-aa70-12ab33ab2679",
+    "canonical_key": "vocab-kj-e2380ccb64e7",
+    "title": "小皿 (pratinho)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "小皿",
+    "reading_kana": "こざら",
+    "meanings_pt": [
+      "pratinho"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "703275d2-a6aa-59d2-a966-5aa43f0673e0",
+      "3a597d30-a09a-5bd8-a397-cab9c5646ce5"
+    ],
+    "examples": []
+  },
+  {
+    "id": "2c342c69-ad7a-560b-b399-ded8bda0e647",
+    "canonical_key": "vocab-kj-8e5378701509",
+    "title": "赤ん坊 (bebê)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "赤ん坊",
+    "reading_kana": "あかんぼう",
+    "meanings_pt": [
+      "bebê"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "04c0cf0d-f465-5d94-9805-2ad3c2782df0",
+      "df8eddf7-e2c7-5cc1-9bd7-d211750f6a03"
+    ],
+    "examples": [
+      {
+        "id": "da8c6c65-7514-5a1f-b449-37936fc6b230",
+        "ja": "当時私は赤ん坊だった。",
+        "reading_kana": "とうじわたしはあかんぼうだった。",
+        "pt": "Naquela época eu era um bebê.",
+        "notes_pt": "Frase do Tatoeba nº 124053 (small_snow); tradução nº 3335807 (lazymoose). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "57bc9eed-003f-56d8-9f03-3b432efee87e",
+    "canonical_key": "vocab-kj-b254430337b2",
+    "title": "坊主 (monge budista)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "坊主",
+    "reading_kana": "ぼうず",
+    "meanings_pt": [
+      "monge budista"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "df8eddf7-e2c7-5cc1-9bd7-d211750f6a03",
+      "16729b4b-19a1-54bd-8528-09b0c296abb3"
+    ],
+    "examples": []
+  },
+  {
+    "id": "7d546b87-fa5d-5df7-8735-1bcee7785f3a",
+    "canonical_key": "vocab-kj-7fafe3b4e416",
+    "title": "鍵 (chave, fechadura)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "9f012831-f1e1-5471-a335-9ec6d3e5fadb",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "鍵",
+    "reading_kana": "かぎ",
+    "meanings_pt": [
+      "chave, fechadura"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "b6cccde2-d761-5d51-9e78-0e9498dc4100"
+    ],
+    "examples": [
+      {
+        "id": "5caaf972-ab52-5f31-91dd-6bd512faee9c",
+        "ja": "私の鍵束を見かけなかった？",
+        "reading_kana": "わたしのかぎたばをみかけなかった？",
+        "pt": "Viste meu molho de chaves?",
+        "notes_pt": "Frase do Tatoeba nº 3604387 (arnab); tradução nº 3605414 (Ophir). CC BY 2.0 FR.",
+        "source_ids": [
+          "9f012831-f1e1-5471-a335-9ec6d3e5fadb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "37d99f2f-4255-58e5-962e-c62e6be7f422",
+    "canonical_key": "vocab-kj-2824942855ce",
+    "title": "鍵盤 (teclado)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "鍵盤",
+    "reading_kana": "けんばん",
+    "meanings_pt": [
+      "teclado"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "b6cccde2-d761-5d51-9e78-0e9498dc4100",
+      "c3ab88aa-c247-5010-bfc3-5b17672a2faf"
+    ],
+    "examples": []
+  },
+  {
+    "id": "53fa592c-06e9-5138-a385-1bd5480b625c",
+    "canonical_key": "vocab-kj-5fe848dd3523",
+    "title": "褒める (elogiar)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "褒める",
+    "reading_kana": "ほめる",
+    "meanings_pt": [
+      "elogiar"
+    ],
+    "part_of_speech": "VERB",
+    "verb_class": "ICHIDAN",
+    "kanji_ids": [
+      "ad28e7dd-a1d0-500e-a3ea-f548186e8277"
+    ],
+    "examples": []
+  },
+  {
+    "id": "2f827f13-6028-5bfc-8cd7-db10558b31c0",
+    "canonical_key": "vocab-kj-8ddcf890391f",
+    "title": "褒美 (recompensa, prêmio)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "褒美",
+    "reading_kana": "ほうび",
+    "meanings_pt": [
+      "recompensa, prêmio"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "ad28e7dd-a1d0-500e-a3ea-f548186e8277",
+      "fd594354-fb15-5df2-b635-8b7d8f8e61c3"
+    ],
+    "examples": []
+  },
+  {
+    "id": "a0611c41-878e-567a-b424-6e36ed6a6732",
+    "canonical_key": "vocab-kj-b56848caa226",
+    "title": "伺い (consulta, visita)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "VOCABULARY",
+    "written_form": "伺い",
+    "reading_kana": "うかがい",
+    "meanings_pt": [
+      "consulta, visita"
+    ],
+    "part_of_speech": "NOUN",
+    "kanji_ids": [
+      "e9924591-b567-5746-b675-21ca324452c3"
     ],
     "examples": []
   }

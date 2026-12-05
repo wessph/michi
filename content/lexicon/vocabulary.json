@@ -14986,6 +14986,7 @@
     "part_of_speech": "NOUN",
     "usage_notes": "貯金する = economizar, guardar dinheiro.",
     "kanji_ids": [
+      "e6b59fec-9762-5236-9ec6-2f186031022a",
       "d9553205-dfa7-5f58-8758-bb60f0ee94ba"
     ],
     "examples": []
@@ -15023,7 +15024,9 @@
     ],
     "part_of_speech": "VERB",
     "verb_class": "ICHIDAN",
-    "kanji_ids": [],
+    "kanji_ids": [
+      "93e06d25-8433-5bee-aea4-a9344107ad34"
+    ],
     "examples": []
   },
   {
@@ -15979,7 +15982,9 @@
     "part_of_speech": "VERB",
     "verb_class": "ICHIDAN",
     "usage_notes": "Aquilo a que se acostuma leva に: 仕事に慣れる.",
-    "kanji_ids": [],
+    "kanji_ids": [
+      "11bfdc90-4419-5720-b9bc-996380cbad33"
+    ],
     "examples": []
   },
   {
@@ -16017,7 +16022,9 @@
     "part_of_speech": "VERB",
     "verb_class": "GODAN",
     "usage_notes": "Costuma ser escrito em hiragana: しかる.",
-    "kanji_ids": [],
+    "kanji_ids": [
+      "41041aae-1fcf-5a09-9ff6-2384a7452fcb"
+    ],
     "examples": []
   },
   {
@@ -16128,7 +16135,9 @@
     ],
     "part_of_speech": "VERB",
     "verb_class": "GODAN",
-    "kanji_ids": [],
+    "kanji_ids": [
+      "84ed03ad-2216-5a82-a831-15f7e3c84766"
+    ],
     "examples": []
   },
   {
@@ -16434,7 +16443,8 @@
     ],
     "part_of_speech": "NOUN",
     "kanji_ids": [
-      "ec50206f-1b05-5eaf-9be5-f7eb62534ccc"
+      "ec50206f-1b05-5eaf-9be5-f7eb62534ccc",
+      "3473def8-995d-5f52-a8a5-330416e6878b"
     ],
     "examples": []
   },
@@ -16471,7 +16481,9 @@
       "saquê"
     ],
     "part_of_speech": "NOUN",
-    "kanji_ids": [],
+    "kanji_ids": [
+      "0066cfeb-044d-555a-a700-b0836e82a283"
+    ],
     "examples": []
   },
   {
@@ -16654,6 +16666,7 @@
     "part_of_speech": "VERB",
     "verb_class": "GODAN",
     "kanji_ids": [
+      "2a6adc73-047e-56eb-be20-83fdd5b0d405",
       "4cbd0459-ea10-550d-9dd3-bd34cb982aac"
     ],
     "examples": []
@@ -16690,7 +16703,9 @@
       "ver (respeito)"
     ],
     "part_of_speech": "EXPRESSION",
-    "kanji_ids": [],
+    "kanji_ids": [
+      "6bd44e49-f191-53e8-8d07-ad545db6518c"
+    ],
     "examples": []
   },
   {
@@ -16991,6 +17006,7 @@
     "part_of_speech": "VERB",
     "verb_class": "IRREGULAR",
     "kanji_ids": [
+      "ec0ccf7a-f4ae-5eb6-9430-e1b094762082",
       "9b86515c-ed22-5fb9-8a4f-94f33d67ee97"
     ],
     "examples": []
@@ -17028,7 +17044,9 @@
     ],
     "part_of_speech": "VERB",
     "verb_class": "GODAN",
-    "kanji_ids": [],
+    "kanji_ids": [
+      "e9924591-b567-5746-b675-21ca324452c3"
+    ],
     "examples": []
   },
   {
@@ -17139,6 +17157,7 @@
     ],
     "part_of_speech": "NOUN",
     "kanji_ids": [
+      "31e600a2-1856-52a6-a5ba-a8fa66ef722c",
       "e44ce462-810a-5126-8c83-b43c09d6bd87"
     ],
     "examples": []
@@ -17526,7 +17545,9 @@
     ],
     "part_of_speech": "VERB",
     "verb_class": "GODAN",
-    "kanji_ids": [],
+    "kanji_ids": [
+      "776dba3a-7e8c-5e4a-95c4-041dfe6080cf"
+    ],
     "examples": []
   },
   {
@@ -17561,7 +17582,9 @@
       "trancar (com chave)"
     ],
     "part_of_speech": "EXPRESSION",
-    "kanji_ids": [],
+    "kanji_ids": [
+      "b6cccde2-d761-5d51-9e78-0e9498dc4100"
+    ],
     "examples": []
   },
   {
@@ -17712,6 +17735,7 @@
     ],
     "part_of_speech": "NOUN",
     "kanji_ids": [
+      "c92a38d6-f7d5-50a1-802a-e0eb26461e76",
       "e44ce462-810a-5126-8c83-b43c09d6bd87"
     ],
     "examples": []
@@ -17868,7 +17892,8 @@
     ],
     "part_of_speech": "NOUN",
     "kanji_ids": [
-      "46f4ab46-a987-541d-abea-23e60dfef3fa"
+      "46f4ab46-a987-541d-abea-23e60dfef3fa",
+      "11bfdc90-4419-5720-b9bc-996380cbad33"
     ],
     "examples": []
   },
@@ -17905,7 +17930,10 @@
     ],
     "part_of_speech": "NOUN",
     "usage_notes": "寝坊する.",
-    "kanji_ids": [],
+    "kanji_ids": [
+      "d89245b8-d23e-5371-9488-fe5f167e4d93",
+      "df8eddf7-e2c7-5cc1-9bd7-d211750f6a03"
+    ],
     "examples": []
   },
   {
@@ -17940,7 +17968,10 @@
       "congestionamento"
     ],
     "part_of_speech": "NOUN",
-    "kanji_ids": [],
+    "kanji_ids": [
+      "b93e8a3e-1d00-5770-856a-be6902fd0ba0",
+      "8785cb37-a5d2-5078-9705-7888716484bf"
+    ],
     "examples": []
   },
   {
@@ -18091,6 +18122,7 @@
     "part_of_speech": "NOUN",
     "usage_notes": "運転免許 = carteira de motorista.",
     "kanji_ids": [
+      "4a6598bf-fc8f-5618-bf61-8740cf9006da",
       "00e01fbc-b138-5344-843f-88dae56719a6"
     ],
     "examples": []

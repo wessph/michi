@@ -70,7 +70,7 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
 * Kanji track: 1030 kanji (the 1000 most used plus old JLPT 3/4 and the lesson kanji) in 21 groups of 50, 2701 example
   words from JMdict, 674 Tatoeba sentences with attribution, about 4 deterministic exercises per kanji
   (`src/kanji-track.ts`, data in `packages/content/data/kanji-track.json`, log in `context/pesquisas/revisao-kanji.md`).
-  New sources: EDRDG (KANJIDIC2/JMdict, CC BY-SA 4.0). Marugoto used only as a theme reference, nothing copied.
+  New sources: EDRDG (KANJIDIC2/JMdict, CC BY-SA 4.0).
 * API: `GET /v1/kanji`, `GET /v1/kanji/groups/:id`. Web: new "Kanji" menu item and screen (design v8 in michi-design,
   awaiting the learner's approval).
 * The content build now refuses dangling references (an id that points to no item).
@@ -84,3 +84,15 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
 * Reviews: `context/pesquisas/revisao-m5.md`, `revisao-m6.md`. Groq is rate-limited for the day; its reviews of these
   batches will be adjudicated when they arrive.
 * Test timeouts raised (API hooks 240 s): importing the whole content takes over a minute.
+
+## Kanji track fixes and Marugoto check (2026-12-05)
+* Kanji exercise ids now depend only on the kanji and the kind of question (`ex-kanji-u<codepoint>-livre-0N`), so data
+  changes never move review history to another question. Checked: changing one kanji changes only its own ids.
+* Typed readings accept the other common readings of the same JMdict entry (日本 にほん/にっぽん, 明日 あした/あす).
+  13 words where the kept reading did not match the chosen meaning were fixed (空 そら, 字 じ, 象 ぞう, 額 ひたい…).
+* Every kanji used in the lessons is now in the track (+33), plus 4 kanji of Marugoto A2 that were missing: 1067 kanji
+  in 22 groups.
+* Marugoto: the learner's copy (`Marugoto_1_A2_rikai.pdf`, scanned) was read only for its table of contents. Its 146
+  kanji are all in the track. Its 9 topics (family, seasons and weather, my town, going out, foreign languages, food,
+  business trip, health, celebrations) are N5-level and already appear as situations in M1–M5; M5 lessons were written
+  independently, not from Marugoto. Nothing was copied. marugoto.org was not downloaded.
