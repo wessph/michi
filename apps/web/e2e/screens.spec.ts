@@ -20,8 +20,10 @@ test('screens', async ({ page, isMobile }) => {
   await expect(page.locator('main#conteudo')).toBeVisible();
   // Some progress so screens show real states: the first two kana lessons done.
   for (const l of read('m0-kana/lessons.json').slice(0, 2)) await page.request.put(`/v1/lessons/${l.id}/progress`, { data: { step: 8, completed: true } });
+  // The e2e API runs without LLM providers; show the tutor layout as when it is on.
+  await page.route('**/v1/tutor/status', (r) => r.fulfill({ json: { enabled: true } }));
   const pals = (process.env.SCREENS_PALS ?? 'sumi').split(',');
-  const routes: [string, string][] = (process.env.SCREENS_ROUTES?.split(',').map((r) => [r.replaceAll('/', '_') || 'hoje', r] as [string, string])) ?? [
+  const routes: [string, string][] = (process.env.SCREENS_ROUTES?.split(',').map((r) => [r.replaceAll('/', '_').replace(/^_$/, 'hoje'), r] as [string, string])) ?? [
     ['hoje', '/'], ['trilha', '/trilha'], ['m0', '/trilha/m0'], ['m1', '/trilha/m1'], ['m3', '/trilha/m3'], ['n5c', '/trilha/n5-complement'],
     ['licao-m1', `/licao/${lessonM1.id}`], ['licao-m0', `/licao/${lessonM0.id}`],
     ['exercicios', '/exercicios'], ['kana', '/kana'], ['revisao', '/revisao'], ['provas', '/provas'], ['treino', '/treino-jlpt'],

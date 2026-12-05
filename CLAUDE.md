@@ -41,6 +41,7 @@ docker compose -f docker-compose.prod.yml up -d --build   # production (server o
 * Learner-facing text in Brazilian Portuguese; code, docs, commits in English.
 * Commit and push (`origin main`) at the end of each stage or content batch; update `context/etapas/etapa-<n>.md` with the result first.
 * Deploying, buying domains or touching servers needs the learner's go-ahead.
+* UI must match the approved design: port each screen from `~/projects/michi-design/project/*.dc.html` (markup, classes, inline styles, logic) and compare screenshots side by side (`SCREENS=<dir> pnpm --filter @michi/web e2e screens`) before calling it done. Show real data or an honest empty state, never the prototype's sample data.
 
 ## Workflows (`context/workflows.md`)
 

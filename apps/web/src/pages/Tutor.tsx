@@ -112,7 +112,7 @@ function Sentence() {
       {out?.off && <p className="mut">{out.off}</p>}
       {out && !out.off && (
         <>
-          {out.corrected_japanese && <div className="card" style={{ background: 'var(--oks)' }}><span className="small mut">Sugestão do tutor</span><div className="jp" lang="ja">{out.corrected_japanese}</div></div>}
+          {out.corrected_japanese && <div className="card" style={{ background: 'var(--soft)' }}><span className="small mut">Sugestão do tutor (não é a correção oficial)</span><div className="jp" lang="ja">{out.corrected_japanese}</div></div>}
           <p><b>Por quê:</b> {out.explanation_pt || out.answer_pt}</p>
           {out.grammar_status === 'INSUFFICIENT_EVIDENCE' && <p className="small"><span className="tag">sem base</span> O tutor não achou isso no conteúdo do curso. Confirme com o professor.</p>}
         </>

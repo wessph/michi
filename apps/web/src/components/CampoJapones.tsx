@@ -12,11 +12,12 @@ interface Props {
   latin?: boolean; // TEXT_LATIN_ALLOWED: plain field, no converter
   placeholder?: string;
   actions?: React.ReactNode; // extra buttons next to "Verificar"
+  submitLabel?: string;
 }
 
 const CONVERTER_KEY = 'michi-romaji';
 
-export function CampoJapones({ value, onChange, onSubmit, disabled, label, latin, placeholder = '日本語で書いてください', actions }: Props) {
+export function CampoJapones({ value, onChange, onSubmit, disabled, label, latin, placeholder = '日本語で書いてください', actions, submitLabel = 'Verificar' }: Props) {
   const composing = useRef(false);
   const [convert, setConvert] = useState(() => localStorage.getItem(CONVERTER_KEY) === '1');
   const [kata, setKata] = useState(false);
@@ -83,7 +84,7 @@ export function CampoJapones({ value, onChange, onSubmit, disabled, label, latin
       )}
       <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
         <button className="btn pri" type="button" onClick={submit} disabled={disabled || !value.trim()}>
-          Verificar
+          {submitLabel}
         </button>
         {actions}
       </div>

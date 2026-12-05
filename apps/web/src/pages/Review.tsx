@@ -62,7 +62,7 @@ export function Review() {
               <div className="genko" aria-hidden="true">
                 {[...typed].concat(Array(Math.max(0, 12 - [...typed].length)).fill('')).map((c, k) => <span key={k}>{c}</span>)}
               </div>
-              <CampoJapones label="Sua resposta (opcional)" value={typed} onChange={setTyped} onSubmit={() => setShown(true)}
+              <CampoJapones label="Sua resposta (opcional)" value={typed} onChange={setTyped} onSubmit={() => setShown(true)} submitLabel="Comparar com a resposta"
                 actions={<button type="button" className="btn" onClick={() => setShown(true)}>Ver resposta</button>} />
             </>
           )}

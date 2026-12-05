@@ -52,3 +52,8 @@ Three palettes, switchable in Settings. All share the same token names.
 * Colour is never the only signal (icons and text for correct/wrong).
 * Respect `prefers-reduced-motion`; motion only in response to the learner's action.
 * `lang="ja"` on Japanese text so screen readers and fonts behave.
+
+
+## Fidelity rule (2026-12-05)
+
+The first build drifted from the approved prototype (wrong default palette, flat trail, missing screens) and the learner rejected it. Every screen is now ported from the prototype page in `~/projects/michi-design/project/*.dc.html` and checked side by side with `SCREENS=<dir> pnpm --filter @michi/web e2e screens` (desktop and phone, Carvão/Menta/Sakura). Default palette: Carvão (`sumi`).
