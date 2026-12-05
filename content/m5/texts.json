@@ -2070,5 +2070,449 @@
         "explanation_pt": "旅行に行くたびに"
       }
     ]
+  },
+  {
+    "id": "c08a5901-bd4a-5836-b36a-5942c1caa733",
+    "canonical_key": "text-m6-06-cidade",
+    "title": "Leitura: cidade grande ou interior?",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "東京の生活は便利な反面、家賃が高くて、自然が少ない。一方、田舎は不便だが、空気がきれいで静かだ。わたしの町は小さいわりに、店が多くて住みやすい。",
+    "reading_kana": "とうきょうのせいかつはべんりなはんめん、やちんがたかくて、しぜんがすくない。いっぽう、いなかはふべんだが、くうきがきれいでしずかだ。わたしのまちはちいさいわりに、みせがおおくてすみやすい。",
+    "translation_pt": "A vida em Tóquio é prática, mas o aluguel é caro e há pouca natureza. Já o interior é pouco prático, mas o ar é limpo e é tranquilo. A minha cidade, para o tamanho que tem, tem muitas lojas e é boa de morar.",
+    "character_count": 72,
+    "difficulty_band": "NOTICE_250",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Qual é o lado ruim de Tóquio?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "aluguel caro e pouca natureza"
+          },
+          {
+            "id": "q1-o2",
+            "text": "é pouco prática"
+          },
+          {
+            "id": "q1-o3",
+            "text": "o ar é sujo e barulhento"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "家賃が高くて、自然が少ない。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que a pessoa diz da própria cidade?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "tem muitas lojas para o tamanho"
+          },
+          {
+            "id": "q2-o2",
+            "text": "é grande demais"
+          },
+          {
+            "id": "q2-o3",
+            "text": "não tem lojas"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "小さいわりに、店が多くて住みやすい。"
+      }
+    ]
+  },
+  {
+    "id": "70a2a15e-b8c1-539e-b24b-626b715761e0",
+    "canonical_key": "text-m6-07-saude",
+    "title": "Situação: no médico",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "医者：どうしましたか。\nマリア：最近、疲れ気味で、よく頭が痛くなるんです。\n医者：仕事が忙しいと、運動不足になりがちですからね。少し歩くようにしてください。\nマリア：はい。それから、忘れっぽくなって…。\n医者：それは寝不足のせいかもしれませんね。",
+    "reading_kana": "いしゃ：どうしましたか。\nマリア：さいきん、つかれぎみで、よくあたまがいたくなるんです。\nいしゃ：しごとがいそがしいと、うんどうぶそくになりがちですからね。すこしあるくようにしてください。\nマリア：はい。それから、わすれっぽくなって…。\nいしゃ：それはねぶそくのせいかもしれませんね。",
+    "translation_pt": "Médico: O que houve?\nMaria: Ultimamente ando meio cansada e tenho dor de cabeça com frequência.\nMédico: Com o trabalho corrido, a gente tende a ficar sem exercício. Procure caminhar um pouco.\nMaria: Certo. E também fiquei esquecida…\nMédico: Isso pode ser culpa da falta de sono.",
+    "character_count": 119,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Como a Maria se sente?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "meio cansada, com dores de cabeça"
+          },
+          {
+            "id": "q1-o2",
+            "text": "com febre alta"
+          },
+          {
+            "id": "q1-o3",
+            "text": "muito bem"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "疲れ気味で、よく頭が痛くなるんです。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que o médico recomenda?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "caminhar um pouco"
+          },
+          {
+            "id": "q2-o2",
+            "text": "parar de trabalhar"
+          },
+          {
+            "id": "q2-o3",
+            "text": "tomar remédio todo dia"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "少し歩くようにしてください。"
+      }
+    ]
+  },
+  {
+    "id": "0db3e244-1da8-553d-9e52-06acebef114f",
+    "canonical_key": "text-m6-08-noticia",
+    "title": "Leitura: notícia do tempo",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "【ニュース】大型の台風が近づいています。あしたの朝、九州に上陸するおそれがあります。強い雨と風による被害のおそれもあるため、不要な外出はしないでください。",
+    "reading_kana": "【ニュース】おおがたのたいふうがちかづいています。あしたのあさ、きゅうしゅうにじょうりくするおそれがあります。つよいあめとかぜによるひがいのおそれもあるため、ふようながいしゅつはしないでください。",
+    "translation_pt": "[Notícia] Um tufão grande está se aproximando. Há risco de ele chegar a Kyushu amanhã de manhã. Como também há risco de danos por chuva e vento fortes, evitem sair sem necessidade.",
+    "character_count": 77,
+    "difficulty_band": "NOTICE_250",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Onde o tufão pode chegar?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "em Kyushu"
+          },
+          {
+            "id": "q1-o2",
+            "text": "em Tóquio"
+          },
+          {
+            "id": "q1-o3",
+            "text": "em Hokkaido"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "九州に上陸するおそれがあります。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que a notícia pede?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "não sair sem necessidade"
+          },
+          {
+            "id": "q2-o2",
+            "text": "comprar comida"
+          },
+          {
+            "id": "q2-o3",
+            "text": "ir ao trabalho mais cedo"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "不要な外出はしないでください。"
+      }
+    ]
+  },
+  {
+    "id": "ae98d019-9d2b-52d2-96f0-4e025c9cec50",
+    "canonical_key": "text-m6-09-palestra",
+    "title": "Leitura: a palestra",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "きのう、留学生の代表として、環境問題についてスピーチをしました。終わったあと、わたしの意見に対して、たくさん質問がありました。",
+    "reading_kana": "きのう、りゅうがくせいのだいひょうとして、かんきょうもんだいについてスピーチをしました。おわったあと、わたしのいけんにたいして、たくさんしつもんがありました。",
+    "translation_pt": "Ontem fiz um discurso sobre problemas ambientais como representante dos estudantes estrangeiros. No fim, houve muitas perguntas sobre a minha opinião.",
+    "character_count": 63,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Sobre o que foi o discurso?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "problemas ambientais"
+          },
+          {
+            "id": "q1-o2",
+            "text": "história do Japão"
+          },
+          {
+            "id": "q1-o3",
+            "text": "anime"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "環境問題についてスピーチをしました。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Em que papel a pessoa falou?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "como representante dos estudantes estrangeiros"
+          },
+          {
+            "id": "q2-o2",
+            "text": "como professora"
+          },
+          {
+            "id": "q2-o3",
+            "text": "como jornalista"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "留学生の代表として"
+      }
+    ]
+  },
+  {
+    "id": "ed207c37-5492-5690-b72f-487eac10bb71",
+    "canonical_key": "text-m6-10-anime",
+    "title": "Leitura: o festival de anime",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "この祭りは子どもだけでなく、大人も楽しめます。日本人に限らず、外国人の参加者も多いです。アニメの歌のコンサートもあります。",
+    "reading_kana": "このまつりはこどもだけでなく、おとなもたのしめます。にほんじんにかぎらず、がいこくじんのさんかしゃもおおいです。アニメのうたのコンサートもあります。",
+    "translation_pt": "Este festival pode ser aproveitado não só por crianças, mas também por adultos. Não só japoneses: há muitos participantes estrangeiros. Também tem show de músicas de anime.",
+    "character_count": 61,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Quem pode aproveitar o festival?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "crianças e adultos"
+          },
+          {
+            "id": "q1-o2",
+            "text": "só crianças"
+          },
+          {
+            "id": "q1-o3",
+            "text": "só adultos"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "子どもだけでなく、大人も楽しめます。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que a frase com に限らず diz?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "há muitos participantes estrangeiros também"
+          },
+          {
+            "id": "q2-o2",
+            "text": "só japoneses participam"
+          },
+          {
+            "id": "q2-o3",
+            "text": "estrangeiros não podem entrar"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "日本人に限らず、外国人の参加者も多いです。"
+      }
+    ]
+  },
+  {
+    "id": "8129878e-484b-5bf0-898d-9f3104814394",
+    "canonical_key": "text-m6-11-ultimo-trem",
+    "title": "Situação: perdeu o último trem",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "マリア：あ、終電が行ってしまいました。\nたなか：バスもないし、タクシーで帰るしかないですね。\nマリア：お金が足りるかな…。\nたなか：大丈夫ですよ。駅まで行きさえすれば、タクシーはすぐ見つかりますから。",
+    "reading_kana": "マリア：あ、しゅうでんがいってしまいました。\nたなか：バスもないし、タクシーでかえるしかないですね。\nマリア：おかねがたりるかな…。\nたなか：だいじょうぶですよ。えきまでいきさえすれば、タクシーはすぐみつかりますから。",
+    "translation_pt": "Maria: Ah, o último trem já foi.\nTanaka: Também não tem ônibus; o jeito é voltar de táxi.\nMaria: Será que meu dinheiro dá…\nTanaka: Fica tranquila. Basta ir até a estação que logo se acha um táxi.",
+    "character_count": 97,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Como eles vão voltar?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "de táxi"
+          },
+          {
+            "id": "q1-o2",
+            "text": "de ônibus"
+          },
+          {
+            "id": "q1-o3",
+            "text": "a pé"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "タクシーで帰るしかないですね。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que basta fazer para achar um táxi?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "ir até a estação"
+          },
+          {
+            "id": "q2-o2",
+            "text": "ligar para a empresa"
+          },
+          {
+            "id": "q2-o3",
+            "text": "esperar uma hora"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "駅まで行きさえすれば"
+      }
+    ]
   }
 ]

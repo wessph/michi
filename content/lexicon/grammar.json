@@ -6089,5 +6089,436 @@
         ]
       }
     ]
+  },
+  {
+    "id": "a23c2914-395b-5a3b-b1ce-357192ff0a8b",
+    "canonical_key": "grammar-wari-ni",
+    "title": "Contraste: わりに, にしては, 反面, 一方",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "わりに: forma curta (adjetivo な + な, substantivo + の) + わりに. にしては: substantivo ou verbo na forma curta + にしては. 反面: forma curta (adjetivo な + な / である, substantivo + である) + 反面. 一方(で): forma curta + 一方(で).",
+    "meaning_pt": "わりに: \"para (o quanto se esperaria)\" — 値段のわりに、おいしい (é gostoso, considerando o preço). にしては: \"para alguém/algo que é X\" — 初めてにしては上手だ (para uma primeira vez, está bom). 反面: a mesma coisa tem um lado bom e um ruim. 一方: contrasta duas coisas diferentes (\"enquanto…\").",
+    "usage_conditions": "にしては parte de um fato concreto (é a primeira vez; é criança) e mostra surpresa. わりに é mais geral e comum na fala. 反面 = mesmo assunto, dois lados; 一方 = dois assuntos lado a lado.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "この仕事は給料が高い反面、休みが少ない (o mesmo emprego) × 兄はスポーツが好きな一方、弟は本が好きだ (duas pessoas).",
+      "わりに (comparado ao esperado, em grau) × にしては (dado esse fato, surpreende)."
+    ],
+    "common_errors": [
+      "値段わりに: substantivo leva の: 値段のわりに.",
+      "にしては com adjetivo な: ×静かにしては. Use わりに: 静かなわりに."
+    ],
+    "examples": [
+      {
+        "id": "cb64afda-1895-5cef-bbe2-f40f9f6f24d5",
+        "ja": "この店は値段のわりに、料理がおいしい。",
+        "reading_kana": "このみせはねだんのわりに、りょうりがおいしい。",
+        "pt": "Nesta loja, a comida é gostosa para o preço que tem.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "dfd0a053-deb2-5186-9748-f79eb34a0ea7",
+        "ja": "初めてにしては、とても上手ですね。",
+        "reading_kana": "はじめてにしては、とてもじょうずですね。",
+        "pt": "Para uma primeira vez, está muito bom.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "1c95f4b8-8bdf-58d6-84bd-1c3b017ce239",
+        "ja": "都会の生活は便利な反面、お金がかかる。",
+        "reading_kana": "とかいのせいかつはべんりなはんめん、おかねがかかる。",
+        "pt": "A vida na cidade grande é prática, mas, por outro lado, custa caro.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "bce3be7f-c414-5d01-a250-f7d567012bcd",
+        "ja": "兄はスポーツが好きな一方、弟は本を読むのが好きだ。",
+        "reading_kana": "あにはスポーツがすきないっぽう、おとうとはほんをよむのがすきだ。",
+        "pt": "Enquanto meu irmão mais velho gosta de esporte, o mais novo gosta de ler.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f10904e5-7462-5c28-8445-7dfb530c6aeb",
+    "canonical_key": "grammar-gachi-gimi-ppoi",
+    "title": "Tendência e aparência: がち, 気味, っぽい",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "がち: radical do verbo ou substantivo + がち (忘れがち, 病気がち). 気味: radical do verbo ou substantivo + 気味 (疲れ気味, かぜ気味). っぽい: substantivo, radical do verbo ou adjetivo sem い + っぽい (子どもっぽい, 忘れっぽい, 白っぽい).",
+    "meaning_pt": "がち: \"costuma (acontecer algo ruim)\". 気味: \"um pouco, meio\" — sinal leve de algo (かぜ気味 = meio resfriado). っぽい: \"com jeito de, -ish\" (子どもっぽい = infantil) ou \"que faz muito\" (忘れっぽい = esquecido).",
+    "usage_conditions": "がち e 気味 quase sempre falam de coisas negativas. っぽい é bem coloquial. がち = frequência; 気味 = intensidade leve agora.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "冬はかぜをひきがちだ (costuma pegar) × 今日はかぜ気味だ (estou meio resfriado hoje).",
+      "子どもっぽい (adulto com jeito de criança) × 子どもらしい (criança com jeito típico de criança)."
+    ],
+    "common_errors": [
+      "忘れるがち: use o radical: 忘れがち.",
+      "かぜの気味: sem の: かぜ気味."
+    ],
+    "examples": [
+      {
+        "id": "c23338a6-500e-5b17-b821-0be10d4d8e8f",
+        "ja": "冬はかぜをひきがちです。",
+        "reading_kana": "ふゆはかぜをひきがちです。",
+        "pt": "No inverno, costumo pegar resfriado.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "2f8f4ed3-7102-5425-9dc2-3d0c8aa867dd",
+        "ja": "最近、ちょっと疲れ気味です。",
+        "reading_kana": "さいきん、ちょっとつかれぎみです。",
+        "pt": "Ultimamente ando meio cansado.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "0f7b5288-63bf-55b3-9b06-6684e56fff08",
+        "ja": "父は年のわりに子どもっぽいところがある。",
+        "reading_kana": "ちちはとしのわりにこどもっぽいところがある。",
+        "pt": "Meu pai tem um lado infantil para a idade dele.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "874b5f41-d13e-5fd0-9c62-c502865e278c",
+        "ja": "年を取って、忘れっぽくなりました。",
+        "reading_kana": "としをとって、わすれっぽくなりました。",
+        "pt": "Com a idade, fiquei esquecido.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "16faedab-494b-5b2b-bf47-18fb6b5d5eba",
+    "canonical_key": "grammar-nichigainai",
+    "title": "Certeza e risco: に違いない, おそれがある",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Forma curta + に違いない (substantivo e adjetivo な sem だ: 犯人に違いない, 静かに違いない). Forma de dicionário + おそれがある; substantivo + の + おそれがある.",
+    "meaning_pt": "に違いない: \"com certeza é / só pode ser\" — forte convicção de quem fala. おそれがある: \"há risco de (algo ruim)\" — linguagem de notícia e avisos.",
+    "usage_conditions": "に違いない é mais escrito; na fala, きっと〜と思う ou 〜はずだ. おそれがある só para coisas ruins e em tom formal: 台風が上陸するおそれがあります.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "に違いない (certeza íntima) × はずだ (expectativa lógica) × かもしれない (possibilidade)."
+    ],
+    "common_errors": [
+      "犯人だに違いない: tire o だ: 犯人に違いない.",
+      "おそれがある para coisas boas: ×合格するおそれがある."
+    ],
+    "examples": [
+      {
+        "id": "03c5810e-51c4-5ffd-8b34-9a96d946d51d",
+        "ja": "電気が消えているから、留守に違いない。",
+        "reading_kana": "でんきがきえているから、るすにちがいない。",
+        "pt": "A luz está apagada; com certeza não tem ninguém em casa.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "2776fbe7-a474-572f-824b-32b4b3a4a782",
+        "ja": "あんなに練習したんだから、合格するに違いない。",
+        "reading_kana": "あんなにれんしゅうしたんだから、ごうかくするにちがいない。",
+        "pt": "Treinou tanto que com certeza vai passar.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "03bdaf0a-3169-53bb-b4c0-0cc915c01afb",
+        "ja": "あした、台風が上陸するおそれがあります。",
+        "reading_kana": "あした、たいふうがじょうりくするおそれがあります。",
+        "pt": "Há risco de o tufão chegar à terra amanhã.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "736211ae-23b3-5480-bb81-12c3778ccd77",
+    "canonical_key": "grammar-ni-tsuite",
+    "title": "について, に関して, に対して, として",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Substantivo + について / に関して / に対して / として. Antes de substantivo: についての / に関する / に対する / としての.",
+    "meaning_pt": "について: \"sobre\" (assunto). に関して: \"a respeito de\" (mais formal). に対して: \"para com, em relação a\" (atitude ou reação dirigida a alguém) e \"em contraste com\". として: \"como, na qualidade de\".",
+    "usage_conditions": "について e に関して quase se trocam; に関して é mais formal. に対して mostra direção da atitude: 先生に対して失礼だ. として dá o papel: 代表として話す.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "環境について話す (assunto) × 環境に対して関心がある (atitude dirigida ao meio ambiente)."
+    ],
+    "common_errors": [
+      "日本の歴史についての本 (certo) × 日本の歴史についた本 (errado).",
+      "として sem substantivo antes: ×留学するとして. Use 留学生として."
+    ],
+    "examples": [
+      {
+        "id": "dd9e431e-0d1d-5a71-bc53-6edc927df134",
+        "ja": "日本の歴史について調べています。",
+        "reading_kana": "にほんのれきしについてしらべています。",
+        "pt": "Estou pesquisando sobre a história do Japão.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "2a64d627-4567-57f1-a240-ba4850428386",
+        "ja": "この問題に関して、質問はありますか。",
+        "reading_kana": "このもんだいにかんして、しつもんはありますか。",
+        "pt": "Há perguntas a respeito deste problema?",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "6b3b5000-972c-5b83-97a7-03b295bc6108",
+        "ja": "目上の人に対して、その言い方は失礼です。",
+        "reading_kana": "めうえのひとにたいして、そのいいかたはしつれいです。",
+        "pt": "Com pessoas mais velhas ou superiores, esse jeito de falar é falta de educação.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "e80d9240-4c3e-58e5-b9f5-f0ccf2abd68e",
+        "ja": "クラスの代表として、スピーチをしました。",
+        "reading_kana": "クラスのだいひょうとして、スピーチをしました。",
+        "pt": "Fiz um discurso como representante da turma.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4c28dc45-5d79-592f-8c1b-6f6d2a306e11",
+    "canonical_key": "grammar-dake-de-naku",
+    "title": "Não só: だけでなく, ばかりでなく, に限らず",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Forma curta (adjetivo な + な, substantivo direto) + だけでなく / ばかりでなく 〜も. Substantivo + に限らず.",
+    "meaning_pt": "\"Não só X, mas também Y\". ばかりでなく é mais escrito. に限らず = \"não apenas X (vale para todos)\": 子どもに限らず、大人も楽しめる.",
+    "usage_conditions": "A segunda parte costuma ter も ou まで. Na fala casual: 〜だけじゃなくて.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "だけでなく (acrescenta Y a X) × に限らず (X é só um exemplo de um grupo maior)."
+    ],
+    "common_errors": [
+      "便利だけでなく: adjetivo な + な: 便利なだけでなく."
+    ],
+    "examples": [
+      {
+        "id": "1bb0b58a-d5fa-5d51-a064-ef4a4ac33823",
+        "ja": "この映画は子どもだけでなく、大人も楽しめます。",
+        "reading_kana": "このえいがはこどもだけでなく、おとなもたのしめます。",
+        "pt": "Este filme pode ser aproveitado não só por crianças, mas também por adultos.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "bf54bd65-5da7-50a9-8a48-fc2a04631cbe",
+        "ja": "彼は英語ばかりでなく、中国語も話せる。",
+        "reading_kana": "かれはえいごばかりでなく、ちゅうごくごもはなせる。",
+        "pt": "Ele fala não só inglês, mas também chinês.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "52a5a32b-4c30-5f1e-96ae-9213c814d909",
+        "ja": "アニメは若者に限らず、いろいろな世代に人気がある。",
+        "reading_kana": "アニメはわかものにかぎらず、いろいろなせだいににんきがある。",
+        "pt": "O anime é popular não só entre os jovens, mas entre várias gerações.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "298f7dd7-0e2e-5759-978d-508463c96234",
+    "canonical_key": "grammar-sae-ba",
+    "title": "Basta e não tem jeito: さえ〜ば, しかない",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "N3_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Substantivo + さえ + forma ば (お金さえあれば). Radical do verbo + さえ + すれば (練習さえすれば); forma て + さえ + いれば. Forma de dicionário + しかない (歩くしかない).",
+    "meaning_pt": "さえ〜ば: \"basta…, desde que…\" — se essa única condição se cumprir, o resto se resolve. しかない: \"não há outro jeito senão…\".",
+    "usage_conditions": "さえ realça que é a única coisa necessária. しかない mostra resignação: 終電がないから、タクシーで帰るしかない.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "お金さえあれば (só preciso de dinheiro) × お金があれば (se tiver dinheiro, condição neutra).",
+      "待つしかない (não há alternativa) × 待つだけだ (é só esperar, sem drama)."
+    ],
+    "common_errors": [
+      "練習するさえすれば: use o radical: 練習さえすれば (verbos com する) ou 読みさえすれば.",
+      "帰るのしかない: sem の: 帰るしかない."
+    ],
+    "examples": [
+      {
+        "id": "7975d6f0-c3d4-575e-bf4d-9d02919dd693",
+        "ja": "時間さえあれば、もっと旅行したい。",
+        "reading_kana": "じかんさえあれば、もっとりょこうしたい。",
+        "pt": "Se ao menos eu tivesse tempo, queria viajar mais.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "7f5a32ed-090b-58be-b57e-2390c1288b88",
+        "ja": "毎日練習さえすれば、だれでも上手になります。",
+        "reading_kana": "まいにちれんしゅうさえすれば、だれでもじょうずになります。",
+        "pt": "Basta praticar todo dia e qualquer um fica bom.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "46fe24a7-5e72-5f6d-b165-37285474796e",
+        "ja": "終電がないから、タクシーで帰るしかない。",
+        "reading_kana": "しゅうでんがないから、タクシーでかえるしかない。",
+        "pt": "Não tem mais trem; o jeito é voltar de táxi.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
   }
 ]

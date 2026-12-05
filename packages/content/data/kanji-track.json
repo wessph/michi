@@ -5271,7 +5271,8 @@
 "verb_class": null,
 "fakes": [
 "渡",
-"登"
+"登",
+"怒"
 ],
 "alt_readings": []
 },
@@ -38626,7 +38627,8 @@
 "verb_class": "GODAN",
 "fakes": [
 "水す",
-"塁す"
+"塁す",
+"誰す"
 ],
 "alt_readings": []
 },
@@ -38639,7 +38641,8 @@
 "verb_class": null,
 "fakes": [
 "水定",
-"塁定"
+"塁定",
+"誰定"
 ],
 "alt_readings": []
 },
@@ -46179,7 +46182,7 @@
 "fakes": [
 "三出",
 "三推",
-"三来"
+"三誰"
 ],
 "alt_readings": []
 },
@@ -46193,7 +46196,7 @@
 "fakes": [
 "満出",
 "満推",
-"満来"
+"満誰"
 ],
 "alt_readings": []
 }
@@ -48920,7 +48923,8 @@
 "verb_class": "GODAN",
 "fakes": [
 "来む",
-"塁む"
+"塁む",
+"礼む"
 ],
 "alt_readings": []
 },
@@ -48933,7 +48937,8 @@
 "verb_class": null,
 "fakes": [
 "信来",
-"信塁"
+"信塁",
+"信礼"
 ],
 "alt_readings": [],
 "sentence": {
@@ -48954,7 +48959,8 @@
 "pos": "VERB",
 "verb_class": "GODAN",
 "fakes": [
-"塁る"
+"塁る",
+"礼る"
 ],
 "alt_readings": []
 }
@@ -51309,7 +51315,8 @@
 "verb_class": null,
 "fakes": [
 "土力",
-"度力"
+"度力",
+"怒力"
 ],
 "alt_readings": [],
 "sentence": {
@@ -51331,7 +51338,8 @@
 "verb_class": "ICHIDAN",
 "fakes": [
 "土める",
-"度める"
+"度める",
+"怒める"
 ],
 "alt_readings": []
 }
@@ -66655,8 +66663,83 @@
 ]
 },
 {
-"c": "忘",
+"c": "祭",
 "index": 1037,
+"group": 21,
+"level": "N3",
+"jlpt_old": 2,
+"freq": 1124,
+"strokes": 11,
+"on": [
+"サイ"
+],
+"kun": [
+"まつ.る",
+"まつ.り",
+"まつり"
+],
+"meanings_pt": [
+"festival",
+"celebração",
+"ritual"
+],
+"words": [
+{
+"written": "祭り",
+"reading": "まつり",
+"meaning_pt": "festival, festa",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"西り",
+"菜り",
+"最り"
+],
+"alt_readings": []
+},
+{
+"written": "祭日",
+"reading": "さいじつ",
+"meaning_pt": "feriado nacional",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"切日",
+"菜日",
+"最日"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 172166,
+"tatoeba_por": 7863911,
+"ja": "今度の祭日は日曜日と重なります。",
+"reading": "こんどのさいじつはにちようびとかさなります。",
+"pt": "O próximo feriado cai num domingo.",
+"jpn_author": "xtofu80",
+"por_author": "JGGG"
+}
+},
+{
+"written": "夏祭り",
+"reading": "なつまつり",
+"meaning_pt": "festival de verão",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"夏西り",
+"夏切り",
+"夏菜り"
+],
+"alt_readings": []
+}
+]
+},
+{
+"c": "忘",
+"index": 1038,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -66736,7 +66819,7 @@
 },
 {
 "c": "雪",
-"index": 1038,
+"index": 1039,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -66806,8 +66889,81 @@
 ]
 },
 {
+"c": "舎",
+"index": 1040,
+"group": 21,
+"level": "N2",
+"jlpt_old": 1,
+"freq": 1170,
+"strokes": 8,
+"on": [
+"シャ",
+"セキ"
+],
+"kun": [
+"やど.る"
+],
+"meanings_pt": [
+"edifício",
+"alojamento"
+],
+"words": [
+{
+"written": "田舎",
+"reading": "いなか",
+"meaning_pt": "interior, campo",
+"reading_type": "SPECIAL",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"田社",
+"田車",
+"田左"
+],
+"alt_readings": []
+},
+{
+"written": "校舎",
+"reading": "こうしゃ",
+"meaning_pt": "prédio da escola",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"校社",
+"校車",
+"校左"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 145418,
+"tatoeba_por": 785081,
+"ja": "新しい校舎が建設中です。",
+"reading": "あたらしいこうしゃがけんせつちゅうです。",
+"pt": "O novo prédio da escola está em construção.",
+"jpn_author": "bunbuku",
+"por_author": "alvren"
+}
+},
+{
+"written": "宿舎",
+"reading": "しゅくしゃ",
+"meaning_pt": "alojamento",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"宿社",
+"宿車",
+"宿左"
+],
+"alt_readings": []
+}
+]
+},
+{
 "c": "慣",
-"index": 1039,
+"index": 1041,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -66866,7 +67022,7 @@
 },
 {
 "c": "尊",
-"index": 1040,
+"index": 1042,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -66935,7 +67091,7 @@
 },
 {
 "c": "祝",
-"index": 1041,
+"index": 1043,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -67007,8 +67163,80 @@
 ]
 },
 {
+"c": "礼",
+"index": 1044,
+"group": 21,
+"level": "N3",
+"jlpt_old": 2,
+"freq": 1185,
+"strokes": 5,
+"on": [
+"レイ",
+"ライ"
+],
+"kun": [],
+"meanings_pt": [
+"gratidão",
+"cortesia",
+"saudação"
+],
+"words": [
+{
+"written": "お礼",
+"reading": "おれい",
+"meaning_pt": "agradecimento",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"お来",
+"お塁",
+"お頼"
+],
+"alt_readings": []
+},
+{
+"written": "礼儀",
+"reading": "れいぎ",
+"meaning_pt": "boas maneiras",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"来儀",
+"塁儀",
+"頼儀"
+],
+"alt_readings": []
+},
+{
+"written": "失礼",
+"reading": "しつれい",
+"meaning_pt": "com licença, falta de educação",
+"reading_type": "ON",
+"pos": "NA_ADJECTIVE",
+"verb_class": null,
+"fakes": [
+"失来",
+"失塁",
+"失頼"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 149583,
+"tatoeba_por": 959168,
+"ja": "失礼してもよろしいですか。",
+"reading": "しつれいしてもよろしいですか。",
+"pt": "Vocês me dão licença?",
+"jpn_author": "bunbuku",
+"por_author": "une_monica"
+}
+}
+]
+},
+{
 "c": "窓",
-"index": 1042,
+"index": 1045,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -67083,7 +67311,7 @@
 },
 {
 "c": "嫌",
-"index": 1043,
+"index": 1046,
 "group": 21,
 "level": "N2",
 "jlpt_old": 1,
@@ -67166,8 +67394,82 @@
 ]
 },
 {
+"c": "怒",
+"index": 1047,
+"group": 21,
+"level": "N3",
+"jlpt_old": 2,
+"freq": 1221,
+"strokes": 9,
+"on": [
+"ド",
+"ヌ"
+],
+"kun": [
+"いか.る",
+"おこ.る"
+],
+"meanings_pt": [
+"raiva",
+"zangar-se"
+],
+"words": [
+{
+"written": "怒る",
+"reading": "おこる",
+"meaning_pt": "ficar zangado",
+"reading_type": "KUN",
+"pos": "VERB",
+"verb_class": "GODAN",
+"fakes": [
+"土る",
+"度る",
+"努る"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 233970,
+"tatoeba_por": 10094690,
+"ja": "あなたが怒るのももっともだ。",
+"reading": "あなたがおこるのももっともだ。",
+"pt": "Você tem um bom motivo pra estar bravo.",
+"jpn_author": "bunbuku",
+"por_author": "puriko"
+}
+},
+{
+"written": "怒り",
+"reading": "いかり",
+"meaning_pt": "raiva, ira",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"土り",
+"度り",
+"努り"
+],
+"alt_readings": []
+},
+{
+"written": "激怒",
+"reading": "げきど",
+"meaning_pt": "fúria, raiva intensa",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"激土",
+"激度",
+"激努"
+],
+"alt_readings": []
+}
+]
+},
+{
 "c": "泳",
-"index": 1044,
+"index": 1048,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -67233,7 +67535,7 @@
 },
 {
 "c": "祖",
-"index": 1045,
+"index": 1049,
 "group": 21,
 "level": "N3",
 "jlpt_old": 2,
@@ -67312,8 +67614,8 @@
 },
 {
 "c": "荷",
-"index": 1046,
-"group": 21,
+"index": 1050,
+"group": 22,
 "level": "N3",
 "jlpt_old": 2,
 "freq": 1230,
@@ -67370,8 +67672,8 @@
 },
 {
 "c": "甘",
-"index": 1047,
-"group": 21,
+"index": 1051,
+"group": 22,
 "level": "N3",
 "jlpt_old": 2,
 "freq": 1248,
@@ -67445,8 +67747,8 @@
 },
 {
 "c": "雲",
-"index": 1048,
-"group": 21,
+"index": 1052,
+"group": 22,
 "level": "N3",
 "jlpt_old": 2,
 "freq": 1256,
@@ -67498,8 +67800,8 @@
 },
 {
 "c": "疲",
-"index": 1049,
-"group": 21,
+"index": 1053,
+"group": 22,
 "level": "N3",
 "jlpt_old": 2,
 "freq": 1263,
@@ -67573,7 +67875,7 @@
 },
 {
 "c": "箱",
-"index": 1050,
+"index": 1054,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -67644,7 +67946,7 @@
 },
 {
 "c": "輩",
-"index": 1051,
+"index": 1055,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -67704,8 +68006,167 @@
 ]
 },
 {
+"c": "慢",
+"index": 1056,
+"group": 22,
+"level": "N2",
+"jlpt_old": 1,
+"freq": 1368,
+"strokes": 14,
+"on": [
+"マン"
+],
+"kun": [],
+"meanings_pt": [
+"orgulho",
+"arrogância",
+"crônico"
+],
+"words": [
+{
+"written": "我慢",
+"reading": "がまん",
+"meaning_pt": "paciência, aguentar",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"我万",
+"我満"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 109106,
+"tatoeba_por": 2153951,
+"ja": "彼は我慢の限界に来ている。",
+"reading": "かれはがまんのげんかいにきている。",
+"pt": "Sua paciência chegou ao limite.",
+"jpn_author": "\\N",
+"por_author": "alexmarcelo"
+}
+},
+{
+"written": "自慢",
+"reading": "じまん",
+"meaning_pt": "orgulho, gabar-se",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"自万",
+"自満"
+],
+"alt_readings": []
+},
+{
+"written": "慢性",
+"reading": "まんせい",
+"meaning_pt": "crônico",
+"reading_type": "ON",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"万性",
+"満性"
+],
+"alt_readings": []
+}
+]
+},
+{
+"c": "丈",
+"index": 1057,
+"group": 22,
+"level": "N2",
+"jlpt_old": 1,
+"freq": 1375,
+"strokes": 3,
+"on": [
+"ジョウ"
+],
+"kun": [
+"たけ",
+"だけ"
+],
+"meanings_pt": [
+"altura",
+"comprimento",
+"robusto"
+],
+"words": [
+{
+"written": "大丈夫",
+"reading": "だいじょうぶ",
+"meaning_pt": "tudo bem, seguro",
+"reading_type": "ON",
+"pos": "NA_ADJECTIVE",
+"verb_class": null,
+"fakes": [
+"大上夫",
+"大場夫",
+"大乗夫"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 7903962,
+"tatoeba_por": 11033507,
+"ja": "頭痛い人いない？ 大丈夫？",
+"reading": "あたまいたいひといない？ だいじょうぶ？",
+"pt": "Ninguém está com dor de cabeça? Está tudo bem?",
+"jpn_author": "tommy_san",
+"por_author": "eclair"
+}
+},
+{
+"written": "丈夫",
+"reading": "じょうぶ",
+"meaning_pt": "forte, resistente",
+"reading_type": "ON",
+"pos": "NA_ADJECTIVE",
+"verb_class": null,
+"fakes": [
+"上夫",
+"場夫",
+"乗夫"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 9938118,
+"tatoeba_por": 9005113,
+"ja": "大丈夫、分かってるよ。",
+"reading": "だいじょうぶ、わかってるよ。",
+"pt": "Tudo bem, eu te entendo.",
+"jpn_author": "small_snow",
+"por_author": "Ricardo14"
+}
+},
+{
+"written": "丈",
+"reading": "たけ",
+"meaning_pt": "altura, comprimento",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [
+"成",
+"譲"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 137497,
+"tatoeba_por": 8745958,
+"ja": "大丈夫、任せてくれ。",
+"reading": "だいじょうぶ、まかせてくれ。",
+"pt": "tudo bem, pode confiar em mim.",
+"jpn_author": "tommy__san",
+"por_author": "Edy_Wolf"
+}
+}
+]
+},
+{
 "c": "飼",
-"index": 1052,
+"index": 1058,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -67768,7 +68229,7 @@
 },
 {
 "c": "晩",
-"index": 1053,
+"index": 1059,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -67838,7 +68299,7 @@
 },
 {
 "c": "拝",
-"index": 1054,
+"index": 1060,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -67911,8 +68372,70 @@
 ]
 },
 {
+"c": "忙",
+"index": 1061,
+"group": 22,
+"level": "N3",
+"jlpt_old": 2,
+"freq": 1475,
+"strokes": 6,
+"on": [
+"ボウ",
+"モウ"
+],
+"kun": [
+"いそが.しい",
+"せわ.しい",
+"おそ.れる",
+"うれえるさま"
+],
+"meanings_pt": [
+"ocupado",
+"atarefado"
+],
+"words": [
+{
+"written": "忙しい",
+"reading": "いそがしい",
+"meaning_pt": "ocupado, atarefado",
+"reading_type": "KUN",
+"pos": "I_ADJECTIVE",
+"verb_class": null,
+"fakes": [
+"防しい",
+"望しい",
+"貿しい"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 8064981,
+"tatoeba_por": 8246179,
+"ja": "明日の朝は忙しいですか？",
+"reading": "あしたのあさはいそがしいですか？",
+"pt": "Você está ocupado amanhã de manhã?",
+"jpn_author": "tommy_san",
+"por_author": "JGEN"
+}
+},
+{
+"written": "多忙",
+"reading": "たぼう",
+"meaning_pt": "muito ocupado",
+"reading_type": "ON",
+"pos": "NA_ADJECTIVE",
+"verb_class": null,
+"fakes": [
+"多防",
+"多貿",
+"多亡"
+],
+"alt_readings": []
+}
+]
+},
+{
 "c": "覧",
-"index": 1055,
+"index": 1062,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -67970,7 +68493,7 @@
 },
 {
 "c": "召",
-"index": 1056,
+"index": 1063,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68019,7 +68542,7 @@
 },
 {
 "c": "謙",
-"index": 1057,
+"index": 1064,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68068,7 +68591,7 @@
 },
 {
 "c": "辛",
-"index": 1058,
+"index": 1065,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68144,7 +68667,7 @@
 },
 {
 "c": "邪",
-"index": 1059,
+"index": 1066,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68210,7 +68733,7 @@
 },
 {
 "c": "符",
-"index": 1060,
+"index": 1067,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68281,7 +68804,7 @@
 },
 {
 "c": "皿",
-"index": 1061,
+"index": 1068,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68342,7 +68865,7 @@
 },
 {
 "c": "坊",
-"index": 1062,
+"index": 1069,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68412,8 +68935,148 @@
 ]
 },
 {
+"c": "曇",
+"index": 1070,
+"group": 22,
+"level": "N3",
+"jlpt_old": 2,
+"freq": 1899,
+"strokes": 16,
+"on": [
+"ドン"
+],
+"kun": [
+"くも.る"
+],
+"meanings_pt": [
+"nublado",
+"nublar"
+],
+"words": [
+{
+"written": "曇り",
+"reading": "くもり",
+"meaning_pt": "tempo nublado",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [],
+"alt_readings": []
+},
+{
+"written": "曇る",
+"reading": "くもる",
+"meaning_pt": "ficar nublado",
+"reading_type": "KUN",
+"pos": "VERB",
+"verb_class": "GODAN",
+"fakes": [],
+"alt_readings": []
+},
+{
+"written": "曇り空",
+"reading": "くもりぞら",
+"meaning_pt": "céu nublado",
+"reading_type": "KUN",
+"pos": "NOUN",
+"verb_class": null,
+"fakes": [],
+"alt_readings": []
+}
+]
+},
+{
+"c": "誰",
+"index": 1071,
+"group": 22,
+"level": "N2",
+"jlpt_old": null,
+"freq": 1933,
+"strokes": 15,
+"on": [
+"スイ"
+],
+"kun": [
+"だれ",
+"たれ",
+"た"
+],
+"meanings_pt": [
+"quem"
+],
+"words": [
+{
+"written": "誰",
+"reading": "だれ",
+"meaning_pt": "quem",
+"reading_type": "KUN",
+"pos": "PRONOUN",
+"verb_class": null,
+"fakes": [
+"推"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 2177576,
+"tatoeba_por": 2178605,
+"ja": "誰があなたの彼女ですか。",
+"reading": "だれがあなたのかのじょですか。",
+"pt": "Quem é a tua namorada?",
+"jpn_author": "regambit",
+"por_author": "lazymoose"
+}
+},
+{
+"written": "誰か",
+"reading": "だれか",
+"meaning_pt": "alguém",
+"reading_type": "KUN",
+"pos": "PRONOUN",
+"verb_class": null,
+"fakes": [
+"出か",
+"水か",
+"推か"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 136888,
+"tatoeba_por": 980248,
+"ja": "誰か乗せてってほしい人いる？",
+"reading": "だれかのせてってほしいひといる？",
+"pt": "Alguém quer uma carona?",
+"jpn_author": "\\N",
+"por_author": "helmfer"
+}
+},
+{
+"written": "誰も",
+"reading": "だれも",
+"meaning_pt": "ninguém (com verbo negativo)",
+"reading_type": "KUN",
+"pos": "EXPRESSION",
+"verb_class": null,
+"fakes": [
+"出も",
+"水も",
+"推も"
+],
+"alt_readings": [],
+"sentence": {
+"tatoeba_jpn": 8248400,
+"tatoeba_por": 1773943,
+"ja": "誰も彼を信じなかったけど。",
+"reading": "だれもかれをしんじなかったけど。",
+"pt": "Ninguém acreditou nele.",
+"jpn_author": "LeeSooHa",
+"por_author": "alexmarcelo"
+}
+}
+]
+},
+{
 "c": "鍵",
-"index": 1063,
+"index": 1072,
 "group": 22,
 "level": "N2",
 "jlpt_old": null,
@@ -68470,7 +69133,7 @@
 },
 {
 "c": "褒",
-"index": 1064,
+"index": 1073,
 "group": 22,
 "level": "N2",
 "jlpt_old": 1,
@@ -68519,7 +69182,7 @@
 },
 {
 "c": "伺",
-"index": 1065,
+"index": 1074,
 "group": 22,
 "level": "N3",
 "jlpt_old": 2,
@@ -68568,7 +69231,7 @@
 },
 {
 "c": "叱",
-"index": 1066,
+"index": 1075,
 "group": 22,
 "level": "N2",
 "jlpt_old": null,
@@ -68598,6 +69261,43 @@
 "何る",
 "火る",
 "花る"
+],
+"alt_readings": []
+}
+]
+},
+{
+"c": "諦",
+"index": 1076,
+"group": 22,
+"level": "N2",
+"jlpt_old": null,
+"freq": 2457,
+"strokes": 16,
+"on": [
+"テイ",
+"タイ"
+],
+"kun": [
+"あきら.める",
+"つまびらか",
+"まこと"
+],
+"meanings_pt": [
+"desistir"
+],
+"words": [
+{
+"written": "諦める",
+"reading": "あきらめる",
+"meaning_pt": "desistir",
+"reading_type": "KUN",
+"pos": "VERB",
+"verb_class": "ICHIDAN",
+"fakes": [
+"大める",
+"来める",
+"代める"
 ],
 "alt_readings": []
 }

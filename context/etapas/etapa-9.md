@@ -96,3 +96,9 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
   kanji are all in the track. Its 9 topics (family, seasons and weather, my town, going out, foreign languages, food,
   business trip, health, celebrations) are N5-level and already appear as situations in M1–M5; M5 lessons were written
   independently, not from Marugoto. Nothing was copied. marugoto.org was not downloaded.
+
+## M6 lessons 6–11 and Prova 6.2 (2026-12-05)
+* `lexicon-m6b.ts`, `lessons-m6b.ts`: 6 lessons (6 grammar points, 30 words, 6 texts) and Prova 6.2 (22 items). Keyed in
+  the trail; lessons 12–16, Prova 6.3 and the N3 mock stay PLANNED. Review log: `context/pesquisas/revisao-m6.md`.
+* Kanji track: 1077 kanji (+10 used by these lessons).
+* Groq reviews now get a compact learner-facing export (`michi-sources/scripts/compact.py`) to fit its daily budget.

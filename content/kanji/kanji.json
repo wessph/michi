@@ -53,7 +53,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "16a39a7f-f10e-59b2-b3a4-c184f7e7e714",
+        "vocabulary_id": "5be5cd14-1731-530d-8320-c8f51880cd1d",
         "written_form": "外国人",
         "reading_kana": "がいこくじん",
         "meaning_pt": "estrangeiro",
@@ -1611,7 +1611,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "16a39a7f-f10e-59b2-b3a4-c184f7e7e714",
+        "vocabulary_id": "5be5cd14-1731-530d-8320-c8f51880cd1d",
         "written_form": "外国人",
         "reading_kana": "がいこくじん",
         "meaning_pt": "estrangeiro",
@@ -6893,7 +6893,7 @@
     "stroke_count": 13,
     "word_examples": [
       {
-        "vocabulary_id": "3ff9aca2-183b-5d7f-be9d-ba46e407e1a5",
+        "vocabulary_id": "e26fffeb-f048-534b-a347-4790b0a7f3af",
         "written_form": "意見",
         "reading_kana": "いけん",
         "meaning_pt": "opinião",
@@ -11019,7 +11019,7 @@
         "reading_type": "KUN"
       },
       {
-        "vocabulary_id": "2ccee927-6bd2-5683-966a-f379fc71cf28",
+        "vocabulary_id": "663d778a-79db-553a-b1ab-6a9189d8c3f0",
         "written_form": "楽しむ",
         "reading_kana": "たのしむ",
         "meaning_pt": "divertir-se",
@@ -11407,7 +11407,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "6ebddd9f-9325-5ce9-a359-1ce89d526c67",
+        "vocabulary_id": "bc7a340a-562b-5151-9db4-9b3f15eadca7",
         "written_form": "質問",
         "reading_kana": "しつもん",
         "meaning_pt": "pergunta, dúvida",
@@ -17458,7 +17458,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "e00f222e-9b54-5a92-aaeb-5f1f3c15568f",
+        "vocabulary_id": "96489c32-b721-5322-b310-df6e3bc4a01b",
         "written_form": "経験",
         "reading_kana": "けいけん",
         "meaning_pt": "experiência",
@@ -17915,7 +17915,7 @@
     "stroke_count": 8,
     "word_examples": [
       {
-        "vocabulary_id": "5711e394-c14c-5fb5-8769-edcaa0ebdebf",
+        "vocabulary_id": "b77a2c4c-f077-5bb3-ab96-2b6478992754",
         "written_form": "方法",
         "reading_kana": "ほうほう",
         "meaning_pt": "método",
@@ -19486,7 +19486,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "5d2331d5-4dcd-50dc-8198-611c8145c1b8",
+        "vocabulary_id": "fcf328db-693d-5a62-be88-441433135ab0",
         "written_form": "初めて",
         "reading_kana": "はじめて",
         "meaning_pt": "pela primeira vez",
@@ -29512,7 +29512,7 @@
     "stroke_count": 12,
     "word_examples": [
       {
-        "vocabulary_id": "1fa0566a-06eb-5953-ab21-4951b00c73a2",
+        "vocabulary_id": "b5bcc08f-02bd-5e07-9d55-9bc137855cbc",
         "written_form": "自然",
         "reading_kana": "しぜん",
         "meaning_pt": "natureza",
@@ -29829,7 +29829,7 @@
     "stroke_count": 17,
     "word_examples": [
       {
-        "vocabulary_id": "fe9aef8f-8d46-51ce-8de9-71068e797add",
+        "vocabulary_id": "a148ec14-7f70-5f3b-baeb-d2bc60805055",
         "written_form": "環境",
         "reading_kana": "かんきょう",
         "meaning_pt": "meio ambiente",
@@ -30937,7 +30937,7 @@
     "stroke_count": 10,
     "word_examples": [
       {
-        "vocabulary_id": "5bf33c98-8304-5567-8d55-c0faf588f326",
+        "vocabulary_id": "8166cb9f-9aa9-5edd-84a7-0b68386a8323",
         "written_form": "被害",
         "reading_kana": "ひがい",
         "meaning_pt": "dano",
@@ -32033,7 +32033,7 @@
     "stroke_count": 8,
     "word_examples": [
       {
-        "vocabulary_id": "72a5d076-dd54-5b81-b306-60b90c46330a",
+        "vocabulary_id": "5d4df53f-97db-5873-abfc-115868aaffd6",
         "written_form": "若者",
         "reading_kana": "わかもの",
         "meaning_pt": "jovem",
@@ -40602,7 +40602,7 @@
     "stroke_count": 14,
     "word_examples": [
       {
-        "vocabulary_id": "09c1f888-9092-5422-b4e8-37fb3e68d023",
+        "vocabulary_id": "ea726b72-af6c-5c4b-b15e-63f8340811cf",
         "written_form": "歴史",
         "reading_kana": "れきし",
         "meaning_pt": "história",
@@ -45665,7 +45665,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "915b7a50-2c3e-520a-ae89-ce39bc70815c",
+        "vocabulary_id": "34741209-b9f0-5f1b-afb0-1a751dad36f7",
         "written_form": "留守",
         "reading_kana": "るす",
         "meaning_pt": "ausência",
@@ -53874,7 +53874,7 @@
         "reading_type": "ON"
       },
       {
-        "vocabulary_id": "d88b1b62-7667-5d2d-a01a-9f162f76f153",
+        "vocabulary_id": "ee048423-179d-5bd7-abd7-57657c6086da",
         "written_form": "犯人",
         "reading_kana": "はんにん",
         "meaning_pt": "criminoso ou culpado",
@@ -54991,7 +54991,7 @@
     "stroke_count": 15,
     "word_examples": [
       {
-        "vocabulary_id": "2a099016-e684-55c9-a064-068f3a7033f7",
+        "vocabulary_id": "71e07319-6fdf-52c1-9567-08f5b08a35ff",
         "written_form": "地震",
         "reading_kana": "じしん",
         "meaning_pt": "terremoto",
@@ -61771,6 +61771,71 @@
     ]
   },
   {
+    "id": "96d094bc-c840-568c-835a-74aad21445d6",
+    "canonical_key": "kanji-u796d",
+    "title": "祭 (festival)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "祭",
+    "meanings_pt": [
+      "festival",
+      "celebração",
+      "ritual"
+    ],
+    "on_readings": [
+      "サイ"
+    ],
+    "kun_readings": [
+      "まつ.る",
+      "まつ.り",
+      "まつり"
+    ],
+    "stroke_count": 11,
+    "word_examples": [
+      {
+        "vocabulary_id": "9c1eca43-1b26-537f-b05f-743797bbbb74",
+        "written_form": "祭り",
+        "reading_kana": "まつり",
+        "meaning_pt": "festival, festa",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "d815564e-b908-5681-8b2c-7e481ba9786c",
+        "written_form": "祭日",
+        "reading_kana": "さいじつ",
+        "meaning_pt": "feriado nacional",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "7930a2ea-2e13-55fa-8331-7ae008a53cd3",
+        "written_form": "夏祭り",
+        "reading_kana": "なつまつり",
+        "meaning_pt": "festival de verão",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
     "id": "93e06d25-8433-5bee-aea4-a9344107ad34",
     "canonical_key": "kanji-u5fd8",
     "title": "忘 (esquecer)",
@@ -61889,6 +61954,69 @@
         "reading_kana": "ゆきだるま",
         "meaning_pt": "boneco de neve",
         "reading_type": "KUN"
+      }
+    ]
+  },
+  {
+    "id": "10e904bc-6e3f-5623-bcc6-2b99c5b55a31",
+    "canonical_key": "kanji-u820e",
+    "title": "舎 (edifício)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "舎",
+    "meanings_pt": [
+      "edifício",
+      "alojamento"
+    ],
+    "on_readings": [
+      "シャ",
+      "セキ"
+    ],
+    "kun_readings": [
+      "やど.る"
+    ],
+    "stroke_count": 8,
+    "word_examples": [
+      {
+        "vocabulary_id": "b4d99c88-5991-5232-9048-3f544ab33ef2",
+        "written_form": "田舎",
+        "reading_kana": "いなか",
+        "meaning_pt": "interior, campo",
+        "reading_type": "SPECIAL"
+      },
+      {
+        "vocabulary_id": "46f7ee19-d68a-5d9e-ab40-81b6d2e821db",
+        "written_form": "校舎",
+        "reading_kana": "こうしゃ",
+        "meaning_pt": "prédio da escola",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "63cd9424-c5b0-5ba3-a749-aa02e7c34317",
+        "written_form": "宿舎",
+        "reading_kana": "しゅくしゃ",
+        "meaning_pt": "alojamento",
+        "reading_type": "ON"
       }
     ]
   },
@@ -62078,6 +62206,68 @@
     ]
   },
   {
+    "id": "6628f909-d033-5db6-b6b0-77c3f4616200",
+    "canonical_key": "kanji-u793c",
+    "title": "礼 (gratidão)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "礼",
+    "meanings_pt": [
+      "gratidão",
+      "cortesia",
+      "saudação"
+    ],
+    "on_readings": [
+      "レイ",
+      "ライ"
+    ],
+    "kun_readings": [],
+    "stroke_count": 5,
+    "word_examples": [
+      {
+        "vocabulary_id": "4ec5a5e5-d1b7-5af6-88e4-10449ed496b2",
+        "written_form": "お礼",
+        "reading_kana": "おれい",
+        "meaning_pt": "agradecimento",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "f5eddacb-78d5-5d1b-8077-5a594f18d2e7",
+        "written_form": "礼儀",
+        "reading_kana": "れいぎ",
+        "meaning_pt": "boas maneiras",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "4e887de4-38af-569e-b61d-cdbbc66abf08",
+        "written_form": "失礼",
+        "reading_kana": "しつれい",
+        "meaning_pt": "com licença, falta de educação",
+        "reading_type": "ON"
+      }
+    ]
+  },
+  {
     "id": "97c5daa9-54be-5602-b7e9-3a6c726d2bc3",
     "canonical_key": "kanji-u7a93",
     "title": "窓 (janela)",
@@ -62204,6 +62394,70 @@
         "reading_kana": "きらう",
         "meaning_pt": "odiar, detestar",
         "reading_type": "KUN"
+      }
+    ]
+  },
+  {
+    "id": "e429fbf9-4a65-5435-b111-aaf55d42bac0",
+    "canonical_key": "kanji-u6012",
+    "title": "怒 (raiva)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "怒",
+    "meanings_pt": [
+      "raiva",
+      "zangar-se"
+    ],
+    "on_readings": [
+      "ド",
+      "ヌ"
+    ],
+    "kun_readings": [
+      "いか.る",
+      "おこ.る"
+    ],
+    "stroke_count": 9,
+    "word_examples": [
+      {
+        "vocabulary_id": "bdda7bb4-ec0d-595d-b2cc-bdb37738634a",
+        "written_form": "怒る",
+        "reading_kana": "おこる",
+        "meaning_pt": "ficar zangado",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "277dff0e-7037-5f53-89de-7a2f97ea4f56",
+        "written_form": "怒り",
+        "reading_kana": "いかり",
+        "meaning_pt": "raiva, ira",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "6384f7e6-5114-5449-8251-431362a770b3",
+        "written_form": "激怒",
+        "reading_kana": "げきど",
+        "meaning_pt": "fúria, raiva intensa",
+        "reading_type": "ON"
       }
     ]
   },
@@ -62681,6 +62935,131 @@
     ]
   },
   {
+    "id": "abdcf695-19b4-532d-9281-cdf4251ae007",
+    "canonical_key": "kanji-u6162",
+    "title": "慢 (orgulho)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "慢",
+    "meanings_pt": [
+      "orgulho",
+      "arrogância",
+      "crônico"
+    ],
+    "on_readings": [
+      "マン"
+    ],
+    "kun_readings": [],
+    "stroke_count": 14,
+    "word_examples": [
+      {
+        "vocabulary_id": "8c75386f-ca60-59c1-a196-b2300cb20d0d",
+        "written_form": "我慢",
+        "reading_kana": "がまん",
+        "meaning_pt": "paciência, aguentar",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "e37330de-644b-557c-a43b-98bf4ae32836",
+        "written_form": "自慢",
+        "reading_kana": "じまん",
+        "meaning_pt": "orgulho, gabar-se",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "967fa6f5-5a74-59ef-9917-1598bfaad474",
+        "written_form": "慢性",
+        "reading_kana": "まんせい",
+        "meaning_pt": "crônico",
+        "reading_type": "ON"
+      }
+    ]
+  },
+  {
+    "id": "9bd92245-9897-5d7f-a919-86b007be3c3f",
+    "canonical_key": "kanji-u4e08",
+    "title": "丈 (altura)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "丈",
+    "meanings_pt": [
+      "altura",
+      "comprimento",
+      "robusto"
+    ],
+    "on_readings": [
+      "ジョウ"
+    ],
+    "kun_readings": [
+      "たけ",
+      "だけ"
+    ],
+    "stroke_count": 3,
+    "word_examples": [
+      {
+        "vocabulary_id": "0231fceb-26bb-5e48-9f0f-fefcdf4485e3",
+        "written_form": "大丈夫",
+        "reading_kana": "だいじょうぶ",
+        "meaning_pt": "tudo bem, seguro",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "6e9d53f2-a992-55f0-9f2b-a6f7283fe695",
+        "written_form": "丈夫",
+        "reading_kana": "じょうぶ",
+        "meaning_pt": "forte, resistente",
+        "reading_type": "ON"
+      },
+      {
+        "vocabulary_id": "d8b56047-86bc-5e32-a455-945c0b9e5518",
+        "written_form": "丈",
+        "reading_kana": "たけ",
+        "meaning_pt": "altura, comprimento",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
     "id": "02b2dd9d-57be-5004-976b-e64521ae389c",
     "canonical_key": "kanji-u98fc",
     "title": "飼 (criar animais)",
@@ -62863,6 +63242,65 @@
         "reading_kana": "おがむ",
         "meaning_pt": "rezar, reverenciar",
         "reading_type": "KUN"
+      }
+    ]
+  },
+  {
+    "id": "ea322541-8101-52f3-92b2-49d4fadd4fe3",
+    "canonical_key": "kanji-u5fd9",
+    "title": "忙 (ocupado)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "忙",
+    "meanings_pt": [
+      "ocupado",
+      "atarefado"
+    ],
+    "on_readings": [
+      "ボウ",
+      "モウ"
+    ],
+    "kun_readings": [
+      "いそが.しい",
+      "せわ.しい",
+      "おそ.れる",
+      "うれえるさま"
+    ],
+    "stroke_count": 6,
+    "word_examples": [
+      {
+        "vocabulary_id": "9f2027dc-8a1c-5856-943e-aae38accc1ad",
+        "written_form": "忙しい",
+        "reading_kana": "いそがしい",
+        "meaning_pt": "ocupado, atarefado",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "a30f9c7d-6d3b-5aea-9065-675d2235082c",
+        "written_form": "多忙",
+        "reading_kana": "たぼう",
+        "meaning_pt": "muito ocupado",
+        "reading_type": "ON"
       }
     ]
   },
@@ -63351,6 +63789,131 @@
     ]
   },
   {
+    "id": "51aea287-3bc4-55cc-9fe6-b312114e2e8c",
+    "canonical_key": "kanji-u66c7",
+    "title": "曇 (nublado)",
+    "level_scope": [
+      "N3"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "曇",
+    "meanings_pt": [
+      "nublado",
+      "nublar"
+    ],
+    "on_readings": [
+      "ドン"
+    ],
+    "kun_readings": [
+      "くも.る"
+    ],
+    "stroke_count": 16,
+    "word_examples": [
+      {
+        "vocabulary_id": "66817357-d161-5db4-abc3-296a1dc2a5a7",
+        "written_form": "曇り",
+        "reading_kana": "くもり",
+        "meaning_pt": "tempo nublado",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "dc993f1b-d0b4-599f-ac07-235a18074e52",
+        "written_form": "曇る",
+        "reading_kana": "くもる",
+        "meaning_pt": "ficar nublado",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "65d39f9f-4013-5a91-aae4-da2deb0ab966",
+        "written_form": "曇り空",
+        "reading_kana": "くもりぞら",
+        "meaning_pt": "céu nublado",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
+    "id": "6c475175-a125-5ddd-9c2c-c8f581d4e84b",
+    "canonical_key": "kanji-u8ab0",
+    "title": "誰 (quem)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "誰",
+    "meanings_pt": [
+      "quem"
+    ],
+    "on_readings": [
+      "スイ"
+    ],
+    "kun_readings": [
+      "だれ",
+      "たれ",
+      "た"
+    ],
+    "stroke_count": 15,
+    "word_examples": [
+      {
+        "vocabulary_id": "3253a175-abc9-5198-ab8c-0f949ab97049",
+        "written_form": "誰",
+        "reading_kana": "だれ",
+        "meaning_pt": "quem",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "6abb6535-4810-5bf4-8628-bb00278589eb",
+        "written_form": "誰か",
+        "reading_kana": "だれか",
+        "meaning_pt": "alguém",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "958ccc01-4542-5751-af32-9004f6d92baf",
+        "written_form": "誰も",
+        "reading_kana": "だれも",
+        "meaning_pt": "ninguém (com verbo negativo)",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
     "id": "b6cccde2-d761-5d51-9e78-0e9498dc4100",
     "canonical_key": "kanji-u9375",
     "title": "鍵 (chave)",
@@ -63560,6 +64123,56 @@
         "written_form": "叱る",
         "reading_kana": "しかる",
         "meaning_pt": "repreender, dar bronca",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
+    "id": "3d0cac59-7fcc-5065-8ccb-1f7d199ecf75",
+    "canonical_key": "kanji-u8ae6",
+    "title": "諦 (desistir)",
+    "level_scope": [
+      "N2"
+    ],
+    "jlpt_alignment": "UNCONFIRMED",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.3.0",
+    "source_ids": [
+      "666290cd-2841-59cf-855f-c716ad8b6dc1",
+      "46d989d6-26b6-50b1-836a-503744b6e5ea"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "諦",
+    "meanings_pt": [
+      "desistir"
+    ],
+    "on_readings": [
+      "テイ",
+      "タイ"
+    ],
+    "kun_readings": [
+      "あきら.める",
+      "つまびらか",
+      "まこと"
+    ],
+    "stroke_count": 16,
+    "word_examples": [
+      {
+        "vocabulary_id": "68868364-a28f-5bb4-809a-963e8ba87473",
+        "written_form": "諦める",
+        "reading_kana": "あきらめる",
+        "meaning_pt": "desistir",
         "reading_type": "KUN"
       }
     ]
