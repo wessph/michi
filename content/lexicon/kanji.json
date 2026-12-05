@@ -814,6 +814,216 @@
     ]
   },
   {
+    "id": "9975f709-8431-5b9e-89ab-aac19224f614",
+    "canonical_key": "kanji-deru",
+    "title": "出 (sair)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "出",
+    "meanings_pt": [
+      "sair"
+    ],
+    "on_readings": [
+      "シュツ"
+    ],
+    "kun_readings": [
+      "で(る)",
+      "だ(す)"
+    ],
+    "stroke_count": 5,
+    "word_examples": [
+      {
+        "vocabulary_id": "445cccf4-454d-57a3-8dbb-c6af4ae31f03",
+        "written_form": "出かけます",
+        "reading_kana": "でかけます",
+        "meaning_pt": "sair (de casa, para passear)",
+        "reading_type": "KUN"
+      }
+    ]
+  },
+  {
+    "id": "894afd79-e8bd-5159-a383-a5e2c580ab36",
+    "canonical_key": "kanji-ichi",
+    "title": "一 (um)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "一",
+    "meanings_pt": [
+      "um"
+    ],
+    "on_readings": [
+      "イチ"
+    ],
+    "kun_readings": [
+      "ひと(つ)"
+    ],
+    "stroke_count": 1,
+    "word_examples": [
+      {
+        "vocabulary_id": "cfa7e4a7-8470-5ffe-acf6-e31e4ac39507",
+        "written_form": "一つ",
+        "reading_kana": "ひとつ",
+        "meaning_pt": "um (objeto)",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "7dd12171-934a-581f-afdd-435262fbc482",
+        "written_form": "一人",
+        "reading_kana": "ひとり",
+        "meaning_pt": "uma pessoa",
+        "reading_type": "SPECIAL"
+      }
+    ]
+  },
+  {
+    "id": "4fa655d6-46d7-5e1d-804d-abb106da7c3b",
+    "canonical_key": "kanji-ni",
+    "title": "二 (dois)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "二",
+    "meanings_pt": [
+      "dois"
+    ],
+    "on_readings": [
+      "ニ"
+    ],
+    "kun_readings": [
+      "ふた(つ)"
+    ],
+    "stroke_count": 2,
+    "word_examples": [
+      {
+        "vocabulary_id": "064965d9-cf25-562c-9b03-bb829366b8ca",
+        "written_form": "二つ",
+        "reading_kana": "ふたつ",
+        "meaning_pt": "dois (objetos)",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "a4b75cd8-a96f-507b-a5a7-35385fa38b2f",
+        "written_form": "二人",
+        "reading_kana": "ふたり",
+        "meaning_pt": "duas pessoas",
+        "reading_type": "SPECIAL"
+      }
+    ]
+  },
+  {
+    "id": "76e821dc-bb59-55e7-9bd5-22e74d3e66c2",
+    "canonical_key": "kanji-san",
+    "title": "三 (três)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "KANJI",
+    "character": "三",
+    "meanings_pt": [
+      "três"
+    ],
+    "on_readings": [
+      "サン"
+    ],
+    "kun_readings": [
+      "みっ(つ)"
+    ],
+    "stroke_count": 3,
+    "word_examples": [
+      {
+        "vocabulary_id": "9022c20c-2022-5b62-b18e-a2a33538488a",
+        "written_form": "三つ",
+        "reading_kana": "みっつ",
+        "meaning_pt": "três (objetos)",
+        "reading_type": "KUN"
+      },
+      {
+        "vocabulary_id": "67b632e8-4504-5ee2-89d1-20263e844a6f",
+        "written_form": "三人",
+        "reading_kana": "さんにん",
+        "meaning_pt": "três pessoas",
+        "reading_type": "ON"
+      }
+    ]
+  },
+  {
     "id": "3507156b-59b8-57e1-b2d2-39509121ccff",
     "canonical_key": "kanji-dai",
     "title": "大 (grande)",

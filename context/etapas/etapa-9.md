@@ -18,8 +18,8 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
 | 3 | M2 topics 11–15 (と, で, て form, joining actions, ています) and Prova 2.1 | Done (2026-12-05) |
 | 4 | M2 topics 16–20 and the M2 final (format of Prova de Revisão 2) | Done (2026-12-05) |
 | 5–6 | M3 topics 21–30, Provas 3.1/3.2 (Provas de Revisão 3.1/3.2) | Done (2026-12-05) |
-| 7–8 | M4 topics 31–40 and final (no review exam in the books: original) | Planned |
-| 9+ | Completar o N5: remaining lessons, Provas A/B/C, Simulado | Planned |
+| 7–8 | M4 topics 31–40 and final (no review exam in the books: original) | Done (2026-12-05) |
+| 9+ | Completar o N5: remaining lessons, Provas A/B/C, Simulado | Next |
 
 ## Batch 1 notes
 * Corrector limits found: an omitted particle without a following anchor goes to NEEDS_REVIEW; kuromoji reads 日本 as
@@ -42,3 +42,8 @@ deterministic corrector) and the module exams, in trail order, one commit per ba
 * `src/authoring.ts` adds compact helpers (`sent`, `form`, `pick`, `read`, `tf`, `lessonItem`, `examItem`). `sent` accepts the all-kana
   reading and comma-less forms automatically and turns the answer, reading, alternatives and first wrong sentence into test cases.
 * New kanji: 来, 言. Prova 3.1 (30 min) and Prova 3.2/final (45 min) follow the parts of the book's review exams; questions are original.
+
+## Batch 7–8 notes (module 4)
+* New kanji: 出, 一, 二, 三. Book 4 typos fixed in the lessons: 先生みたいでう → です; "てします → ちゃう" → てしまう; すむむ → すむ; 行いきません → 行きません.
+* Book 4 has no review exam: Prova 4.1 (30 min) and the M4 final (45 min) are original, in the same four-part format.
+* The corrector rejects "！" when the model sentence ends in "。", so volitional answers use "。".

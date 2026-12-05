@@ -172,8 +172,20 @@ export const PLAN: PlanModule[] = [
   {
     code: 'M4', number: '4', title: 'Nuances', subtitle: 'Base do N5, tópicos 31 a 40', level: 'N5', color: 'var(--m4)',
     sections: [
-      { title: 'Tópicos 31 a 35', units: [...topics(31, ['Forma volitiva', 'Forma potencial', 'Condicional たら', 'Contadores', 'Sem fazer (ないで)']), exam('Prova 4.1')] },
-      { title: 'Tópicos 36 a 40', units: [...topics(36, ['Enquanto (ながら)', 'Parece que (そう, みたい)', 'てしまう e ちゃう', 'Volitiva + と思う', 'ことにする, ことになる']), exam('Prova final do módulo 4')] },
+      { title: 'Tópicos 31 a 35', units: [...topics(31, [
+        { title: 'Forma volitiva', key: 'lesson-m4-31', marker: '' },
+        { title: 'Forma potencial', key: 'lesson-m4-32', marker: '' },
+        { title: 'Condicional たら', key: 'lesson-m4-33', marker: '' },
+        { title: 'Contadores', key: 'lesson-m4-34', marker: '' },
+        { title: 'Sem fazer (ないで)', key: 'lesson-m4-35', marker: '' },
+      ]), exam('Prova 4.1', '試', 'exam-m4-1')] },
+      { title: 'Tópicos 36 a 40', units: [...topics(36, [
+        { title: 'Enquanto (ながら)', key: 'lesson-m4-36', marker: '' },
+        { title: 'Parece que (そう, みたい)', key: 'lesson-m4-37', marker: '' },
+        { title: 'てしまう e ちゃう', key: 'lesson-m4-38', marker: '' },
+        { title: 'Volitiva + と思う', key: 'lesson-m4-39', marker: '' },
+        { title: 'ことにする, ことになる', key: 'lesson-m4-40', marker: '' },
+      ]), exam('Prova final do módulo 4', '試', 'exam-m4-final')] },
     ],
     links: TEACHERS,
   },

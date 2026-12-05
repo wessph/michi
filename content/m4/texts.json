@@ -1,0 +1,742 @@
+[
+  {
+    "id": "efad8cfe-0c00-585f-a244-7ba6fa5e1fcb",
+    "canonical_key": "text-m4-31-convite",
+    "title": "Situação: entre amigos (volitiva)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "マリア：あした、なにする？\nたなか：うみに行こう！\nマリア：いいね。おひるはすしを食べよう。\nたなか：うん。じゃあ、きょうははやくねよう。",
+    "reading_kana": "マリア：あした、なにする？\nたなか：うみにいこう！\nマリア：いいね。おひるはすしをたべよう。\nたなか：うん。じゃあ、きょうははやくねよう。",
+    "translation_pt": "Maria: Amanhã, o que vamos fazer?\nTanaka: Vamos à praia!\nMaria: Boa. No almoço, vamos comer sushi.\nTanaka: Isso. Então hoje vou dormir cedo.",
+    "character_count": 66,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Aonde eles vão amanhã?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "à praia"
+          },
+          {
+            "id": "q1-o2",
+            "text": "ao parque"
+          },
+          {
+            "id": "q1-o3",
+            "text": "ao restaurante"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "うみに行こう！"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que o Tanaka decide fazer hoje?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "dormir cedo"
+          },
+          {
+            "id": "q2-o2",
+            "text": "comer sushi"
+          },
+          {
+            "id": "q2-o3",
+            "text": "estudar"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "きょうははやくねよう。"
+      }
+    ]
+  },
+  {
+    "id": "677829b3-dd99-5334-9746-fc8ebcef4f60",
+    "canonical_key": "text-m4-32-habilidades",
+    "title": "Leitura: o que eu consigo fazer",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "わたしは日本ごがすこしはなせます。ひらがなとカタカナがよめますが、かんじはまだあまりよめません。ギターがひけます。でも、およげません。",
+    "reading_kana": "わたしはにほんごがすこしはなせます。ひらがなとカタカナがよめますが、かんじはまだあまりよめません。ギターがひけます。でも、およげません。",
+    "translation_pt": "Consigo falar um pouco de japonês. Consigo ler hiragana e katakana, mas ainda não consigo ler muitos kanji. Sei tocar violão. Mas não sei nadar.",
+    "character_count": 67,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a pessoa não sabe fazer?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "nadar"
+          },
+          {
+            "id": "q1-o2",
+            "text": "tocar violão"
+          },
+          {
+            "id": "q1-o3",
+            "text": "ler hiragana"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "でも、およげません。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Ela lê kanji?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "ainda não muito"
+          },
+          {
+            "id": "q2-o2",
+            "text": "sim, todos"
+          },
+          {
+            "id": "q2-o3",
+            "text": "não diz"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "かんじはまだあまりよめません。"
+      }
+    ]
+  },
+  {
+    "id": "28af4182-dfb9-5d2f-a17d-f9bbc2c0db37",
+    "canonical_key": "text-m4-33-planos",
+    "title": "Situação: se chover…",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "たなか：あした、あめがふったら、どうしますか。\nマリア：あめがふったら、いえでゲームをします。\nたなか：ふらなかったら？\nマリア：ふらなかったら、こうえんに行きます。しごとがおわったら、でんわします。",
+    "reading_kana": "たなか：あした、あめがふったら、どうしますか。\nマリア：あめがふったら、いえでゲームをします。\nたなか：ふらなかったら？\nマリア：ふらなかったら、こうえんにいきます。しごとがおわったら、でんわします。",
+    "translation_pt": "Tanaka: Amanhã, se chover, o que você vai fazer?\nMaria: Se chover, vou jogar videogame em casa.\nTanaka: E se não chover?\nMaria: Se não chover, vou ao parque. Quando o trabalho terminar, eu ligo.",
+    "character_count": 97,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a Maria faz se chover?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "joga videogame em casa"
+          },
+          {
+            "id": "q1-o2",
+            "text": "vai ao parque"
+          },
+          {
+            "id": "q1-o3",
+            "text": "trabalha"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "あめがふったら、いえでゲームをします。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Quando ela vai ligar?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "quando o trabalho terminar"
+          },
+          {
+            "id": "q2-o2",
+            "text": "de manhã"
+          },
+          {
+            "id": "q2-o3",
+            "text": "se chover"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "しごとがおわったら、でんわします。"
+      }
+    ]
+  },
+  {
+    "id": "52e44202-25d3-5426-917c-ff6e146797f5",
+    "canonical_key": "text-m4-34-compras",
+    "title": "Leitura: as compras",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "きのう、ともだちがふたりいえに来ました。スーパーでりんごをみっつと、パンをふたつかいました。わたしは本をにさつかいました。",
+    "reading_kana": "きのう、ともだちがふたりいえにきました。スーパーでりんごをみっつと、パンをふたつかいました。わたしはほんをにさつかいました。",
+    "translation_pt": "Ontem, dois amigos vieram em casa. No supermercado compramos três maçãs e dois pães. Eu comprei dois livros.",
+    "character_count": 61,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Quantos amigos vieram?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "dois"
+          },
+          {
+            "id": "q1-o2",
+            "text": "um"
+          },
+          {
+            "id": "q1-o3",
+            "text": "três"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "ともだちがふたり…"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Quantas maçãs compraram?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "três"
+          },
+          {
+            "id": "q2-o2",
+            "text": "duas"
+          },
+          {
+            "id": "q2-o3",
+            "text": "uma"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "りんごをみっつ…"
+      }
+    ]
+  },
+  {
+    "id": "955278e3-bc2f-55f7-895f-170a311d87ce",
+    "canonical_key": "text-m4-35-pressa",
+    "title": "Leitura: uma manhã com pressa",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "けさはおそくおきました。あさごはんを食べないで出かけました。かさをもたないで行きましたから、あめでたいへんでした。",
+    "reading_kana": "けさはおそくおきました。あさごはんをたべないででかけました。かさをもたないでいきましたから、あめでたいへんでした。",
+    "translation_pt": "Hoje de manhã acordei tarde. Saí sem tomar café da manhã. Fui sem levar guarda-chuva, então a chuva foi um problema.",
+    "character_count": 57,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a pessoa não fez antes de sair?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "tomar café da manhã"
+          },
+          {
+            "id": "q1-o2",
+            "text": "tomar banho"
+          },
+          {
+            "id": "q1-o3",
+            "text": "acordar"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "あさごはんを食べないで出かけました。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Por que foi um problema?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "choveu e ela estava sem guarda-chuva"
+          },
+          {
+            "id": "q2-o2",
+            "text": "perdeu o trem"
+          },
+          {
+            "id": "q2-o3",
+            "text": "esqueceu a carteira"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "かさをもたないで行きました…"
+      }
+    ]
+  },
+  {
+    "id": "201b0f61-e7e1-51aa-b7c6-a1322481430e",
+    "canonical_key": "text-m4-36-ao-mesmo-tempo",
+    "title": "Leitura: duas coisas ao mesmo tempo",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "わたしはいつもおんがくをききながら、べんきょうします。あさはコーヒーをのみながら、ニュースを見ます。でも、スマホを見ながらあるくのはあぶないです。",
+    "reading_kana": "わたしはいつもおんがくをききながら、べんきょうします。あさはコーヒーをのみながら、ニュースをみます。でも、スマホをみながらあるくのはあぶないです。",
+    "translation_pt": "Eu sempre estudo ouvindo música. De manhã vejo o noticiário tomando café. Mas andar olhando o celular é perigoso.",
+    "character_count": 73,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a pessoa faz enquanto estuda?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "ouve música"
+          },
+          {
+            "id": "q1-o2",
+            "text": "toma café"
+          },
+          {
+            "id": "q1-o3",
+            "text": "vê o noticiário"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "おんがくをききながら、べんきょうします。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que é perigoso?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "andar olhando o celular"
+          },
+          {
+            "id": "q2-o2",
+            "text": "estudar com música"
+          },
+          {
+            "id": "q2-o3",
+            "text": "tomar café"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "スマホを見ながらあるくのはあぶないです。"
+      }
+    ]
+  },
+  {
+    "id": "f27b2e5f-067d-58b7-86d3-6f1274953003",
+    "canonical_key": "text-m4-37-parece",
+    "title": "Situação: parece que…",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "マリア：そらがくらいですね。あめがふりそうです。\nたなか：そうですね。あ、このケーキ、おいしそう！\nマリア：たなかさん、きょうはつかれているみたいですね。\nたなか：はい、きのうよるまでしごとしました。",
+    "reading_kana": "マリア：そらがくらいですね。あめがふりそうです。\nたなか：そうですね。あ、このケーキ、おいしそう！\nマリア：たなかさん、きょうはつかれているみたいですね。\nたなか：はい、きのうよるまでしごとしました。",
+    "translation_pt": "Maria: O céu está escuro. Parece que vai chover.\nTanaka: É mesmo. Ah, este bolo parece gostoso!\nMaria: Tanaka, hoje você parece cansado.\nTanaka: Sim, ontem trabalhei até a noite.",
+    "character_count": 97,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "Por que a Maria acha que vai chover?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "o céu está escuro"
+          },
+          {
+            "id": "q1-o2",
+            "text": "viu a previsão"
+          },
+          {
+            "id": "q1-o3",
+            "text": "está frio"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "そらがくらいですね。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Por que o Tanaka está cansado?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "trabalhou até a noite"
+          },
+          {
+            "id": "q2-o2",
+            "text": "correu no parque"
+          },
+          {
+            "id": "q2-o3",
+            "text": "não dormiu por causa do bolo"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "きのうよるまでしごとしました。"
+      }
+    ]
+  },
+  {
+    "id": "7e1b9d82-6995-5e66-af3b-67fab9fd24f3",
+    "canonical_key": "text-m4-38-que-dia",
+    "title": "Situação: que dia!",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "たなか：どうしたの？\nマリア：さいふをわすれちゃった。それに、かぎもなくしちゃった。\nたなか：たいへんだね。\nマリア：うん。しかも、たなかさんのケーキも食べちゃった。ごめんね。",
+    "reading_kana": "たなか：どうしたの？\nマリア：さいふをわすれちゃった。それに、かぎもなくしちゃった。\nたなか：たいへんだね。\nマリア：うん。しかも、たなかさんのケーキもたべちゃった。ごめんね。",
+    "translation_pt": "Tanaka: O que aconteceu?\nMaria: Esqueci a carteira. E ainda perdi a chave.\nTanaka: Que coisa.\nMaria: Pois é. E ainda comi o seu bolo. Desculpa.",
+    "character_count": 85,
+    "difficulty_band": "DIALOGUE",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a Maria esqueceu?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "a carteira"
+          },
+          {
+            "id": "q1-o2",
+            "text": "a chave"
+          },
+          {
+            "id": "q1-o3",
+            "text": "o celular"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "さいふをわすれちゃった。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "O que ela comeu?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "o bolo do Tanaka"
+          },
+          {
+            "id": "q2-o2",
+            "text": "sushi"
+          },
+          {
+            "id": "q2-o3",
+            "text": "nada"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "たなかさんのケーキも食べちゃった。"
+      }
+    ]
+  },
+  {
+    "id": "df6064fb-e016-5d9f-92d6-cafc2d25bfc0",
+    "canonical_key": "text-m4-39-planos",
+    "title": "Leitura: planos",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "らいねん、日本に行こうとおもっています。日本で日本ごをべんきょうしようとおもいます。しゅうまつは、ともだちとえいがを見ようとおもいます。",
+    "reading_kana": "らいねん、にほんにいこうとおもっています。にほんでにほんごをべんきょうしようとおもいます。しゅうまつは、ともだちとえいがをみようとおもいます。",
+    "translation_pt": "No ano que vem, estou pensando em ir ao Japão. Penso em estudar japonês lá. No fim de semana, penso em ver um filme com amigos.",
+    "character_count": 68,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a pessoa pensa fazer no ano que vem?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "ir ao Japão"
+          },
+          {
+            "id": "q1-o2",
+            "text": "ver um filme"
+          },
+          {
+            "id": "q1-o3",
+            "text": "trabalhar"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "日本に行こうとおもっています。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Com quem ela vai ver um filme?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "com amigos"
+          },
+          {
+            "id": "q2-o2",
+            "text": "sozinha"
+          },
+          {
+            "id": "q2-o3",
+            "text": "com a família"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "ともだちとえいがを見ようとおもいます。"
+      }
+    ]
+  },
+  {
+    "id": "b47f9ddf-98c0-519f-97e8-c6a3c9210e48",
+    "canonical_key": "text-m4-40-decisoes",
+    "title": "Leitura: decisões",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "TEXT",
+    "text_ja": "ことしから、まいにちかんじをべんきょうすることにしました。それから、かいしゃのしごとで、らいしゅうとうきょうに行くことになりました。",
+    "reading_kana": "ことしから、まいにちかんじをべんきょうすることにしました。それから、かいしゃのしごとで、らいしゅうとうきょうにいくことになりました。",
+    "translation_pt": "A partir deste ano, decidi estudar kanji todos os dias. Além disso, pelo trabalho da empresa, ficou decidido que vou a Tóquio na semana que vem.",
+    "character_count": 66,
+    "difficulty_band": "SHORT_80",
+    "questions": [
+      {
+        "id": "q1",
+        "question_pt": "O que a pessoa decidiu sozinha?",
+        "options": [
+          {
+            "id": "q1-o1",
+            "text": "estudar kanji todos os dias"
+          },
+          {
+            "id": "q1-o2",
+            "text": "ir a Tóquio"
+          },
+          {
+            "id": "q1-o3",
+            "text": "mudar de empresa"
+          }
+        ],
+        "correct_option_id": "q1-o1",
+        "explanation_pt": "まいにちかんじをべんきょうすることにしました。"
+      },
+      {
+        "id": "q2",
+        "question_pt": "Quem decidiu a viagem a Tóquio?",
+        "options": [
+          {
+            "id": "q2-o1",
+            "text": "a empresa (o trabalho)"
+          },
+          {
+            "id": "q2-o2",
+            "text": "a própria pessoa"
+          },
+          {
+            "id": "q2-o3",
+            "text": "os amigos"
+          }
+        ],
+        "correct_option_id": "q2-o1",
+        "explanation_pt": "かいしゃのしごとで…ことになりました。"
+      }
+    ]
+  }
+]

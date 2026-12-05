@@ -2403,5 +2403,681 @@
         ]
       }
     ]
+  },
+  {
+    "id": "dd0c98a4-79be-5b86-bfa8-88b778bf3aa1",
+    "canonical_key": "grammar-volitional",
+    "title": "Forma volitiva: 〜よう / 〜おう",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Grupo 1: tire o る + よう (食べる → 食べよう). Grupo 5: troque o \"u\" por \"o\" + う (行く → 行こう, のむ → のもう, かう → かおう). する → しよう; 来る → 来よう (こよう).",
+    "meaning_pt": "É o \"vamos\" informal (convite entre amigos) e a decisão que você fala para si: \"vou comer\".",
+    "usage_conditions": "É a versão curta de ましょう: 食べましょう = 食べよう. Use com amigos e família, ou pensando alto.",
+    "register": "PLAIN",
+    "contrast_points": [
+      "食べましょう (educado) = 食べよう (casual).",
+      "かう → かおう: verbos em う ganham おう."
+    ],
+    "common_errors": [
+      "行くよう: no grupo 5 o \"u\" vira \"o\": 行こう.",
+      "くるよう: o volitivo de 来る é こよう."
+    ],
+    "examples": [
+      {
+        "id": "a6f59693-8c4a-5384-8daf-fab970825429",
+        "ja": "いっしょにうみに行こう！",
+        "reading_kana": "いっしょにうみにいこう！",
+        "pt": "Vamos juntos à praia!",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "157c3199-eb39-50b8-9daf-4693c1d5cc03",
+        "ja": "きょうははやくねよう。",
+        "reading_kana": "きょうははやくねよう。",
+        "pt": "Hoje vou dormir cedo.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "4028e498-0c15-5399-b202-21775d8f0eb5",
+        "ja": "えいがを見よう。",
+        "reading_kana": "えいがをみよう。",
+        "pt": "Vamos ver um filme.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b5b4a177-946f-59a3-afdc-c774350f1a07",
+    "canonical_key": "grammar-potential",
+    "title": "Forma potencial: conseguir fazer",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "Grupo 1: tire o る + られる (食べる → 食べられる). Grupo 5: troque o \"u\" por \"e\" + る (行く → 行ける, のむ → のめる, はなす → はなせる). する → できる; 来る → 来られる (こられる).",
+    "meaning_pt": "Diz o que você consegue ou pode fazer: およげます = consigo nadar.",
+    "usage_conditions": "O objeto costuma levar が: 日本ごがはなせます (com を também se ouve). O verbo potencial é do grupo 1: はなせます, はなせません. Na fala aparece 食べれる e 見れる, mas evite na prova do JLPT.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "はなせます = はなすことができます (mesmo sentido, a primeira é mais curta).",
+      "Grupo 1: 見られる. Fala do dia a dia: 見れる."
+    ],
+    "common_errors": [
+      "のまれる: grupo 5 usa e + る: のめる.",
+      "するれる: o potencial de する é できる."
+    ],
+    "examples": [
+      {
+        "id": "901cc86e-46e7-5c5b-9152-5e19afc0a766",
+        "ja": "日本ごがはなせます。",
+        "reading_kana": "にほんごがはなせます。",
+        "pt": "Consigo falar japonês.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "43b7fa24-effb-5ab0-8fa9-c95db0ba7bd2",
+        "ja": "すしが食べられます。",
+        "reading_kana": "すしがたべられます。",
+        "pt": "Consigo comer sushi.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "a35a432f-a797-50b1-b710-889dfc4071d5",
+        "ja": "きょうは出かけられません。",
+        "reading_kana": "きょうはでかけられません。",
+        "pt": "Hoje não posso sair.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ff8c49ab-03b5-5c8b-819b-348ac19faf53",
+    "canonical_key": "grammar-tara",
+    "title": "Condicional 〜たら: se, quando",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[forma た] + ら. 食べたら, 行ったら, したら, 来たら (きたら). Adjetivo い: さむかったら. Adjetivo な / substantivo: げんきだったら, 学生だったら. Negativo: ふらなかったら.",
+    "meaning_pt": "たら diz a condição (\"se chover…\") ou o momento depois do qual algo acontece (\"quando o trabalho terminar…\").",
+    "usage_conditions": "A segunda parte pode ser convite, pedido ou plano: じかんがあったら、出かけましょう.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "あめがふったら、行きません (se chover, não vou).",
+      "しごとがおわったら、やすみます (depois que o trabalho terminar, descanso)."
+    ],
+    "common_errors": [
+      "さむいだったら: adjetivo い usa かったら.",
+      "Usar a forma ます: 行きましたら soa muito formal; na lição use 行ったら."
+    ],
+    "examples": [
+      {
+        "id": "a0f08ace-0be9-59d5-8602-ff074c588ecc",
+        "ja": "あめがふったら、いえにいます。",
+        "reading_kana": "あめがふったら、いえにいます。",
+        "pt": "Se chover, fico em casa.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "67381d9b-805b-5a3e-b9b3-c81bf142d83e",
+        "ja": "じかんがあったら、べんきょうします。",
+        "reading_kana": "じかんがあったら、べんきょうします。",
+        "pt": "Se eu tiver tempo, estudo.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "761b5882-5a25-54db-89a8-258aa4f6523b",
+        "ja": "いえにかえったら、シャワーをあびます。",
+        "reading_kana": "いえにかえったら、シャワーをあびます。",
+        "pt": "Quando chegar em casa, tomo banho.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d7e8a835-7804-53d9-a1a5-4818dcf4cfc7",
+    "canonical_key": "grammar-counters",
+    "title": "Contadores",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[coisa] を [número + contador] [verbo]: りんごをみっつ食べました. Coisas em geral: ひとつ, ふたつ, みっつ, よっつ, いつつ. Pessoas: ひとり, ふたり, さんにん, よにん. Livros: さつ. Coisas finas: まい. Vezes: かい. Horas de duração: じかん.",
+    "meaning_pt": "Em japonês não basta o número: cada tipo de coisa tem um contador.",
+    "usage_conditions": "O contador costuma vir logo antes do verbo, sem partícula. Algumas leituras mudam: いっさつ, いっかい, さんぼん.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "ひとり / ふたり são especiais; de 3 em diante: さんにん, よにん.",
+      "3じ (às 3 horas) × 3じかん (durante 3 horas)."
+    ],
+    "common_errors": [
+      "いちにん: uma pessoa é ひとり.",
+      "さんつ: três coisas é みっつ."
+    ],
+    "examples": [
+      {
+        "id": "7e993181-7d00-5848-ac89-d75e193dab5e",
+        "ja": "りんごをみっつ食べました。",
+        "reading_kana": "りんごをみっつたべました。",
+        "pt": "Comi três maçãs.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "98ef36e8-77c3-5245-b822-2fb02d8a2c5e",
+        "ja": "ともだちがふたり来ました。",
+        "reading_kana": "ともだちがふたりきました。",
+        "pt": "Vieram dois amigos.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "2d05fefd-02e1-599b-8889-e042e397e773",
+        "ja": "このアニメを3かい見ました。",
+        "reading_kana": "このアニメをさんかいみました。",
+        "pt": "Assisti a este anime três vezes.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "07e76a17-c1b8-553c-b47f-562f27158762",
+    "canonical_key": "grammar-naide",
+    "title": "Sem fazer: 〜ないで",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[forma ない] + で, depois a ação principal. 食べないで, 行かないで, しないで, 来ないで (こないで).",
+    "meaning_pt": "\"Sem fazer X, fiz Y\": あさごはんを食べないで出かけました = saí sem tomar café da manhã.",
+    "usage_conditions": "Mostra que uma ação esperada não aconteceu. O tempo da frase fica no último verbo.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "食べて出かけました (comi e saí) × 食べないで出かけました (saí sem comer)."
+    ],
+    "common_errors": [
+      "食べなくて出かけました: para \"sem fazer\", use ないで.",
+      "もつないで: grupo 5 muda o \"u\" para \"a\": もたないで."
+    ],
+    "examples": [
+      {
+        "id": "435bc72b-5655-52c3-aa77-989131fac01a",
+        "ja": "あさごはんを食べないで出かけました。",
+        "reading_kana": "あさごはんをたべないででかけました。",
+        "pt": "Saí sem tomar café da manhã.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "2d8931fc-958a-5b66-be25-ff9cb4074747",
+        "ja": "かさをもたないでがっこうに行きました。",
+        "reading_kana": "かさをもたないでがっこうにいきました。",
+        "pt": "Fui à escola sem levar guarda-chuva.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "1461b1a2-749a-5f6b-b145-248ac9a17762",
+        "ja": "シャワーをあびないでねました。",
+        "reading_kana": "シャワーをあびないでねました。",
+        "pt": "Dormi sem tomar banho.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c0e4c7a2-ba7b-554d-823c-27bc754930f1",
+    "canonical_key": "grammar-nagara",
+    "title": "Enquanto: 〜ながら",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[radical (forma ます sem ます)] + ながら, [ação principal]. 食べながら, ききながら, しながら.",
+    "meaning_pt": "Duas ações ao mesmo tempo. A ação com ながら fica em segundo plano; a do fim é a principal.",
+    "usage_conditions": "A mesma pessoa faz as duas ações. O tempo da frase fica no último verbo.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "おんがくをききながらべんきょうします: o principal é estudar.",
+      "〜とき (quando) × 〜ながら (ao mesmo tempo, mesma pessoa)."
+    ],
+    "common_errors": [
+      "食べるながら: use o radical (食べ).",
+      "Inverter: a ação principal vai no fim."
+    ],
+    "examples": [
+      {
+        "id": "b6656c2c-fe23-5437-9a7a-aca817093313",
+        "ja": "おんがくをききながら、べんきょうします。",
+        "reading_kana": "おんがくをききながら、べんきょうします。",
+        "pt": "Estudo ouvindo música.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "e9c41a70-04fd-5365-b144-655b215d7ccd",
+        "ja": "ごはんを食べながら、はなしました。",
+        "reading_kana": "ごはんをたべながら、はなしました。",
+        "pt": "Conversamos enquanto comíamos.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "b4342e7a-8569-5863-9c75-b533c7893200",
+        "ja": "テレビを見ながら、へやをそうじします。",
+        "reading_kana": "テレビをみながら、へやをそうじします。",
+        "pt": "Limpo o quarto vendo TV.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bc5e2da5-fcd8-59b5-ae21-9086c48a96b4",
+    "canonical_key": "grammar-sou-mitai",
+    "title": "Parece: 〜そう e 〜みたい",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "そう (pelo que se vê): radical do verbo + そう (ふりそう); adjetivo い sem い + そう (おいしそう; いい → よさそう); adjetivo な + そう (げんきそう). みたい (pelo que se deduz): forma curta + みたい (ふったみたい); substantivo + みたい (先生みたい).",
+    "meaning_pt": "そう descreve a aparência imediata: \"parece gostoso\", \"parece que vai chover\". みたい é uma dedução pelo contexto: \"parece que choveu (o chão está molhado)\".",
+    "usage_conditions": "Educado: そうです, みたいです. みたい é mais falado; na escrita aparece ようです.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "あめがふりそうです (o céu está escuro: vai chover) × あめがふったみたいです (o chão está molhado: choveu).",
+      "Substantivo não leva そう neste sentido: 先生みたい, não 先生そう."
+    ],
+    "common_errors": [
+      "おいしいそう: tire o い: おいしそう.",
+      "先生そうです: com substantivo use みたい."
+    ],
+    "examples": [
+      {
+        "id": "e0391801-2c9a-5cfd-9675-a3a6f6d9de26",
+        "ja": "このケーキはおいしそうです。",
+        "reading_kana": "このケーキはおいしそうです。",
+        "pt": "Este bolo parece gostoso.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "9d5e3749-2416-55e4-a5b3-b6b51b802440",
+        "ja": "そらがくらいです。あめがふりそうです。",
+        "reading_kana": "そらがくらいです。あめがふりそうです。",
+        "pt": "O céu está escuro. Parece que vai chover.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "7f1e4fa7-dfab-57a8-86a8-d68f901928f8",
+        "ja": "たなかさんはつかれているみたいです。",
+        "reading_kana": "たなかさんはつかれているみたいです。",
+        "pt": "Parece que o Tanaka está cansado.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "948e0e81-c601-5f98-9730-3d8e15ba2727",
+    "canonical_key": "grammar-te-shimau",
+    "title": "Acabar fazendo: 〜てしまう / 〜ちゃう",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[forma て] + しまう. Passado educado: 食べてしまいました. Casual: て + しまう → ちゃう, で + しまう → じゃう (食べちゃった, のんじゃった).",
+    "meaning_pt": "Uma ação que se completou de vez, muitas vezes sem querer ou com arrependimento: \"acabei perdendo a chave\".",
+    "usage_conditions": "ちゃう é só para conversa informal. Em frases educadas, use てしまいました.",
+    "register": "CONTEXTUAL",
+    "contrast_points": [
+      "かぎをなくしました (perdi a chave) × かぎをなくしてしまいました (acabei perdendo a chave: que pena)."
+    ],
+    "common_errors": [
+      "食べてしまうました: conjugue o しまう: しまいました.",
+      "のんちゃった: com で, a forma é じゃう: のんじゃった."
+    ],
+    "examples": [
+      {
+        "id": "cae82b89-641c-5243-b78c-ec78755a9c7f",
+        "ja": "かぎをなくしてしまいました。",
+        "reading_kana": "かぎをなくしてしまいました。",
+        "pt": "Acabei perdendo a chave.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "46badd3d-62ef-5548-b952-91cc8f111faf",
+        "ja": "さいふをわすれちゃった。",
+        "reading_kana": "さいふをわすれちゃった。",
+        "pt": "Esqueci a carteira!",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "fcf569c4-7b7a-531e-8f43-dbc5a577bfda",
+        "ja": "よるまでゲームをしてしまいました。",
+        "reading_kana": "よるまでゲームをしてしまいました。",
+        "pt": "Acabei jogando até a noite.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1d9bd961-68b3-5c9e-9393-14422960cef4",
+    "canonical_key": "grammar-you-to-omou",
+    "title": "Estou pensando em fazer: volitiva + とおもいます",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[forma volitiva] + とおもいます / とおもっています. 行こうとおもいます, しようとおもっています.",
+    "meaning_pt": "Conta um plano que você já pensou, mas ainda não fez: \"estou pensando em ir ao Japão\".",
+    "usage_conditions": "とおもっています mostra que o plano já vem de algum tempo. Para planos de outras pessoas, prefira つもり ou とおもっているみたい.",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "行くとおもいます (acho que vou) × 行こうとおもいます (estou pensando em ir: é a minha intenção).",
+      "行くつもりです: plano mais firme."
+    ],
+    "common_errors": [
+      "行きましょうとおもいます: use a volitiva curta (行こう)."
+    ],
+    "examples": [
+      {
+        "id": "1a64c410-d5de-5d9e-be0e-9ed997220cc8",
+        "ja": "らいねん日本に行こうとおもいます。",
+        "reading_kana": "らいねんにほんにいこうとおもいます。",
+        "pt": "Estou pensando em ir ao Japão no ano que vem.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "647b4581-0a3a-521a-b10a-9cfd755dea07",
+        "ja": "しゅうまつはえいがを見ようとおもっています。",
+        "reading_kana": "しゅうまつはえいがをみようとおもっています。",
+        "pt": "Estou pensando em ver um filme no fim de semana.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "70452ac3-0af0-5965-8fe1-46f8be877478",
+        "ja": "まいにちうんどうしようとおもいます。",
+        "reading_kana": "まいにちうんどうしようとおもいます。",
+        "pt": "Penso em fazer exercício todos os dias.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "07240c0c-c248-5cf6-af30-31ae06e29c6f",
+    "canonical_key": "grammar-koto-ni-suru",
+    "title": "Decidir: ことにする e ことになる",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "GRAMMAR",
+    "formation_rule": "[forma curta] ことにしました (eu decidi) · ことになりました (ficou decidido).",
+    "meaning_pt": "ことにする: decisão sua. ことになる: decisão de outra pessoa ou das circunstâncias (a empresa, a escola).",
+    "usage_conditions": "ことにしています / ことになっています: uma regra ou hábito que continua (todo dia, toda semana).",
+    "register": "STANDARD_POLITE",
+    "contrast_points": [
+      "日本ごをまいにちべんきょうすることにしました (eu decidi) × らいしゅう日本に行くことになりました (foi decidido: a empresa me mandou)."
+    ],
+    "common_errors": [
+      "行きますことにしました: use a forma curta (行く).",
+      "Trocar する e なる: quem decidiu?"
+    ],
+    "examples": [
+      {
+        "id": "a5f43b58-553b-5b36-a4c2-74b5b2504977",
+        "ja": "まいにちかんじをべんきょうすることにしました。",
+        "reading_kana": "まいにちかんじをべんきょうすることにしました。",
+        "pt": "Decidi estudar kanji todos os dias.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "3c95dcd9-d50a-5507-8ea4-6f8684749caa",
+        "ja": "らいしゅう日本に行くことになりました。",
+        "reading_kana": "らいしゅうにほんにいくことになりました。",
+        "pt": "Ficou decidido que vou ao Japão na semana que vem.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      },
+      {
+        "id": "04b41e34-e035-5d05-8c6c-9e2dce6df106",
+        "ja": "とうきょうにすむことになりました。",
+        "reading_kana": "とうきょうにすむことになりました。",
+        "pt": "Ficou decidido que vou morar em Tóquio.",
+        "source_ids": [
+          "46d989d6-26b6-50b1-836a-503744b6e5ea"
+        ]
+      }
+    ]
   }
 ]

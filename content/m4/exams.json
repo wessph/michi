@@ -1,0 +1,200 @@
+[
+  {
+    "id": "cfa0827c-a68b-5e40-8b2f-6a75d3d1f6e3",
+    "canonical_key": "exam-m4-1",
+    "title": "Prova 4.1: tópicos 31 a 35",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "8712027b-db3e-5c70-a289-042ee5ef75ee"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXAM",
+    "exam_kind": "MODULE_TEST",
+    "module_code": "M4",
+    "internal_pass_threshold": 0.7,
+    "sections": [
+      {
+        "section_id": "escolha",
+        "section_kind": "GRAMMAR_READING",
+        "title_pt": "Parte 1: múltipla escolha",
+        "time_limit_minutes": 4,
+        "exercise_ids": [
+          "5e1b314e-c88d-5f5f-8475-154487f8cbb6",
+          "7792f5c4-5c98-560a-ad43-ee45785835ba",
+          "118c15ab-bf5a-57e3-9125-ecd714bbc370",
+          "329c57b6-a1ff-510d-93d7-d73a0fcf7fbb",
+          "65bbef88-1234-5573-8531-fa73a96b72ac"
+        ],
+        "reported_separately": false
+      },
+      {
+        "section_id": "vf",
+        "section_kind": "GRAMMAR_READING",
+        "title_pt": "Parte 2: verdadeiro ou falso",
+        "time_limit_minutes": 3,
+        "exercise_ids": [
+          "c541c7b3-7880-5d1a-b7c5-20c4f7418c53",
+          "fd5a9dbb-1355-5753-a5cc-73dc073d5751",
+          "1c9436e9-41cc-5619-8051-cb3d0e5828fd",
+          "db2b4b3f-be86-51b2-b46c-33a72ec9da65",
+          "1c8a7183-99a4-5b52-9729-6e7a9ebca389"
+        ],
+        "reported_separately": false
+      },
+      {
+        "section_id": "completar",
+        "section_kind": "PRODUCTION",
+        "title_pt": "Parte 3: complete com a forma certa",
+        "time_limit_minutes": 7,
+        "exercise_ids": [
+          "8cdf77db-1e97-5039-9e57-2982def0352a",
+          "2aeb4bfa-8e55-5713-b4d6-ab403ac420b9",
+          "23d7a7f2-1758-5f47-be09-61692064d5a1",
+          "cdb002b4-38a5-55e8-9115-c6feab65070a",
+          "e5f26a81-2e7a-516a-81c1-93819bedcced"
+        ],
+        "reported_separately": false
+      },
+      {
+        "section_id": "traducao",
+        "section_kind": "PRODUCTION",
+        "title_pt": "Parte 4: tradução",
+        "time_limit_minutes": 16,
+        "exercise_ids": [
+          "d96ac099-822c-5249-b4cd-08628707396a",
+          "61b4559f-acfb-5496-98c1-26d7feed6943",
+          "fe36b082-5ffb-560f-81af-e43f3e8d1968",
+          "c7283b93-cbfd-5f35-982b-ad0206de5d99",
+          "bedc20d8-fd5c-5a43-9a99-9b8ac9878d27",
+          "6cbfc95d-24d3-5a40-b2d9-79f590cdd7bf",
+          "f920a57d-262f-51b4-89ec-586615ff7653",
+          "0ce00fea-10fd-51b7-bdf1-cb8ab03d543f",
+          "0b7a06fc-0522-5529-bec7-0237bbdf7691"
+        ],
+        "reported_separately": false
+      }
+    ],
+    "official_score_disclaimer_pt": "Prova interna do Michi. A apostila 4 não tem prova de revisão; esta segue o formato das provas de revisão das apostilas 1 a 3. O mínimo de 70% por parte é uma regra do curso, não uma nota do JLPT."
+  },
+  {
+    "id": "517ea6ef-980f-5263-aed9-c92012e811fe",
+    "canonical_key": "exam-m4-final",
+    "title": "Prova final do módulo 4",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "b971277f-843f-596b-bcb6-a15b691b704b"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "EXAM",
+    "exam_kind": "MODULE_TEST",
+    "module_code": "M4",
+    "internal_pass_threshold": 0.7,
+    "sections": [
+      {
+        "section_id": "escolha",
+        "section_kind": "GRAMMAR_READING",
+        "title_pt": "Parte 1: múltipla escolha",
+        "time_limit_minutes": 6,
+        "exercise_ids": [
+          "3f1ef408-6a91-5f56-a98d-33c0a88c4e11",
+          "69e23017-d811-5fc4-a99d-d9cf11d89d05",
+          "722cf1a7-723c-50fd-b0e1-18a6af6cb47c",
+          "a3791312-b6db-5b1e-8094-88bb46423178",
+          "4991bbc4-db0e-5997-aef7-f07c5beb7d4a",
+          "1ed6254f-83e7-5aae-aa0b-42073ba20a82",
+          "d1657b12-7a5f-535c-8bac-83e91600eb5c",
+          "aeb48054-d0e7-50c6-937d-55dfec55323a"
+        ],
+        "reported_separately": false
+      },
+      {
+        "section_id": "vf",
+        "section_kind": "GRAMMAR_READING",
+        "title_pt": "Parte 2: verdadeiro ou falso",
+        "time_limit_minutes": 4,
+        "exercise_ids": [
+          "51c82eb7-813c-5018-87db-f4c4893162b5",
+          "6a5dc425-61b2-5835-84a1-b9bd982ce87e",
+          "318053ee-0f1e-5343-a306-6025d1a70472",
+          "2dbaa65c-aecc-5695-970b-adcd8371fe3c",
+          "48d768ee-b7b9-5418-802b-093dcdb02385",
+          "13f2a21c-1d21-5809-a48f-cfa8282d7343",
+          "48493095-e487-5c39-8551-7d088a8acb81"
+        ],
+        "reported_separately": false
+      },
+      {
+        "section_id": "completar",
+        "section_kind": "PRODUCTION",
+        "title_pt": "Parte 3: complete com a forma certa",
+        "time_limit_minutes": 10,
+        "exercise_ids": [
+          "784ab38a-36ca-55a6-b343-8a80e57e264e",
+          "286a0617-77f7-5e8c-90fa-9d398bcca58a",
+          "1839ed60-f418-5055-acb3-78cfe654a978",
+          "fad2db05-b03a-5a37-b9a3-da4df9c821da",
+          "bf6315a2-dd22-5932-9ca4-09d48de7e8a2",
+          "8509d712-f804-5935-b359-a79c1585e2ee",
+          "6b3161ea-0435-5030-8f68-831dc5f45cc1"
+        ],
+        "reported_separately": false
+      },
+      {
+        "section_id": "traducao",
+        "section_kind": "PRODUCTION",
+        "title_pt": "Parte 4: tradução",
+        "time_limit_minutes": 25,
+        "exercise_ids": [
+          "a9b3ce70-8fa0-536f-9e12-6ff896077704",
+          "56054787-54fe-5635-a3da-a12dbb67fd92",
+          "ee05d24f-ed3e-512b-8270-4e2558d8baa4",
+          "69cc56d4-d3c2-5d15-a6dc-955c60e12bcd",
+          "3ef0034b-448f-5da7-bb26-ffe47bd8db7a",
+          "aa762786-8c1f-576f-a6b3-c861afd8bcd4",
+          "8e69ee0e-477b-5aed-8a71-ee8606266695",
+          "274c8282-48e6-5393-89ef-3c48f8bbb405",
+          "7c3fcfd8-f5eb-58ec-9916-c921e120d432",
+          "51c67f79-7bae-5611-be1b-5d4e430bfdff"
+        ],
+        "reported_separately": false
+      }
+    ],
+    "official_score_disclaimer_pt": "Prova interna do Michi. A apostila 4 não tem prova de revisão; esta segue o formato das provas de revisão das apostilas 1 a 3. O mínimo de 70% por parte é uma regra do curso, não uma nota do JLPT."
+  }
+]

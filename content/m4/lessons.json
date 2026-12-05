@@ -1,0 +1,566 @@
+[
+  {
+    "id": "50e745fb-d60e-5b3b-86ab-1d5f8f723ba3",
+    "canonical_key": "lesson-m4-31",
+    "title": "Forma volitiva",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "b256371d-cb37-57bd-b5fd-a7f4119c9fff"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M4",
+    "sequence": 31,
+    "learning_objectives_pt": [
+      "Formar a volitiva (食べよう, 行こう).",
+      "Convidar amigos e falar decisões para si."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "efad8cfe-0c00-585f-a244-7ba6fa5e1fcb",
+      "dd0c98a4-79be-5b86-bfa8-88b778bf3aa1",
+      "445cccf4-454d-57a3-8dbb-c6af4ae31f03",
+      "d7e4697e-6c1c-5573-92b9-c7071600537f",
+      "72c7b73b-0700-517b-a784-6f6594ee233b",
+      "9975f709-8431-5b9e-89ab-aac19224f614"
+    ],
+    "exercise_ids": [
+      "9a1ce8f3-c546-59cd-8dad-bff4b3d9b91f",
+      "7e7f0a90-8403-505d-a39c-2ba865d2a447",
+      "1ba1c2ed-ec30-5e6d-99f3-e6c8e3822d95",
+      "134d67df-3bca-5a4d-82c0-c75d8430a174",
+      "e138c66f-bf1d-50ac-8081-375badfd91f1",
+      "59c6f322-8664-53ad-8c84-9f66d121407c",
+      "559a7d4c-7b53-5407-97d7-08ddb14a17e7",
+      "14003dd1-d3b1-5a4d-8bcf-6a964a75de59",
+      "44da39b7-8af5-562a-9c69-dfefc75777ae"
+    ]
+  },
+  {
+    "id": "1ec8e61a-4778-5248-ae71-995abd0f5c53",
+    "canonical_key": "lesson-m4-32",
+    "title": "Forma potencial",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "50e745fb-d60e-5b3b-86ab-1d5f8f723ba3"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M4",
+    "sequence": 32,
+    "learning_objectives_pt": [
+      "Formar o potencial (食べられる, 行ける, できる).",
+      "Dizer o que consegue e não consegue fazer."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "677829b3-dd99-5334-9746-fc8ebcef4f60",
+      "b5b4a177-946f-59a3-afdc-c774350f1a07",
+      "b3660d7a-4a09-5a35-a0d4-f562ef243502",
+      "6758fa89-126c-5e25-b21e-b0b0a3ee75d9",
+      "c01ee66d-5c20-5b8c-90e7-bf854eb35d5e",
+      "8072126d-fc9b-58c8-908e-07c38dd6560a",
+      "85bfd047-d90e-584c-b6e0-6fac82c1b8bc",
+      "4aa15bc9-eec4-5e7b-855f-45e15e1a9b37"
+    ],
+    "exercise_ids": [
+      "490210c6-8267-5545-8571-cf325cd1bc59",
+      "a81e44c5-c5be-5209-a978-80af1cc7f911",
+      "6ecb4435-30c9-55e1-848d-5f58953bff52",
+      "8c893f22-ba29-5e00-8f97-fd80e4f876d6",
+      "2d9ce326-b292-567e-b1dc-842d745dbc91",
+      "2847509b-4ece-5188-9982-36d8a7c0f3ac",
+      "bc20d108-ccb2-58d8-9e4a-ca7a3d841ede",
+      "1183e4d2-d71d-5967-815a-243ff653e6da",
+      "b64f67ed-e6a7-53d3-81a5-2ac05e784240"
+    ]
+  },
+  {
+    "id": "cd3d72ea-755d-592d-84b7-7c85d4361343",
+    "canonical_key": "lesson-m4-33",
+    "title": "Condicional たら",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "1ec8e61a-4778-5248-ae71-995abd0f5c53"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M4",
+    "sequence": 33,
+    "learning_objectives_pt": [
+      "Falar de condições com たら.",
+      "Usar たら com verbos, adjetivos e substantivos."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "28af4182-dfb9-5d2f-a17d-f9bbc2c0db37",
+      "ff8c49ab-03b5-5c8b-819b-348ac19faf53",
+      "439904ab-d5f7-5551-9797-d01757b0e221",
+      "7ddd5cb3-0d23-58b9-9e81-a62bd226462d",
+      "4e1ff885-2805-5fbe-a710-2b9e4cd7ca69",
+      "f1e3f709-220f-5b95-a6ff-6ca096055809",
+      "f3c06bc4-88ca-5959-8520-f45f5472a71c",
+      "e5e41361-8135-58c9-8eef-cb56a86477a1",
+      "3af297dc-096f-53d8-8f7f-bbdc965d99d9",
+      "45cfc21a-4bc3-53a0-89f2-7da1b5f92216"
+    ],
+    "exercise_ids": [
+      "4ac05f43-1c9b-515b-9198-660f4e7b01d2",
+      "a10d6962-5231-5675-b387-1035b018713d",
+      "658ccafa-3b17-54ae-bed6-9739d8a1a610",
+      "bd8ded13-8871-5368-9fc0-1a83cbf92c33",
+      "f0c5afd1-542a-5a86-aef8-47123f2b463d",
+      "6c3dd2a5-166d-5544-b685-638698ebf1ef",
+      "ce13bfee-3d48-5866-bb9e-c17ff5d0fa84",
+      "a59b6203-c1ad-5266-b6af-bd2d0be13e64",
+      "18e9f57f-3fd5-5c3d-8522-66dbe527b346"
+    ]
+  },
+  {
+    "id": "487fcf19-1866-5237-ad51-0d4e16d522cb",
+    "canonical_key": "lesson-m4-34",
+    "title": "Contadores",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "cd3d72ea-755d-592d-84b7-7c85d4361343"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M4",
+    "sequence": 34,
+    "learning_objectives_pt": [
+      "Contar coisas, pessoas, livros, folhas e vezes.",
+      "Ler os kanji 一, 二 e 三."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "52e44202-25d3-5426-917c-ff6e146797f5",
+      "d7e8a835-7804-53d9-a1a5-4818dcf4cfc7",
+      "cfa7e4a7-8470-5ffe-acf6-e31e4ac39507",
+      "064965d9-cf25-562c-9b03-bb829366b8ca",
+      "9022c20c-2022-5b62-b18e-a2a33538488a",
+      "7dd12171-934a-581f-afdd-435262fbc482",
+      "a4b75cd8-a96f-507b-a5a7-35385fa38b2f",
+      "67b632e8-4504-5ee2-89d1-20263e844a6f",
+      "837c70a4-7142-5f84-993a-6f0072701aca",
+      "9be376eb-9023-5707-aa03-b2516ce1cf53",
+      "e1cd4200-3bd5-5f03-aae4-e6ee6afa34d6",
+      "15c01e0a-890e-5d9d-ad0d-ae0f53bff61d",
+      "551a1339-f08e-5db4-808e-b22a58a67635",
+      "894afd79-e8bd-5159-a383-a5e2c580ab36",
+      "4fa655d6-46d7-5e1d-804d-abb106da7c3b",
+      "76e821dc-bb59-55e7-9bd5-22e74d3e66c2"
+    ],
+    "exercise_ids": [
+      "826c2574-202d-5e37-94aa-76fe58cc000c",
+      "841dc140-1221-5b2d-ad0f-6026bdb4ec5b",
+      "aa379333-dde7-5c9c-bc47-a8c84e19c0ac",
+      "d406c13b-c584-531f-bd3b-e00b9dbe1075",
+      "cab7bf9e-4e7e-51ce-8041-ea903a2d1989",
+      "c0f18cd7-d231-51cf-bf74-a1467bf0d8a9",
+      "23c81518-989f-57e5-b4a2-745f5d3e13bc",
+      "681ca18f-0a6d-5360-a9fe-b83545ad422a",
+      "47417ba2-534e-541e-b380-614b2b4e10ef"
+    ]
+  },
+  {
+    "id": "8712027b-db3e-5c70-a289-042ee5ef75ee",
+    "canonical_key": "lesson-m4-35",
+    "title": "Sem fazer (ないで)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "487fcf19-1866-5237-ad51-0d4e16d522cb"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M4",
+    "sequence": 35,
+    "learning_objectives_pt": [
+      "Dizer que fez algo sem fazer outra coisa, com ないで."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "955278e3-bc2f-55f7-895f-170a311d87ce",
+      "07e76a17-c1b8-553c-b47f-562f27158762",
+      "5d507cf7-bd1b-5c79-bfb5-145c17e12ff7",
+      "65842821-3157-5469-93df-e8dc494933ef",
+      "a4f2e2fb-6555-55b8-afe8-bf3bbde851c0",
+      "79680eda-c683-5388-b3a6-b026adb61321"
+    ],
+    "exercise_ids": [
+      "094fcf66-22f7-557e-92a0-9a9839ad6ee1",
+      "dc1b1f07-32ce-59cc-a162-778f082530c2",
+      "71a67373-45bf-528b-bd3e-c37391bd54b7",
+      "23518e20-ffd6-513e-92d6-06abf9646ab2",
+      "4fec8b77-906e-57fe-9fa4-aba43ae850da",
+      "2a38db5d-c9e9-5ad2-85e2-b0e5d163d6ef",
+      "97ed824d-3989-587a-bf9c-33cb2d618680",
+      "c5386af5-f4f5-5fd2-b833-2c9810d7f747",
+      "6758c12d-4976-55fd-8eb0-8263f2d631d3"
+    ]
+  },
+  {
+    "id": "b7aef6a1-2bd7-53ab-bde7-9f8504e0ae2b",
+    "canonical_key": "lesson-m4-36",
+    "title": "Enquanto (ながら)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "cfa0827c-a68b-5e40-8b2f-6a75d3d1f6e3"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M4",
+    "sequence": 36,
+    "learning_objectives_pt": [
+      "Dizer que faz duas coisas ao mesmo tempo com ながら.",
+      "Pôr a ação principal no fim."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "201b0f61-e7e1-51aa-b7c6-a1322481430e",
+      "c0e4c7a2-ba7b-554d-823c-27bc754930f1",
+      "a967015a-34ee-54d7-bd66-b8fe480a0295",
+      "9cb4672e-ae03-57bf-93ac-d50f500d168e",
+      "ab3f6f80-ee10-54b1-9a75-07f738a54f4a",
+      "76d2861c-1e1e-597e-92f2-825f913c9766",
+      "086f7b3d-ab9e-5aa4-bf9e-e157df3c7c31"
+    ],
+    "exercise_ids": [
+      "754d9715-007d-5048-ad92-f59f8efd5997",
+      "f3986126-8693-5fab-b8b3-306ea24201a7",
+      "9b484424-6bc5-5cad-9646-09247db82257",
+      "6c553f9a-a994-5a2d-ab11-1f0155166483",
+      "d0ef97ef-174c-5bd4-ac10-ed8e38262d7f",
+      "69cfb571-7234-5c93-ac34-f0e5deadf790",
+      "dba381bf-40d7-559a-92e1-cb3fb9f6c0a6",
+      "53d2726e-898f-501b-ac15-e077c3dc35b8"
+    ]
+  },
+  {
+    "id": "90453252-67b6-5069-805c-a95dc05b5b6c",
+    "canonical_key": "lesson-m4-37",
+    "title": "Parece que (そう, みたい)",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "b7aef6a1-2bd7-53ab-bde7-9f8504e0ae2b"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M4",
+    "sequence": 37,
+    "learning_objectives_pt": [
+      "Descrever a aparência com そう.",
+      "Fazer deduções com みたい."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "f27b2e5f-067d-58b7-86d3-6f1274953003",
+      "bc5e2da5-fcd8-59b5-ae21-9086c48a96b4",
+      "e6ed04ce-5732-53d8-93ea-4070edf35643",
+      "0a368321-eba9-5bf9-9298-dfd55ffbf115",
+      "6f02d75d-be46-5213-b337-06c520488cb0",
+      "443eb127-6b5f-524d-b6f7-f2ca4bce30a5",
+      "7121b3b6-b07a-5dfa-8b4d-2f6e3fd94e68"
+    ],
+    "exercise_ids": [
+      "83d1020e-d812-5249-8cb4-4f406796171f",
+      "4e59387f-d677-54c3-be02-3d95c465decf",
+      "578bcf80-7a0b-51b8-8436-90e590ede728",
+      "6f6363ac-4dac-54ea-aef1-c6ef88c4b0ff",
+      "37cc6c18-de78-5b07-b1ca-963f96afb0fa",
+      "a0972cdf-a736-5feb-bf96-84f4c2c5cb84",
+      "fcb133b6-ecd0-51b2-9611-36c8cc4ff61c",
+      "321b7df2-8649-5fbd-926a-0e692dd477ad",
+      "6fe8c1a5-6435-5b6f-8303-69f126ce16b3"
+    ]
+  },
+  {
+    "id": "eaadf987-b4cc-59a8-a286-ccf0372ea7eb",
+    "canonical_key": "lesson-m4-38",
+    "title": "てしまう e ちゃう",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "90453252-67b6-5069-805c-a95dc05b5b6c"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M4",
+    "sequence": 38,
+    "learning_objectives_pt": [
+      "Dizer que acabou fazendo algo com てしまう.",
+      "Reconhecer e usar ちゃう na conversa."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "7e1b9d82-6995-5e66-af3b-67fab9fd24f3",
+      "948e0e81-c601-5f98-9730-3d8e15ba2727",
+      "293ff7a6-aa83-573c-b859-4339668986a7",
+      "11768607-587c-5080-b01f-75a9b32f94f5",
+      "1d01194b-7e77-5d1c-9521-df2773488040",
+      "b4a12d0b-6067-5ab2-936a-7f1c58604c57",
+      "83ceff39-328b-5392-ac9a-19b4304684df",
+      "81f35611-9476-5349-9b13-602b44a22fb1"
+    ],
+    "exercise_ids": [
+      "f0aad556-889c-5d35-b312-d78d821114e7",
+      "ce9cfe3b-d091-5ff7-adc6-cc37360aa5c7",
+      "cf304237-1972-5abd-b4ae-e7003aecd609",
+      "6e2993b2-3187-574e-9c02-06f45a3f13a2",
+      "51f81874-80bf-5b01-a1c0-773bb3779d83",
+      "3fa20ac9-036c-57a6-8174-b0ec4effb586",
+      "2ad47e89-d0df-5aa8-b4ea-e64f47dbee12",
+      "b8e98fa1-fcc5-5ec2-9ce3-bd8e95e6b5ff",
+      "ec4e25b9-5480-50eb-a07a-7b7294f5b8e7"
+    ]
+  },
+  {
+    "id": "b21a1f73-6615-57cc-ba5d-251ec53001ac",
+    "canonical_key": "lesson-m4-39",
+    "title": "Volitiva + と思う",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "eaadf987-b4cc-59a8-a286-ccf0372ea7eb"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M4",
+    "sequence": 39,
+    "learning_objectives_pt": [
+      "Contar planos com a volitiva + とおもいます.",
+      "Diferenciar 行くとおもいます de 行こうとおもいます."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "df6064fb-e016-5d9f-92d6-cafc2d25bfc0",
+      "1d9bd961-68b3-5c9e-9393-14422960cef4",
+      "8b1e76b8-1809-548d-a5c7-47ffe7402c62"
+    ],
+    "exercise_ids": [
+      "d7f3553c-b530-5310-8aa4-eddd054789e6",
+      "a74d5d52-1881-57ad-a25d-20432d1df818",
+      "f1d428be-5e56-549d-9201-091359e410c9",
+      "bc171e35-6cca-571a-9db4-07c834855036",
+      "1c2ad8d9-ba8b-5d3c-afcb-3afd8790456c",
+      "6cd4d7fd-9cbd-5626-b800-90ff16515492",
+      "047337ac-cd91-5ed5-ada3-6b3e142e96f4",
+      "2d414b71-0087-5a4e-b010-6012fc8ddd14"
+    ]
+  },
+  {
+    "id": "b971277f-843f-596b-bcb6-a15b691b704b",
+    "canonical_key": "lesson-m4-40",
+    "title": "ことにする, ことになる",
+    "level_scope": [
+      "N5"
+    ],
+    "jlpt_alignment": "N5_REFERENCE",
+    "workflow_status": "AI_GENERATED",
+    "linguistic_review_status": "NOT_REVIEWED",
+    "pedagogical_review_status": "NOT_REVIEWED",
+    "publication_authorized": false,
+    "allowed_environments": [
+      "PRIVATE_PROTOTYPE"
+    ],
+    "content_version": 1,
+    "contract_version": "1.2.1",
+    "source_ids": [
+      "46d989d6-26b6-50b1-836a-503744b6e5ea",
+      "c247a14c-4b0c-5cda-9272-31b8f3cd3c4c"
+    ],
+    "prerequisite_ids": [
+      "b21a1f73-6615-57cc-ba5d-251ec53001ac"
+    ],
+    "created_at": "2026-12-04T12:00:00.000Z",
+    "updated_at": "2026-12-04T12:00:00.000Z",
+    "created_by": "claude",
+    "content_type": "LESSON",
+    "module_code": "M4",
+    "sequence": 40,
+    "learning_objectives_pt": [
+      "Dizer o que decidiu com ことにしました.",
+      "Dizer o que ficou decidido com ことになりました."
+    ],
+    "estimated_minutes": 30,
+    "content_item_ids": [
+      "b47f9ddf-98c0-519f-97e8-c6a3c9210e48",
+      "07240c0c-c248-5cf6-af30-31ae06e29c6f",
+      "6961ee97-97a9-52cb-b4ff-a7231a38d43b",
+      "a725d794-0167-58e8-b5ac-6a29545985e1",
+      "ef307d21-8c5c-597a-83ea-274abe594781",
+      "e3b81e68-9c6e-5c8e-94cf-f2a013864d6f",
+      "2c4f443c-eead-5a73-8cb9-55f2406fb737"
+    ],
+    "exercise_ids": [
+      "ba224ae9-e032-57c7-af28-90966440ab5a",
+      "11e66d18-5bae-57ea-a946-48f0a5fe9dd6",
+      "2ac282f2-af38-57aa-8d6c-dbd68ae4da2d",
+      "71e8467d-8780-5194-b467-8b246c752c60",
+      "3b0b789f-366b-545f-884b-7bffa09a5d12",
+      "17a91be6-ee45-5bc3-8d02-41a64c5f4cc9",
+      "889c63de-4337-5d48-9a55-29137ac671d5",
+      "4792cff8-f27e-5ed7-845a-3c263938ab49"
+    ]
+  }
+]
